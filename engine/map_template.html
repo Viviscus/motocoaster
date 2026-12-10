@@ -75,7 +75,7 @@ ol,ul{padding-left:1.2em;margin:0}li{margin:0 0 8px}
 </style>
 <section class="band cols">
   <div>
-    <h2>Where the coastal route leaves the sea</h2>
+    <h2>Where the coastal route (gravel allowed) leaves the sea</h2>
     <p class="small">Stretches more than 1 km from the shore for at least 500 m, with the roads used.</p>
     <ol id="inland"></ol>
   </div>
@@ -83,7 +83,7 @@ ol,ul{padding-left:1.2em;margin:0}li{margin:0 0 8px}
     <h2>How these routes were made</h2>
     <ul>
       <li><b>Shoreline</b>: the mapped coastline, with river mouths narrower than 400 m bridged, so the route is not pulled up estuaries.</li>
-      <li><b>Coastal</b>: every road is weighted by its distance from the shore and by its size; only public roads and tracks explicitly open to motor vehicles are allowed.</li>
+      <li><b>Coastal</b> (gravel allowed and paved only): every road is weighted by its distance from the shore and by its size; only public roads and tracks explicitly open to motor vehicles are allowed.</li>
       <li><b>Exploration</b>: the same, plus tracks with no access information. For research only, never published as a route.</li>
       <li><b>Standard</b>: the conventional fastest route, for comparison.</li>
     </ul>
@@ -105,16 +105,17 @@ const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>'
 
 const co = M.coastal;
 document.getElementById('title').textContent =
-  `${C.name}: public roads reach ${pct(co.shoreline_coverage.within_1km)} of the shore within 1 km`;
+  `${C.name}: public roads reach ${pct(co.shoreline_coverage.within_1km)} of the shore within 1 km, ${pct(M.coastal_paved.shoreline_coverage.within_1km)} on paved roads only`;
 document.getElementById('sub').textContent =
-  `Motocoaster benchmark ${C.id}. The coast-first route runs ${km(co.length_km)} in about ${hrs(co.riding_time_h)} of riding, ` +
-  `against ${pct(M.standard.shoreline_coverage.within_1km)} for the fastest route. Tracks without confirmed access would add ` +
+  `Motocoaster benchmark ${C.id}. The coast-first route with gravel runs ${km(co.length_km)} in about ${hrs(co.riding_time_h)} of riding; the paved version ${km(M.coastal_paved.length_km)} in ${hrs(M.coastal_paved.riding_time_h)}. ` +
+  `The fastest route passes ${pct(M.standard.shoreline_coverage.within_1km)} of the shore. ` +
+  `Tracks without confirmed access would add ` +
   `${pct(M.exploration.shoreline_coverage.within_1km - co.shoreline_coverage.within_1km)} more, over ${km(M.exploration.km_by_access_status.unverified || 0)}.`;
 
-const COL = {standard:'#7a7a7a', coastal:'#d1301f', exploration:'#ef8a00', shoreline:'#1f6390'};
-const NAME = {standard:'Standard (fastest)', coastal:'Coastal (public roads)', exploration:'Exploration (incl. unconfirmed tracks)'};
+const COL = {standard:'#7a7a7a', coastal:'#d1301f', coastal_paved:'#7b3fa0', exploration:'#ef8a00', shoreline:'#1f6390'};
+const NAME = {standard:'Standard (fastest)', coastal:'Coastal, gravel allowed', coastal_paved:'Coastal, paved only', exploration:'Exploration (incl. unconfirmed tracks)'};
 const R = C.reference || {};
-const rows = ['standard','coastal','exploration'].map(v => {
+const rows = ['standard','coastal_paved','coastal','exploration'].map(v => {
   const m = M[v];
   return `<tr><td><span class="key" style="background:${COL[v]}"></span><b>${NAME[v]}</b></td>
     <td>${pct(m.shoreline_coverage.within_500m)}</td><td>${pct(m.shoreline_coverage.within_1km)}</td>
@@ -159,6 +160,7 @@ function routeStyle(f) {
   if (v === 'shoreline') return {color: COL.shoreline, weight: 1.5, dashArray: '6 5', opacity: .9};
   if (v === 'standard') return {color: COL.standard, weight: 4, dashArray: '8 6', opacity: .85};
   if (v === 'coastal') return {color: COL.coastal, weight: 5, opacity: .95};
+  if (v === 'coastal_paved') return {color: COL.coastal_paved, weight: 4, opacity: .9, dashArray: '10 5'};
   const unv = f.properties.status === 'unverified';
   return {color: COL.exploration, weight: unv ? 5 : 3, opacity: unv ? 1 : .55, dashArray: unv ? null : '2 6'};
 }
@@ -182,6 +184,7 @@ const layerDefs = [
   ['shoreline', 'Shoreline used for scoring', COL.shoreline],
   ['standard', NAME.standard, COL.standard],
   ['exploration', NAME.exploration, COL.exploration],
+  ['coastal_paved', NAME.coastal_paved, COL.coastal_paved],
   ['coastal', NAME.coastal, COL.coastal],
 ];
 for (const [v] of layerDefs) {
@@ -190,7 +193,7 @@ for (const [v] of layerDefs) {
     onEachFeature: (f, l) => { if (v !== 'shoreline') l.bindPopup(() => popup(f.properties)); }
   });
 }
-const on = {shoreline: true, standard: true, exploration: false, coastal: true};
+const on = {shoreline: true, standard: false, exploration: false, coastal_paved: true, coastal: true};
 function render() { for (const [v] of layerDefs) { if (on[v]) groups[v].addTo(map); else groups[v].remove(); } }
 document.getElementById('layers').innerHTML = layerDefs.slice().reverse().map(([v, label, c]) =>
   `<label><input type="checkbox" id="lyr-${v}" ${on[v] ? 'checked' : ''}><span class="key" style="background:${c}"></span>${label}</label>`).join('');

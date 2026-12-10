@@ -4,7 +4,8 @@ Usage: python engine/build_route.py benchmarks/portugal-01/config.json data/port
 
 Variants
   standard     conventional fastest route (comparison only)
-  coastal      public roads + confirmed open tracks, as close to the sea as possible
+  coastal      public roads + confirmed open tracks, as close to the sea as possible (gravel allowed)
+  coastal_paved  like coastal, but avoids unpaved roads (used only where no paved connection exists)
   exploration  coastal, but also using tracks with unconfirmed motorcycle access (internal only)
 
 Data (c) OpenStreetMap contributors, ODbL.
@@ -28,6 +29,7 @@ SETTINGS = {
     "coast_scale_m": 150,           # distance at which the coast penalty doubles
     "coast_penalty_cap_m": 4000,
     "shore_sample_spacing_m": 100,
+    "paved_only_unpaved_penalty": 1000,  # paved version: unpaved only if there is no paved way through
 }
 
 ROAD_TYPES = {
@@ -51,7 +53,7 @@ RESTRICTIVE = {"no", "private", "agricultural", "forestry", "delivery", "permit"
 UNCLEAR = {"customers", "discouraged", "unknown"}
 ALLOWING = {"yes", "designated", "permissive", "destination", "public"}
 UNPAVED = {"unpaved", "gravel", "fine_gravel", "compacted", "dirt", "earth", "ground",
-           "sand", "grass", "mud", "pebblestone", "rock", "woodchips", "grass_paver", "shells"}
+           "sand", "grass", "mud", "pebblestone", "rock", "woodchips", "shells"}
 SERVICE_EXCLUDED = {"driveway", "parking_aisle", "drive-through", "emergency_access", "slipway"}
 BARRIER_BLOCKING = {"bollard", "block", "jersey_barrier", "kissing_gate", "stile", "turnstile",
                     "full-height_turnstile", "cycle_barrier", "log", "fence", "wall", "ditch",
@@ -220,6 +222,7 @@ def build_graph(ways, barrier_nodes, proj, shore):
 def edge_cost(variant):
     s = SETTINGS
     allowed = {"standard": {"public", "confirmed"}, "coastal": {"public", "confirmed"},
+               "coastal_paved": {"public", "confirmed"},
                "exploration": {"public", "confirmed", "unverified"}}[variant]
 
     def cost(u, v, e):
@@ -229,7 +232,10 @@ def edge_cost(variant):
         if variant == "standard":
             return e["length"] / speed
         d = min(e["coast_d"], s["coast_penalty_cap_m"])
-        return e["length"] * CLASS_FACTOR.get(e["cls"], 1.0) * (1 + (d / s["coast_scale_m"]) ** 2)
+        c = e["length"] * CLASS_FACTOR.get(e["cls"], 1.0) * (1 + (d / s["coast_scale_m"]) ** 2)
+        if variant == "coastal_paved" and e["unpaved"]:
+            c *= s["paved_only_unpaved_penalty"]
+        return c
     return cost
 
 
@@ -314,6 +320,7 @@ def metrics(G, path, groups, shore_pts, variant):
         "km_by_road_class": {k: round(v, 2) for k, v in sorted(by_class.items(), key=lambda kv: -kv[1])},
         "km_by_access_status": {k: round(v, 2) for k, v in by_status.items()},
         "km_unpaved": round(sum(e["length"] for e in edges if e["unpaved"]) / 1000, 2),
+        "km_surface_unknown": round(sum(e["length"] for e in edges if "surface" not in e["tags"] and "tracktype" not in e["tags"]) / 1000, 2),
         "inland_stretches": [dict(km=round(r["km"], 1), max_distance_m=round(r["max_d"]), roads=sorted(r["names"]))
                              for r in inland if r["km"] >= 0.5],
         "osm_ways": len({g["way"] for g in groups}),
@@ -419,7 +426,7 @@ def main():
     G = build_graph(ways, barrier_nodes, proj, shore_full)
     os.makedirs(out_dir, exist_ok=True)
     all_features, all_metrics = [], {}
-    for variant in ("standard", "coastal", "exploration"):
+    for variant in ("standard", "coastal", "coastal_paved", "exploration"):
         allowed = {"public", "confirmed", "unverified"} if variant == "exploration" else {"public", "confirmed"}
         a, da = nearest_node(G, start_xy, allowed)
         z, dz = nearest_node(G, end_xy, allowed)
@@ -431,10 +438,12 @@ def main():
         all_features += features(groups, variant)
         write_audit(os.path.join(out_dir, f"audit_{variant}.csv"), groups)
         if variant == "coastal":
-            write_gpx(os.path.join(out_dir, "coastal.gpx"), f"Motocoaster {config['name']}", groups)
-        print(f"{variant:12s} {m['length_km']:6.1f} km  {m['riding_time_h']:4.1f} h  "
+            write_gpx(os.path.join(out_dir, "coastal_gravel.gpx"), f"Motocoaster {config['name']} (gravel allowed)", groups)
+        if variant == "coastal_paved":
+            write_gpx(os.path.join(out_dir, "coastal_paved.gpx"), f"Motocoaster {config['name']} (paved)", groups)
+        print(f"{variant:14s} {m['length_km']:6.1f} km  {m['riding_time_h']:4.1f} h  "
               f"coverage 500m {m['shoreline_coverage']['within_500m']:.0%}  1km {m['shoreline_coverage']['within_1km']:.0%}  "
-              f"unverified {m['km_by_access_status'].get('unverified', 0):.1f} km")
+              f"unpaved {m['km_unpaved']:.1f} km  unverified {m['km_by_access_status'].get('unverified', 0):.1f} km")
 
     shore_ll = [[round(c, 6) for c in proj.lonlat(x, y)] for x, y in shore.coords]
     all_features.append({"type": "Feature", "geometry": {"type": "LineString", "coordinates": shore_ll},

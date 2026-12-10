@@ -27,6 +27,7 @@
       "public": 38.65
     },
     "km_unpaved": 0.0,
+    "km_surface_unknown": 1.07,
     "inland_stretches": [
       {
         "km": 36.8,
@@ -53,8 +54,8 @@
   "coastal": {
     "variant": "coastal",
     "length_km": 39.2,
-    "riding_time_h": 1.14,
-    "average_speed_kmh": 34.4,
+    "riding_time_h": 1.13,
+    "average_speed_kmh": 34.6,
     "shoreline_coverage": {
       "within_500m": 0.34,
       "within_1km": 0.604,
@@ -80,7 +81,8 @@
       "public": 36.5,
       "confirmed": 2.67
     },
-    "km_unpaved": 7.8,
+    "km_unpaved": 7.24,
+    "km_surface_unknown": 5.29,
     "inland_stretches": [
       {
         "km": 8.4,
@@ -130,11 +132,87 @@
       "end": 27
     }
   },
+  "coastal_paved": {
+    "variant": "coastal_paved",
+    "length_km": 37.8,
+    "riding_time_h": 0.76,
+    "average_speed_kmh": 49.7,
+    "shoreline_coverage": {
+      "within_500m": 0.215,
+      "within_1km": 0.427,
+      "median_gap_m": 1080,
+      "shore_points": 288
+    },
+    "route_near_sea": {
+      "share_within_100m": 0.0,
+      "share_within_500m": 0.159,
+      "share_within_1km": 0.304,
+      "mean_distance_m": 1578
+    },
+    "km_by_road_class": {
+      "tertiary": 17.64,
+      "unclassified": 16.43,
+      "primary": 2.43,
+      "residential": 1.29,
+      "secondary": 0.04
+    },
+    "km_by_access_status": {
+      "public": 37.82
+    },
+    "km_unpaved": 0.0,
+    "km_surface_unknown": 8.12,
+    "inland_stretches": [
+      {
+        "km": 9.3,
+        "max_distance_m": 3909,
+        "roads": [
+          "EN 120",
+          "Estrada da Praia de Odeceixe",
+          "Rua Principal",
+          "Variante 19 de Abril"
+        ]
+      },
+      {
+        "km": 0.5,
+        "max_distance_m": 1013,
+        "roads": [
+          "CM 1185"
+        ]
+      },
+      {
+        "km": 3.2,
+        "max_distance_m": 2403,
+        "roads": [
+          "CM 1185",
+          "CV1-11"
+        ]
+      },
+      {
+        "km": 13.3,
+        "max_distance_m": 2532,
+        "roads": [
+          "CM 1122",
+          "CM 1122-1",
+          "CM 1124",
+          "CM 1158",
+          "Largo da Palmeira",
+          "Rua das Palmeiras",
+          "Rua do Centro Social",
+          "Travessa do Sard\u00e3o"
+        ]
+      }
+    ],
+    "osm_ways": 89,
+    "snap_distance_m": {
+      "start": 0,
+      "end": 27
+    }
+  },
   "exploration": {
     "variant": "exploration",
     "length_km": 40.5,
-    "riding_time_h": 2.17,
-    "average_speed_kmh": 18.7,
+    "riding_time_h": 2.16,
+    "average_speed_kmh": 18.8,
     "shoreline_coverage": {
       "within_500m": 0.576,
       "within_1km": 0.837,
@@ -161,7 +239,8 @@
       "unverified": 11.14,
       "confirmed": 2.67
     },
-    "km_unpaved": 17.8,
+    "km_unpaved": 17.01,
+    "km_surface_unknown": 2.25,
     "inland_stretches": [
       {
         "km": 8.3,
@@ -219,7 +298,8 @@
     "estuary_width_m": 400,
     "coast_scale_m": 150,
     "coast_penalty_cap_m": 4000,
-    "shore_sample_spacing_m": 100
+    "shore_sample_spacing_m": 100,
+    "paved_only_unpaved_penalty": 1000
   },
   "benchmark": {
     "id": "portugal-01",
