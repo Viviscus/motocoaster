@@ -120,3 +120,17 @@ Traceback (most recent call last):
   File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/networkx/algorithms/shortest_paths/weighted.py", line 2437, in bidirectional_dijkstra
     raise nx.NetworkXNoPath(f"No path between {source} and {target}.")
 networkx.exception.NetworkXNoPath: No path between 11491756649 and 13987518649.
+standard                 38.6 km   0.6 h  coverage 500m 2%  1km 6%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+coastal_paved_land       37.8 km   0.8 h  coverage 500m 22%  1km 43%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+coastal_paved_ferry      37.8 km   0.8 h  coverage 500m 22%  1km 43%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+coastal_gravel_land      39.2 km   1.1 h  coverage 500m 34%  1km 60%  unpaved 7.2 km  ferries 0  unverified 0.0 km
+coastal_gravel_ferry     39.2 km   1.1 h  coverage 500m 34%  1km 60%  unpaved 7.2 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+exploration              40.5 km   2.2 h  coverage 500m 58%  1km 84%  unpaved 17.0 km  ferries 0  unverified 11.1 km
+wrote outputs/portugal-01/map.html (686 KB)
+standard                 88.2 km   1.0 h  coverage 500m 2%  1km 6%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+coastal_paved_land      103.7 km   1.9 h  coverage 500m 4%  1km 12%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+coastal_paved_ferry      19.7 km   1.2 h  coverage 500m 10%  1km 23%  unpaved 0.0 km  ferries 1  unverified 0.0 km
+coastal_gravel_land     103.2 km   1.9 h  coverage 500m 4%  1km 12%  unpaved 0.3 km  ferries 0  unverified 0.0 km
+coastal_gravel_ferry     19.7 km   1.2 h  coverage 500m 10%  1km 23%  unpaved 0.0 km  ferries 1  unverified 0.0 km
+exploration             116.8 km   8.8 h  coverage 500m 23%  1km 32%  unpaved 70.6 km  ferries 0  unverified 69.8 km
+wrote outputs/portugal-02/map.html (2185 KB)
