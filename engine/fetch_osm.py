@@ -29,6 +29,8 @@ def build_query(b):
   way["route"="ferry"]({bbox});
 );
 out body geom;
+node["barrier"]({bbox});
+out body;
 """
 
 
