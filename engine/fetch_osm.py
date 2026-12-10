@@ -31,6 +31,8 @@ def build_query(b):
 out body geom;
 node["barrier"]({bbox});
 out body;
+node["place"~"^(city|town|village)$"]({bbox});
+out body;
 """
 
 
