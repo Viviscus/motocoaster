@@ -31,3 +31,4 @@ Open `outputs/portugal-01/map.html` in a browser.
 
 - Dead-end roads (beach access, viewpoints) are skipped: the route never rides in and back out the same way.
 - Every section is published in four versions: paved only or gravel allowed, each with or without ferries. Ferries are used only if they explicitly carry motor vehicles and save a real detour.
+- Riders choose any town or village along the route as start and end (within 3 km by road of the coastal route); no fixed sections.

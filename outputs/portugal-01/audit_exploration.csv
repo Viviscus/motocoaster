@@ -65,8 +65,8 @@ sequence,osm_way,osm_link,name,ref,highway,surface,unpaved,smoothness,access_sta
 64,250741825,https://www.openstreetmap.org/way/250741825,,,unclassified,grass_paver,False,,public,public road,43,37.521589,-8.786186,37.521944,-8.786242,237
 65,206539558,https://www.openstreetmap.org/way/206539558,,,unclassified,asphalt,False,,public,public road,58,37.521944,-8.786242,37.522371,-8.785867,240
 66,259888729,https://www.openstreetmap.org/way/259888729,,,residential,asphalt,False,,public,public road,19,37.522371,-8.785867,37.522518,-8.785762,252
-67,259888727,https://www.openstreetmap.org/way/259888727,,,residential,asphalt,False,,public,public road,30,37.522518,-8.785762,37.522661,-8.785476,264
-68,128462952,https://www.openstreetmap.org/way/128462952,Rua dos Alteirinhos,,residential,asphalt,False,,public,public road,92,37.522661,-8.785476,37.523404,-8.785155,286
+67,259888727,https://www.openstreetmap.org/way/259888727,,,residential,asphalt,False,,public,public road,30,37.522518,-8.785762,37.522662,-8.785476,264
+68,128462952,https://www.openstreetmap.org/way/128462952,Rua dos Alteirinhos,,residential,asphalt,False,,public,public road,92,37.522662,-8.785476,37.523404,-8.785155,286
 69,641200752,https://www.openstreetmap.org/way/641200752,Rua dos Alteirinhos,,residential,,False,,public,public road,29,37.523404,-8.785155,37.523665,-8.785127,284
 70,260315221,https://www.openstreetmap.org/way/260315221,Largo da Padaria,,residential,,False,,public,public road,21,37.523665,-8.785127,37.523826,-8.785062,289
 71,128462263,https://www.openstreetmap.org/way/128462263,Rua da Padaria,,residential,asphalt,False,,public,public road,5,37.523826,-8.785062,37.523829,-8.785001,292

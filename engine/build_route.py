@@ -319,7 +319,7 @@ def nearest_node(G, xy, allowed_status, candidates=None):
 
 # ---------------------------------------------------------------- stops (towns along the route)
 STOP_PLACES = {"city", "town", "village"}
-STOP_MAX_CONNECTOR_M = 5000
+STOP_MAX_CONNECTOR_M = 3000
 
 
 def route_line(G, path, proj):
