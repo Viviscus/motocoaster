@@ -31,8 +31,12 @@ def build_query(b):
 out body geom;
 node["barrier"]({bbox});
 out body;
-node["place"~"^(city|town|village)$"]({bbox});
+node["place"~"^(city|town|village|hamlet)$"]({bbox});
 out body;
+nwr["tourism"~"^(hotel|guest_house|hostel|motel|apartment|chalet|camp_site|caravan_site)$"]({bbox});
+out center tags;
+nwr["amenity"~"^(restaurant|cafe|fast_food|bar|pub)$"]({bbox});
+out center tags;
 """
 
 

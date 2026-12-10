@@ -318,8 +318,37 @@ def nearest_node(G, xy, allowed_status, candidates=None):
 
 
 # ---------------------------------------------------------------- stops (towns along the route)
-STOP_PLACES = {"city", "town", "village"}
+STOP_PLACES = {"city", "town", "village"}      # always a stop
+HAMLET_SERVICES_RADIUS_M = 500                   # hamlets count only with a bed AND food this close
+SLEEP = {"hotel", "guest_house", "hostel", "motel", "apartment", "chalet", "camp_site", "caravan_site"}
+EAT = {"restaurant", "cafe", "fast_food", "bar", "pub"}
 STOP_MAX_CONNECTOR_M = 3000
+
+
+def select_places(elements, proj):
+    """Towns and villages, plus hamlets with somewhere to sleep and somewhere to eat nearby."""
+    def pt(e):
+        c = e.get("center", e)
+        return proj.xy(c["lon"], c["lat"]) if "lon" in c else None
+    sleep = [pt(e) for e in elements if e.get("tags", {}).get("tourism") in SLEEP]
+    eat = [pt(e) for e in elements if e.get("tags", {}).get("amenity") in EAT]
+    sleep = np.array([p for p in sleep if p]) if sleep else np.zeros((0, 2))
+    eat = np.array([p for p in eat if p]) if eat else np.zeros((0, 2))
+
+    def near(arr, xy):
+        return len(arr) and bool((np.hypot(arr[:, 0] - xy[0], arr[:, 1] - xy[1]) <= HAMLET_SERVICES_RADIUS_M).any())
+    out = []
+    for e in elements:
+        if e["type"] != "node":
+            continue
+        place = e.get("tags", {}).get("place")
+        if place in STOP_PLACES:
+            out.append(e)
+        elif place == "hamlet":
+            xy = proj.xy(e["lon"], e["lat"])
+            if near(sleep, xy) and near(eat, xy):
+                out.append(e)
+    return out
 
 
 def route_line(G, path, proj):
@@ -567,7 +596,7 @@ def main():
             os.remove(os.path.join(out_dir, f))
     paths = {}
     snap_nodes = main_network(G)
-    places = [e for e in raw["elements"] if e["type"] == "node" and e.get("tags", {}).get("place") in STOP_PLACES]
+    places = select_places(raw["elements"], proj)
     reach = town_reach(G, places, proj, snap_nodes)
     lines = {}
     for spec in VARIANTS:
