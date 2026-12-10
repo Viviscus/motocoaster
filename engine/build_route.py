@@ -567,7 +567,7 @@ def main():
     config = json.load(open(config_path))
     proj = Proj(config["projected_crs"])
     raw = json.load(open(os.path.join(data_dir, "osm.json")))
-    ways = [e for e in raw["elements"] if e["type"] == "way"]
+    ways = [e for e in raw["elements"] if e["type"] == "way" and "geometry" in e]
     barrier_nodes = [e for e in raw["elements"] if e["type"] == "node" and "barrier" in e.get("tags", {})]
     coast_ways = [w for w in ways if w.get("tags", {}).get("natural") == "coastline"]
 
