@@ -32,3 +32,7 @@ Open `outputs/portugal-01/map.html` in a browser.
 - Dead-end roads (beach access, viewpoints) are skipped: the route never rides in and back out the same way.
 - Every section is published in four versions: paved only or gravel allowed, each with or without ferries. Ferries are used only if they explicitly carry motor vehicles and save a real detour.
 - Riders choose any town or village along the route as start and end (within 3 km by road of the coastal route); hamlets count too if they have somewhere to sleep and somewhere to eat within 500 m. No fixed sections.
+
+## Whole regions
+
+`regions/<name>/config.json` lists anchor towns along the coast. The `Build region` workflow downloads the country map file, cuts one window per pair of neighbouring anchors (`engine/extract_windows.py`), computes each window and joins them into one continuous route per version (`engine/build_region.py`). Results go to `outputs/<name>/`; the raw window data goes to the `data-cache` branch.

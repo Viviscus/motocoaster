@@ -13,6 +13,7 @@ Variants
 Data (c) OpenStreetMap contributors, ODbL.
 """
 import csv
+import gzip
 import json
 import math
 import os
@@ -534,12 +535,12 @@ def features(groups, variant):
     return out
 
 
-def write_basemap(path, sea, ways, proj):
+def write_basemap(path, sea, ways, proj, light=False):
     """Sea polygon and every road, grouped by kind, for drawing a map without tiles."""
     def ll(geom):
         return shapely.transform(geom, lambda a: np.array([proj.lonlat(x, y) for x, y in a]))
     feats = []
-    sea_ll = ll(sea.simplify(15))
+    sea_ll = ll(sea.simplify(60 if light else 15))
     feats.append({"type": "Feature", "geometry": json.loads(shapely.to_geojson(shapely.set_precision(sea_ll, 1e-5))),
                   "properties": {"kind": "sea"}})
     groups = {}
@@ -551,9 +552,11 @@ def write_basemap(path, sea, ways, proj):
         if status == "excluded":
             continue
         cls = base_class(tags["highway"])
+        if light and cls not in {"motorway", "trunk", "primary", "secondary"}:
+            continue
         kind = ("main" if cls in {"motorway", "trunk", "primary", "secondary", "tertiary"} else
                 "track_" + status if cls == "track" else "minor_" + ("closed" if status == "prohibited" else "open"))
-        line = LineString([(g["lon"], g["lat"]) for g in w["geometry"]]).simplify(0.00005)
+        line = LineString([(g["lon"], g["lat"]) for g in w["geometry"]]).simplify(0.0004 if light else 0.00005)
         groups.setdefault(kind, []).append([[round(x, 5), round(y, 5)] for x, y in line.coords])
     for kind, lines in groups.items():
         feats.append({"type": "Feature", "geometry": {"type": "MultiLineString", "coordinates": lines},
@@ -564,9 +567,11 @@ def write_basemap(path, sea, ways, proj):
 # ---------------------------------------------------------------- main
 def main():
     config_path, data_dir, out_dir = sys.argv[1:4]
+    light = "--light" in sys.argv  # region windows: small basemap (sea + main roads), no exploration audit
     config = json.load(open(config_path))
     proj = Proj(config["projected_crs"])
-    raw = json.load(open(os.path.join(data_dir, "osm.json")))
+    gz = os.path.join(data_dir, "osm.json.gz")
+    raw = json.load(gzip.open(gz, "rt")) if os.path.exists(gz) else json.load(open(os.path.join(data_dir, "osm.json")))
     ways = [e for e in raw["elements"] if e["type"] == "way" and "geometry" in e]
     barrier_nodes = [e for e in raw["elements"] if e["type"] == "node" and "barrier" in e.get("tags", {})]
     coast_ways = [w for w in ways if w.get("tags", {}).get("natural") == "coastline"]
@@ -633,7 +638,7 @@ def main():
                          "properties": {"variant": "shoreline"}})
     json.dump({"type": "FeatureCollection", "features": all_features},
               open(os.path.join(out_dir, "routes.geojson"), "w"), separators=(",", ":"))
-    write_basemap(os.path.join(out_dir, "basemap.geojson"), sea, ways, proj)
+    write_basemap(os.path.join(out_dir, "basemap.geojson"), sea, ways, proj, light)
     json.dump(lines, open(os.path.join(out_dir, "lines.json"), "w"), separators=(",", ":"))
     all_metrics["settings"] = SETTINGS
     all_metrics["benchmark"] = {k: config.get(k) for k in ("id", "name", "start", "end", "reference")}

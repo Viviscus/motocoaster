@@ -1,0 +1,183 @@
+"""Compute every window of a region and join them into one continuous route per version.
+
+Usage: python engine/build_region.py regions/portugal/config.json work/portugal outputs/portugal
+"""
+import json
+import os
+import subprocess
+import sys
+
+from shapely.geometry import LineString
+
+HERE = os.path.dirname(__file__)
+ROUTE_VARIANTS = ["standard", "coastal_paved_land", "coastal_paved_ferry", "coastal_gravel_land", "coastal_gravel_ferry"]
+ALL_VARIANTS = ROUTE_VARIANTS + ["exploration"]
+
+
+def simplify_keep(coords, tol, must):
+    """Indices of a simplified polyline (Douglas-Peucker), always keeping the indices in `must`."""
+    if len(coords) < 3:
+        return list(range(len(coords)))
+    sc = LineString(coords).simplify(tol, preserve_topology=False).coords
+    keep, j = set(must) | {0, len(coords) - 1}, 0
+    for i, c in enumerate(coords):
+        if j < len(sc) and c[0] == sc[j][0] and c[1] == sc[j][1]:
+            keep.add(i)
+            j += 1
+    return sorted(keep)
+
+
+def write_gpx(path, name, coords):
+    with open(path, "w") as f:
+        f.write('<?xml version="1.0" encoding="UTF-8"?>\n<gpx version="1.1" creator="Motocoaster" '
+                'xmlns="http://www.topografix.com/GPX/1/1">\n'
+                f'  <metadata><name>{name}</name><copyright author="OpenStreetMap contributors">'
+                '<license>https://opendatacommons.org/licenses/odbl/</license></copyright></metadata>\n'
+                f'  <trk><name>{name}</name><trkseg>\n')
+        for lon, lat in coords:
+            f.write(f'      <trkpt lat="{lat:.5f}" lon="{lon:.5f}"/>\n')
+        f.write("  </trkseg></trk>\n</gpx>\n")
+
+
+def main():
+    cfg_path, work_dir, out_dir = sys.argv[1:4]
+    cfg = json.load(open(cfg_path))
+    wins = sorted(d for d in os.listdir(work_dir) if os.path.exists(os.path.join(work_dir, d, "window.json")))
+    os.makedirs(out_dir, exist_ok=True)
+    done = []
+    for wid in wins:
+        w = json.load(open(os.path.join(work_dir, wid, "window.json")))
+        wout = os.path.join(work_dir, wid, "out")
+        os.makedirs(wout, exist_ok=True)
+        wcfg = {"id": f"{cfg['id']}-{wid}", "name": f"{w['start']['name']} to {w['end']['name']}",
+                "bbox": w["bbox"], "start": w["start"], "end": w["end"], "projected_crs": cfg["projected_crs"]}
+        wcfg_path = os.path.join(wout, "config.json")
+        json.dump(wcfg, open(wcfg_path, "w"), indent=1, ensure_ascii=False)
+        print(f"== window {wid}: {wcfg['name']}", flush=True)
+        r = subprocess.run([sys.executable, os.path.join(HERE, "build_route.py"), wcfg_path,
+                            os.path.join(work_dir, wid), wout, "--light"])
+        if r.returncode != 0:
+            print(f"!! window {wid} failed", flush=True)
+            continue
+        done.append((wid, wcfg, wout))
+
+    # ---- join
+    lines = {v: {"coords": [], "km": [], "h": [], "ferry_ends": [], "stops": []} for v in ROUTE_VARIANTS}
+    feats, base, agg, inland, failed = [], [], {v: None for v in ALL_VARIANTS}, [], []
+    shore_feats = []
+    expected = {f"{i:02d}" for i in range(len(cfg["anchors"]) - 1)}
+    failed = sorted(expected - {d[0] for d in done})
+    for wid, wcfg, wout in done:
+        wl = json.load(open(os.path.join(wout, "lines.json")))
+        wm = json.load(open(os.path.join(wout, "metrics.json")))
+        for v in ROUTE_VARIANTS:
+            src = wl.get(v) or wl.get(wm[v].get("same_as", ""))
+            L = lines[v]
+            off_km = L["km"][-1] if L["km"] else 0
+            off_h = L["h"][-1] if L["h"] else 0
+            off_f = L["ferry_ends"][-1] if L["ferry_ends"] else 0
+            skip = 1 if L["coords"] else 0
+            base_idx = len(L["coords"]) - skip
+            names = {st["name"] for st in L["stops"]}
+            for st in src["stops"]:
+                if st["name"] in names:
+                    continue
+                st = dict(st, idx=st["idx"] + base_idx, window=wid)
+                L["stops"].append(st)
+            L["coords"] += src["coords"][skip:]
+            L["km"] += [round(x + off_km, 3) for x in src["km"][skip:]]
+            L["h"] += [round(x + off_h, 3) for x in src["h"][skip:]]
+            L["ferry_ends"] += [x + off_f for x in src["ferry_ends"][skip:]]
+        for v in ALL_VARIANTS:
+            m = wm[v]
+            a = agg[v] or {"length_km": 0, "riding_time_h": 0, "km_unpaved": 0, "ferry_crossings": 0,
+                           "km_by_access_status": {}, "_pts": 0, "_w500": 0, "_w1k": 0, "same_all": True}
+            a["length_km"] += m["length_km"]
+            a["riding_time_h"] += m["riding_time_h"]
+            a["km_unpaved"] += m["km_unpaved"]
+            a["ferry_crossings"] += m.get("ferry_crossings", 0)
+            for k, x in m["km_by_access_status"].items():
+                a["km_by_access_status"][k] = a["km_by_access_status"].get(k, 0) + x
+            n = m["shoreline_coverage"]["shore_points"]
+            a["_pts"] += n
+            a["_w500"] += m["shoreline_coverage"]["within_500m"] * n
+            a["_w1k"] += m["shoreline_coverage"]["within_1km"] * n
+            a["same_all"] = a["same_all"] and "same_as" in m
+            agg[v] = a
+        for st in wm["coastal_gravel_land"]["inland_stretches"]:
+            inland.append(dict(st, window=wcfg["name"]))
+        bm = json.load(open(os.path.join(wout, "basemap.geojson")))
+        base += bm["features"]
+        rg = json.load(open(os.path.join(wout, "routes.geojson")))
+        shore_feats += [f for f in rg["features"] if f["properties"]["variant"] == "shoreline"]
+
+    metrics = {}
+    for v, a in agg.items():
+        if not a:
+            continue
+        pts = a["_pts"] or 1
+        m = {"variant": v, "length_km": round(a["length_km"], 1), "riding_time_h": round(a["riding_time_h"], 2),
+             "average_speed_kmh": round(a["length_km"] / a["riding_time_h"], 1) if a["riding_time_h"] else 0,
+             "shoreline_coverage": {"within_500m": round(a["_w500"] / pts, 3), "within_1km": round(a["_w1k"] / pts, 3),
+                                    "shore_points": a["_pts"]},
+             "km_unpaved": round(a["km_unpaved"], 1), "ferry_crossings": a["ferry_crossings"],
+             "km_by_access_status": {k: round(x, 1) for k, x in a["km_by_access_status"].items()}}
+        if v.endswith("_ferry") and a["same_all"]:
+            m["same_as"] = v.replace("_ferry", "_land")
+        if v in lines:
+            m["stops"] = len(lines[v]["stops"])
+        metrics[v] = m
+    inland.sort(key=lambda s: -s["km"])
+    metrics["coastal_gravel_land"]["inland_stretches"] = [
+        dict(km=s["km"], max_distance_m=s["max_distance_m"], roads=[s["window"]] + s["roads"][:4]) for s in inland if s["km"] >= 3][:20]
+    metrics["settings"] = {"shore_sample_spacing_m": 100}
+    metrics["windows"] = {"total": len(expected), "computed": len(done), "failed": failed}
+
+    # ---- outputs: full GPX, simplified lines for the map
+    for f in os.listdir(out_dir):
+        if f.endswith(".gpx"):
+            os.remove(os.path.join(out_dir, f))
+    slim = {}
+    for v, L in lines.items():
+        if not L["coords"]:
+            continue
+        if v.startswith("coastal_") and "same_as" not in metrics[v]:
+            label = f"{'paved' if 'paved' in v else 'gravel allowed'}, {'with ferries' if 'ferry' in v else 'no ferries'}"
+            write_gpx(os.path.join(out_dir, f"{v}.gpx"), f"Motocoaster {cfg['name']} ({label})", L["coords"])
+        keep = simplify_keep(L["coords"], 0.00012, [st["idx"] for st in L["stops"]])
+        remap = {i: k for k, i in enumerate(keep)}
+        slim[v] = {"coords": [L["coords"][i] for i in keep], "km": [L["km"][i] for i in keep],
+                   "h": [L["h"][i] for i in keep], "ferry_ends": [L["ferry_ends"][i] for i in keep],
+                   "stops": [dict(st, idx=remap[st["idx"]],
+                                  conn=[st["conn"][0], st["conn"][-1]] if len(st["conn"]) > 1 else st["conn"])
+                             for st in L["stops"]]}
+        if "same_as" not in metrics[v]:
+            feats.append({"type": "Feature", "geometry": {"type": "LineString", "coordinates": slim[v]["coords"]},
+                          "properties": {"variant": v, "name": cfg["name"], "highway": "route", "status": "public",
+                                         "reason": "", "meters": round(L["km"][-1] * 1000), "distance_to_shore_m": ""}})
+    for f in shore_feats:
+        c = LineString(f["geometry"]["coordinates"]).simplify(0.0003).coords
+        feats.append({"type": "Feature", "geometry": {"type": "LineString", "coordinates": [list(x) for x in c]},
+                      "properties": {"variant": "shoreline"}})
+    json.dump(slim, open(os.path.join(out_dir, "lines.json"), "w"), separators=(",", ":"))
+    json.dump({"type": "FeatureCollection", "features": feats}, open(os.path.join(out_dir, "routes.geojson"), "w"),
+              separators=(",", ":"))
+    json.dump({"type": "FeatureCollection", "features": base}, open(os.path.join(out_dir, "basemap.geojson"), "w"),
+              separators=(",", ":"))
+    a, z = cfg["anchors"][0], cfg["anchors"][-1]
+    lats = [x["lat"] for x in cfg["anchors"]]
+    lons = [x["lon"] for x in cfg["anchors"]]
+    page_cfg = {"id": cfg["id"], "name": cfg["name"], "start": a, "end": z, "projected_crs": cfg["projected_crs"],
+                "bbox": {"south": min(lats) - 0.4, "north": max(lats) + 0.4, "west": min(lons) - 0.6, "east": max(lons) + 0.6}}
+    json.dump(page_cfg, open(os.path.join(out_dir, "page_config.json"), "w"), ensure_ascii=False, indent=1)
+    metrics["benchmark"] = page_cfg
+    json.dump(metrics, open(os.path.join(out_dir, "metrics.json"), "w"), indent=1, ensure_ascii=False)
+    for v, m in metrics.items():
+        if isinstance(m, dict) and "length_km" in m:
+            print(f"{v:22s} {m['length_km']:7.1f} km {m['riding_time_h']:6.1f} h  1km {m['shoreline_coverage']['within_1km']:.0%}"
+                  f"  ferries {m['ferry_crossings']}  stops {m.get('stops', '-')}" + ("  (same)" if "same_as" in m else ""))
+    print("windows failed:", failed)
+
+
+if __name__ == "__main__":
+    main()
