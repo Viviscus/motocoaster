@@ -296,10 +296,11 @@ def edge_cost(spec):
 
 
 def main_network(G, min_nodes=200):
-    """Nodes of connected road networks big enough to snap to (avoids isolated fragments)."""
-    U = nx.Graph((u, v) for u, v, e in G.edges(data=True)
-                 if e["status"] in PUBLISHED and e["cls"] not in {"ferry", "ferry_link"})
-    return set().union(*[c for c in nx.connected_components(U) if len(c) >= min_nodes])
+    """Nodes you can both reach and leave, in road networks big enough to snap to
+    (avoids isolated fragments and one-way dead ends)."""
+    D = nx.DiGraph((u, v) for u, v, e in G.edges(data=True)
+                   if e["status"] in PUBLISHED and e["cls"] not in {"ferry", "ferry_link"})
+    return set().union(*[c for c in nx.strongly_connected_components(D) if len(c) >= min_nodes])
 
 
 def nearest_node(G, xy, allowed_status, candidates=None):
@@ -307,9 +308,9 @@ def nearest_node(G, xy, allowed_status, candidates=None):
     for u, v, e in G.edges(data=True):
         if e["status"] not in allowed_status or e["cls"] in {"ferry", "ferry_link"}:
             continue
-        if candidates is not None and u not in candidates:
-            continue
         for n in (u, v):
+            if candidates is not None and n not in candidates:
+                continue
             d = math.dist(G.nodes[n]["xy"], xy)
             if d < best_d:
                 best, best_d = n, d

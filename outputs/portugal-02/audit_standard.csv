@@ -1,0 +1,153 @@
+sequence,osm_way,osm_link,name,ref,highway,surface,unpaved,smoothness,access_status,access_reason,meters,from_lat,from_lon,to_lat,to_lon,mean_distance_to_shore_m
+1,1237275137,https://www.openstreetmap.org/way/1237275137,,,service,,False,,public,public road,139,38.521353,-8.893223,38.521703,-8.892125,165
+2,524928642,https://www.openstreetmap.org/way/524928642,Rua Cláudio Lagranje,,residential,asphalt,False,,public,public road,59,38.521703,-8.892125,38.521175,-8.892173,125
+3,1190856194,https://www.openstreetmap.org/way/1190856194,Avenida Jaime Rebelo,,tertiary,asphalt,False,,public,public road,17,38.521175,-8.892173,38.521207,-8.891980,96
+4,108114795,https://www.openstreetmap.org/way/108114795,Avenida Jaime Rebelo,,tertiary,sett,False,,public,public road,167,38.521207,-8.891980,38.521530,-8.890113,100
+5,1212107358,https://www.openstreetmap.org/way/1212107358,Avenida Jaime Rebelo,,tertiary,sett,False,,public,public road,35,38.521530,-8.890113,38.521488,-8.889712,104
+6,1190856193,https://www.openstreetmap.org/way/1190856193,Avenida Jaime Rebelo,,tertiary,asphalt,False,,public,public road,20,38.521488,-8.889712,38.521463,-8.889482,99
+7,495719046,https://www.openstreetmap.org/way/495719046,Avenida Jaime Rebelo,,primary,asphalt,False,,public,public road,103,38.521463,-8.889482,38.521347,-8.888306,91
+8,495719047,https://www.openstreetmap.org/way/495719047,Avenida Jaime Rebelo,,primary,asphalt,False,,public,public road,70,38.521347,-8.888306,38.521617,-8.887628,96
+9,156374604,https://www.openstreetmap.org/way/156374604,Avenida Jaime Rebelo,,primary,asphalt,False,,public,public road,68,38.521617,-8.887628,38.522080,-8.887114,146
+10,1191836470,https://www.openstreetmap.org/way/1191836470,Avenida Jaime Rebelo,,primary,asphalt,False,,public,public road,16,38.522080,-8.887114,38.522190,-8.886995,181
+11,441257928,https://www.openstreetmap.org/way/441257928,Avenida Jaime Rebelo,,tertiary,asphalt,False,,public,public road,40,38.522190,-8.886995,38.522452,-8.886680,204
+12,1298982813,https://www.openstreetmap.org/way/1298982813,Avenida Jaime Rebelo,EN 10-4,primary,asphalt,False,,public,public road,13,38.522452,-8.886680,38.522551,-8.886610,226
+13,1349594479,https://www.openstreetmap.org/way/1349594479,Rotunda das Fontainhas,,primary,asphalt,False,,public,public road,9,38.522551,-8.886610,38.522620,-8.886551,236
+14,284412039,https://www.openstreetmap.org/way/284412039,Avenida Luísa Todi,EM 537,primary,asphalt,False,,public,public road,37,38.522620,-8.886551,38.522719,-8.886153,249
+15,104852585,https://www.openstreetmap.org/way/104852585,Avenida Luísa Todi,EM 537,primary,asphalt,False,,public,public road,114,38.522719,-8.886153,38.522249,-8.884993,237
+16,1551108550,https://www.openstreetmap.org/way/1551108550,Viaduto das Fontainhas,EM 537,primary,asphalt,False,,public,public road,49,38.522249,-8.884993,38.522008,-8.884524,206
+17,104852602,https://www.openstreetmap.org/way/104852602,Viaduto das Fontainhas,EM 537,primary,asphalt,False,,public,public road,264,38.522008,-8.884524,38.521158,-8.881752,197
+18,1551108549,https://www.openstreetmap.org/way/1551108549,Estrada da Graça,EM 537,primary,asphalt,False,,public,public road,50,38.521158,-8.881752,38.520965,-8.881232,211
+19,119083713,https://www.openstreetmap.org/way/119083713,Estrada da Graça,EM 537,primary,asphalt,False,,public,public road,262,38.520965,-8.881232,38.520003,-8.878492,189
+20,111184706,https://www.openstreetmap.org/way/111184706,Estrada da Graça,EM 537,primary,asphalt,False,,public,public road,45,38.520003,-8.878492,38.519829,-8.878024,169
+21,1576019734,https://www.openstreetmap.org/way/1576019734,Estrada da Graça,,primary,asphalt,False,,public,public road,50,38.519829,-8.878024,38.519727,-8.877476,165
+22,119083750,https://www.openstreetmap.org/way/119083750,Avenida Dom Manuel I,,primary,asphalt,False,,public,public road,56,38.519727,-8.877476,38.519909,-8.876876,189
+23,1085886659,https://www.openstreetmap.org/way/1085886659,Avenida Dom Manuel I,,primary,asphalt,False,,public,public road,98,38.519909,-8.876876,38.520121,-8.875788,242
+24,350088074,https://www.openstreetmap.org/way/350088074,Avenida Dom Manuel I,,primary,asphalt,False,,public,public road,170,38.520121,-8.875788,38.521286,-8.874995,354
+25,1085886658,https://www.openstreetmap.org/way/1085886658,Avenida Dom Manuel I,,primary,asphalt,False,,public,public road,150,38.521286,-8.874995,38.522635,-8.874982,489
+26,1349656007,https://www.openstreetmap.org/way/1349656007,Avenida Dom Manuel I,,primary,asphalt,False,,public,public road,73,38.522635,-8.874982,38.523289,-8.874984,586
+27,845115167,https://www.openstreetmap.org/way/845115167,Avenida Dom Manuel I,,primary,asphalt,False,,public,public road,118,38.523289,-8.874984,38.524355,-8.874965,673
+28,350088071,https://www.openstreetmap.org/way/350088071,Avenida Dom Manuel I,,primary,asphalt,False,,public,public road,65,38.524355,-8.874965,38.524936,-8.874967,758
+29,350088072,https://www.openstreetmap.org/way/350088072,Avenida Dom Manuel I,,primary,asphalt,False,,public,public road,25,38.524936,-8.874967,38.525138,-8.874830,800
+30,1349594485,https://www.openstreetmap.org/way/1349594485,Praça Dona Olga Morais Sarmento,,primary,asphalt,False,,public,public road,10,38.525138,-8.874830,38.525213,-8.874771,817
+31,1349656016,https://www.openstreetmap.org/way/1349656016,Praça Dona Olga Morais Sarmento,,primary,asphalt,False,,public,public road,21,38.525213,-8.874771,38.525392,-8.874796,832
+32,1359062747,https://www.openstreetmap.org/way/1359062747,Praça Dona Olga Morais Sarmento,,primary,asphalt,False,,public,public road,14,38.525392,-8.874796,38.525474,-8.874918,843
+33,350088068,https://www.openstreetmap.org/way/350088068,Avenida Infante Dom Henrique,,primary,asphalt,False,,public,public road,20,38.525474,-8.874918,38.525618,-8.875052,850
+34,350088233,https://www.openstreetmap.org/way/350088233,Avenida Infante Dom Henrique,,primary,asphalt,False,,public,public road,64,38.525618,-8.875052,38.526188,-8.875139,885
+35,350088235,https://www.openstreetmap.org/way/350088235,Avenida Infante Dom Henrique,,primary,asphalt,False,,public,public road,22,38.526188,-8.875139,38.526381,-8.875157,924
+36,350088236,https://www.openstreetmap.org/way/350088236,Avenida Infante Dom Henrique,,primary,asphalt,False,,public,public road,55,38.526381,-8.875157,38.526880,-8.875204,960
+37,947716664,https://www.openstreetmap.org/way/947716664,Avenida Infante Dom Henrique,,primary,asphalt,False,,public,public road,79,38.526880,-8.875204,38.527589,-8.875235,1023
+38,947716665,https://www.openstreetmap.org/way/947716665,Avenida Infante Dom Henrique,,primary,asphalt,False,,public,public road,115,38.527589,-8.875235,38.528628,-8.875289,1115
+39,30819433,https://www.openstreetmap.org/way/30819433,Avenida Infante Dom Henrique,,primary,asphalt,False,,public,public road,130,38.528628,-8.875289,38.529802,-8.875340,1231
+40,1302235275,https://www.openstreetmap.org/way/1302235275,Praça de Portugal,,primary,asphalt,False,,public,public road,50,38.529802,-8.875340,38.530096,-8.874986,1310
+41,646993937,https://www.openstreetmap.org/way/646993937,Praça de Portugal,,primary,asphalt,False,,public,public road,33,38.530096,-8.874986,38.530340,-8.875181,1346
+42,1029927687,https://www.openstreetmap.org/way/1029927687,Avenida Pedro Álvares Cabral,,primary,asphalt,False,,public,public road,29,38.530340,-8.875181,38.530538,-8.875372,1361
+43,825223528,https://www.openstreetmap.org/way/825223528,Avenida Pedro Álvares Cabral,,primary,asphalt,False,,public,public road,123,38.530538,-8.875372,38.531644,-8.875411,1429
+44,825223529,https://www.openstreetmap.org/way/825223529,Avenida Pedro Álvares Cabral,,primary,asphalt,False,,public,public road,29,38.531644,-8.875411,38.531878,-8.875257,1502
+45,1349655988,https://www.openstreetmap.org/way/1349655988,Avenida Pedro Álvares Cabral,,primary,asphalt,False,,public,public road,15,38.531878,-8.875257,38.531979,-8.875146,1523
+46,266126670,https://www.openstreetmap.org/way/266126670,Avenida Pedro Álvares Cabral,,primary,asphalt,False,,public,public road,25,38.531979,-8.875146,38.532190,-8.875195,1541
+47,1380340036,https://www.openstreetmap.org/way/1380340036,Avenida Pedro Álvares Cabral,,primary,asphalt,False,,public,public road,5,38.532190,-8.875195,38.532218,-8.875235,1552
+48,266126673,https://www.openstreetmap.org/way/266126673,Avenida Pedro Álvares Cabral,EN 10,primary,asphalt,False,,public,public road,407,38.532218,-8.875235,38.535673,-8.874547,1739
+49,1380340037,https://www.openstreetmap.org/way/1380340037,Praça 25 de Abril de 1974,EN 10,primary,asphalt,False,,public,public road,3,38.535673,-8.874547,38.535683,-8.874515,1933
+50,1307787303,https://www.openstreetmap.org/way/1307787303,Praça 25 de Abril de 1974,EN 10,primary,asphalt,False,,public,public road,51,38.535683,-8.874515,38.536068,-8.874309,1958
+51,1013950122,https://www.openstreetmap.org/way/1013950122,Praça 25 de Abril de 1974,EN 10,primary,asphalt,False,,public,public road,4,38.536068,-8.874309,38.536100,-8.874326,1982
+52,1103972740,https://www.openstreetmap.org/way/1103972740,Autoestrada do Sul do Tejo,A 12,motorway,asphalt,False,,public,public road,141,38.536100,-8.874326,38.537290,-8.873881,2049
+53,306611180,https://www.openstreetmap.org/way/306611180,Autoestrada do Sul do Tejo,A 12,motorway,asphalt,False,,public,public road,2651,38.537290,-8.873881,38.560560,-8.867953,3406
+54,1103972742,https://www.openstreetmap.org/way/1103972742,Autoestrada do Sul do Tejo,A 12,motorway,asphalt,False,,public,public road,258,38.560560,-8.867953,38.562824,-8.867276,4840
+55,1103972743,https://www.openstreetmap.org/way/1103972743,Autoestrada do Sul do Tejo,A 12,motorway,asphalt,False,,public,public road,206,38.562824,-8.867276,38.564658,-8.866907,5070
+56,1103972741,https://www.openstreetmap.org/way/1103972741,Autoestrada do Sul do Tejo,A 12,motorway,asphalt,False,,public,public road,226,38.564658,-8.866907,38.566663,-8.866472,5284
+57,1042080546,https://www.openstreetmap.org/way/1042080546,Autoestrada do Sul do Tejo,A 12,motorway,asphalt,False,,public,public road,196,38.566663,-8.866472,38.568427,-8.866363,5491
+58,1491392692,https://www.openstreetmap.org/way/1491392692,Autoestrada do Sul do Tejo,A 12,motorway,asphalt,False,,public,public road,27,38.568427,-8.866363,38.568666,-8.866349,5599
+59,1491392691,https://www.openstreetmap.org/way/1491392691,Autoestrada do Sul do Tejo,A 12,motorway,asphalt,False,,public,public road,205,38.568666,-8.866349,38.570511,-8.866271,5711
+60,1491391633,https://www.openstreetmap.org/way/1491391633,Autoestrada do Sul do Tejo,A 12,motorway,asphalt,False,,public,public road,113,38.570511,-8.866271,38.571527,-8.866367,5863
+61,405244808,https://www.openstreetmap.org/way/405244808,Autoestrada do Sul do Tejo,A 12,motorway,asphalt,False,,public,public road,301,38.571527,-8.866367,38.574223,-8.866718,6055
+62,405244807,https://www.openstreetmap.org/way/405244807,Autoestrada do Sul do Tejo,A 12,motorway,asphalt,False,,public,public road,176,38.574223,-8.866718,38.575760,-8.866259,6284
+63,405244820,https://www.openstreetmap.org/way/405244820,,,motorway_link,asphalt,False,,public,public road,301,38.575760,-8.866259,38.577775,-8.863977,6508
+64,22747767,https://www.openstreetmap.org/way/22747767,,,motorway_link,asphalt,False,,public,public road,577,38.577775,-8.863977,38.581762,-8.859907,6904
+65,405244813,https://www.openstreetmap.org/way/405244813,Autoestrada do Sul,A 2,motorway,asphalt,False,,public,public road,186,38.581762,-8.859907,38.582374,-8.857919,7224
+66,22747693,https://www.openstreetmap.org/way/22747693,Autoestrada do Sul,A 2,motorway,asphalt,False,,public,public road,1466,38.582374,-8.857919,38.586098,-8.841802,7114
+67,405244809,https://www.openstreetmap.org/way/405244809,Autoestrada do Sul,A 2,motorway,asphalt,False,,public,public road,113,38.586098,-8.841802,38.586420,-8.840570,6782
+68,405244816,https://www.openstreetmap.org/way/405244816,Autoestrada do Sul,A 2,motorway,asphalt,False,,public,public road,212,38.586420,-8.840570,38.586863,-8.838199,6721
+69,405244811,https://www.openstreetmap.org/way/405244811,Autoestrada do Sul,A 2,motorway,asphalt,False,,public,public road,53,38.586863,-8.838199,38.586932,-8.837596,6664
+70,29105091,https://www.openstreetmap.org/way/29105091,Autoestrada do Sul,A 2,motorway,asphalt,False,,public,public road,973,38.586932,-8.837596,38.585848,-8.826635,6349
+71,29105092,https://www.openstreetmap.org/way/29105092,Autoestrada do Sul,A 2,motorway,asphalt,False,,public,public road,53,38.585848,-8.826635,38.585692,-8.826065,5968
+72,29105093,https://www.openstreetmap.org/way/29105093,Autoestrada do Sul,A 2,motorway,asphalt,False,,public,public road,153,38.585692,-8.826065,38.585269,-8.824391,5888
+73,29105096,https://www.openstreetmap.org/way/29105096,Autoestrada do Sul,A 2,motorway,asphalt,False,,public,public road,45,38.585269,-8.824391,38.585157,-8.823891,5811
+74,29105097,https://www.openstreetmap.org/way/29105097,Autoestrada do Sul,A 2,motorway,asphalt,False,,public,public road,516,38.585157,-8.823891,38.584478,-8.818041,5623
+75,29105100,https://www.openstreetmap.org/way/29105100,Autoestrada do Sul,A 2,motorway,asphalt,False,,public,public road,34,38.584478,-8.818041,38.584478,-8.817652,5462
+76,29105101,https://www.openstreetmap.org/way/29105101,Autoestrada do Sul,A 2,motorway,asphalt,False,,public,public road,7749,38.584478,-8.817652,38.601225,-8.734345,4018
+77,116716367,https://www.openstreetmap.org/way/116716367,Autoestrada do Sul,A 2,motorway,asphalt,False,,public,public road,69,38.601225,-8.734345,38.601287,-8.733554,4020
+78,116716365,https://www.openstreetmap.org/way/116716365,Autoestrada do Sul,A 2,motorway,asphalt,False,,public,public road,1814,38.601287,-8.733554,38.596550,-8.713850,4041
+79,640964392,https://www.openstreetmap.org/way/640964392,Autoestrada do Sul,A 2,motorway,asphalt,False,,public,public road,117,38.596550,-8.713850,38.596364,-8.712524,4139
+80,640964390,https://www.openstreetmap.org/way/640964390,Autoestrada do Sul,A 2,motorway,asphalt,False,,public,public road,2886,38.596364,-8.712524,38.600705,-8.680188,5215
+81,672393739,https://www.openstreetmap.org/way/672393739,Autoestrada do Sul,A 2,motorway,asphalt,False,,public,public road,166,38.600705,-8.680188,38.600833,-8.678290,6518
+82,405239066,https://www.openstreetmap.org/way/405239066,Autoestrada do Sul,A 2,motorway,asphalt,False,,public,public road,62,38.600833,-8.678290,38.600876,-8.677577,6614
+83,672393740,https://www.openstreetmap.org/way/672393740,Autoestrada do Sul,A 2,motorway,asphalt,False,,public,public road,110,38.600876,-8.677577,38.600950,-8.676319,6686
+84,405239018,https://www.openstreetmap.org/way/405239018,Autoestrada do Sul,A 2,motorway,,False,,public,public road,184,38.600950,-8.676319,38.601094,-8.674214,6810
+85,88674548,https://www.openstreetmap.org/way/88674548,Autoestrada do Sul,A 2,motorway,,False,,public,public road,38,38.601094,-8.674214,38.601122,-8.673781,6905
+86,88674553,https://www.openstreetmap.org/way/88674553,Autoestrada do Sul,A 2,motorway,asphalt,False,,public,public road,240,38.601122,-8.673781,38.601288,-8.671035,7024
+87,405239068,https://www.openstreetmap.org/way/405239068,Autoestrada do Sul,A 2,motorway,asphalt,False,,public,public road,992,38.601288,-8.671035,38.602021,-8.659678,7561
+88,103448507,https://www.openstreetmap.org/way/103448507,Autoestrada do Sul,A 2,motorway,asphalt,False,,public,public road,257,38.602021,-8.659678,38.602213,-8.656738,8115
+89,405239053,https://www.openstreetmap.org/way/405239053,Autoestrada do Sul,A 2,motorway,asphalt,False,,public,public road,108,38.602213,-8.656738,38.602294,-8.655498,8280
+90,405239054,https://www.openstreetmap.org/way/405239054,Autoestrada do Sul,A 2,motorway,asphalt,False,,public,public road,211,38.602294,-8.655498,38.602473,-8.653087,8424
+91,103448480,https://www.openstreetmap.org/way/103448480,Autoestrada do Sul,A 2,motorway,,False,,public,public road,1168,38.602473,-8.653087,38.601236,-8.640026,9027
+92,29105407,https://www.openstreetmap.org/way/29105407,Autoestrada do Sul,A 2,motorway,,False,,public,public road,154,38.601236,-8.640026,38.600452,-8.638565,9504
+93,405239073,https://www.openstreetmap.org/way/405239073,Autoestrada do Sul,A 2,motorway,,False,,public,public road,153,38.600452,-8.638565,38.599606,-8.637173,9579
+94,405239052,https://www.openstreetmap.org/way/405239052,Autoestrada do Sul,A 2,motorway,,False,,public,public road,84,38.599606,-8.637173,38.599124,-8.636429,9633
+95,405239072,https://www.openstreetmap.org/way/405239072,Autoestrada do Sul,A 2,motorway,,False,,public,public road,86,38.599124,-8.636429,38.598625,-8.635676,9671
+96,405239023,https://www.openstreetmap.org/way/405239023,Autoestrada do Sul,A 2,motorway,,False,,public,public road,129,38.598625,-8.635676,38.597872,-8.634541,9719
+97,405239034,https://www.openstreetmap.org/way/405239034,Autoestrada do Sul,A 2,motorway,,False,,public,public road,58,38.597872,-8.634541,38.597518,-8.634054,9761
+98,405239067,https://www.openstreetmap.org/way/405239067,Autoestrada do Sul,A 2,motorway,,False,,public,public road,162,38.597518,-8.634054,38.596573,-8.632632,9811
+99,307093889,https://www.openstreetmap.org/way/307093889,Autoestrada do Sul,A 2,motorway,,False,,public,public road,36,38.596573,-8.632632,38.596367,-8.632314,9858
+100,405239038,https://www.openstreetmap.org/way/405239038,Autoestrada do Sul,A 2,motorway,,False,,public,public road,116,38.596367,-8.632314,38.595697,-8.631296,9895
+101,405239064,https://www.openstreetmap.org/way/405239064,Autoestrada do Sul,A 2,motorway,,False,,public,public road,218,38.595697,-8.631296,38.594462,-8.629342,9979
+102,307093891,https://www.openstreetmap.org/way/307093891,Autoestrada do Sul,A 2,motorway,,False,,public,public road,856,38.594462,-8.629342,38.588478,-8.623268,10213
+103,92348883,https://www.openstreetmap.org/way/92348883,Autoestrada do Sul,A 2,motorway,,False,,public,public road,374,38.588478,-8.623268,38.585289,-8.621892,10362
+104,92348875,https://www.openstreetmap.org/way/92348875,Autoestrada do Sul,A 2,motorway,,False,,public,public road,509,38.585289,-8.621892,38.580752,-8.621030,10356
+105,133074657,https://www.openstreetmap.org/way/133074657,Autoestrada do Sul,A 2,motorway,,False,,public,public road,281,38.580752,-8.621030,38.578241,-8.620632,10336
+106,133074667,https://www.openstreetmap.org/way/133074667,Autoestrada do Sul,A 2,motorway,,False,,public,public road,2729,38.578241,-8.620632,38.553922,-8.616061,10200
+107,133074662,https://www.openstreetmap.org/way/133074662,Autoestrada do Sul,A 2,motorway,,False,,public,public road,156,38.553922,-8.616061,38.552566,-8.615584,9863
+108,133074653,https://www.openstreetmap.org/way/133074653,Autoestrada do Sul,A 2,motorway,,False,,public,public road,7392,38.552566,-8.615584,38.496573,-8.570185,10618
+109,103448485,https://www.openstreetmap.org/way/103448485,Autoestrada do Sul,A 2,motorway,,False,,public,public road,667,38.496573,-8.570185,38.492521,-8.564541,9652
+110,103448492,https://www.openstreetmap.org/way/103448492,Autoestrada do Sul,A 2,motorway,,False,,public,public road,7419,38.492521,-8.564541,38.438775,-8.523484,8362
+111,95222446,https://www.openstreetmap.org/way/95222446,Autoestrada do Sul,A 2,motorway,,False,,public,public road,734,38.438775,-8.523484,38.432422,-8.521122,6722
+112,526818886,https://www.openstreetmap.org/way/526818886,Autoestrada do Sul,A 2,motorway,,False,,public,public road,1554,38.432422,-8.521122,38.419785,-8.513514,6730
+113,850286127,https://www.openstreetmap.org/way/850286127,,,motorway_link,asphalt,False,,public,public road,349,38.419785,-8.513514,38.416937,-8.513237,6925
+114,1042965830,https://www.openstreetmap.org/way/1042965830,,,motorway_link,asphalt,False,,public,public road,109,38.416937,-8.513237,38.416238,-8.514108,6832
+115,850286133,https://www.openstreetmap.org/way/850286133,,,trunk_link,asphalt,False,,public,public road,89,38.416238,-8.514108,38.415686,-8.514854,6753
+116,1383848979,https://www.openstreetmap.org/way/1383848979,,,trunk_link,asphalt,False,,public,public road,22,38.415686,-8.514854,38.415552,-8.515036,6708
+117,850286130,https://www.openstreetmap.org/way/850286130,,,trunk_link,asphalt,False,,public,public road,206,38.415552,-8.515036,38.414240,-8.516700,6619
+118,850286131,https://www.openstreetmap.org/way/850286131,,,trunk_link,asphalt,False,,public,public road,57,38.414240,-8.516700,38.413884,-8.517164,6517
+119,850286132,https://www.openstreetmap.org/way/850286132,,,trunk_link,asphalt,False,,public,public road,444,38.413884,-8.517164,38.410664,-8.516457,6468
+120,265347215,https://www.openstreetmap.org/way/265347215,,IC 1;EN 5,trunk,asphalt,False,,public,public road,182,38.410664,-8.516457,38.409040,-8.516177,6540
+121,850286154,https://www.openstreetmap.org/way/850286154,,IC 1;EN 5,trunk,asphalt,False,,public,public road,305,38.409040,-8.516177,38.406297,-8.516011,6563
+122,1194295438,https://www.openstreetmap.org/way/1194295438,,IC 1;EN 5,trunk,asphalt,False,,public,public road,47,38.406297,-8.516011,38.405880,-8.516079,6566
+123,850286156,https://www.openstreetmap.org/way/850286156,,IC 1,trunk,asphalt,False,,public,public road,75,38.405880,-8.516079,38.405213,-8.516179,6561
+124,850286157,https://www.openstreetmap.org/way/850286157,,IC 1,trunk,asphalt,False,,public,public road,212,38.405213,-8.516179,38.403337,-8.516645,6544
+125,19851848,https://www.openstreetmap.org/way/19851848,,IC 1,trunk,asphalt,False,,public,public road,1745,38.403337,-8.516645,38.388422,-8.522978,6388
+126,1049378958,https://www.openstreetmap.org/way/1049378958,,IC 1,trunk,asphalt,False,,public,public road,68,38.388422,-8.522978,38.387827,-8.523180,6336
+127,1049378957,https://www.openstreetmap.org/way/1049378957,,IC 1,trunk,asphalt,False,,public,public road,421,38.387827,-8.523180,38.384150,-8.524383,6364
+128,678489793,https://www.openstreetmap.org/way/678489793,,IC 1,trunk,asphalt,False,,public,public road,120,38.384150,-8.524383,38.383101,-8.524719,6405
+129,1017421943,https://www.openstreetmap.org/way/1017421943,,IC 1,trunk,asphalt,False,,public,public road,47,38.383101,-8.524719,38.382693,-8.524880,6419
+130,678489787,https://www.openstreetmap.org/way/678489787,,IC 1,trunk,asphalt,False,,public,public road,75,38.382693,-8.524880,38.382034,-8.525089,6430
+131,678489786,https://www.openstreetmap.org/way/678489786,,IC 1,trunk,asphalt,False,,public,public road,114,38.382034,-8.525089,38.381039,-8.525409,6449
+132,657038729,https://www.openstreetmap.org/way/657038729,,IC 1,trunk,asphalt,False,,public,public road,271,38.381039,-8.525409,38.378669,-8.526129,6493
+133,678489790,https://www.openstreetmap.org/way/678489790,,IC 1,trunk,asphalt,False,,public,public road,82,38.378669,-8.526129,38.377953,-8.526380,6539
+134,657038730,https://www.openstreetmap.org/way/657038730,,IC 1,trunk,asphalt,False,,public,public road,238,38.377953,-8.526380,38.375858,-8.526940,6584
+135,256112651,https://www.openstreetmap.org/way/256112651,,IC 1,trunk,asphalt,False,,public,public road,163,38.375858,-8.526940,38.374391,-8.526912,6667
+136,88434630,https://www.openstreetmap.org/way/88434630,,IC 1,trunk,asphalt,False,,public,public road,231,38.374391,-8.526912,38.372376,-8.526287,6796
+137,256112652,https://www.openstreetmap.org/way/256112652,,IC 1,trunk,asphalt,False,,public,public road,997,38.372376,-8.526287,38.363789,-8.522936,7278
+138,1382851942,https://www.openstreetmap.org/way/1382851942,,IC 1,trunk,asphalt,False,,public,public road,58,38.363789,-8.522936,38.363279,-8.522775,7707
+139,88677704,https://www.openstreetmap.org/way/88677704,,,trunk_link,,False,,public,public road,184,38.363279,-8.522775,38.361659,-8.522928,7790
+140,88677707,https://www.openstreetmap.org/way/88677707,,,trunk_link,,False,,public,public road,114,38.361659,-8.522928,38.361361,-8.524063,7818
+141,1153252465,https://www.openstreetmap.org/way/1153252465,,ER 253,secondary,asphalt,False,good,public,public road,68,38.361361,-8.524063,38.361543,-8.524799,7749
+142,675002143,https://www.openstreetmap.org/way/675002143,,ER 253,secondary,asphalt,False,,public,public road,46,38.361543,-8.524799,38.361628,-8.525320,7698
+143,625098103,https://www.openstreetmap.org/way/625098103,,ER 253,secondary,asphalt,False,,public,public road,450,38.361628,-8.525320,38.362146,-8.530430,7490
+144,367248891,https://www.openstreetmap.org/way/367248891,,ER 253,secondary,asphalt,False,excellent,public,public road,1453,38.362146,-8.530430,38.366749,-8.545066,6707
+145,367248890,https://www.openstreetmap.org/way/367248890,,ER 253,secondary,asphalt,False,,public,public road,14,38.366749,-8.545066,38.366850,-8.545170,6034
+146,250232898,https://www.openstreetmap.org/way/250232898,,ER 253,secondary,asphalt,False,excellent,public,public road,9134,38.366850,-8.545170,38.393076,-8.632333,2456
+147,250232900,https://www.openstreetmap.org/way/250232900,,ER 253,secondary,asphalt,False,,public,public road,619,38.393076,-8.632333,38.392238,-8.639296,1147
+148,217587389,https://www.openstreetmap.org/way/217587389,,ER 253,secondary,asphalt,False,excellent,public,public road,14348,38.392238,-8.639296,38.374996,-8.785581,1415
+149,441641873,https://www.openstreetmap.org/way/441641873,,,secondary,asphalt,False,good,public,public road,44,38.374996,-8.785581,38.375013,-8.786085,1293
+150,217587394,https://www.openstreetmap.org/way/217587394,,,secondary_link,asphalt,False,good,public,public road,37,38.375013,-8.786085,38.375240,-8.786380,1263
+151,327057140,https://www.openstreetmap.org/way/327057140,,ER 253-1,secondary,asphalt,False,,public,public road,1678,38.375240,-8.786380,38.384363,-8.798302,1045
+152,64441385,https://www.openstreetmap.org/way/64441385,,,service,sett,False,,public,public road,325,38.384363,-8.798302,38.382482,-8.800360,495

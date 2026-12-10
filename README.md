@@ -14,6 +14,7 @@ Motorcycle routes that follow the coastline as closely as the law allows, on the
 ## Benchmarks
 
 - `portugal-01`: Odeceixe Mar Beach to Almograve (Costa Vicentina)
+- `portugal-02`: Setúbal to Comporta (ferry test: Setúbal–Tróia car ferry vs. riding around the Sado estuary)
 
 Map data (c) OpenStreetMap contributors, ODbL.
 
@@ -29,4 +30,4 @@ Open `outputs/portugal-01/map.html` in a browser.
 ## Routing rules (decided)
 
 - Dead-end roads (beach access, viewpoints) are skipped: the route never rides in and back out the same way.
-- Every section is published in two versions: paved only, and gravel allowed (public gravel roads and tracks confirmed open).
+- Every section is published in four versions: paved only or gravel allowed, each with or without ferries. Ferries are used only if they explicitly carry motor vehicles and save a real detour.

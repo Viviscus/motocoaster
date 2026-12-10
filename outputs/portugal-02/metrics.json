@@ -1,0 +1,607 @@
+{
+  "standard": {
+    "variant": "standard",
+    "length_km": 88.2,
+    "riding_time_h": 1.03,
+    "average_speed_kmh": 85.9,
+    "shoreline_coverage": {
+      "within_500m": 0.017,
+      "within_1km": 0.055,
+      "median_gap_m": 4634,
+      "shore_points": 1339
+    },
+    "route_near_sea": {
+      "share_within_100m": 0.003,
+      "share_within_500m": 0.025,
+      "share_within_1km": 0.086,
+      "mean_distance_m": 5280
+    },
+    "km_by_road_class": {
+      "motorway": 49.68,
+      "secondary": 27.89,
+      "trunk": 6.57,
+      "primary": 3.21,
+      "service": 0.46,
+      "tertiary": 0.28,
+      "residential": 0.06
+    },
+    "km_by_access_status": {
+      "public": 88.15
+    },
+    "ferry_crossings": 0,
+    "km_ferry": 0.0,
+    "km_unpaved": 0.0,
+    "km_surface_unknown": 25.7,
+    "inland_stretches": [
+      {
+        "km": 65.0,
+        "max_distance_m": 11651,
+        "roads": [
+          "A 12",
+          "A 2",
+          "Avenida Infante Dom Henrique",
+          "Avenida Pedro \u00c1lvares Cabral",
+          "EN 10",
+          "ER 253",
+          "IC 1",
+          "IC 1;EN 5",
+          "Pra\u00e7a de Portugal"
+        ]
+      },
+      {
+        "km": 6.1,
+        "max_distance_m": 1316,
+        "roads": [
+          "ER 253"
+        ]
+      },
+      {
+        "km": 9.5,
+        "max_distance_m": 2604,
+        "roads": [
+          "ER 253",
+          "ER 253-1"
+        ]
+      }
+    ],
+    "osm_ways": 152,
+    "snap_distance_m": {
+      "start": 20,
+      "end": 626
+    },
+    "spec": {
+      "name": "standard",
+      "mode": "standard",
+      "surface": "gravel",
+      "ferry": false,
+      "allowed": [
+        "confirmed",
+        "public"
+      ]
+    }
+  },
+  "coastal_paved_land": {
+    "variant": "coastal_paved_land",
+    "length_km": 103.7,
+    "riding_time_h": 1.93,
+    "average_speed_kmh": 53.8,
+    "shoreline_coverage": {
+      "within_500m": 0.04,
+      "within_1km": 0.119,
+      "median_gap_m": 2885,
+      "shore_points": 1339
+    },
+    "route_near_sea": {
+      "share_within_100m": 0.003,
+      "share_within_500m": 0.048,
+      "share_within_1km": 0.159,
+      "mean_distance_m": 6598
+    },
+    "km_by_road_class": {
+      "tertiary": 44.88,
+      "secondary": 22.91,
+      "primary": 17.58,
+      "residential": 11.7,
+      "trunk": 3.28,
+      "unclassified": 2.53,
+      "service": 0.83
+    },
+    "km_by_access_status": {
+      "public": 103.71
+    },
+    "ferry_crossings": 0,
+    "km_ferry": 0.0,
+    "km_unpaved": 0.0,
+    "km_surface_unknown": 40.27,
+    "inland_stretches": [
+      {
+        "km": 3.4,
+        "max_distance_m": 2222,
+        "roads": [
+          "EM 536",
+          "Rua Alves Redol",
+          "Rua Ferreira de Castro",
+          "Rua Henrique Galv\u00e3o",
+          "Rua de Santo Ov\u00eddio"
+        ]
+      },
+      {
+        "km": 7.8,
+        "max_distance_m": 2323,
+        "roads": [
+          "EN 10",
+          "Rua Antiga Estrada Nacional",
+          "Rua Ba\u00eda do Sado",
+          "Rua Brejo de Canes",
+          "Rua Montinho da Cotovia",
+          "Rua Ponte Velha",
+          "Rua da G\u00e2mbia"
+        ]
+      },
+      {
+        "km": 62.8,
+        "max_distance_m": 21770,
+        "roads": [
+          "Avenida Jos\u00e9 Saramago",
+          "Avenida da Liberdade",
+          "Cal\u00e7ada da Consola\u00e7\u00e3o",
+          "EM 519",
+          "EM 539",
+          "EN 10",
+          "EN 10;EN 5",
+          "EN 120",
+          "EN 253",
+          "EN 5",
+          "ER 253",
+          "ER 5",
+          "IC 1",
+          "IC 1;EN 5",
+          "Largo 25 de Abril",
+          "Rua Arlindo Passos",
+          "Rua Comandante Jo\u00e3o Bico",
+          "Rua Doutor Ac\u00e1cio de Abreu Faria",
+          "Rua Hermenegildo Capelo",
+          "Rua Her\u00f3is do Ultramar",
+          "Rua Padre Ac\u00edlio",
+          "Rua Vitorino Oliveira",
+          "Rua da Restaura\u00e7\u00e3o",
+          "Rua do Pa\u00e7o",
+          "Travessa do Lagar de Santiago"
+        ]
+      },
+      {
+        "km": 6.1,
+        "max_distance_m": 1316,
+        "roads": [
+          "ER 253"
+        ]
+      },
+      {
+        "km": 4.1,
+        "max_distance_m": 1700,
+        "roads": [
+          "ER 253"
+        ]
+      },
+      {
+        "km": 1.5,
+        "max_distance_m": 1461,
+        "roads": [
+          "Estrada do Moitinha",
+          "Rua Principal",
+          "Rua do Caf\u00e9",
+          "Rua do Mar"
+        ]
+      },
+      {
+        "km": 1.5,
+        "max_distance_m": 1475,
+        "roads": [
+          "ER 253-1",
+          "Rua Dom Afonso Henriques",
+          "Rua da Comporta",
+          "Rua de S\u00e3o Pedro"
+        ]
+      }
+    ],
+    "osm_ways": 267,
+    "snap_distance_m": {
+      "start": 20,
+      "end": 626
+    },
+    "spec": {
+      "name": "coastal_paved_land",
+      "mode": "coastal",
+      "surface": "paved",
+      "ferry": false,
+      "allowed": [
+        "confirmed",
+        "public"
+      ]
+    }
+  },
+  "coastal_paved_ferry": {
+    "variant": "coastal_paved_ferry",
+    "length_km": 19.7,
+    "riding_time_h": 1.2,
+    "average_speed_kmh": 16.5,
+    "shoreline_coverage": {
+      "within_500m": 0.096,
+      "within_1km": 0.227,
+      "median_gap_m": 6605,
+      "shore_points": 1339
+    },
+    "route_near_sea": {
+      "share_within_100m": 0.106,
+      "share_within_500m": 0.801,
+      "share_within_1km": 1.0,
+      "mean_distance_m": 293
+    },
+    "km_by_road_class": {
+      "secondary": 11.18,
+      "ferry": 6.68,
+      "service": 1.45,
+      "tertiary": 0.24,
+      "primary": 0.1,
+      "residential": 0.06
+    },
+    "km_by_access_status": {
+      "public": 19.71
+    },
+    "ferry_crossings": 1,
+    "km_ferry": 6.68,
+    "km_unpaved": 0.0,
+    "km_surface_unknown": 6.91,
+    "inland_stretches": [],
+    "osm_ways": 36,
+    "snap_distance_m": {
+      "start": 20,
+      "end": 626
+    },
+    "spec": {
+      "name": "coastal_paved_ferry",
+      "mode": "coastal",
+      "surface": "paved",
+      "ferry": true,
+      "allowed": [
+        "confirmed",
+        "public"
+      ]
+    }
+  },
+  "coastal_gravel_land": {
+    "variant": "coastal_gravel_land",
+    "length_km": 103.2,
+    "riding_time_h": 1.93,
+    "average_speed_kmh": 53.4,
+    "shoreline_coverage": {
+      "within_500m": 0.04,
+      "within_1km": 0.119,
+      "median_gap_m": 2885,
+      "shore_points": 1339
+    },
+    "route_near_sea": {
+      "share_within_100m": 0.003,
+      "share_within_500m": 0.048,
+      "share_within_1km": 0.161,
+      "mean_distance_m": 6605
+    },
+    "km_by_road_class": {
+      "tertiary": 44.88,
+      "secondary": 22.83,
+      "primary": 16.64,
+      "residential": 11.78,
+      "trunk": 3.28,
+      "unclassified": 2.87,
+      "service": 0.9
+    },
+    "km_by_access_status": {
+      "public": 103.18
+    },
+    "ferry_crossings": 0,
+    "km_ferry": 0.0,
+    "km_unpaved": 0.34,
+    "km_surface_unknown": 40.16,
+    "inland_stretches": [
+      {
+        "km": 3.4,
+        "max_distance_m": 2222,
+        "roads": [
+          "EM 536",
+          "Rua Alves Redol",
+          "Rua Ferreira de Castro",
+          "Rua Henrique Galv\u00e3o",
+          "Rua de Santo Ov\u00eddio"
+        ]
+      },
+      {
+        "km": 7.8,
+        "max_distance_m": 2323,
+        "roads": [
+          "EN 10",
+          "Rua Antiga Estrada Nacional",
+          "Rua Ba\u00eda do Sado",
+          "Rua Brejo de Canes",
+          "Rua Montinho da Cotovia",
+          "Rua Ponte Velha",
+          "Rua da G\u00e2mbia"
+        ]
+      },
+      {
+        "km": 62.2,
+        "max_distance_m": 21770,
+        "roads": [
+          "Avenida Jos\u00e9 Saramago",
+          "Cal\u00e7ada da Consola\u00e7\u00e3o",
+          "EM 519",
+          "EM 539",
+          "EN 10",
+          "EN 120",
+          "EN 253",
+          "EN 5",
+          "ER 253",
+          "ER 5",
+          "IC 1",
+          "IC 1;EN 5",
+          "Largo 25 de Abril",
+          "Rua Arlindo Passos",
+          "Rua Comandante Jo\u00e3o Bico",
+          "Rua Doutor Ac\u00e1cio de Abreu Faria",
+          "Rua Hermenegildo Capelo",
+          "Rua Her\u00f3is do Ultramar",
+          "Rua Padre Ac\u00edlio",
+          "Rua da Restaura\u00e7\u00e3o",
+          "Rua do Pa\u00e7o",
+          "Travessa do Lagar de Santiago"
+        ]
+      },
+      {
+        "km": 6.1,
+        "max_distance_m": 1316,
+        "roads": [
+          "ER 253"
+        ]
+      },
+      {
+        "km": 4.1,
+        "max_distance_m": 1700,
+        "roads": [
+          "ER 253"
+        ]
+      },
+      {
+        "km": 1.5,
+        "max_distance_m": 1461,
+        "roads": [
+          "Estrada do Moitinha",
+          "Rua Principal",
+          "Rua do Caf\u00e9",
+          "Rua do Mar"
+        ]
+      },
+      {
+        "km": 1.4,
+        "max_distance_m": 1475,
+        "roads": [
+          "ER 253-1",
+          "Rua Dom Afonso Henriques",
+          "Rua da Comporta",
+          "Rua de S\u00e3o Pedro"
+        ]
+      }
+    ],
+    "osm_ways": 262,
+    "snap_distance_m": {
+      "start": 20,
+      "end": 626
+    },
+    "spec": {
+      "name": "coastal_gravel_land",
+      "mode": "coastal",
+      "surface": "gravel",
+      "ferry": false,
+      "allowed": [
+        "confirmed",
+        "public"
+      ]
+    }
+  },
+  "coastal_gravel_ferry": {
+    "variant": "coastal_gravel_ferry",
+    "length_km": 19.7,
+    "riding_time_h": 1.2,
+    "average_speed_kmh": 16.5,
+    "shoreline_coverage": {
+      "within_500m": 0.096,
+      "within_1km": 0.227,
+      "median_gap_m": 6605,
+      "shore_points": 1339
+    },
+    "route_near_sea": {
+      "share_within_100m": 0.106,
+      "share_within_500m": 0.801,
+      "share_within_1km": 1.0,
+      "mean_distance_m": 293
+    },
+    "km_by_road_class": {
+      "secondary": 11.18,
+      "ferry": 6.68,
+      "service": 1.45,
+      "tertiary": 0.24,
+      "primary": 0.1,
+      "residential": 0.06
+    },
+    "km_by_access_status": {
+      "public": 19.71
+    },
+    "ferry_crossings": 1,
+    "km_ferry": 6.68,
+    "km_unpaved": 0.0,
+    "km_surface_unknown": 6.91,
+    "inland_stretches": [],
+    "osm_ways": 36,
+    "snap_distance_m": {
+      "start": 20,
+      "end": 626
+    },
+    "spec": {
+      "name": "coastal_gravel_ferry",
+      "mode": "coastal",
+      "surface": "gravel",
+      "ferry": true,
+      "allowed": [
+        "confirmed",
+        "public"
+      ]
+    }
+  },
+  "exploration": {
+    "variant": "exploration",
+    "length_km": 116.8,
+    "riding_time_h": 8.78,
+    "average_speed_kmh": 13.3,
+    "shoreline_coverage": {
+      "within_500m": 0.229,
+      "within_1km": 0.315,
+      "median_gap_m": 2240,
+      "shore_points": 1339
+    },
+    "route_near_sea": {
+      "share_within_100m": 0.141,
+      "share_within_500m": 0.291,
+      "share_within_1km": 0.338,
+      "mean_distance_m": 5191
+    },
+    "km_by_road_class": {
+      "track": 69.8,
+      "tertiary": 19.8,
+      "primary": 10.99,
+      "residential": 10.23,
+      "unclassified": 3.78,
+      "service": 1.39,
+      "secondary": 0.8,
+      "trunk": 0.06
+    },
+    "km_by_access_status": {
+      "public": 47.02,
+      "unverified": 69.83
+    },
+    "ferry_crossings": 0,
+    "km_ferry": 0.0,
+    "km_unpaved": 70.58,
+    "km_surface_unknown": 74.34,
+    "inland_stretches": [
+      {
+        "km": 3.4,
+        "max_distance_m": 2222,
+        "roads": [
+          "EM 536",
+          "Rua Alves Redol",
+          "Rua Ferreira de Castro",
+          "Rua Henrique Galv\u00e3o",
+          "Rua de Santo Ov\u00eddio"
+        ]
+      },
+      {
+        "km": 8.8,
+        "max_distance_m": 2272,
+        "roads": [
+          "EN 10",
+          "Rua 1\u00ba de Maio",
+          "Rua Antiga Estrada Nacional",
+          "Rua Ba\u00eda do Sado",
+          "Rua Brejo de Canes",
+          "Rua Francisco Serranito",
+          "Rua Jos\u00e9 Murilhas",
+          "Rua Montinho da Cotovia",
+          "Rua Ponte Velha",
+          "Rua Vale de Judeus",
+          "Rua da Esperan\u00e7a",
+          "Rua da G\u00e2mbia",
+          "Rua da Liberdade"
+        ]
+      },
+      {
+        "km": 64.0,
+        "max_distance_m": 17837,
+        "roads": [
+          "Avenida Jos\u00e9 Saramago",
+          "Azinhaga das Sete Voltas",
+          "Cal\u00e7ada da Consola\u00e7\u00e3o",
+          "EM 519",
+          "EM 539",
+          "EN 10",
+          "EN 120",
+          "EN 253",
+          "EN 5",
+          "ER 5",
+          "IC 1;EN 5",
+          "Largo 25 de Abril",
+          "Rua Arlindo Passos",
+          "Rua Comandante Jo\u00e3o Bico",
+          "Rua Dom Afonso Henriques",
+          "Rua Dona Eug\u00e9nia Marreiros",
+          "Rua Doutor Ac\u00e1cio de Abreu Faria",
+          "Rua Hermenegildo Capelo",
+          "Rua Her\u00f3is do Ultramar",
+          "Rua Padre Ac\u00edlio",
+          "Rua Principal",
+          "Rua da Horta Nova",
+          "Rua da Restaura\u00e7\u00e3o",
+          "Rua do Pa\u00e7o",
+          "Travessa do Lagar de Santiago"
+        ]
+      },
+      {
+        "km": 1.1,
+        "max_distance_m": 1345,
+        "roads": [
+          "ER 253-1",
+          "Rua da Comporta"
+        ]
+      }
+    ],
+    "osm_ways": 301,
+    "snap_distance_m": {
+      "start": 20,
+      "end": 626
+    },
+    "spec": {
+      "name": "exploration",
+      "mode": "coastal",
+      "surface": "gravel",
+      "ferry": false,
+      "allowed": [
+        "confirmed",
+        "public",
+        "unverified"
+      ]
+    }
+  },
+  "settings": {
+    "estuary_width_m": 400,
+    "coast_scale_m": 150,
+    "coast_penalty_cap_m": 4000,
+    "shore_sample_spacing_m": 100,
+    "paved_only_unpaved_penalty": 1000,
+    "ferry_fixed_cost": 30000,
+    "ferry_cost_per_m": 3.0,
+    "ferry_wait_h": 0.5,
+    "ferry_link_max_m": 1000
+  },
+  "benchmark": {
+    "id": "portugal-02",
+    "name": "Set\u00fabal to Comporta",
+    "start": {
+      "name": "Set\u00fabal",
+      "lat": 38.5214,
+      "lon": -8.893
+    },
+    "end": {
+      "name": "Comporta beach",
+      "lat": 38.379,
+      "lon": -8.806
+    },
+    "reference": null
+  }
+}
