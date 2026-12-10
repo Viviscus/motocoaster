@@ -1,0 +1,18 @@
+# Motocoaster
+
+Motorcycle routes that follow the coastline as closely as the law allows, on the smallest public roads.
+
+## How it works (phase 1)
+
+1. `engine/fetch_osm.py` downloads roads and coastline for a benchmark area (run by GitHub Actions, committed to `data/`).
+2. `engine/build_route.py` builds three variants and writes them to `outputs/<benchmark>/`:
+   - **standard**: conventional fastest route, for comparison
+   - **coastal**: public roads and confirmed open gravel roads only, as close to the sea as possible
+   - **exploration**: like coastal, but also uses tracks whose motorcycle access is not confirmed (internal research only, never published)
+3. Each run produces GeoJSON, GPX, a road audit CSV, metrics and an interactive map.
+
+## Benchmarks
+
+- `portugal-01`: Odeceixe Mar Beach to Almograve (Costa Vicentina)
+
+Map data (c) OpenStreetMap contributors, ODbL.

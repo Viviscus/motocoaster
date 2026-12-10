@@ -1,0 +1,18 @@
+{
+  "id": "portugal-01",
+  "name": "Odeceixe Mar Beach to Almograve",
+  "country": "PT",
+  "bbox": {"south": 37.40, "west": -8.86, "north": 37.68, "east": -8.66},
+  "start": {"name": "Odeceixe Mar Beach", "lat": 37.441174, "lon": -8.797756},
+  "end": {"name": "Almograve", "lat": 37.6517, "lon": -8.7930},
+  "projected_crs": "EPSG:32629",
+  "reference": {
+    "source": "Dot benchmark report (shoreline coverage, 448 sampled shoreline points)",
+    "conventional_within_500m": 0.13,
+    "conventional_within_1km": 0.25,
+    "coastal_road_fallback_within_500m": 0.22,
+    "coastal_road_fallback_within_1km": 0.44,
+    "coastal_with_unverified_within_500m": 0.57,
+    "coastal_with_unverified_within_1km": 0.85
+  }
+}
