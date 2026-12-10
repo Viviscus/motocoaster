@@ -79,7 +79,7 @@
         "public"
       ]
     },
-    "stops": 4
+    "stops": 5
   },
   "coastal_paved_land": {
     "variant": "coastal_paved_land",
@@ -220,7 +220,7 @@
         "public"
       ]
     },
-    "stops": 10
+    "stops": 13
   },
   "coastal_paved_ferry": {
     "variant": "coastal_paved_ferry",
@@ -408,7 +408,7 @@
         "public"
       ]
     },
-    "stops": 10
+    "stops": 13
   },
   "coastal_gravel_ferry": {
     "variant": "coastal_gravel_ferry",
