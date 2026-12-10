@@ -4,8 +4,10 @@ Usage: python engine/build_route.py benchmarks/portugal-01/config.json data/port
 
 Variants
   standard     conventional fastest route (comparison only)
-  coastal      public roads + confirmed open tracks, as close to the sea as possible (gravel allowed)
-  coastal_paved  like coastal, but avoids unpaved roads (used only where no paved connection exists)
+  coastal_<surface>_<ferry>
+               public roads + confirmed open tracks, as close to the sea as possible
+               surface: gravel (unpaved allowed) | paved (unpaved only where nothing else connects)
+               ferry:   land (never a ferry) | ferry (short car ferries allowed where they beat a detour)
   exploration  coastal, but also using tracks with unconfirmed motorcycle access (internal only)
 
 Data (c) OpenStreetMap contributors, ODbL.
@@ -30,7 +32,21 @@ SETTINGS = {
     "coast_penalty_cap_m": 4000,
     "shore_sample_spacing_m": 100,
     "paved_only_unpaved_penalty": 1000,  # paved version: unpaved only if there is no paved way through
+    "ferry_fixed_cost": 30000,           # per crossing, in coast-cost metres: a ferry must save a real detour
+    "ferry_cost_per_m": 3.0,
+    "ferry_wait_h": 0.5,                 # added to travel time per crossing
+    "ferry_link_max_m": 1000,            # connect a ferry end to the nearest road within this distance
 }
+
+PUBLISHED = {"public", "confirmed"}
+VARIANTS = [
+    dict(name="standard", mode="standard", surface="gravel", ferry=False, allowed=PUBLISHED),
+    dict(name="coastal_paved_land", mode="coastal", surface="paved", ferry=False, allowed=PUBLISHED),
+    dict(name="coastal_paved_ferry", mode="coastal", surface="paved", ferry=True, allowed=PUBLISHED),
+    dict(name="coastal_gravel_land", mode="coastal", surface="gravel", ferry=False, allowed=PUBLISHED),
+    dict(name="coastal_gravel_ferry", mode="coastal", surface="gravel", ferry=True, allowed=PUBLISHED),
+    dict(name="exploration", mode="coastal", surface="gravel", ferry=False, allowed=PUBLISHED | {"unverified"}),
+]
 
 ROAD_TYPES = {
     "motorway", "trunk", "primary", "secondary", "tertiary",
@@ -40,13 +56,13 @@ ROAD_TYPES = {
 SPEED_KMH = {
     "motorway": 110, "trunk": 90, "primary": 75, "secondary": 65, "tertiary": 55,
     "unclassified": 45, "residential": 30, "living_street": 10, "service": 20,
-    "track": 15, "road": 35,
+    "track": 15, "road": 35, "ferry": 15, "ferry_link": 10,
 }
 # smaller roads are preferred: multiplier on cost
 CLASS_FACTOR = {
     "motorway": 6.0, "trunk": 3.0, "primary": 2.0, "secondary": 1.5, "tertiary": 1.2,
     "unclassified": 1.0, "residential": 1.0, "living_street": 1.2, "service": 1.0,
-    "track": 1.0, "road": 1.0,
+    "track": 1.0, "road": 1.0, "ferry_link": 1.0,
 }
 RESTRICTIVE = {"no", "private", "agricultural", "forestry", "delivery", "permit",
                "military", "emergency", "official", "use_sidepath"}
@@ -169,7 +185,15 @@ def build_shoreline(coast_ways, bbox_poly, proj):
 
 
 # ---------------------------------------------------------------- graph
-def build_graph(ways, barrier_nodes, proj, shore):
+def ferry_allowed(tags):
+    """A ferry is used only if it explicitly carries motor vehicles."""
+    for key in ("motorcycle", "motor_vehicle", "motorcar", "vehicle"):
+        if key in tags:
+            return tags[key] in ALLOWING
+    return False
+
+
+def build_graph(ways, barrier_nodes, proj, shore, ferry_ways=()):
     G = nx.DiGraph()
     node_xy = {}
     edges = []
@@ -197,6 +221,34 @@ def build_graph(ways, barrier_nodes, proj, shore):
             edges.append(dict(u=a, v=b, way=w["id"], tags=tags, cls=cls, status=status, reason=reason,
                               unpaved=unpaved, dir=direction, length=length,
                               mid=((pa[0] + pb[0]) / 2, (pa[1] + pb[1]) / 2)))
+    # ferries carrying motor vehicles, linked to the nearest road at each end
+    road_nodes = list(node_xy)
+    road_xy = np.array([node_xy[n] for n in road_nodes]) if road_nodes else np.zeros((0, 2))
+    for w in ferry_ways:
+        tags = w.get("tags", {})
+        if not ferry_allowed(tags):
+            continue
+        nodes, geom = w["nodes"], w["geometry"]
+        pts = [proj.xy(g["lon"], g["lat"]) for g in geom]
+        last = len(nodes) - 2
+        for i in range(len(nodes) - 1):
+            length = math.dist(pts[i], pts[i + 1])
+            if length <= 0:
+                continue
+            node_xy[nodes[i]], node_xy[nodes[i + 1]] = pts[i], pts[i + 1]
+            edges.append(dict(u=nodes[i], v=nodes[i + 1], way=w["id"], tags=tags, cls="ferry", status="public",
+                              reason="ferry carrying motor vehicles", unpaved=False, dir=0, length=length,
+                              terminal=(i == 0) + (i == last),
+                              mid=((pts[i][0] + pts[i + 1][0]) / 2, (pts[i][1] + pts[i + 1][1]) / 2)))
+        for n, xy in ((nodes[0], pts[0]), (nodes[-1], pts[-1])):
+            if n in road_nodes or not len(road_xy):
+                continue
+            d = np.hypot(road_xy[:, 0] - xy[0], road_xy[:, 1] - xy[1])
+            k = int(d.argmin())
+            if d[k] <= SETTINGS["ferry_link_max_m"]:
+                edges.append(dict(u=n, v=road_nodes[k], way=w["id"], tags={"name": "Ferry terminal"}, cls="ferry_link",
+                                  status="public", reason="link to ferry", unpaved=False, dir=0, length=max(float(d[k]), 1.0),
+                                  mid=((xy[0] + road_xy[k][0]) / 2, (xy[1] + road_xy[k][1]) / 2)))
     # barriers
     blocked = {n["id"] for n in barrier_nodes
                if n.get("tags", {}).get("barrier") in BARRIER_BLOCKING and access_value(n["tags"]) not in ALLOWING}
@@ -219,21 +271,25 @@ def build_graph(ways, barrier_nodes, proj, shore):
     return G
 
 
-def edge_cost(variant):
+def edge_cost(spec):
     s = SETTINGS
-    allowed = {"standard": {"public", "confirmed"}, "coastal": {"public", "confirmed"},
-               "coastal_paved": {"public", "confirmed"},
-               "exploration": {"public", "confirmed", "unverified"}}[variant]
+    allowed = spec["allowed"]
 
     def cost(u, v, e):
         if e["status"] not in allowed:
             return None
+        if e["cls"] in {"ferry", "ferry_link"}:
+            if not spec["ferry"]:
+                return None
+            if e["cls"] == "ferry_link":
+                return e["length"]
+            return e["length"] * s["ferry_cost_per_m"] + e.get("terminal", 0) * s["ferry_fixed_cost"] / 2
         speed = SPEED_KMH.get(e["cls"], 30) * (0.6 if e["unpaved"] else 1.0)
-        if variant == "standard":
+        if spec["mode"] == "standard":
             return e["length"] / speed
         d = min(e["coast_d"], s["coast_penalty_cap_m"])
         c = e["length"] * CLASS_FACTOR.get(e["cls"], 1.0) * (1 + (d / s["coast_scale_m"]) ** 2)
-        if variant == "coastal_paved" and e["unpaved"]:
+        if spec["surface"] == "paved" and e["unpaved"]:
             c *= s["paved_only_unpaved_penalty"]
         return c
     return cost
@@ -242,7 +298,7 @@ def edge_cost(variant):
 def nearest_node(G, xy, allowed_status):
     best, best_d = None, float("inf")
     for u, v, e in G.edges(data=True):
-        if e["status"] not in allowed_status:
+        if e["status"] not in allowed_status or e["cls"] in {"ferry", "ferry_link"}:
             continue
         for n in (u, v):
             d = math.dist(G.nodes[n]["xy"], xy)
@@ -279,16 +335,20 @@ def metrics(G, path, groups, shore_pts, variant):
     edges = path_edges(G, path)
     line = LineString([G.nodes[n]["xy"] for n in path])
     total = sum(e["length"] for e in edges)
+    crossings = sum(e.get("terminal", 0) for e in edges if e["cls"] == "ferry") // 2
     hours = sum(e["length"] / 1000 / (SPEED_KMH.get(e["cls"], 30) * (0.6 if e["unpaved"] else 1)) for e in edges)
+    hours += crossings * SETTINGS["ferry_wait_h"]
     d_shore = shapely.distance(shore_pts, line)
     by_class, by_status = {}, {}
     for e in edges:
         by_class[e["cls"]] = by_class.get(e["cls"], 0) + e["length"] / 1000
         by_status[e["status"]] = by_status.get(e["status"], 0) + e["length"] / 1000
-    within = lambda m: sum(e["length"] for e in edges if e["coast_d"] <= m) / total
+    land = [e for e in edges if e["cls"] not in {"ferry", "ferry_link"}]
+    land_total = sum(e["length"] for e in land) or 1
+    within = lambda m: sum(e["length"] for e in land if e["coast_d"] <= m) / land_total
     # inland stretches: continuous runs more than 1 km from the shore
     inland, run = [], None
-    for e in edges:
+    for e in land:
         if e["coast_d"] > 1000:
             run = run or dict(km=0, max_d=0, names=set())
             run["km"] += e["length"] / 1000
@@ -315,10 +375,12 @@ def metrics(G, path, groups, shore_pts, variant):
             "share_within_100m": round(within(100), 3),
             "share_within_500m": round(within(500), 3),
             "share_within_1km": round(within(1000), 3),
-            "mean_distance_m": round(sum(e["coast_d"] * e["length"] for e in edges) / total),
+            "mean_distance_m": round(sum(e["coast_d"] * e["length"] for e in land) / land_total),
         },
         "km_by_road_class": {k: round(v, 2) for k, v in sorted(by_class.items(), key=lambda kv: -kv[1])},
         "km_by_access_status": {k: round(v, 2) for k, v in by_status.items()},
+        "ferry_crossings": crossings,
+        "km_ferry": round(sum(e["length"] for e in edges if e["cls"] == "ferry") / 1000, 2),
         "km_unpaved": round(sum(e["length"] for e in edges if e["unpaved"]) / 1000, 2),
         "km_surface_unknown": round(sum(e["length"] for e in edges if "surface" not in e["tags"] and "tracktype" not in e["tags"]) / 1000, 2),
         "inland_stretches": [dict(km=round(r["km"], 1), max_distance_m=round(r["max_d"]), roads=sorted(r["names"]))
@@ -352,7 +414,7 @@ def write_audit(path, groups):
             t = g["tags"]
             (lon1, lat1), (lon2, lat2) = g["lonlat"][0], g["lonlat"][-1]
             wr.writerow([i, g["way"], f"https://www.openstreetmap.org/way/{g['way']}", t.get("name", ""),
-                         t.get("ref", ""), t.get("highway"), t.get("surface", ""), g["unpaved"], t.get("smoothness", ""), g["status"],
+                         t.get("ref", ""), t.get("highway") or g["cls"], t.get("surface", ""), g["unpaved"], t.get("smoothness", ""), g["status"],
                          g["reason"], round(g["length"]), f"{lat1:.6f}", f"{lon1:.6f}", f"{lat2:.6f}",
                          f"{lon2:.6f}", round(g["mean_d"])])
 
@@ -364,7 +426,7 @@ def features(groups, variant):
         out.append({"type": "Feature",
                     "geometry": {"type": "LineString", "coordinates": [[round(x, 6), round(y, 6)] for x, y in g["lonlat"]]},
                     "properties": {"variant": variant, "osm_way": g["way"], "name": t.get("name") or t.get("ref") or "",
-                                   "highway": t.get("highway"), "surface": t.get("surface", ""),
+                                   "highway": t.get("highway") or g["cls"], "surface": t.get("surface", ""),
                                    "unpaved": g["unpaved"], "smoothness": t.get("smoothness", ""), "status": g["status"], "reason": g["reason"],
                                    "meters": round(g["length"]), "distance_to_shore_m": round(g["mean_d"])}})
     return out
@@ -423,27 +485,38 @@ def main():
     spacing = SETTINGS["shore_sample_spacing_m"]
     shore_pts = shapely.points([shore.interpolate(d).coords[0] for d in np.arange(0, shore.length, spacing)])
 
-    G = build_graph(ways, barrier_nodes, proj, shore_full)
+    ferry_ways = [w for w in ways if w.get("tags", {}).get("route") == "ferry"]
+    G = build_graph(ways, barrier_nodes, proj, shore_full, ferry_ways)
     os.makedirs(out_dir, exist_ok=True)
     all_features, all_metrics = [], {}
-    for variant in ("standard", "coastal", "coastal_paved", "exploration"):
-        allowed = {"public", "confirmed", "unverified"} if variant == "exploration" else {"public", "confirmed"}
-        a, da = nearest_node(G, start_xy, allowed)
-        z, dz = nearest_node(G, end_xy, allowed)
-        path = nx.shortest_path(G, a, z, weight=edge_cost(variant))
+    for f in os.listdir(out_dir):
+        if f.endswith(".gpx") or f.startswith("audit_"):
+            os.remove(os.path.join(out_dir, f))
+    paths = {}
+    for spec in VARIANTS:
+        variant = spec["name"]
+        a, da = nearest_node(G, start_xy, spec["allowed"] - {"unverified"})
+        z, dz = nearest_node(G, end_xy, spec["allowed"] - {"unverified"})
+        path = nx.shortest_path(G, a, z, weight=edge_cost(spec))
         groups = group_by_way(path_edges(G, path), G, path, proj)
         m = metrics(G, path, groups, shore_pts, variant)
         m["snap_distance_m"] = {"start": round(da), "end": round(dz)}
+        m["spec"] = {k: (sorted(v) if isinstance(v, set) else v) for k, v in spec.items()}
+        twin = variant.replace("_ferry", "_land")
+        if spec["ferry"] and paths.get(twin) == path:
+            m["same_as"] = twin
+        paths[variant] = path
         all_metrics[variant] = m
-        all_features += features(groups, variant)
+        if "same_as" not in m:
+            all_features += features(groups, variant)
         write_audit(os.path.join(out_dir, f"audit_{variant}.csv"), groups)
-        if variant == "coastal":
-            write_gpx(os.path.join(out_dir, "coastal_gravel.gpx"), f"Motocoaster {config['name']} (gravel allowed)", groups)
-        if variant == "coastal_paved":
-            write_gpx(os.path.join(out_dir, "coastal_paved.gpx"), f"Motocoaster {config['name']} (paved)", groups)
-        print(f"{variant:14s} {m['length_km']:6.1f} km  {m['riding_time_h']:4.1f} h  "
+        if variant.startswith("coastal_"):
+            label = f"{'paved' if spec['surface'] == 'paved' else 'gravel allowed'}, {'with ferries' if spec['ferry'] else 'no ferries'}"
+            write_gpx(os.path.join(out_dir, f"{variant}.gpx"), f"Motocoaster {config['name']} ({label})", groups)
+        print(f"{variant:22s} {m['length_km']:6.1f} km  {m['riding_time_h']:4.1f} h  "
               f"coverage 500m {m['shoreline_coverage']['within_500m']:.0%}  1km {m['shoreline_coverage']['within_1km']:.0%}  "
-              f"unpaved {m['km_unpaved']:.1f} km  unverified {m['km_by_access_status'].get('unverified', 0):.1f} km")
+              f"unpaved {m['km_unpaved']:.1f} km  ferries {m['ferry_crossings']}  "
+              f"unverified {m['km_by_access_status'].get('unverified', 0):.1f} km" + (f"  = {m['same_as']}" if "same_as" in m else ""))
 
     shore_ll = [[round(c, 6) for c in proj.lonlat(x, y)] for x, y in shore.coords]
     all_features.append({"type": "Feature", "geometry": {"type": "LineString", "coordinates": shore_ll},
@@ -452,7 +525,7 @@ def main():
               open(os.path.join(out_dir, "routes.geojson"), "w"), separators=(",", ":"))
     write_basemap(os.path.join(out_dir, "basemap.geojson"), sea, ways, proj)
     all_metrics["settings"] = SETTINGS
-    all_metrics["benchmark"] = {k: config[k] for k in ("id", "name", "start", "end", "reference")}
+    all_metrics["benchmark"] = {k: config.get(k) for k in ("id", "name", "start", "end", "reference")}
     json.dump(all_metrics, open(os.path.join(out_dir, "metrics.json"), "w"), indent=2)
 
 

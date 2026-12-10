@@ -26,6 +26,8 @@
     "km_by_access_status": {
       "public": 38.65
     },
+    "ferry_crossings": 0,
+    "km_ferry": 0.0,
     "km_unpaved": 0.0,
     "km_surface_unknown": 1.07,
     "inland_stretches": [
@@ -49,10 +51,197 @@
     "snap_distance_m": {
       "start": 0,
       "end": 27
+    },
+    "spec": {
+      "name": "standard",
+      "mode": "standard",
+      "surface": "gravel",
+      "ferry": false,
+      "allowed": [
+        "confirmed",
+        "public"
+      ]
     }
   },
-  "coastal": {
-    "variant": "coastal",
+  "coastal_paved_land": {
+    "variant": "coastal_paved_land",
+    "length_km": 37.8,
+    "riding_time_h": 0.76,
+    "average_speed_kmh": 49.7,
+    "shoreline_coverage": {
+      "within_500m": 0.215,
+      "within_1km": 0.427,
+      "median_gap_m": 1080,
+      "shore_points": 288
+    },
+    "route_near_sea": {
+      "share_within_100m": 0.0,
+      "share_within_500m": 0.159,
+      "share_within_1km": 0.304,
+      "mean_distance_m": 1578
+    },
+    "km_by_road_class": {
+      "tertiary": 17.64,
+      "unclassified": 16.43,
+      "primary": 2.43,
+      "residential": 1.29,
+      "secondary": 0.04
+    },
+    "km_by_access_status": {
+      "public": 37.82
+    },
+    "ferry_crossings": 0,
+    "km_ferry": 0.0,
+    "km_unpaved": 0.0,
+    "km_surface_unknown": 8.12,
+    "inland_stretches": [
+      {
+        "km": 9.3,
+        "max_distance_m": 3909,
+        "roads": [
+          "EN 120",
+          "Estrada da Praia de Odeceixe",
+          "Rua Principal",
+          "Variante 19 de Abril"
+        ]
+      },
+      {
+        "km": 0.5,
+        "max_distance_m": 1013,
+        "roads": [
+          "CM 1185"
+        ]
+      },
+      {
+        "km": 3.2,
+        "max_distance_m": 2403,
+        "roads": [
+          "CM 1185",
+          "CV1-11"
+        ]
+      },
+      {
+        "km": 13.3,
+        "max_distance_m": 2532,
+        "roads": [
+          "CM 1122",
+          "CM 1122-1",
+          "CM 1124",
+          "CM 1158",
+          "Largo da Palmeira",
+          "Rua das Palmeiras",
+          "Rua do Centro Social",
+          "Travessa do Sard\u00e3o"
+        ]
+      }
+    ],
+    "osm_ways": 89,
+    "snap_distance_m": {
+      "start": 0,
+      "end": 27
+    },
+    "spec": {
+      "name": "coastal_paved_land",
+      "mode": "coastal",
+      "surface": "paved",
+      "ferry": false,
+      "allowed": [
+        "confirmed",
+        "public"
+      ]
+    }
+  },
+  "coastal_paved_ferry": {
+    "variant": "coastal_paved_ferry",
+    "length_km": 37.8,
+    "riding_time_h": 0.76,
+    "average_speed_kmh": 49.7,
+    "shoreline_coverage": {
+      "within_500m": 0.215,
+      "within_1km": 0.427,
+      "median_gap_m": 1080,
+      "shore_points": 288
+    },
+    "route_near_sea": {
+      "share_within_100m": 0.0,
+      "share_within_500m": 0.159,
+      "share_within_1km": 0.304,
+      "mean_distance_m": 1578
+    },
+    "km_by_road_class": {
+      "tertiary": 17.64,
+      "unclassified": 16.43,
+      "primary": 2.43,
+      "residential": 1.29,
+      "secondary": 0.04
+    },
+    "km_by_access_status": {
+      "public": 37.82
+    },
+    "ferry_crossings": 0,
+    "km_ferry": 0.0,
+    "km_unpaved": 0.0,
+    "km_surface_unknown": 8.12,
+    "inland_stretches": [
+      {
+        "km": 9.3,
+        "max_distance_m": 3909,
+        "roads": [
+          "EN 120",
+          "Estrada da Praia de Odeceixe",
+          "Rua Principal",
+          "Variante 19 de Abril"
+        ]
+      },
+      {
+        "km": 0.5,
+        "max_distance_m": 1013,
+        "roads": [
+          "CM 1185"
+        ]
+      },
+      {
+        "km": 3.2,
+        "max_distance_m": 2403,
+        "roads": [
+          "CM 1185",
+          "CV1-11"
+        ]
+      },
+      {
+        "km": 13.3,
+        "max_distance_m": 2532,
+        "roads": [
+          "CM 1122",
+          "CM 1122-1",
+          "CM 1124",
+          "CM 1158",
+          "Largo da Palmeira",
+          "Rua das Palmeiras",
+          "Rua do Centro Social",
+          "Travessa do Sard\u00e3o"
+        ]
+      }
+    ],
+    "osm_ways": 89,
+    "snap_distance_m": {
+      "start": 0,
+      "end": 27
+    },
+    "spec": {
+      "name": "coastal_paved_ferry",
+      "mode": "coastal",
+      "surface": "paved",
+      "ferry": true,
+      "allowed": [
+        "confirmed",
+        "public"
+      ]
+    },
+    "same_as": "coastal_paved_land"
+  },
+  "coastal_gravel_land": {
+    "variant": "coastal_gravel_land",
     "length_km": 39.2,
     "riding_time_h": 1.13,
     "average_speed_kmh": 34.6,
@@ -81,6 +270,8 @@
       "public": 36.5,
       "confirmed": 2.67
     },
+    "ferry_crossings": 0,
+    "km_ferry": 0.0,
     "km_unpaved": 7.24,
     "km_surface_unknown": 5.29,
     "inland_stretches": [
@@ -130,45 +321,60 @@
     "snap_distance_m": {
       "start": 0,
       "end": 27
+    },
+    "spec": {
+      "name": "coastal_gravel_land",
+      "mode": "coastal",
+      "surface": "gravel",
+      "ferry": false,
+      "allowed": [
+        "confirmed",
+        "public"
+      ]
     }
   },
-  "coastal_paved": {
-    "variant": "coastal_paved",
-    "length_km": 37.8,
-    "riding_time_h": 0.76,
-    "average_speed_kmh": 49.7,
+  "coastal_gravel_ferry": {
+    "variant": "coastal_gravel_ferry",
+    "length_km": 39.2,
+    "riding_time_h": 1.13,
+    "average_speed_kmh": 34.6,
     "shoreline_coverage": {
-      "within_500m": 0.215,
-      "within_1km": 0.427,
-      "median_gap_m": 1080,
+      "within_500m": 0.34,
+      "within_1km": 0.604,
+      "median_gap_m": 834,
       "shore_points": 288
     },
     "route_near_sea": {
-      "share_within_100m": 0.0,
-      "share_within_500m": 0.159,
-      "share_within_1km": 0.304,
-      "mean_distance_m": 1578
+      "share_within_100m": 0.027,
+      "share_within_500m": 0.241,
+      "share_within_1km": 0.421,
+      "mean_distance_m": 1308
     },
     "km_by_road_class": {
-      "tertiary": 17.64,
-      "unclassified": 16.43,
-      "primary": 2.43,
-      "residential": 1.29,
+      "unclassified": 18.03,
+      "tertiary": 17.09,
+      "track": 2.67,
+      "residential": 0.64,
+      "service": 0.44,
+      "primary": 0.26,
       "secondary": 0.04
     },
     "km_by_access_status": {
-      "public": 37.82
+      "public": 36.5,
+      "confirmed": 2.67
     },
-    "km_unpaved": 0.0,
-    "km_surface_unknown": 8.12,
+    "ferry_crossings": 0,
+    "km_ferry": 0.0,
+    "km_unpaved": 7.24,
+    "km_surface_unknown": 5.29,
     "inland_stretches": [
       {
-        "km": 9.3,
-        "max_distance_m": 3909,
+        "km": 8.4,
+        "max_distance_m": 3391,
         "roads": [
+          "CV-18",
           "EN 120",
           "Estrada da Praia de Odeceixe",
-          "Rua Principal",
           "Variante 19 de Abril"
         ]
       },
@@ -188,25 +394,38 @@
         ]
       },
       {
-        "km": 13.3,
-        "max_distance_m": 2532,
+        "km": 3.8,
+        "max_distance_m": 1903,
+        "roads": [
+          "CM 1158"
+        ]
+      },
+      {
+        "km": 6.8,
+        "max_distance_m": 2508,
         "roads": [
           "CM 1122",
           "CM 1122-1",
-          "CM 1124",
-          "CM 1158",
-          "Largo da Palmeira",
-          "Rua das Palmeiras",
-          "Rua do Centro Social",
-          "Travessa do Sard\u00e3o"
+          "CM 1124"
         ]
       }
     ],
-    "osm_ways": 89,
+    "osm_ways": 88,
     "snap_distance_m": {
       "start": 0,
       "end": 27
-    }
+    },
+    "spec": {
+      "name": "coastal_gravel_ferry",
+      "mode": "coastal",
+      "surface": "gravel",
+      "ferry": true,
+      "allowed": [
+        "confirmed",
+        "public"
+      ]
+    },
+    "same_as": "coastal_gravel_land"
   },
   "exploration": {
     "variant": "exploration",
@@ -239,6 +458,8 @@
       "unverified": 11.14,
       "confirmed": 2.67
     },
+    "ferry_crossings": 0,
+    "km_ferry": 0.0,
     "km_unpaved": 17.01,
     "km_surface_unknown": 2.25,
     "inland_stretches": [
@@ -292,6 +513,17 @@
     "snap_distance_m": {
       "start": 0,
       "end": 27
+    },
+    "spec": {
+      "name": "exploration",
+      "mode": "coastal",
+      "surface": "gravel",
+      "ferry": false,
+      "allowed": [
+        "confirmed",
+        "public",
+        "unverified"
+      ]
     }
   },
   "settings": {
@@ -299,7 +531,11 @@
     "coast_scale_m": 150,
     "coast_penalty_cap_m": 4000,
     "shore_sample_spacing_m": 100,
-    "paved_only_unpaved_penalty": 1000
+    "paved_only_unpaved_penalty": 1000,
+    "ferry_fixed_cost": 30000,
+    "ferry_cost_per_m": 3.0,
+    "ferry_wait_h": 0.5,
+    "ferry_link_max_m": 1000
   },
   "benchmark": {
     "id": "portugal-01",

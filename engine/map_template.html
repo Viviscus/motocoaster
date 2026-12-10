@@ -45,7 +45,7 @@ td b{font-weight:600}
 </style>
 <section class="band" style="padding-top:0">
   <div class="scroll"><table>
-    <thead><tr><th>Route</th><th>Shore within 500 m</th><th>Shore within 1 km</th><th>Length</th><th>Riding time</th><th>Avg speed</th><th>Unpaved</th><th>Access not confirmed</th></tr></thead>
+    <thead><tr><th>Route</th><th>Shore within 500 m</th><th>Shore within 1 km</th><th>Length</th><th>Travel time</th><th>Avg speed</th><th>Unpaved</th><th>Ferries</th><th>Access not confirmed</th></tr></thead>
     <tbody id="cmp"></tbody>
   </table></div>
 </section>
@@ -75,15 +75,16 @@ ol,ul{padding-left:1.2em;margin:0}li{margin:0 0 8px}
 </style>
 <section class="band cols">
   <div>
-    <h2>Where the coastal route (gravel allowed) leaves the sea</h2>
-    <p class="small">Stretches more than 1 km from the shore for at least 500 m, with the roads used.</p>
+    <h2>Where the coastal route leaves the sea</h2>
+    <p class="small">Gravel version without ferries: stretches more than 1 km from the shore for at least 500 m, with the roads used.</p>
     <ol id="inland"></ol>
   </div>
   <div>
     <h2>How these routes were made</h2>
     <ul>
       <li><b>Shoreline</b>: the mapped coastline, with river mouths narrower than 400 m bridged, so the route is not pulled up estuaries.</li>
-      <li><b>Coastal</b> (gravel allowed and paved only): every road is weighted by its distance from the shore and by its size; only public roads and tracks explicitly open to motor vehicles are allowed.</li>
+      <li><b>Coastal</b>, in four versions (paved or gravel, with or without ferries): every road is weighted by its distance from the shore and by its size; only public roads and tracks explicitly open to motor vehicles are allowed.</li>
+      <li><b>Ferries</b>: only ferries that carry motor vehicles, and only where they save a real detour; 30 minutes of waiting added per crossing.</li>
       <li><b>Exploration</b>: the same, plus tracks with no access information. For research only, never published as a route.</li>
       <li><b>Standard</b>: the conventional fastest route, for comparison.</li>
     </ul>
@@ -103,27 +104,37 @@ const km = x => (Math.round(x * 10) / 10).toLocaleString('en') + ' km';
 const hrs = h => { const m = Math.round(h * 60); return Math.floor(m / 60) + ' h ' + String(m % 60).padStart(2, '0'); };
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 
-const co = M.coastal;
+const co = M.coastal_gravel_land, cp = M.coastal_paved_land;
 document.getElementById('title').textContent =
-  `${C.name}: public roads reach ${pct(co.shoreline_coverage.within_1km)} of the shore within 1 km, ${pct(M.coastal_paved.shoreline_coverage.within_1km)} on paved roads only`;
+  `${C.name}: public roads reach ${pct(co.shoreline_coverage.within_1km)} of the shore within 1 km, ${pct(cp.shoreline_coverage.within_1km)} on paved roads only`;
 document.getElementById('sub').textContent =
-  `Motocoaster benchmark ${C.id}. The coast-first route with gravel runs ${km(co.length_km)} in about ${hrs(co.riding_time_h)} of riding; the paved version ${km(M.coastal_paved.length_km)} in ${hrs(M.coastal_paved.riding_time_h)}. ` +
+  `Motocoaster benchmark ${C.id}. The coast-first route with gravel runs ${km(co.length_km)} in about ${hrs(co.riding_time_h)} of riding; the paved version ${km(cp.length_km)} in ${hrs(cp.riding_time_h)}. ` +
   `The fastest route passes ${pct(M.standard.shoreline_coverage.within_1km)} of the shore. ` +
   `Tracks without confirmed access would add ` +
   `${pct(M.exploration.shoreline_coverage.within_1km - co.shoreline_coverage.within_1km)} more, over ${km(M.exploration.km_by_access_status.unverified || 0)}.`;
 
-const COL = {standard:'#7a7a7a', coastal:'#d1301f', coastal_paved:'#7b3fa0', exploration:'#ef8a00', shoreline:'#1f6390'};
-const NAME = {standard:'Standard (fastest)', coastal:'Coastal, gravel allowed', coastal_paved:'Coastal, paved only', exploration:'Exploration (incl. unconfirmed tracks)'};
+const VARS = [
+  ['standard', 'Standard (fastest)', '#7a7a7a'],
+  ['coastal_paved_land', 'Coastal, paved, no ferries', '#7b3fa0'],
+  ['coastal_paved_ferry', 'Coastal, paved, with ferries', '#2f6fb5'],
+  ['coastal_gravel_land', 'Coastal, gravel, no ferries', '#d1301f'],
+  ['coastal_gravel_ferry', 'Coastal, gravel, with ferries', '#c2185b'],
+  ['exploration', 'Exploration (incl. unconfirmed tracks)', '#ef8a00'],
+];
+const COL = {shoreline:'#1f6390'}, NAME = {};
+for (const [v, n, c] of VARS) { COL[v] = c; NAME[v] = n; }
 const R = C.reference || {};
-const rows = ['standard','coastal_paved','coastal','exploration'].map(v => {
+const rows = VARS.map(([v]) => {
   const m = M[v];
+  if (!m) return '';
+  if (m.same_as) return `<tr class="ref"><td><span class="key" style="background:${COL[v]}"></span>${NAME[v]}</td><td colspan="8">Same as ${NAME[m.same_as].toLowerCase()}: no ferry helps here</td></tr>`;
   return `<tr><td><span class="key" style="background:${COL[v]}"></span><b>${NAME[v]}</b></td>
     <td>${pct(m.shoreline_coverage.within_500m)}</td><td>${pct(m.shoreline_coverage.within_1km)}</td>
     <td>${km(m.length_km)}</td><td>${hrs(m.riding_time_h)}</td><td>${m.average_speed_kmh} km/h</td>
-    <td>${km(m.km_unpaved)}</td><td>${km(m.km_by_access_status.unverified || 0)}</td></tr>`;
+    <td>${km(m.km_unpaved)}</td><td>${m.ferry_crossings || '–'}</td><td>${km(m.km_by_access_status.unverified || 0)}</td></tr>`;
 });
 if (R.conventional_within_500m != null) {
-  const ref = (label, a, b) => `<tr class="ref"><td>${label}</td><td>${pct(a)}</td><td>${pct(b)}</td><td colspan="5"></td></tr>`;
+  const ref = (label, a, b) => `<tr class="ref"><td>${label}</td><td>${pct(a)}</td><td>${pct(b)}</td><td colspan="6"></td></tr>`;
   rows.push(ref("Dot's test: conventional via towns", R.conventional_within_500m, R.conventional_within_1km));
   rows.push(ref("Dot's test: coast-first, roads only", R.coastal_road_fallback_within_500m, R.coastal_road_fallback_within_1km));
   rows.push(ref("Dot's test: incl. unverified tracks", R.coastal_with_unverified_within_500m, R.coastal_with_unverified_within_1km));
@@ -159,8 +170,8 @@ function routeStyle(f) {
   const v = f.properties.variant;
   if (v === 'shoreline') return {color: COL.shoreline, weight: 1.5, dashArray: '6 5', opacity: .9};
   if (v === 'standard') return {color: COL.standard, weight: 4, dashArray: '8 6', opacity: .85};
-  if (v === 'coastal') return {color: COL.coastal, weight: 5, opacity: .95};
-  if (v === 'coastal_paved') return {color: COL.coastal_paved, weight: 4, opacity: .9, dashArray: '10 5'};
+  if (f.properties.highway === 'ferry') return {color: COL[v], weight: 3, opacity: .9, dashArray: '1 7', lineCap: 'round'};
+  if (v.startsWith('coastal_')) return {color: COL[v], weight: v.includes('gravel') ? 5 : 4, opacity: .92, dashArray: v.includes('paved') ? '10 5' : null};
   const unv = f.properties.status === 'unverified';
   return {color: COL.exploration, weight: unv ? 5 : 3, opacity: unv ? 1 : .55, dashArray: unv ? null : '2 6'};
 }
@@ -169,6 +180,7 @@ function popup(p) {
   const t = document.createElement('b'); t.textContent = p.name || p.highway; el.append(t);
   const lines = [`${p.highway}${p.surface ? ', ' + p.surface : ''}${p.smoothness ? ', ' + p.smoothness : ''}`,
     `Access: ${p.status} (${p.reason})`, `${p.meters} m, about ${p.distance_to_shore_m} m from the shore`];
+  if (p.highway === 'ferry' || p.highway === 'ferry_link') lines.splice(1, 2, `${(p.meters / 1000).toFixed(1)} km by ferry`);
   for (const s of lines) { const d = document.createElement('div'); d.textContent = s; el.append(d); }
   const a = document.createElement('a'); a.href = 'https://www.openstreetmap.org/way/' + p.osm_way; a.target = '_blank';
   a.rel = 'noopener'; a.textContent = 'Open in OpenStreetMap'; el.append(a);
@@ -180,20 +192,16 @@ const mask = L.polygon([[[-89,-179],[-89,179],[89,179],[89,-179]],
   [[bb.south,bb.west],[bb.north,bb.west],[bb.north,bb.east],[bb.south,bb.east]]],
   {interactive:false, stroke:false, fillOpacity:1, fillColor: dark() ? '#101315' : '#e4ded2'}).addTo(map);
 const base = L.geoJSON(D.basemap, {style: f => baseStyle(f.properties.kind)}).addTo(map);
-const layerDefs = [
-  ['shoreline', 'Shoreline used for scoring', COL.shoreline],
-  ['standard', NAME.standard, COL.standard],
-  ['exploration', NAME.exploration, COL.exploration],
-  ['coastal_paved', NAME.coastal_paved, COL.coastal_paved],
-  ['coastal', NAME.coastal, COL.coastal],
-];
+const layerDefs = [['shoreline', 'Shoreline used for scoring', COL.shoreline]]
+  .concat(['standard', 'exploration', 'coastal_paved_ferry', 'coastal_paved_land', 'coastal_gravel_ferry', 'coastal_gravel_land']
+  .filter(v => M[v] && !M[v].same_as).map(v => [v, NAME[v], COL[v]]));
 for (const [v] of layerDefs) {
   groups[v] = L.geoJSON({type:'FeatureCollection', features: D.routes.features.filter(f => f.properties.variant === v)}, {
     style: routeStyle,
     onEachFeature: (f, l) => { if (v !== 'shoreline') l.bindPopup(() => popup(f.properties)); }
   });
 }
-const on = {shoreline: true, standard: false, exploration: false, coastal_paved: true, coastal: true};
+const on = {shoreline: true, coastal_paved_land: true, coastal_gravel_land: true, coastal_paved_ferry: true, coastal_gravel_ferry: true};
 function render() { for (const [v] of layerDefs) { if (on[v]) groups[v].addTo(map); else groups[v].remove(); } }
 document.getElementById('layers').innerHTML = layerDefs.slice().reverse().map(([v, label, c]) =>
   `<label><input type="checkbox" id="lyr-${v}" ${on[v] ? 'checked' : ''}><span class="key" style="background:${c}"></span>${label}</label>`).join('');
