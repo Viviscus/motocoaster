@@ -16,3 +16,12 @@ Motorcycle routes that follow the coastline as closely as the law allows, on the
 - `portugal-01`: Odeceixe Mar Beach to Almograve (Costa Vicentina)
 
 Map data (c) OpenStreetMap contributors, ODbL.
+
+## Running locally
+
+```
+pip install -r requirements.txt
+python engine/build_route.py benchmarks/portugal-01/config.json data/portugal-01 outputs/portugal-01
+python engine/make_map.py benchmarks/portugal-01/config.json outputs/portugal-01
+```
+Open `outputs/portugal-01/map.html` in a browser.

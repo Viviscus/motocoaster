@@ -1,0 +1,247 @@
+{
+  "standard": {
+    "variant": "standard",
+    "length_km": 38.6,
+    "riding_time_h": 0.59,
+    "average_speed_kmh": 65.1,
+    "shoreline_coverage": {
+      "within_500m": 0.017,
+      "within_1km": 0.059,
+      "median_gap_m": 4981,
+      "shore_points": 288
+    },
+    "route_near_sea": {
+      "share_within_100m": 0.0,
+      "share_within_500m": 0.021,
+      "share_within_1km": 0.049,
+      "mean_distance_m": 4724
+    },
+    "km_by_road_class": {
+      "primary": 18.69,
+      "secondary": 12.52,
+      "tertiary": 3.77,
+      "unclassified": 3.49,
+      "residential": 0.18
+    },
+    "km_by_access_status": {
+      "public": 38.65
+    },
+    "km_unpaved": 0.0,
+    "inland_stretches": [
+      {
+        "km": 36.8,
+        "max_distance_m": 7693,
+        "roads": [
+          "CM 1123",
+          "EM 502-1",
+          "EN 120",
+          "EN 393",
+          "EN 393-1",
+          "EN 393; ER 393",
+          "EN 393;ER 393",
+          "Estrada da Praia de Odeceixe",
+          "Variante 19 de Abril"
+        ]
+      }
+    ],
+    "osm_ways": 76,
+    "snap_distance_m": {
+      "start": 0,
+      "end": 27
+    }
+  },
+  "coastal": {
+    "variant": "coastal",
+    "length_km": 39.2,
+    "riding_time_h": 1.14,
+    "average_speed_kmh": 34.4,
+    "shoreline_coverage": {
+      "within_500m": 0.34,
+      "within_1km": 0.604,
+      "median_gap_m": 834,
+      "shore_points": 288
+    },
+    "route_near_sea": {
+      "share_within_100m": 0.027,
+      "share_within_500m": 0.241,
+      "share_within_1km": 0.421,
+      "mean_distance_m": 1308
+    },
+    "km_by_road_class": {
+      "unclassified": 18.03,
+      "tertiary": 17.09,
+      "track": 2.67,
+      "residential": 0.64,
+      "service": 0.44,
+      "primary": 0.26,
+      "secondary": 0.04
+    },
+    "km_by_access_status": {
+      "public": 36.5,
+      "confirmed": 2.67
+    },
+    "km_unpaved": 7.8,
+    "inland_stretches": [
+      {
+        "km": 8.4,
+        "max_distance_m": 3391,
+        "roads": [
+          "CV-18",
+          "EN 120",
+          "Estrada da Praia de Odeceixe",
+          "Variante 19 de Abril"
+        ]
+      },
+      {
+        "km": 0.5,
+        "max_distance_m": 1013,
+        "roads": [
+          "CM 1185"
+        ]
+      },
+      {
+        "km": 3.2,
+        "max_distance_m": 2403,
+        "roads": [
+          "CM 1185",
+          "CV1-11"
+        ]
+      },
+      {
+        "km": 3.8,
+        "max_distance_m": 1903,
+        "roads": [
+          "CM 1158"
+        ]
+      },
+      {
+        "km": 6.8,
+        "max_distance_m": 2508,
+        "roads": [
+          "CM 1122",
+          "CM 1122-1",
+          "CM 1124"
+        ]
+      }
+    ],
+    "osm_ways": 88,
+    "snap_distance_m": {
+      "start": 0,
+      "end": 27
+    }
+  },
+  "exploration": {
+    "variant": "exploration",
+    "length_km": 40.5,
+    "riding_time_h": 2.17,
+    "average_speed_kmh": 18.7,
+    "shoreline_coverage": {
+      "within_500m": 0.576,
+      "within_1km": 0.837,
+      "median_gap_m": 411,
+      "shore_points": 288
+    },
+    "route_near_sea": {
+      "share_within_100m": 0.06,
+      "share_within_500m": 0.4,
+      "share_within_1km": 0.618,
+      "mean_distance_m": 977
+    },
+    "km_by_road_class": {
+      "unclassified": 15.23,
+      "track": 13.81,
+      "tertiary": 10.14,
+      "residential": 0.61,
+      "service": 0.44,
+      "primary": 0.26,
+      "secondary": 0.04
+    },
+    "km_by_access_status": {
+      "public": 26.71,
+      "unverified": 11.14,
+      "confirmed": 2.67
+    },
+    "km_unpaved": 17.8,
+    "inland_stretches": [
+      {
+        "km": 8.3,
+        "max_distance_m": 3391,
+        "roads": [
+          "CV-18",
+          "EN 120",
+          "Estrada da Praia de Odeceixe",
+          "Variante 19 de Abril"
+        ]
+      },
+      {
+        "km": 0.5,
+        "max_distance_m": 1013,
+        "roads": [
+          "CM 1185"
+        ]
+      },
+      {
+        "km": 3.0,
+        "max_distance_m": 2075,
+        "roads": [
+          "CM 1185",
+          "CV1-11"
+        ]
+      },
+      {
+        "km": 1.6,
+        "max_distance_m": 1438,
+        "roads": [
+          "CM 1158"
+        ]
+      },
+      {
+        "km": 1.4,
+        "max_distance_m": 1256,
+        "roads": [
+          "CM 1122",
+          "CM 1124"
+        ]
+      },
+      {
+        "km": 0.5,
+        "max_distance_m": 1037,
+        "roads": []
+      }
+    ],
+    "osm_ways": 102,
+    "snap_distance_m": {
+      "start": 0,
+      "end": 27
+    }
+  },
+  "settings": {
+    "estuary_width_m": 400,
+    "coast_scale_m": 150,
+    "coast_penalty_cap_m": 4000,
+    "shore_sample_spacing_m": 100
+  },
+  "benchmark": {
+    "id": "portugal-01",
+    "name": "Odeceixe Mar Beach to Almograve",
+    "start": {
+      "name": "Odeceixe Mar Beach",
+      "lat": 37.441174,
+      "lon": -8.797756
+    },
+    "end": {
+      "name": "Almograve",
+      "lat": 37.6517,
+      "lon": -8.793
+    },
+    "reference": {
+      "source": "Dot benchmark report (shoreline coverage, 448 sampled shoreline points)",
+      "conventional_within_500m": 0.13,
+      "conventional_within_1km": 0.25,
+      "coastal_road_fallback_within_500m": 0.22,
+      "coastal_road_fallback_within_1km": 0.44,
+      "coastal_with_unverified_within_500m": 0.57,
+      "coastal_with_unverified_within_1km": 0.85
+    }
+  }
+}

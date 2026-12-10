@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Motocoaster benchmark: __TITLE__</title>
+<meta name="claude:search" content="Interactive map comparing three motorcycle routes along a stretch of coast: a conventional fastest route, a coast-hugging route on public roads, and an exploratory route that also uses tracks with unconfirmed access. A comparison table shows how much of the shoreline each route passes within 500 m and 1 km, with distances, riding times and unpaved kilometres. Click any road on the map to see its type, surface and access status.">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a field report from a route surveyor, calm and exact.
+   IDEA: a coastal survey sheet: chart of sea and land with the routes inked on top.
+   PICTURE: the map itself, drawn from OpenStreetMap data without tiles.
+   COLOUR and TYPE: sand land, Atlantic blue sea, signal red for the coastal route; Barlow Condensed like road signs, Barlow body.
+   LAYOUT: finding as title, comparison table, big map, then inland stretches and method. */
+:root{color-scheme:light dark;--bg:light-dark(#f6f1e7,#14181b);--ink:light-dark(#1b1d1f,#ece7dc);--mute:light-dark(#6b665c,#9a968d);--line:light-dark(#d9d0bf,#2c3236);--sea:light-dark(#9cc6df,#16384d);--red:#d1301f;--orange:#ef8a00;--panel:light-dark(#fffdf8,#1b2024)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Barlow Condensed",Barlow,sans-serif;font-weight:700;line-height:1.05;text-wrap:balance;margin:0}
+.band{padding:clamp(24px,3.5vw,48px) max(5vw,16px);max-width:1240px;margin:0 auto}
+.scroll{overflow-x:auto}a{color:inherit}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header h1{font-size:clamp(32px,4.6vw,50px);max-width:22ch}
+.sub{color:var(--mute);margin:10px 0 0;max-width:68ch}
+</style>
+<header class="band">
+  <h1 id="title">Coastal route benchmark</h1>
+  <p class="sub" id="sub"></p>
+</header>
+
+<style>
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+th,td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+th:first-child,td:first-child{text-align:left;white-space:normal}
+thead th{font-size:13px;color:var(--mute);font-weight:600;vertical-align:bottom}
+tr.ref td{color:var(--mute);font-size:14px}
+.key{display:inline-block;width:22px;height:4px;border-radius:2px;margin-right:8px;vertical-align:middle}
+td b{font-weight:600}
+</style>
+<section class="band" style="padding-top:0">
+  <div class="scroll"><table>
+    <thead><tr><th>Route</th><th>Shore within 500 m</th><th>Shore within 1 km</th><th>Length</th><th>Riding time</th><th>Avg speed</th><th>Unpaved</th><th>Access not confirmed</th></tr></thead>
+    <tbody id="cmp"></tbody>
+  </table></div>
+</section>
+
+<style>
+.mapwrap{position:relative;height:min(78vh,760px);min-height:420px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+#map{position:absolute;inset:0;background:light-dark(#efe7d6,#22272a)}
+.layers{position:absolute;z-index:500;top:12px;right:12px;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:8px 12px;font-size:14px;box-shadow:0 2px 10px rgb(0 0 0/.12)}
+.layers label{display:flex;align-items:center;gap:8px;min-height:36px;cursor:pointer}
+.layers input{width:18px;height:18px}
+@media(max-width:600px){.layers{top:auto;bottom:24px;left:8px;right:8px;font-size:13px;padding:4px 10px;display:grid;grid-template-columns:1fr 1fr;column-gap:8px}.layers label{min-height:32px}td:first-child{min-width:9em}}
+.leaflet-popup-content{font:14px/1.45 Barlow,sans-serif;margin:12px 14px}
+.leaflet-popup-content b{font-size:15px}
+.leaflet-container{font-family:Barlow,sans-serif}
+.leaflet-control-attribution{font-size:11px}
+</style>
+<section class="mapwrap">
+  <div id="map" role="img" aria-label="Map of the routes"></div>
+  <div class="layers" id="layers"></div>
+</section>
+
+<style>
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:clamp(24px,4vw,56px)}
+h2{font-size:clamp(24px,2.6vw,30px);margin-bottom:12px}
+ol,ul{padding-left:1.2em;margin:0}li{margin:0 0 8px}
+.small{font-size:14px;color:var(--mute)}
+</style>
+<section class="band cols">
+  <div>
+    <h2>Where the coastal route leaves the sea</h2>
+    <p class="small">Stretches more than 1 km from the shore for at least 500 m, with the roads used.</p>
+    <ol id="inland"></ol>
+  </div>
+  <div>
+    <h2>How these routes were made</h2>
+    <ul>
+      <li><b>Shoreline</b>: the mapped coastline, with river mouths narrower than 400 m bridged, so the route is not pulled up estuaries.</li>
+      <li><b>Coastal</b>: every road is weighted by its distance from the shore and by its size; only public roads and tracks explicitly open to motor vehicles are allowed.</li>
+      <li><b>Exploration</b>: the same, plus tracks with no access information. For research only, never published as a route.</li>
+      <li><b>Standard</b>: the conventional fastest route, for comparison.</li>
+    </ul>
+    <p class="small" id="note"></p>
+  </div>
+</section>
+<footer class="band small">Map data © OpenStreetMap contributors, ODbL. Computed from mapped data; nothing here has been checked on the ground.</footer>
+
+<script type="application/json" id="data">__DATA__</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script>
+{
+const D = JSON.parse(document.getElementById('data').textContent);
+const M = D.metrics, C = D.config;
+const pct = x => Math.round(x * 100) + '%';
+const km = x => (Math.round(x * 10) / 10).toLocaleString('en') + ' km';
+const hrs = h => { const m = Math.round(h * 60); return Math.floor(m / 60) + ' h ' + String(m % 60).padStart(2, '0'); };
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+const co = M.coastal;
+document.getElementById('title').textContent =
+  `${C.name}: public roads reach ${pct(co.shoreline_coverage.within_1km)} of the shore within 1 km`;
+document.getElementById('sub').textContent =
+  `Motocoaster benchmark ${C.id}. The coast-first route runs ${km(co.length_km)} in about ${hrs(co.riding_time_h)} of riding, ` +
+  `against ${pct(M.standard.shoreline_coverage.within_1km)} for the fastest route. Tracks without confirmed access would add ` +
+  `${pct(M.exploration.shoreline_coverage.within_1km - co.shoreline_coverage.within_1km)} more, over ${km(M.exploration.km_by_access_status.unverified || 0)}.`;
+
+const COL = {standard:'#7a7a7a', coastal:'#d1301f', exploration:'#ef8a00', shoreline:'#1f6390'};
+const NAME = {standard:'Standard (fastest)', coastal:'Coastal (public roads)', exploration:'Exploration (incl. unconfirmed tracks)'};
+const R = C.reference || {};
+const rows = ['standard','coastal','exploration'].map(v => {
+  const m = M[v];
+  return `<tr><td><span class="key" style="background:${COL[v]}"></span><b>${NAME[v]}</b></td>
+    <td>${pct(m.shoreline_coverage.within_500m)}</td><td>${pct(m.shoreline_coverage.within_1km)}</td>
+    <td>${km(m.length_km)}</td><td>${hrs(m.riding_time_h)}</td><td>${m.average_speed_kmh} km/h</td>
+    <td>${km(m.km_unpaved)}</td><td>${km(m.km_by_access_status.unverified || 0)}</td></tr>`;
+});
+if (R.conventional_within_500m != null) {
+  const ref = (label, a, b) => `<tr class="ref"><td>${label}</td><td>${pct(a)}</td><td>${pct(b)}</td><td colspan="5"></td></tr>`;
+  rows.push(ref("Dot's test: conventional via towns", R.conventional_within_500m, R.conventional_within_1km));
+  rows.push(ref("Dot's test: coast-first, roads only", R.coastal_road_fallback_within_500m, R.coastal_road_fallback_within_1km));
+  rows.push(ref("Dot's test: incl. unverified tracks", R.coastal_with_unverified_within_500m, R.coastal_with_unverified_within_1km));
+}
+document.getElementById('cmp').innerHTML = rows.join('');
+
+document.getElementById('inland').innerHTML = co.inland_stretches.map(s =>
+  `<li><b>${km(s.km)}</b>, up to ${(s.max_distance_m / 1000).toFixed(1)} km inland${s.roads.length ? ' via ' + esc(s.roads.join(', ')) : ''}</li>`).join('') || '<li>None</li>';
+document.getElementById('note').textContent =
+  `Shoreline sampled every ${M.settings.shore_sample_spacing_m} m (${co.shoreline_coverage.shore_points} points). ` +
+  `Dot's test sampled a different shoreline, so its percentages compare roughly, not exactly.`;
+
+const dark = () => { const t = document.documentElement.dataset.theme; return t ? t === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches; };
+const map = L.map('map', {preferCanvas: true, zoomSnap: 0.25, attributionControl: true});
+map.attributionControl.setPrefix(false).addAttribution('© OpenStreetMap contributors');
+const groups = {};
+map.fitBounds(L.geoJSON({type:'FeatureCollection', features: D.routes.features.filter(f => f.properties.variant !== 'shoreline')}).getBounds(), {padding: [24, 24]});
+
+function baseStyle(kind) {
+  const d = dark();
+  const S = {
+    sea: {stroke:false, fillColor: d ? '#16384d' : '#9cc6df', fillOpacity:1},
+    main: {color: d ? '#6f6a60' : '#b3a98f', weight: 2.2},
+    minor_open: {color: d ? '#4b4943' : '#cfc4ab', weight: 1.2},
+    minor_closed: {color: d ? '#5a3a36' : '#e2b9b0', weight: 1, dashArray:'2 3'},
+    track_unverified: {color: d ? '#4f4633' : '#dccfa9', weight: 1, dashArray:'3 3'},
+    track_confirmed: {color: d ? '#8c7a4c' : '#a88f4f', weight: 1.4},
+    track_prohibited: {color: d ? '#5a3a36' : '#e2b9b0', weight: 1, dashArray:'2 3'},
+  };
+  return Object.assign({interactive:false}, S[kind] || S.minor_open);
+}
+function routeStyle(f) {
+  const v = f.properties.variant;
+  if (v === 'shoreline') return {color: COL.shoreline, weight: 1.5, dashArray: '6 5', opacity: .9};
+  if (v === 'standard') return {color: COL.standard, weight: 4, dashArray: '8 6', opacity: .85};
+  if (v === 'coastal') return {color: COL.coastal, weight: 5, opacity: .95};
+  const unv = f.properties.status === 'unverified';
+  return {color: COL.exploration, weight: unv ? 5 : 3, opacity: unv ? 1 : .55, dashArray: unv ? null : '2 6'};
+}
+function popup(p) {
+  const el = document.createElement('div');
+  const t = document.createElement('b'); t.textContent = p.name || p.highway; el.append(t);
+  const lines = [`${p.highway}${p.surface ? ', ' + p.surface : ''}${p.smoothness ? ', ' + p.smoothness : ''}`,
+    `Access: ${p.status} (${p.reason})`, `${p.meters} m, about ${p.distance_to_shore_m} m from the shore`];
+  for (const s of lines) { const d = document.createElement('div'); d.textContent = s; el.append(d); }
+  const a = document.createElement('a'); a.href = 'https://www.openstreetmap.org/way/' + p.osm_way; a.target = '_blank';
+  a.rel = 'noopener'; a.textContent = 'Open in OpenStreetMap'; el.append(a);
+  return el;
+}
+
+const bb = C.bbox;
+const mask = L.polygon([[[-89,-179],[-89,179],[89,179],[89,-179]],
+  [[bb.south,bb.west],[bb.north,bb.west],[bb.north,bb.east],[bb.south,bb.east]]],
+  {interactive:false, stroke:false, fillOpacity:1, fillColor: dark() ? '#101315' : '#e4ded2'}).addTo(map);
+const base = L.geoJSON(D.basemap, {style: f => baseStyle(f.properties.kind)}).addTo(map);
+const layerDefs = [
+  ['shoreline', 'Shoreline used for scoring', COL.shoreline],
+  ['standard', NAME.standard, COL.standard],
+  ['exploration', NAME.exploration, COL.exploration],
+  ['coastal', NAME.coastal, COL.coastal],
+];
+for (const [v] of layerDefs) {
+  groups[v] = L.geoJSON({type:'FeatureCollection', features: D.routes.features.filter(f => f.properties.variant === v)}, {
+    style: routeStyle,
+    onEachFeature: (f, l) => { if (v !== 'shoreline') l.bindPopup(() => popup(f.properties)); }
+  });
+}
+const on = {shoreline: true, standard: true, exploration: false, coastal: true};
+function render() { for (const [v] of layerDefs) { if (on[v]) groups[v].addTo(map); else groups[v].remove(); } }
+document.getElementById('layers').innerHTML = layerDefs.slice().reverse().map(([v, label, c]) =>
+  `<label><input type="checkbox" id="lyr-${v}" ${on[v] ? 'checked' : ''}><span class="key" style="background:${c}"></span>${label}</label>`).join('');
+for (const [v] of layerDefs) document.getElementById('lyr-' + v).addEventListener('change', e => { on[v] = e.target.checked; render(); });
+render();
+for (const [lon, lat, label] of [[C.start.lon, C.start.lat, 'Start: ' + C.start.name], [C.end.lon, C.end.lat, 'End: ' + C.end.name]])
+  L.circleMarker([lat, lon], {radius: 7, color: '#fff', weight: 2, fillColor: '#1b1d1f', fillOpacity: 1}).bindTooltip(label).addTo(map);
+
+const restyle = () => { base.setStyle(f => baseStyle(f.properties.kind)); mask.setStyle({fillColor: dark() ? '#101315' : '#e4ded2'}); document.getElementById('map').style.background = dark() ? '#22272a' : '#efe7d6'; };
+const themeObs = new MutationObserver(restyle); themeObs.observe(document.documentElement, {attributes: true, attributeFilter: ['data-theme']});
+matchMedia('(prefers-color-scheme: dark)').addEventListener('change', restyle);
+restyle();
+}
+</script>
+</body>
+</html>
