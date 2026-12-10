@@ -3,7 +3,7 @@
   "name": "Setúbal to Comporta",
   "country": "PT",
   "purpose": "Ferry test: Setúbal–Tróia car ferry across the Sado estuary versus riding around via Alcácer do Sal",
-  "bbox": {"south": 38.30, "west": -8.98, "north": 38.58, "east": -8.38},
+  "bbox": {"south": 38.30, "west": -8.98, "north": 38.68, "east": -8.38},
   "start": {"name": "Setúbal", "lat": 38.5214, "lon": -8.8930},
   "end": {"name": "Comporta beach", "lat": 38.3790, "lon": -8.8060},
   "projected_crs": "EPSG:32629"

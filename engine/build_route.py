@@ -295,10 +295,19 @@ def edge_cost(spec):
     return cost
 
 
-def nearest_node(G, xy, allowed_status):
+def main_network(G, min_nodes=200):
+    """Nodes of connected road networks big enough to snap to (avoids isolated fragments)."""
+    U = nx.Graph((u, v) for u, v, e in G.edges(data=True)
+                 if e["status"] in PUBLISHED and e["cls"] not in {"ferry", "ferry_link"})
+    return set().union(*[c for c in nx.connected_components(U) if len(c) >= min_nodes])
+
+
+def nearest_node(G, xy, allowed_status, candidates=None):
     best, best_d = None, float("inf")
     for u, v, e in G.edges(data=True):
         if e["status"] not in allowed_status or e["cls"] in {"ferry", "ferry_link"}:
+            continue
+        if candidates is not None and u not in candidates:
             continue
         for n in (u, v):
             d = math.dist(G.nodes[n]["xy"], xy)
@@ -493,10 +502,11 @@ def main():
         if f.endswith(".gpx") or f.startswith("audit_"):
             os.remove(os.path.join(out_dir, f))
     paths = {}
+    snap_nodes = main_network(G)
     for spec in VARIANTS:
         variant = spec["name"]
-        a, da = nearest_node(G, start_xy, spec["allowed"] - {"unverified"})
-        z, dz = nearest_node(G, end_xy, spec["allowed"] - {"unverified"})
+        a, da = nearest_node(G, start_xy, spec["allowed"] - {"unverified"}, snap_nodes)
+        z, dz = nearest_node(G, end_xy, spec["allowed"] - {"unverified"}, snap_nodes)
         path = nx.shortest_path(G, a, z, weight=edge_cost(spec))
         groups = group_by_way(path_edges(G, path), G, path, proj)
         m = metrics(G, path, groups, shore_pts, variant)
