@@ -78,7 +78,8 @@
         "confirmed",
         "public"
       ]
-    }
+    },
+    "stops": 0
   },
   "coastal_paved_land": {
     "variant": "coastal_paved_land",
@@ -218,7 +219,8 @@
         "confirmed",
         "public"
       ]
-    }
+    },
+    "stops": 0
   },
   "coastal_paved_ferry": {
     "variant": "coastal_paved_ferry",
@@ -267,7 +269,8 @@
         "confirmed",
         "public"
       ]
-    }
+    },
+    "stops": 0
   },
   "coastal_gravel_land": {
     "variant": "coastal_gravel_land",
@@ -404,7 +407,8 @@
         "confirmed",
         "public"
       ]
-    }
+    },
+    "stops": 0
   },
   "coastal_gravel_ferry": {
     "variant": "coastal_gravel_ferry",
@@ -453,7 +457,8 @@
         "confirmed",
         "public"
       ]
-    }
+    },
+    "stops": 0
   },
   "exploration": {
     "variant": "exploration",
