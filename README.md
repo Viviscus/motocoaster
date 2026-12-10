@@ -25,3 +25,7 @@ python engine/build_route.py benchmarks/portugal-01/config.json data/portugal-01
 python engine/make_map.py benchmarks/portugal-01/config.json outputs/portugal-01
 ```
 Open `outputs/portugal-01/map.html` in a browser.
+
+## Routing rules (decided)
+
+- Dead-end roads (beach access, viewpoints) are skipped: the route never rides in and back out the same way.
