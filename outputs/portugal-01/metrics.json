@@ -5,16 +5,16 @@
     "riding_time_h": 0.59,
     "average_speed_kmh": 65.1,
     "shoreline_coverage": {
-      "within_500m": 0.017,
-      "within_1km": 0.059,
-      "median_gap_m": 4981,
-      "shore_points": 288
+      "within_500m": 0.014,
+      "within_1km": 0.056,
+      "median_gap_m": 4988,
+      "shore_points": 287
     },
     "route_near_sea": {
       "share_within_100m": 0.0,
       "share_within_500m": 0.021,
       "share_within_1km": 0.049,
-      "mean_distance_m": 4724
+      "mean_distance_m": 4725
     },
     "km_by_road_class": {
       "primary": 18.69,
@@ -62,47 +62,46 @@
         "public"
       ]
     },
-    "stops": 0
+    "stops": 3
   },
   "coastal_paved_land": {
     "variant": "coastal_paved_land",
-    "length_km": 37.8,
+    "length_km": 37.7,
     "riding_time_h": 0.76,
-    "average_speed_kmh": 49.7,
+    "average_speed_kmh": 49.9,
     "shoreline_coverage": {
-      "within_500m": 0.215,
-      "within_1km": 0.427,
-      "median_gap_m": 1080,
-      "shore_points": 288
+      "within_500m": 0.209,
+      "within_1km": 0.425,
+      "median_gap_m": 1087,
+      "shore_points": 287
     },
     "route_near_sea": {
       "share_within_100m": 0.0,
-      "share_within_500m": 0.159,
+      "share_within_500m": 0.16,
       "share_within_1km": 0.304,
-      "mean_distance_m": 1578
+      "mean_distance_m": 1574
     },
     "km_by_road_class": {
       "tertiary": 17.64,
       "unclassified": 16.43,
-      "primary": 2.43,
-      "residential": 1.29,
+      "primary": 2.59,
+      "residential": 1.05,
       "secondary": 0.04
     },
     "km_by_access_status": {
-      "public": 37.82
+      "public": 37.74
     },
     "ferry_crossings": 0,
     "km_ferry": 0.0,
     "km_unpaved": 0.0,
-    "km_surface_unknown": 8.12,
+    "km_surface_unknown": 7.88,
     "inland_stretches": [
       {
-        "km": 9.3,
+        "km": 9.2,
         "max_distance_m": 3909,
         "roads": [
           "EN 120",
           "Estrada da Praia de Odeceixe",
-          "Rua Principal",
           "Variante 19 de Abril"
         ]
       },
@@ -136,7 +135,7 @@
         ]
       }
     ],
-    "osm_ways": 89,
+    "osm_ways": 86,
     "snap_distance_m": {
       "start": 0,
       "end": 27
@@ -151,47 +150,46 @@
         "public"
       ]
     },
-    "stops": 0
+    "stops": 3
   },
   "coastal_paved_ferry": {
     "variant": "coastal_paved_ferry",
-    "length_km": 37.8,
+    "length_km": 37.7,
     "riding_time_h": 0.76,
-    "average_speed_kmh": 49.7,
+    "average_speed_kmh": 49.9,
     "shoreline_coverage": {
-      "within_500m": 0.215,
-      "within_1km": 0.427,
-      "median_gap_m": 1080,
-      "shore_points": 288
+      "within_500m": 0.209,
+      "within_1km": 0.425,
+      "median_gap_m": 1087,
+      "shore_points": 287
     },
     "route_near_sea": {
       "share_within_100m": 0.0,
-      "share_within_500m": 0.159,
+      "share_within_500m": 0.16,
       "share_within_1km": 0.304,
-      "mean_distance_m": 1578
+      "mean_distance_m": 1574
     },
     "km_by_road_class": {
       "tertiary": 17.64,
       "unclassified": 16.43,
-      "primary": 2.43,
-      "residential": 1.29,
+      "primary": 2.59,
+      "residential": 1.05,
       "secondary": 0.04
     },
     "km_by_access_status": {
-      "public": 37.82
+      "public": 37.74
     },
     "ferry_crossings": 0,
     "km_ferry": 0.0,
     "km_unpaved": 0.0,
-    "km_surface_unknown": 8.12,
+    "km_surface_unknown": 7.88,
     "inland_stretches": [
       {
-        "km": 9.3,
+        "km": 9.2,
         "max_distance_m": 3909,
         "roads": [
           "EN 120",
           "Estrada da Praia de Odeceixe",
-          "Rua Principal",
           "Variante 19 de Abril"
         ]
       },
@@ -225,7 +223,7 @@
         ]
       }
     ],
-    "osm_ways": 89,
+    "osm_ways": 86,
     "snap_distance_m": {
       "start": 0,
       "end": 27
@@ -244,44 +242,42 @@
   },
   "coastal_gravel_land": {
     "variant": "coastal_gravel_land",
-    "length_km": 39.2,
-    "riding_time_h": 1.13,
-    "average_speed_kmh": 34.6,
+    "length_km": 41.6,
+    "riding_time_h": 1.19,
+    "average_speed_kmh": 35.1,
     "shoreline_coverage": {
-      "within_500m": 0.34,
-      "within_1km": 0.604,
-      "median_gap_m": 834,
-      "shore_points": 288
+      "within_500m": 0.334,
+      "within_1km": 0.603,
+      "median_gap_m": 828,
+      "shore_points": 287
     },
     "route_near_sea": {
-      "share_within_100m": 0.027,
-      "share_within_500m": 0.241,
-      "share_within_1km": 0.421,
-      "mean_distance_m": 1308
+      "share_within_100m": 0.026,
+      "share_within_500m": 0.227,
+      "share_within_1km": 0.397,
+      "mean_distance_m": 1363
     },
     "km_by_road_class": {
-      "unclassified": 18.03,
+      "unclassified": 20.89,
       "tertiary": 17.09,
-      "track": 2.67,
+      "track": 2.68,
       "residential": 0.64,
-      "service": 0.44,
       "primary": 0.26,
       "secondary": 0.04
     },
     "km_by_access_status": {
-      "public": 36.5,
-      "confirmed": 2.67
+      "public": 38.91,
+      "confirmed": 2.68
     },
     "ferry_crossings": 0,
     "km_ferry": 0.0,
-    "km_unpaved": 7.24,
-    "km_surface_unknown": 5.29,
+    "km_unpaved": 8.59,
+    "km_surface_unknown": 6.44,
     "inland_stretches": [
       {
-        "km": 8.4,
+        "km": 10.8,
         "max_distance_m": 3391,
         "roads": [
-          "CV-18",
           "EN 120",
           "Estrada da Praia de Odeceixe",
           "Variante 19 de Abril"
@@ -334,48 +330,46 @@
         "public"
       ]
     },
-    "stops": 0
+    "stops": 3
   },
   "coastal_gravel_ferry": {
     "variant": "coastal_gravel_ferry",
-    "length_km": 39.2,
-    "riding_time_h": 1.13,
-    "average_speed_kmh": 34.6,
+    "length_km": 41.6,
+    "riding_time_h": 1.19,
+    "average_speed_kmh": 35.1,
     "shoreline_coverage": {
-      "within_500m": 0.34,
-      "within_1km": 0.604,
-      "median_gap_m": 834,
-      "shore_points": 288
+      "within_500m": 0.334,
+      "within_1km": 0.603,
+      "median_gap_m": 828,
+      "shore_points": 287
     },
     "route_near_sea": {
-      "share_within_100m": 0.027,
-      "share_within_500m": 0.241,
-      "share_within_1km": 0.421,
-      "mean_distance_m": 1308
+      "share_within_100m": 0.026,
+      "share_within_500m": 0.227,
+      "share_within_1km": 0.397,
+      "mean_distance_m": 1363
     },
     "km_by_road_class": {
-      "unclassified": 18.03,
+      "unclassified": 20.89,
       "tertiary": 17.09,
-      "track": 2.67,
+      "track": 2.68,
       "residential": 0.64,
-      "service": 0.44,
       "primary": 0.26,
       "secondary": 0.04
     },
     "km_by_access_status": {
-      "public": 36.5,
-      "confirmed": 2.67
+      "public": 38.91,
+      "confirmed": 2.68
     },
     "ferry_crossings": 0,
     "km_ferry": 0.0,
-    "km_unpaved": 7.24,
-    "km_surface_unknown": 5.29,
+    "km_unpaved": 8.59,
+    "km_surface_unknown": 6.44,
     "inland_stretches": [
       {
-        "km": 8.4,
+        "km": 10.8,
         "max_distance_m": 3391,
         "roads": [
-          "CV-18",
           "EN 120",
           "Estrada da Praia de Odeceixe",
           "Variante 19 de Abril"
@@ -432,55 +426,47 @@
   },
   "exploration": {
     "variant": "exploration",
-    "length_km": 40.5,
-    "riding_time_h": 2.16,
-    "average_speed_kmh": 18.8,
+    "length_km": 43.7,
+    "riding_time_h": 2.71,
+    "average_speed_kmh": 16.1,
     "shoreline_coverage": {
-      "within_500m": 0.576,
-      "within_1km": 0.837,
-      "median_gap_m": 411,
-      "shore_points": 288
+      "within_500m": 0.683,
+      "within_1km": 0.962,
+      "median_gap_m": 316,
+      "shore_points": 287
     },
     "route_near_sea": {
-      "share_within_100m": 0.06,
-      "share_within_500m": 0.4,
-      "share_within_1km": 0.618,
-      "mean_distance_m": 977
+      "share_within_100m": 0.058,
+      "share_within_500m": 0.436,
+      "share_within_1km": 0.682,
+      "mean_distance_m": 831
     },
     "km_by_road_class": {
-      "unclassified": 15.23,
-      "track": 13.81,
-      "tertiary": 10.14,
-      "residential": 0.61,
-      "service": 0.44,
+      "track": 19.14,
+      "unclassified": 13.06,
+      "tertiary": 9.71,
+      "residential": 0.79,
+      "service": 0.71,
       "primary": 0.26,
       "secondary": 0.04
     },
     "km_by_access_status": {
-      "public": 26.71,
-      "unverified": 11.14,
-      "confirmed": 2.67
+      "public": 24.57,
+      "unverified": 16.46,
+      "confirmed": 2.68
     },
     "ferry_crossings": 0,
     "km_ferry": 0.0,
-    "km_unpaved": 17.01,
-    "km_surface_unknown": 2.25,
+    "km_unpaved": 22.63,
+    "km_surface_unknown": 6.24,
     "inland_stretches": [
       {
-        "km": 8.3,
-        "max_distance_m": 3391,
+        "km": 7.2,
+        "max_distance_m": 3183,
         "roads": [
-          "CV-18",
           "EN 120",
           "Estrada da Praia de Odeceixe",
           "Variante 19 de Abril"
-        ]
-      },
-      {
-        "km": 0.5,
-        "max_distance_m": 1013,
-        "roads": [
-          "CM 1185"
         ]
       },
       {
@@ -512,7 +498,7 @@
         "roads": []
       }
     ],
-    "osm_ways": 102,
+    "osm_ways": 120,
     "snap_distance_m": {
       "start": 0,
       "end": 27
