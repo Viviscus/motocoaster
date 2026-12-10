@@ -51,6 +51,25 @@ td b{font-weight:600}
 </section>
 
 <style>
+.plan{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px 20px;align-items:end}
+.plan label{display:grid;gap:4px;font-size:13px;color:var(--mute)}
+.plan select{font:16px Barlow,sans-serif;min-height:44px;padding:6px 10px;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--ink)}
+.plan select:focus-visible{outline:2px solid var(--red);outline-offset:1px}
+.result{margin-top:16px;font-size:clamp(20px,2.4vw,26px);font-family:"Barlow Condensed",Barlow,sans-serif;font-weight:600;line-height:1.2}
+.result small{display:block;font:14px/1.5 Barlow,sans-serif;color:var(--mute);margin-top:4px}
+.stopbtns{display:flex;gap:8px;margin-top:8px}.stopbtns button{font:14px Barlow,sans-serif;min-height:36px;padding:4px 12px;border-radius:6px;border:1px solid #bbb;background:#fff;color:#1b1d1f;cursor:pointer}
+</style>
+<section class="band" style="padding-top:8px">
+  <h2>Plan a ride</h2>
+  <div class="plan">
+    <label>Version<select id="pv"></select></label>
+    <label>Start in<select id="pa"></select></label>
+    <label>End in<select id="pz"></select></label>
+  </div>
+  <p class="result" id="presult"></p>
+</section>
+
+<style>
 .mapwrap{position:relative;height:min(78vh,760px);min-height:420px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 #map{position:absolute;inset:0;background:light-dark(#efe7d6,#22272a)}
 .layers{position:absolute;z-index:500;top:12px;right:12px;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:8px 12px;font-size:14px;box-shadow:0 2px 10px rgb(0 0 0/.12)}
@@ -209,6 +228,70 @@ for (const [v] of layerDefs) document.getElementById('lyr-' + v).addEventListene
 render();
 for (const [lon, lat, label] of [[C.start.lon, C.start.lat, 'Start: ' + C.start.name], [C.end.lon, C.end.lat, 'End: ' + C.end.name]])
   L.circleMarker([lat, lon], {radius: 7, color: '#fff', weight: 2, fillColor: '#1b1d1f', fillOpacity: 1}).bindTooltip(label).addTo(map);
+
+// ---------------------------------------------------------------- ride planner
+const LN = D.lines || {};
+const pv = document.getElementById('pv'), pa = document.getElementById('pa'), pz = document.getElementById('pz');
+const planVars = VARS.map(([v]) => v).filter(v => v.startsWith('coastal_') && M[v]);
+pv.innerHTML = planVars.map(v => `<option value="${v}">${NAME[v].replace('Coastal, ', '')}</option>`).join('');
+pv.value = 'coastal_gravel_land';
+const planLayer = L.layerGroup().addTo(map), stopLayer = L.layerGroup().addTo(map);
+const lineOf = v => LN[M[v].same_as || v];
+function fillStops() {
+  const st = lineOf(pv.value).stops;
+  const opts = st.map((s, i) => `<option value="${i}">${esc(s.name)}</option>`).join('');
+  const keepA = pa.selectedOptions[0]?.textContent, keepZ = pz.selectedOptions[0]?.textContent;
+  pa.innerHTML = opts; pz.innerHTML = opts;
+  const find = n => st.findIndex(s => s.name === n);
+  pa.value = String(find(keepA) >= 0 ? find(keepA) : 0);
+  pz.value = String(find(keepZ) >= 0 ? find(keepZ) : st.length - 1);
+  stopLayer.clearLayers();
+  st.forEach((s, i) => {
+    const ll = s.conn[0];
+    const mk = L.circleMarker([ll[1], ll[0]], {radius: s.place === 'village' ? 4 : 6, color: '#fff', weight: 1.5, fillColor: '#1b1d1f', fillOpacity: .9});
+    mk.bindTooltip(s.name);
+    mk.bindPopup(() => {
+      const el = document.createElement('div');
+      const b = document.createElement('b'); b.textContent = s.name; el.append(b);
+      const t = document.createElement('div'); t.textContent = `${s.place}, ${(s.conn_m / 1000).toFixed(1)} km by road to the coastal route`; el.append(t);
+      const bx = document.createElement('div'); bx.className = 'stopbtns';
+      for (const [label, sel] of [['Start here', pa], ['End here', pz]]) {
+        const btn = document.createElement('button'); btn.type = 'button'; btn.textContent = label;
+        btn.addEventListener('click', () => { sel.value = String(i); plan(); map.closePopup(); });
+        bx.append(btn);
+      }
+      el.append(bx); return el;
+    });
+    stopLayer.addLayer(mk);
+  });
+}
+function plan() {
+  const ln = lineOf(pv.value), st = ln.stops;
+  const a = st[+pa.value], z = st[+pz.value];
+  planLayer.clearLayers();
+  const out = document.getElementById('presult');
+  if (!a || !z) { out.textContent = 'No towns found along this route.'; return; }
+  if (a === z) { out.textContent = 'Pick two different places.'; return; }
+  const [i1, i2] = a.idx <= z.idx ? [a.idx, z.idx] : [z.idx, a.idx];
+  const conn = (a.conn_m + z.conn_m) / 1000;
+  const kmv = ln.km[i2] - ln.km[i1] + conn;
+  const hv = ln.h[i2] - ln.h[i1] + conn / 30;
+  const fer = Math.round((ln.ferry_ends[i2] - ln.ferry_ends[i1]) / 2);
+  const coords = ln.coords.slice(i1, i2 + 1).map(c => [c[1], c[0]]);
+  const halo = {color: '#fff', weight: 10, opacity: .85}, ink = {color: COL[M[pv.value].same_as || pv.value], weight: 6, opacity: 1};
+  for (const c of [a.conn, z.conn]) if (c.length > 1) {
+    const cc = c.map(p => [p[1], p[0]]);
+    planLayer.addLayer(L.polyline(cc, halo)); planLayer.addLayer(L.polyline(cc, Object.assign({}, ink, {dashArray: '4 6'})));
+  }
+  planLayer.addLayer(L.polyline(coords, halo)); planLayer.addLayer(L.polyline(coords, ink));
+  out.textContent = `${a.name} to ${z.name}: ${km(kmv)}, about ${hrs(hv)}${fer ? `, ${fer} ferr${fer > 1 ? 'ies' : 'y'}` : ''}`;
+  const sm = document.createElement('small');
+  sm.textContent = `Includes ${km(conn)} from the town centres to the coastal route. ${a.idx > z.idx ? 'Ridden against the computed direction, so one-way streets may differ slightly. ' : ''}GPX download will come with the Motocoaster website.`;
+  out.append(sm);
+}
+pv.addEventListener('change', () => { fillStops(); plan(); });
+pa.addEventListener('change', plan); pz.addEventListener('change', plan);
+if (planVars.length) { fillStops(); plan(); }
 
 const restyle = () => { base.setStyle(f => baseStyle(f.properties.kind)); mask.setStyle({fillColor: dark() ? '#101315' : '#e4ded2'}); document.getElementById('map').style.background = dark() ? '#22272a' : '#efe7d6'; };
 const themeObs = new MutationObserver(restyle); themeObs.observe(document.documentElement, {attributes: true, attributeFilter: ['data-theme']});

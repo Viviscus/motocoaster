@@ -23,10 +23,12 @@ jobs:
       - name: Fetch every benchmark
         run: |
           mkdir -p logs
+          : > logs/fetch.log
           set -o pipefail
           for cfg in benchmarks/*/config.json; do
             id=$(basename $(dirname "$cfg"))
             python engine/fetch_osm.py "$cfg" "data/$id" 2>&1 | tee -a logs/fetch.log
+            sleep 30
           done
       - name: Commit data and log
         if: always()

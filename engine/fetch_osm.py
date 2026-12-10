@@ -43,7 +43,7 @@ def main():
     query = build_query(config["bbox"])
     data = urllib.parse.urlencode({"data": query}).encode()
     last_error = None
-    for attempt in range(3):
+    for attempt in range(6):
         for url in ENDPOINTS:
             try:
                 print(f"Querying {url} (attempt {attempt + 1})", flush=True)
@@ -62,7 +62,7 @@ def main():
             except Exception as exc:  # try next endpoint
                 last_error = exc
                 print(f"  failed: {exc}", flush=True)
-        time.sleep(20)
+        time.sleep(60)
     raise SystemExit(f"All Overpass endpoints failed: {last_error}")
 
 

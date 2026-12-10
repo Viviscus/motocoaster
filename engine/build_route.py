@@ -317,6 +317,69 @@ def nearest_node(G, xy, allowed_status, candidates=None):
     return best, best_d
 
 
+# ---------------------------------------------------------------- stops (towns along the route)
+STOP_PLACES = {"city", "town", "village"}
+STOP_MAX_CONNECTOR_M = 5000
+
+
+def route_line(G, path, proj):
+    """Route as one polyline with cumulative km, hours and ferry crossings at each vertex."""
+    coords, km, h, fer = [], [0.0], [0.0], [0]
+    for a, b in zip(path, path[1:]):
+        e = G[a][b]
+        speed = SPEED_KMH.get(e["cls"], 30) * (0.6 if e["unpaved"] else 1)
+        dh = e["length"] / 1000 / speed + e.get("terminal", 0) * SETTINGS["ferry_wait_h"] / 2 * (e["cls"] == "ferry")
+        km.append(km[-1] + e["length"] / 1000)
+        h.append(h[-1] + dh)
+        fer.append(fer[-1] + (e.get("terminal", 0) if e["cls"] == "ferry" else 0))
+    for n in path:
+        lon, lat = proj.lonlat(*G.nodes[n]["xy"])
+        coords.append([round(lon, 5), round(lat, 5)])
+    return {"coords": coords, "km": [round(x, 3) for x in km], "h": [round(x, 3) for x in h],
+            "ferry_ends": fer}
+
+
+def town_reach(G, places, proj, snap_nodes):
+    """For each town: shortest road distances (up to STOP_MAX_CONNECTOR_M) from its centre."""
+    W = nx.Graph()
+    for u, v, e in G.edges(data=True):
+        if e["status"] in PUBLISHED and e["cls"] not in {"ferry", "ferry_link"}:
+            W.add_edge(u, v, length=e["length"])
+    snap = [n for n in snap_nodes if n in W]
+    xy = np.array([G.nodes[n]["xy"] for n in snap])
+    out = []
+    for pl in places:
+        p = proj.xy(pl["lon"], pl["lat"])
+        d = np.hypot(xy[:, 0] - p[0], xy[:, 1] - p[1])
+        k = int(d.argmin())
+        if d[k] > 1500:
+            continue
+        dist, paths = nx.single_source_dijkstra(W, snap[k], cutoff=STOP_MAX_CONNECTOR_M, weight="length")
+        out.append(dict(name=pl["tags"].get("name"), place=pl["tags"]["place"], dist=dist, paths=paths))
+    return out
+
+
+def find_stops(G, path, reach, proj):
+    pos = {}
+    for i, n in enumerate(path):
+        pos.setdefault(n, i)
+    stops = []
+    for r in reach:
+        if not r["name"]:
+            continue
+        cands = [(d, n) for n, d in r["dist"].items() if n in pos]
+        if not cands:
+            continue
+        d, n = min(cands)
+        conn = [[round(c, 5) for c in proj.lonlat(*G.nodes[m]["xy"])] for m in r["paths"][n]]
+        stops.append(dict(name=r["name"], place=r["place"], idx=pos[n], conn_m=round(d), conn=conn))
+    best = {}
+    for st in stops:  # one entry per name, the closest connection wins
+        if st["name"] not in best or st["conn_m"] < best[st["name"]]["conn_m"]:
+            best[st["name"]] = st
+    return sorted(best.values(), key=lambda st: st["idx"])
+
+
 # ---------------------------------------------------------------- outputs
 def path_edges(G, path):
     return [G[a][b] for a, b in zip(path, path[1:])]
@@ -504,6 +567,9 @@ def main():
             os.remove(os.path.join(out_dir, f))
     paths = {}
     snap_nodes = main_network(G)
+    places = [e for e in raw["elements"] if e["type"] == "node" and e.get("tags", {}).get("place") in STOP_PLACES]
+    reach = town_reach(G, places, proj, snap_nodes)
+    lines = {}
     for spec in VARIANTS:
         variant = spec["name"]
         a, da = nearest_node(G, start_xy, spec["allowed"] - {"unverified"}, snap_nodes)
@@ -520,6 +586,10 @@ def main():
         all_metrics[variant] = m
         if "same_as" not in m:
             all_features += features(groups, variant)
+            if variant != "exploration":
+                lines[variant] = route_line(G, path, proj)
+                lines[variant]["stops"] = find_stops(G, path, reach, proj)
+                m["stops"] = len(lines[variant]["stops"])
         write_audit(os.path.join(out_dir, f"audit_{variant}.csv"), groups)
         if variant.startswith("coastal_"):
             label = f"{'paved' if spec['surface'] == 'paved' else 'gravel allowed'}, {'with ferries' if spec['ferry'] else 'no ferries'}"
@@ -535,6 +605,7 @@ def main():
     json.dump({"type": "FeatureCollection", "features": all_features},
               open(os.path.join(out_dir, "routes.geojson"), "w"), separators=(",", ":"))
     write_basemap(os.path.join(out_dir, "basemap.geojson"), sea, ways, proj)
+    json.dump(lines, open(os.path.join(out_dir, "lines.json"), "w"), separators=(",", ":"))
     all_metrics["settings"] = SETTINGS
     all_metrics["benchmark"] = {k: config.get(k) for k in ("id", "name", "start", "end", "reference")}
     json.dump(all_metrics, open(os.path.join(out_dir, "metrics.json"), "w"), indent=2)

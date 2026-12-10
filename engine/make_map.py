@@ -17,6 +17,7 @@ def main():
         "metrics": json.load(open(os.path.join(out_dir, "metrics.json"))),
         "routes": json.load(open(os.path.join(out_dir, "routes.geojson"))),
         "basemap": json.load(open(os.path.join(out_dir, "basemap.geojson"))),
+        "lines": json.load(open(os.path.join(out_dir, "lines.json"))),
     }
     data = json.dumps(payload, separators=(",", ":")).replace("</", "<\\/")
     html = open(TEMPLATE).read().replace("__DATA__", data).replace("__TITLE__", config["name"])
