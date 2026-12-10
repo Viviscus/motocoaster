@@ -1,28 +1,4 @@
 Querying https://overpass-api.de/api/interpreter (attempt 1)
-Saved 4909 ways (27 coastline) to data/portugal-01/osm.json
-Querying https://overpass-api.de/api/interpreter (attempt 1)
-Saved 4909 ways (27 coastline) to data/portugal-01/osm.json
-Querying https://overpass-api.de/api/interpreter (attempt 1)
-Saved 4909 ways (27 coastline) to data/portugal-01/osm.json
-Querying https://overpass-api.de/api/interpreter (attempt 1)
-Saved 18134 ways (56 coastline) to data/portugal-02/osm.json
-Querying https://overpass-api.de/api/interpreter (attempt 1)
-  failed: HTTP Error 502: Bad Gateway
-Querying https://overpass.kumi.systems/api/interpreter (attempt 1)
-  failed: Expecting value: line 1 column 1 (char 0)
-Querying https://overpass.private.coffee/api/interpreter (attempt 1)
-  failed: Expecting value: line 1 column 1 (char 0)
-Querying https://overpass-api.de/api/interpreter (attempt 2)
-Saved 4909 ways (27 coastline) to data/portugal-01/osm.json
-Querying https://overpass-api.de/api/interpreter (attempt 1)
-  failed: HTTP Error 502: Bad Gateway
-Querying https://overpass.kumi.systems/api/interpreter (attempt 1)
-  failed: Expecting value: line 1 column 1 (char 0)
-Querying https://overpass.private.coffee/api/interpreter (attempt 1)
-  failed: Expecting value: line 1 column 1 (char 0)
-Querying https://overpass-api.de/api/interpreter (attempt 2)
-Saved 25238 ways (57 coastline) to data/portugal-02/osm.json
-Querying https://overpass-api.de/api/interpreter (attempt 1)
   failed: HTTP Error 502: Bad Gateway
 Querying https://overpass.kumi.systems/api/interpreter (attempt 1)
   failed: Expecting value: line 1 column 1 (char 0)
@@ -31,13 +7,6 @@ Querying https://overpass.private.coffee/api/interpreter (attempt 1)
 Querying https://overpass-api.de/api/interpreter (attempt 2)
   failed: HTTP Error 502: Bad Gateway
 Querying https://overpass.kumi.systems/api/interpreter (attempt 2)
-  failed: Expecting value: line 1 column 1 (char 0)
-Querying https://overpass.private.coffee/api/interpreter (attempt 2)
-  failed: Expecting value: line 1 column 1 (char 0)
-Querying https://overpass-api.de/api/interpreter (attempt 3)
-  failed: HTTP Error 502: Bad Gateway
-Querying https://overpass.kumi.systems/api/interpreter (attempt 3)
-  failed: Expecting value: line 1 column 1 (char 0)
-Querying https://overpass.private.coffee/api/interpreter (attempt 3)
-  failed: Expecting value: line 1 column 1 (char 0)
-All Overpass endpoints failed: Expecting value: line 1 column 1 (char 0)
+Saved 4828 ways (27 coastline) to data/portugal-01/osm.json
+Querying https://overpass-api.de/api/interpreter (attempt 1)
+Saved 25238 ways (57 coastline) to data/portugal-02/osm.json
