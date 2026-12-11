@@ -1,0 +1,364 @@
+{
+ "standard": {
+  "variant": "standard",
+  "length_km": 607.1,
+  "riding_time_h": 7.43,
+  "average_speed_kmh": 81.7,
+  "shoreline_coverage": {
+   "within_500m": 0.031,
+   "within_1km": 0.078,
+   "shore_points": 5379
+  },
+  "km_unpaved": 0.2,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 607.3
+  },
+  "stops": 148
+ },
+ "coastal_paved_land": {
+  "variant": "coastal_paved_land",
+  "length_km": 677.1,
+  "riding_time_h": 14.38,
+  "average_speed_kmh": 47.1,
+  "shoreline_coverage": {
+   "within_500m": 0.274,
+   "within_1km": 0.469,
+   "shore_points": 5379
+  },
+  "km_unpaved": 0.2,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 677.4
+  },
+  "stops": 151
+ },
+ "coastal_paved_ferry": {
+  "variant": "coastal_paved_ferry",
+  "length_km": 656.6,
+  "riding_time_h": 14.33,
+  "average_speed_kmh": 45.8,
+  "shoreline_coverage": {
+   "within_500m": 0.276,
+   "within_1km": 0.476,
+   "shore_points": 5379
+  },
+  "km_unpaved": 0.2,
+  "ferry_crossings": 1,
+  "km_by_access_status": {
+   "public": 656.9
+  },
+  "stops": 129
+ },
+ "coastal_gravel_land": {
+  "variant": "coastal_gravel_land",
+  "length_km": 694.2,
+  "riding_time_h": 17.12,
+  "average_speed_kmh": 40.5,
+  "shoreline_coverage": {
+   "within_500m": 0.305,
+   "within_1km": 0.501,
+   "shore_points": 5379
+  },
+  "km_unpaved": 64.4,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 681.0,
+   "confirmed": 13.2
+  },
+  "stops": 148,
+  "inland_stretches": [
+   {
+    "km": 53.0,
+    "max_distance_m": 13243,
+    "roads": [
+     "Costa Nova to Espinho",
+     "Avenida Doutor David Cristo",
+     "Avenida Visconde de Salreu",
+     "Avenida da Régua",
+     "Cais das Pirâmides"
+    ]
+   },
+   {
+    "km": 35.5,
+    "max_distance_m": 6354,
+    "roads": [
+     "Carrapateira to Odeceixe",
+     "Beco das Oficinas",
+     "CM 1002",
+     "EN 120",
+     "ER 268"
+    ]
+   },
+   {
+    "km": 33.0,
+    "max_distance_m": 3542,
+    "roads": [
+     "Figueira da Foz to Costa Nova",
+     "Avenida da Barrinha",
+     "Estrada Florestal 1",
+     "Rua António Custódio de Sousa",
+     "Rua Carlos Alberto da Silva Nobreza"
+    ]
+   },
+   {
+    "km": 28.0,
+    "max_distance_m": 39893,
+    "roads": [
+     "Vila Real de Santo António to Tavira",
+     "Avenida Municipio de Playa",
+     "CM 1244",
+     "CM 1245",
+     "Caminho Covas de Gesso"
+    ]
+   },
+   {
+    "km": 23.4,
+    "max_distance_m": 4991,
+    "roads": [
+     "Nazaré to Figueira da Foz",
+     "EN 109",
+     "Estrada Atlântica",
+     "Rua da Mocidade",
+     "Rua da Saudade"
+    ]
+   },
+   {
+    "km": 22.8,
+    "max_distance_m": 3801,
+    "roads": [
+     "Sagres to Carrapateira",
+     "Bairro Social Sítio das Eiras",
+     "ER 268",
+     "Rua da Portela",
+     "Rua de Santa Fé"
+    ]
+   },
+   {
+    "km": 17.8,
+    "max_distance_m": 4291,
+    "roads": [
+     "Lagos to Sagres",
+     "Largo 1° de Maio",
+     "Rua 25 de Abril",
+     "Rua Leonor Batista",
+     "Rua Ribeira do Poço"
+    ]
+   },
+   {
+    "km": 17.7,
+    "max_distance_m": 4877,
+    "roads": [
+     "Portimão to Lagos",
+     "CM 1051",
+     "EM 531-1",
+     "EM 539",
+     "EN 125"
+    ]
+   },
+   {
+    "km": 17.2,
+    "max_distance_m": 7384,
+    "roads": [
+     "Faro to Albufeira",
+     "Avenida Almirante Mendes Cabeçadas",
+     "Avenida André Jordan - Rotunda 1",
+     "Avenida da Gondra",
+     "Avenida do Mar"
+    ]
+   },
+   {
+    "km": 14.0,
+    "max_distance_m": 2953,
+    "roads": [
+     "Tavira to Faro",
+     "Avenida Dom Manuel I",
+     "Avenida Engenheiro Duarte Pacheco",
+     "CM 1347",
+     "EM 515"
+    ]
+   },
+   {
+    "km": 12.7,
+    "max_distance_m": 2809,
+    "roads": [
+     "Vila Nova de Milfontes to Sines",
+     "CM 1072",
+     "CM 1115"
+    ]
+   },
+   {
+    "km": 11.8,
+    "max_distance_m": 2757,
+    "roads": [
+     "Odeceixe to Vila Nova de Milfontes",
+     "CM 1123",
+     "EN 393",
+     "EN 393;ER 393",
+     "Estada dos Nascedios"
+    ]
+   },
+   {
+    "km": 10.0,
+    "max_distance_m": 3683,
+    "roads": [
+     "Faro to Albufeira",
+     "Avenida Engenheiro João Meireles",
+     "Avenida Tivoli",
+     "Caminho da Fonte do Ulme",
+     "EM 526"
+    ]
+   },
+   {
+    "km": 8.0,
+    "max_distance_m": 3624,
+    "roads": [
+     "Tavira to Faro",
+     "EM 518",
+     "EN 125",
+     "Estrada das Salinas",
+     "Estrada do Moinho da Palmeira"
+    ]
+   },
+   {
+    "km": 7.2,
+    "max_distance_m": 1612,
+    "roads": [
+     "Nazaré to Figueira da Foz",
+     "Estrada Atlântica"
+    ]
+   },
+   {
+    "km": 6.8,
+    "max_distance_m": 2508,
+    "roads": [
+     "Odeceixe to Vila Nova de Milfontes",
+     "CM 1122",
+     "CM 1122-1",
+     "CM 1124"
+    ]
+   },
+   {
+    "km": 6.4,
+    "max_distance_m": 2719,
+    "roads": [
+     "Espinho to Porto (Foz do Douro)",
+     "A 1",
+     "Avenida Afonso de Albuquerque",
+     "IC 23",
+     "Rua Abílio de Azevedo"
+    ]
+   },
+   {
+    "km": 6.3,
+    "max_distance_m": 3391,
+    "roads": [
+     "Odeceixe to Vila Nova de Milfontes",
+     "CV-18",
+     "EN 120",
+     "Rua Nova",
+     "Rua da Estrada Nacional"
+    ]
+   },
+   {
+    "km": 5.6,
+    "max_distance_m": 3174,
+    "roads": [
+     "Albufeira to Portimão",
+     "CM 1154",
+     "CM 1273",
+     "Rua Areias das Almas",
+     "Rua Vale de Engenho"
+    ]
+   },
+   {
+    "km": 4.8,
+    "max_distance_m": 2674,
+    "roads": [
+     "Albufeira to Portimão",
+     "EN 125",
+     "Largo Heliodoro Salgado",
+     "Rua Afonso de Albuquerque",
+     "Rua Dom Carlos I"
+    ]
+   }
+  ]
+ },
+ "coastal_gravel_ferry": {
+  "variant": "coastal_gravel_ferry",
+  "length_km": 677.3,
+  "riding_time_h": 16.51,
+  "average_speed_kmh": 41.0,
+  "shoreline_coverage": {
+   "within_500m": 0.308,
+   "within_1km": 0.507,
+   "shore_points": 5379
+  },
+  "km_unpaved": 54.3,
+  "ferry_crossings": 1,
+  "km_by_access_status": {
+   "public": 671.7,
+   "confirmed": 5.7
+  },
+  "stops": 129
+ },
+ "exploration": {
+  "variant": "exploration",
+  "length_km": 722.9,
+  "riding_time_h": 36.81,
+  "average_speed_kmh": 19.6,
+  "shoreline_coverage": {
+   "within_500m": 0.475,
+   "within_1km": 0.73,
+   "shore_points": 5379
+  },
+  "km_unpaved": 255.9,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 505.8,
+   "unverified": 202.1,
+   "confirmed": 15.0
+  }
+ },
+ "settings": {
+  "shore_sample_spacing_m": 100
+ },
+ "windows": {
+  "total": 26,
+  "computed": 15,
+  "failed": [
+   "10",
+   "11",
+   "12",
+   "13",
+   "14",
+   "15",
+   "16",
+   "17",
+   "18",
+   "24",
+   "25"
+  ]
+ },
+ "benchmark": {
+  "id": "portugal",
+  "name": "Portugal: Vila Real de Santo António to Caminha",
+  "start": {
+   "name": "Vila Real de Santo António",
+   "lat": 37.1946,
+   "lon": -7.4167
+  },
+  "end": {
+   "name": "Caminha",
+   "lat": 41.8745,
+   "lon": -8.8381
+  },
+  "projected_crs": "EPSG:32629",
+  "bbox": {
+   "south": 36.6086,
+   "north": 42.274499999999996,
+   "west": -10.0215,
+   "east": -6.8167
+  }
+ }
+}

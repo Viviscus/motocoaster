@@ -1,0 +1,1264 @@
+##### work/portugal/00/out/log.txt
+== window 00: Vila Real de Santo António to Tavira
+  [   0.0 s] loaded 36743 ways
+  [   7.2 s] shoreline
+  [  16.3 s] graph 352617 nodes, 700188 edges
+  [  19.3 s] 64 possible stops
+  [  20.2 s] route standard
+standard                 23.2 km   0.3 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  21.1 s] route coastal_paved_land
+coastal_paved_land       28.0 km   0.6 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  22.1 s] route coastal_paved_ferry
+coastal_paved_ferry      28.0 km   0.6 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  23.0 s] route coastal_gravel_land
+coastal_gravel_land      28.0 km   0.6 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  24.0 s] route coastal_gravel_ferry
+coastal_gravel_ferry     28.0 km   0.6 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  25.2 s] route exploration
+exploration              27.2 km   0.8 h  coverage 500m 0%  1km 0%  unpaved 2.0 km  ferries 0  unverified 1.8 km
+ok: window 00
+	Command being timed: "python engine/build_region.py window regions/portugal/config.json work/portugal 00"
+	User time (seconds): 26.90
+	System time (seconds): 0.65
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:27.34
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1300312
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 349848
+	Voluntary context switches: 177
+	Involuntary context switches: 337
+	Swaps: 0
+	File system inputs: 952
+	File system outputs: 1968
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/portugal/01/out/log.txt
+== window 01: Tavira to Faro
+  [   0.0 s] loaded 55557 ways
+  [  20.2 s] shoreline
+  [  35.6 s] graph 497765 nodes, 977907 edges
+  [  39.3 s] 80 possible stops
+  [  40.9 s] route standard
+standard                 38.4 km   0.4 h  coverage 500m 1%  1km 3%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  42.3 s] route coastal_paved_land
+coastal_paved_land       44.8 km   0.9 h  coverage 500m 15%  1km 40%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  43.8 s] route coastal_paved_ferry
+coastal_paved_ferry      44.8 km   0.9 h  coverage 500m 15%  1km 40%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  45.2 s] route coastal_gravel_land
+coastal_gravel_land      44.3 km   1.0 h  coverage 500m 15%  1km 38%  unpaved 2.1 km  ferries 0  unverified 0.0 km
+  [  46.7 s] route coastal_gravel_ferry
+coastal_gravel_ferry     44.3 km   1.0 h  coverage 500m 15%  1km 38%  unpaved 2.1 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  49.0 s] route exploration
+exploration              42.8 km   1.6 h  coverage 500m 18%  1km 39%  unpaved 11.2 km  ferries 0  unverified 6.7 km
+ok: window 01
+	Command being timed: "python engine/build_region.py window regions/portugal/config.json work/portugal 01"
+	User time (seconds): 50.51
+	System time (seconds): 1.00
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:51.43
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1780204
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 501486
+	Voluntary context switches: 169
+	Involuntary context switches: 706
+	Swaps: 0
+	File system inputs: 960
+	File system outputs: 3168
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/portugal/02/out/log.txt
+== window 02: Faro to Albufeira
+  [   0.0 s] loaded 72542 ways
+  [  42.1 s] shoreline
+  [  59.6 s] graph 583614 nodes, 1139393 edges
+  [  64.7 s] 76 possible stops
+  [  67.4 s] route standard
+standard                 41.0 km   0.5 h  coverage 500m 4%  1km 8%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  70.6 s] route coastal_paved_land
+coastal_paved_land       46.3 km   1.0 h  coverage 500m 19%  1km 37%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  74.5 s] route coastal_paved_ferry
+coastal_paved_ferry      46.3 km   1.0 h  coverage 500m 19%  1km 37%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  77.6 s] route coastal_gravel_land
+coastal_gravel_land      46.7 km   1.1 h  coverage 500m 20%  1km 37%  unpaved 0.4 km  ferries 0  unverified 0.0 km
+  [  80.8 s] route coastal_gravel_ferry
+coastal_gravel_ferry     46.7 km   1.1 h  coverage 500m 20%  1km 37%  unpaved 0.4 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  84.0 s] route exploration
+exploration              46.3 km   1.3 h  coverage 500m 22%  1km 49%  unpaved 2.9 km  ferries 0  unverified 3.1 km
+ok: window 02
+	Command being timed: "python engine/build_region.py window regions/portugal/config.json work/portugal 02"
+	User time (seconds): 85.64
+	System time (seconds): 1.45
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:27.15
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2556208
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 701896
+	Voluntary context switches: 310
+	Involuntary context switches: 1813
+	Swaps: 0
+	File system inputs: 960
+	File system outputs: 3592
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/portugal/03/out/log.txt
+== window 03: Albufeira to Portimão
+  [   0.0 s] loaded 68815 ways
+  [  42.9 s] shoreline
+  [  62.3 s] graph 532981 nodes, 1038201 edges
+  [  67.7 s] 64 possible stops
+  [  70.2 s] route standard
+standard                 37.1 km   0.4 h  coverage 500m 1%  1km 3%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  72.5 s] route coastal_paved_land
+coastal_paved_land       47.8 km   1.1 h  coverage 500m 46%  1km 82%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  74.7 s] route coastal_paved_ferry
+coastal_paved_ferry      47.8 km   1.1 h  coverage 500m 46%  1km 82%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  77.6 s] route coastal_gravel_land
+coastal_gravel_land      48.6 km   1.2 h  coverage 500m 50%  1km 82%  unpaved 0.7 km  ferries 0  unverified 0.0 km
+  [  80.0 s] route coastal_gravel_ferry
+coastal_gravel_ferry     48.6 km   1.2 h  coverage 500m 50%  1km 82%  unpaved 0.7 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  82.3 s] route exploration
+exploration              47.1 km   1.8 h  coverage 500m 53%  1km 92%  unpaved 7.8 km  ferries 0  unverified 5.7 km
+ok: window 03
+	Command being timed: "python engine/build_region.py window regions/portugal/config.json work/portugal 03"
+	User time (seconds): 84.13
+	System time (seconds): 1.23
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:25.45
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2009464
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 563325
+	Voluntary context switches: 95
+	Involuntary context switches: 1336
+	Swaps: 0
+	File system inputs: 952
+	File system outputs: 3624
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/portugal/04/out/log.txt
+== window 04: Portimão to Lagos
+  [   0.0 s] loaded 52395 ways
+  [  52.5 s] shoreline
+  [  65.1 s] graph 387552 nodes, 760133 edges
+  [  68.6 s] 51 possible stops
+  [  70.1 s] route standard
+standard                 21.6 km   0.3 h  coverage 500m 0%  1km 5%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  71.9 s] route coastal_paved_land
+coastal_paved_land       31.0 km   0.6 h  coverage 500m 45%  1km 72%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  74.3 s] route coastal_paved_ferry
+coastal_paved_ferry      31.0 km   0.6 h  coverage 500m 45%  1km 72%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  76.1 s] route coastal_gravel_land
+coastal_gravel_land      31.4 km   0.7 h  coverage 500m 45%  1km 72%  unpaved 1.3 km  ferries 0  unverified 0.0 km
+  [  78.0 s] route coastal_gravel_ferry
+coastal_gravel_ferry     31.4 km   0.7 h  coverage 500m 45%  1km 72%  unpaved 1.3 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  82.0 s] route exploration
+exploration              28.6 km   0.8 h  coverage 500m 35%  1km 51%  unpaved 2.9 km  ferries 0  unverified 1.6 km
+ok: window 04
+	Command being timed: "python engine/build_region.py window regions/portugal/config.json work/portugal 04"
+	User time (seconds): 83.35
+	System time (seconds): 1.15
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:24.36
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2519580
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 676440
+	Voluntary context switches: 177
+	Involuntary context switches: 1000
+	Swaps: 0
+	File system inputs: 960
+	File system outputs: 2712
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/portugal/05/out/log.txt
+== window 05: Lagos to Sagres
+  [   0.0 s] loaded 39022 ways
+  [  44.1 s] shoreline
+  [  54.6 s] graph 275777 nodes, 540999 edges
+  [  57.3 s] 38 possible stops
+  [  58.2 s] route standard
+standard                 33.7 km   0.5 h  coverage 500m 1%  1km 5%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  59.3 s] route coastal_paved_land
+coastal_paved_land       39.7 km   0.9 h  coverage 500m 25%  1km 48%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  60.3 s] route coastal_paved_ferry
+coastal_paved_ferry      39.7 km   0.9 h  coverage 500m 25%  1km 48%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  61.3 s] route coastal_gravel_land
+coastal_gravel_land      47.6 km   1.3 h  coverage 500m 29%  1km 54%  unpaved 8.5 km  ferries 0  unverified 0.0 km
+  [  62.3 s] route coastal_gravel_ferry
+coastal_gravel_ferry     47.6 km   1.3 h  coverage 500m 29%  1km 54%  unpaved 8.5 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  63.5 s] route exploration
+exploration              48.3 km   2.5 h  coverage 500m 51%  1km 83%  unpaved 17.8 km  ferries 0  unverified 13.5 km
+ok: window 05
+	Command being timed: "python engine/build_region.py window regions/portugal/config.json work/portugal 05"
+	User time (seconds): 64.96
+	System time (seconds): 0.65
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:05.58
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1071256
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 290404
+	Voluntary context switches: 88
+	Involuntary context switches: 985
+	Swaps: 0
+	File system inputs: 952
+	File system outputs: 2672
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/portugal/06/out/log.txt
+== window 06: Sagres to Carrapateira
+  [   0.0 s] loaded 22021 ways
+  [  26.9 s] shoreline
+  [  32.4 s] graph 164768 nodes, 327740 edges
+  [  33.9 s] 29 possible stops
+  [  34.3 s] route standard
+standard                 24.5 km   0.4 h  coverage 500m 3%  1km 8%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  34.7 s] route coastal_paved_land
+coastal_paved_land       24.8 km   0.5 h  coverage 500m 2%  1km 6%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  35.0 s] route coastal_paved_ferry
+coastal_paved_ferry      24.8 km   0.5 h  coverage 500m 2%  1km 6%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  35.4 s] route coastal_gravel_land
+coastal_gravel_land      27.8 km   0.6 h  coverage 500m 13%  1km 18%  unpaved 5.6 km  ferries 0  unverified 0.0 km
+  [  35.8 s] route coastal_gravel_ferry
+coastal_gravel_ferry     27.8 km   0.6 h  coverage 500m 13%  1km 18%  unpaved 5.6 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  36.3 s] route exploration
+exploration              45.8 km   3.8 h  coverage 500m 41%  1km 74%  unpaved 35.2 km  ferries 0  unverified 24.9 km
+ok: window 06
+	Command being timed: "python engine/build_region.py window regions/portugal/config.json work/portugal 06"
+	User time (seconds): 37.34
+	System time (seconds): 0.37
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:37.62
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 655732
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 174690
+	Voluntary context switches: 27
+	Involuntary context switches: 1156
+	Swaps: 0
+	File system inputs: 944
+	File system outputs: 1280
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/portugal/07/out/log.txt
+== window 07: Carrapateira to Odeceixe
+  [   0.0 s] loaded 41762 ways
+  [  82.4 s] shoreline
+  [  97.4 s] graph 342878 nodes, 681008 edges
+  [ 100.5 s] 54 possible stops
+  [ 101.5 s] route standard
+standard                 35.4 km   0.5 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [ 102.9 s] route coastal_paved_land
+coastal_paved_land       40.7 km   0.8 h  coverage 500m 0%  1km 2%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [ 104.3 s] route coastal_paved_ferry
+coastal_paved_ferry      40.7 km   0.8 h  coverage 500m 0%  1km 2%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [ 106.0 s] route coastal_gravel_land
+coastal_gravel_land      40.7 km   0.8 h  coverage 500m 0%  1km 2%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [ 107.7 s] route coastal_gravel_ferry
+coastal_gravel_ferry     40.7 km   0.8 h  coverage 500m 0%  1km 2%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [ 109.6 s] route exploration
+exploration              52.2 km   3.3 h  coverage 500m 19%  1km 47%  unpaved 26.1 km  ferries 0  unverified 23.1 km
+ok: window 07
+	Command being timed: "python engine/build_region.py window regions/portugal/config.json work/portugal 07"
+	User time (seconds): 110.95
+	System time (seconds): 1.07
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:51.94
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1432416
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 384077
+	Voluntary context switches: 118
+	Involuntary context switches: 2080
+	Swaps: 0
+	File system inputs: 960
+	File system outputs: 1792
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/portugal/08/out/log.txt
+== window 08: Odeceixe to Vila Nova de Milfontes
+  [   0.0 s] loaded 35986 ways
+  [  54.8 s] shoreline
+  [  68.0 s] graph 378928 nodes, 756521 edges
+  [  70.6 s] 51 possible stops
+  [  71.6 s] route standard
+standard                 42.2 km   0.6 h  coverage 500m 0%  1km 3%  unpaved 0.1 km  ferries 0  unverified 0.0 km
+  [  72.6 s] route coastal_paved_land
+coastal_paved_land       47.9 km   0.9 h  coverage 500m 15%  1km 33%  unpaved 0.1 km  ferries 0  unverified 0.0 km
+  [  73.5 s] route coastal_paved_ferry
+coastal_paved_ferry      47.9 km   0.9 h  coverage 500m 15%  1km 33%  unpaved 0.1 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  74.5 s] route coastal_gravel_land
+coastal_gravel_land      48.0 km   1.3 h  coverage 500m 24%  1km 46%  unpaved 9.4 km  ferries 0  unverified 0.0 km
+  [  75.4 s] route coastal_gravel_ferry
+coastal_gravel_ferry     48.0 km   1.3 h  coverage 500m 24%  1km 46%  unpaved 9.4 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  77.0 s] route exploration
+exploration              51.6 km   2.7 h  coverage 500m 44%  1km 72%  unpaved 22.6 km  ferries 0  unverified 14.0 km
+ok: window 08
+	Command being timed: "python engine/build_region.py window regions/portugal/config.json work/portugal 08"
+	User time (seconds): 78.28
+	System time (seconds): 0.93
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:19.44
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1500292
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 401664
+	Voluntary context switches: 178
+	Involuntary context switches: 1996
+	Swaps: 0
+	File system inputs: 944
+	File system outputs: 1872
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/portugal/09/out/log.txt
+== window 09: Vila Nova de Milfontes to Sines
+  [   0.0 s] loaded 25996 ways
+  [  35.3 s] shoreline
+  [  49.3 s] graph 288971 nodes, 581240 edges
+  [  50.8 s] 38 possible stops
+  [  51.7 s] route standard
+standard                 35.6 km   0.6 h  coverage 500m 11%  1km 20%  unpaved 0.1 km  ferries 0  unverified 0.0 km
+  [  52.4 s] route coastal_paved_land
+coastal_paved_land       40.0 km   0.8 h  coverage 500m 34%  1km 49%  unpaved 0.1 km  ferries 0  unverified 0.0 km
+  [  53.1 s] route coastal_paved_ferry
+coastal_paved_ferry      40.0 km   0.8 h  coverage 500m 34%  1km 49%  unpaved 0.1 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  53.8 s] route coastal_gravel_land
+coastal_gravel_land      41.3 km   1.1 h  coverage 500m 38%  1km 58%  unpaved 9.4 km  ferries 0  unverified 0.0 km
+  [  54.5 s] route coastal_gravel_ferry
+coastal_gravel_ferry     41.3 km   1.1 h  coverage 500m 38%  1km 58%  unpaved 9.4 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  55.6 s] route exploration
+exploration              38.6 km   2.4 h  coverage 500m 65%  1km 86%  unpaved 20.8 km  ferries 0  unverified 16.8 km
+ok: window 09
+	Command being timed: "python engine/build_region.py window regions/portugal/config.json work/portugal 09"
+	User time (seconds): 57.16
+	System time (seconds): 0.48
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:57.73
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1031120
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 274713
+	Voluntary context switches: 150
+	Involuntary context switches: 2295
+	Swaps: 0
+	File system inputs: 952
+	File system outputs: 2160
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/portugal/10/out/log.txt
+== window 10: Sines to Comporta
+  [   0.0 s] loaded 119778 ways
+  [ 297.5 s] shoreline
+  [ 320.6 s] graph 601094 nodes, 1153117 edges
+  [ 329.2 s] 111 possible stops
+  [ 331.6 s] route standard
+standard                 57.2 km   0.8 h  coverage 500m 0%  1km 1%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [ 334.0 s] route coastal_paved_land
+coastal_paved_land       58.3 km   0.9 h  coverage 500m 0%  1km 4%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [ 338.8 s] route coastal_paved_ferry
+coastal_paved_ferry      58.3 km   0.9 h  coverage 500m 0%  1km 4%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [ 341.3 s] route coastal_gravel_land
+coastal_gravel_land      61.2 km   1.1 h  coverage 500m 0%  1km 4%  unpaved 3.3 km  ferries 0  unverified 0.0 km
+  [ 345.7 s] route coastal_gravel_ferry
+coastal_gravel_ferry     61.2 km   1.1 h  coverage 500m 0%  1km 4%  unpaved 3.3 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [ 349.1 s] route exploration
+exploration              84.3 km   6.4 h  coverage 500m 30%  1km 68%  unpaved 54.3 km  ferries 0  unverified 50.5 km
+Traceback (most recent call last):
+  File "/home/runner/work/motocoaster/motocoaster/engine/build_route.py", line 674, in <module>
+    main()
+  File "/home/runner/work/motocoaster/motocoaster/engine/build_route.py", line 666, in main
+    write_basemap(os.path.join(out_dir, "basemap.geojson"), sea, ways, proj, light)
+  File "/home/runner/work/motocoaster/motocoaster/engine/build_route.py", line 561, in write_basemap
+    feats.append({"type": "Feature", "geometry": json.loads(shapely.to_geojson(shapely.set_precision(sea_ll, 1e-5))),
+                                                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/shapely/decorators.py", line 77, in wrapped
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/shapely/_geometry.py", line 814, in set_precision
+    return lib.set_precision(geometry, grid_size, np.intc(mode), **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+shapely.errors.GEOSException: TopologyException: side location conflict at -9.10825 38.646550000000005. This can occur if the input geometry is invalid.
+!! failed: window 10
+Command exited with non-zero status 1
+	Command being timed: "python engine/build_region.py window regions/portugal/config.json work/portugal 10"
+	User time (seconds): 352.86
+	System time (seconds): 1.96
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 5:55.09
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 3281584
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 905627
+	Voluntary context switches: 501
+	Involuntary context switches: 5614
+	Swaps: 0
+	File system inputs: 952
+	File system outputs: 1664
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 1
+exit 1
+##### work/portugal/11/out/log.txt
+== window 11: Comporta to Setúbal
+  [   0.0 s] loaded 175407 ways
+  [ 254.5 s] shoreline
+  [ 272.9 s] graph 637273 nodes, 1168246 edges
+  [ 286.2 s] 139 possible stops
+  [ 289.3 s] route standard
+standard                 86.9 km   1.0 h  coverage 500m 0%  1km 4%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [ 292.4 s] route coastal_paved_land
+coastal_paved_land      101.9 km   1.9 h  coverage 500m 3%  1km 11%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [ 295.6 s] route coastal_paved_ferry
+coastal_paved_ferry     101.9 km   1.9 h  coverage 500m 3%  1km 11%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [ 299.1 s] route coastal_gravel_land
+coastal_gravel_land     101.6 km   1.9 h  coverage 500m 3%  1km 11%  unpaved 0.1 km  ferries 0  unverified 0.0 km
+  [ 302.7 s] route coastal_gravel_ferry
+coastal_gravel_ferry    101.6 km   1.9 h  coverage 500m 3%  1km 11%  unpaved 0.1 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [ 311.2 s] route exploration
+exploration             115.6 km   8.8 h  coverage 500m 22%  1km 30%  unpaved 70.4 km  ferries 0  unverified 69.8 km
+Traceback (most recent call last):
+  File "/home/runner/work/motocoaster/motocoaster/engine/build_route.py", line 674, in <module>
+    main()
+  File "/home/runner/work/motocoaster/motocoaster/engine/build_route.py", line 666, in main
+    write_basemap(os.path.join(out_dir, "basemap.geojson"), sea, ways, proj, light)
+  File "/home/runner/work/motocoaster/motocoaster/engine/build_route.py", line 561, in write_basemap
+    feats.append({"type": "Feature", "geometry": json.loads(shapely.to_geojson(shapely.set_precision(sea_ll, 1e-5))),
+                                                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/shapely/decorators.py", line 77, in wrapped
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/shapely/_geometry.py", line 814, in set_precision
+    return lib.set_precision(geometry, grid_size, np.intc(mode), **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+shapely.errors.GEOSException: TopologyException: side location conflict at -9.10825 38.646550000000005. This can occur if the input geometry is invalid.
+!! failed: window 11
+Command exited with non-zero status 1
+	Command being timed: "python engine/build_region.py window regions/portugal/config.json work/portugal 11"
+	User time (seconds): 316.03
+	System time (seconds): 2.81
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 5:19.18
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 5338076
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 1446916
+	Voluntary context switches: 617
+	Involuntary context switches: 5826
+	Swaps: 0
+	File system inputs: 952
+	File system outputs: 2640
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 1
+exit 1
+##### work/portugal/12/out/log.txt
+== window 12: Setúbal to Sesimbra
+  [   0.0 s] loaded 97748 ways
+  [ 216.4 s] shoreline
+  [ 228.0 s] graph 325169 nodes, 593480 edges
+  [ 235.4 s] 84 possible stops
+  [ 237.4 s] route standard
+standard                 30.0 km   0.4 h  coverage 500m 4%  1km 8%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [ 239.0 s] route coastal_paved_land
+coastal_paved_land       39.6 km   0.7 h  coverage 500m 35%  1km 70%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [ 240.8 s] route coastal_paved_ferry
+coastal_paved_ferry      39.6 km   0.7 h  coverage 500m 35%  1km 70%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [ 242.4 s] route coastal_gravel_land
+coastal_gravel_land      33.9 km   0.7 h  coverage 500m 35%  1km 70%  unpaved 4.0 km  ferries 0  unverified 0.0 km
+  [ 244.0 s] route coastal_gravel_ferry
+coastal_gravel_ferry     33.9 km   0.7 h  coverage 500m 35%  1km 70%  unpaved 4.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [ 245.9 s] route exploration
+exploration              32.0 km   1.1 h  coverage 500m 33%  1km 70%  unpaved 7.6 km  ferries 0  unverified 4.7 km
+Traceback (most recent call last):
+  File "/home/runner/work/motocoaster/motocoaster/engine/build_route.py", line 674, in <module>
+    main()
+  File "/home/runner/work/motocoaster/motocoaster/engine/build_route.py", line 666, in main
+    write_basemap(os.path.join(out_dir, "basemap.geojson"), sea, ways, proj, light)
+  File "/home/runner/work/motocoaster/motocoaster/engine/build_route.py", line 561, in write_basemap
+    feats.append({"type": "Feature", "geometry": json.loads(shapely.to_geojson(shapely.set_precision(sea_ll, 1e-5))),
+                                                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/shapely/decorators.py", line 77, in wrapped
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/shapely/_geometry.py", line 814, in set_precision
+    return lib.set_precision(geometry, grid_size, np.intc(mode), **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+shapely.errors.GEOSException: TopologyException: unable to assign free hole to a shell at -9.1932100000000005 38.4116
+!! failed: window 12
+Command exited with non-zero status 1
+	Command being timed: "python engine/build_region.py window regions/portugal/config.json work/portugal 12"
+	User time (seconds): 249.29
+	System time (seconds): 0.97
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 4:10.19
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1766480
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 498913
+	Voluntary context switches: 204
+	Involuntary context switches: 2040
+	Swaps: 0
+	File system inputs: 952
+	File system outputs: 1880
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 1
+exit 1
+##### work/portugal/13/out/log.txt
+== window 13: Sesimbra to Costa da Caparica
+  [   0.0 s] loaded 155378 ways
+  [ 101.7 s] shoreline
+  [ 113.8 s] graph 427444 nodes, 740607 edges
+  [ 123.2 s] 101 possible stops
+  [ 125.2 s] route standard
+standard                 35.0 km   0.4 h  coverage 500m 2%  1km 5%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [ 129.6 s] route coastal_paved_land
+coastal_paved_land       56.5 km   1.4 h  coverage 500m 2%  1km 5%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [ 132.3 s] route coastal_paved_ferry
+coastal_paved_ferry      56.3 km   2.0 h  coverage 500m 2%  1km 5%  unpaved 0.0 km  ferries 1  unverified 0.0 km
+  [ 134.7 s] route coastal_gravel_land
+coastal_gravel_land      60.0 km   1.6 h  coverage 500m 2%  1km 5%  unpaved 6.9 km  ferries 0  unverified 0.0 km
+  [ 137.4 s] route coastal_gravel_ferry
+coastal_gravel_ferry     59.8 km   2.2 h  coverage 500m 2%  1km 5%  unpaved 6.9 km  ferries 1  unverified 0.0 km
+  [ 139.7 s] route exploration
+exploration              56.7 km   3.5 h  coverage 500m 32%  1km 71%  unpaved 32.0 km  ferries 0  unverified 20.1 km
+Traceback (most recent call last):
+  File "/home/runner/work/motocoaster/motocoaster/engine/build_route.py", line 674, in <module>
+    main()
+  File "/home/runner/work/motocoaster/motocoaster/engine/build_route.py", line 666, in main
+    write_basemap(os.path.join(out_dir, "basemap.geojson"), sea, ways, proj, light)
+  File "/home/runner/work/motocoaster/motocoaster/engine/build_route.py", line 561, in write_basemap
+    feats.append({"type": "Feature", "geometry": json.loads(shapely.to_geojson(shapely.set_precision(sea_ll, 1e-5))),
+                                                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/shapely/decorators.py", line 77, in wrapped
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/shapely/_geometry.py", line 814, in set_precision
+    return lib.set_precision(geometry, grid_size, np.intc(mode), **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+shapely.errors.GEOSException: TopologyException: unable to assign free hole to a shell at -9.1509 38.429930000000006
+!! failed: window 13
+Command exited with non-zero status 1
+	Command being timed: "python engine/build_region.py window regions/portugal/config.json work/portugal 13"
+	User time (seconds): 144.22
+	System time (seconds): 1.30
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:25.47
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2943900
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 839017
+	Voluntary context switches: 188
+	Involuntary context switches: 2093
+	Swaps: 0
+	File system inputs: 952
+	File system outputs: 3632
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 1
+exit 1
+##### work/portugal/14/out/log.txt
+== window 14: Costa da Caparica to Lisbon (Belém)
+  [   0.0 s] loaded 129292 ways
+  [  18.9 s] shoreline
+  [  28.3 s] graph 333194 nodes, 559759 edges
+  [  37.7 s] 78 possible stops
+  [  39.4 s] route standard
+standard                 16.3 km   0.2 h  coverage 500m 1%  1km 10%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  43.7 s] route coastal_paved_land
+coastal_paved_land       22.9 km   0.5 h  coverage 500m 19%  1km 75%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  45.3 s] route coastal_paved_ferry
+coastal_paved_ferry      16.1 km   1.0 h  coverage 500m 28%  1km 78%  unpaved 0.0 km  ferries 1  unverified 0.0 km
+  [  48.0 s] route coastal_gravel_land
+coastal_gravel_land      22.9 km   0.5 h  coverage 500m 19%  1km 75%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  49.6 s] route coastal_gravel_ferry
+coastal_gravel_ferry     16.1 km   1.0 h  coverage 500m 28%  1km 78%  unpaved 0.0 km  ferries 1  unverified 0.0 km
+  [  52.5 s] route exploration
+exploration              24.4 km   0.7 h  coverage 500m 71%  1km 96%  unpaved 2.3 km  ferries 0  unverified 1.7 km
+Traceback (most recent call last):
+  File "/home/runner/work/motocoaster/motocoaster/engine/build_route.py", line 674, in <module>
+    main()
+  File "/home/runner/work/motocoaster/motocoaster/engine/build_route.py", line 666, in main
+    write_basemap(os.path.join(out_dir, "basemap.geojson"), sea, ways, proj, light)
+  File "/home/runner/work/motocoaster/motocoaster/engine/build_route.py", line 561, in write_basemap
+    feats.append({"type": "Feature", "geometry": json.loads(shapely.to_geojson(shapely.set_precision(sea_ll, 1e-5))),
+                                                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/shapely/decorators.py", line 77, in wrapped
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/shapely/_geometry.py", line 814, in set_precision
+    return lib.set_precision(geometry, grid_size, np.intc(mode), **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+shapely.errors.GEOSException: TopologyException: side location conflict at -9.10825 38.646550000000005. This can occur if the input geometry is invalid.
+!! failed: window 14
+Command exited with non-zero status 1
+	Command being timed: "python engine/build_region.py window regions/portugal/config.json work/portugal 14"
+	User time (seconds): 56.25
+	System time (seconds): 1.36
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:58.12
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2524628
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 703893
+	Voluntary context switches: 209
+	Involuntary context switches: 632
+	Swaps: 0
+	File system inputs: 960
+	File system outputs: 1640
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 1
+exit 1
+##### work/portugal/15/out/log.txt
+== window 15: Lisbon (Belém) to Cascais
+  [   0.0 s] loaded 162135 ways
+  [  70.9 s] shoreline
+  [  87.4 s] graph 464337 nodes, 802245 edges
+  [ 101.1 s] 116 possible stops
+  [ 104.4 s] route standard
+standard                 24.1 km   0.3 h  coverage 500m 35%  1km 40%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [ 106.6 s] route coastal_paved_land
+coastal_paved_land       22.8 km   0.4 h  coverage 500m 100%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [ 108.9 s] route coastal_paved_ferry
+coastal_paved_ferry      22.8 km   0.4 h  coverage 500m 100%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [ 111.1 s] route coastal_gravel_land
+coastal_gravel_land      22.8 km   0.4 h  coverage 500m 100%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [ 113.3 s] route coastal_gravel_ferry
+coastal_gravel_ferry     22.8 km   0.4 h  coverage 500m 100%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [ 115.5 s] route exploration
+exploration              22.8 km   0.4 h  coverage 500m 100%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+Traceback (most recent call last):
+  File "/home/runner/work/motocoaster/motocoaster/engine/build_route.py", line 674, in <module>
+    main()
+  File "/home/runner/work/motocoaster/motocoaster/engine/build_route.py", line 666, in main
+    write_basemap(os.path.join(out_dir, "basemap.geojson"), sea, ways, proj, light)
+  File "/home/runner/work/motocoaster/motocoaster/engine/build_route.py", line 561, in write_basemap
+    feats.append({"type": "Feature", "geometry": json.loads(shapely.to_geojson(shapely.set_precision(sea_ll, 1e-5))),
+                                                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/shapely/decorators.py", line 77, in wrapped
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/shapely/_geometry.py", line 814, in set_precision
+    return lib.set_precision(geometry, grid_size, np.intc(mode), **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+shapely.errors.GEOSException: TopologyException: side location conflict at -9.4735200000000006 38.752000000000002. This can occur if the input geometry is invalid.
+!! failed: window 15
+Command exited with non-zero status 1
+	Command being timed: "python engine/build_region.py window regions/portugal/config.json work/portugal 15"
+	User time (seconds): 120.92
+	System time (seconds): 1.40
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:02.26
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2986472
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 865696
+	Voluntary context switches: 241
+	Involuntary context switches: 2010
+	Swaps: 0
+	File system inputs: 944
+	File system outputs: 1408
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 1
+exit 1
+##### work/portugal/16/out/log.txt
+== window 16: Cascais to Ericeira
+  [   0.0 s] loaded 88519 ways
+  [  20.5 s] shoreline
+  [  36.2 s] graph 407045 nodes, 755161 edges
+  [  44.6 s] 111 possible stops
+  [  48.8 s] route standard
+standard                 37.3 km   0.5 h  coverage 500m 6%  1km 12%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  51.9 s] route coastal_paved_land
+coastal_paved_land       53.7 km   1.1 h  coverage 500m 44%  1km 57%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  55.0 s] route coastal_paved_ferry
+coastal_paved_ferry      53.7 km   1.1 h  coverage 500m 44%  1km 57%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  58.2 s] route coastal_gravel_land
+coastal_gravel_land      54.7 km   1.2 h  coverage 500m 46%  1km 60%  unpaved 3.0 km  ferries 0  unverified 0.0 km
+  [  61.5 s] route coastal_gravel_ferry
+coastal_gravel_ferry     54.7 km   1.2 h  coverage 500m 46%  1km 60%  unpaved 3.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  64.2 s] route exploration
+exploration              55.4 km   2.7 h  coverage 500m 61%  1km 89%  unpaved 20.4 km  ferries 0  unverified 15.9 km
+Traceback (most recent call last):
+  File "/home/runner/work/motocoaster/motocoaster/engine/build_route.py", line 674, in <module>
+    main()
+  File "/home/runner/work/motocoaster/motocoaster/engine/build_route.py", line 666, in main
+    write_basemap(os.path.join(out_dir, "basemap.geojson"), sea, ways, proj, light)
+  File "/home/runner/work/motocoaster/motocoaster/engine/build_route.py", line 561, in write_basemap
+    feats.append({"type": "Feature", "geometry": json.loads(shapely.to_geojson(shapely.set_precision(sea_ll, 1e-5))),
+                                                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/shapely/decorators.py", line 77, in wrapped
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/shapely/_geometry.py", line 814, in set_precision
+    return lib.set_precision(geometry, grid_size, np.intc(mode), **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+shapely.errors.GEOSException: TopologyException: side location conflict at -9.4735200000000006 38.752000000000002. This can occur if the input geometry is invalid.
+!! failed: window 16
+Command exited with non-zero status 1
+	Command being timed: "python engine/build_region.py window regions/portugal/config.json work/portugal 16"
+	User time (seconds): 67.63
+	System time (seconds): 1.47
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:09.29
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2560300
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 708343
+	Voluntary context switches: 287
+	Involuntary context switches: 1929
+	Swaps: 0
+	File system inputs: 960
+	File system outputs: 2792
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 1
+exit 1
+##### work/portugal/17/out/log.txt
+== window 17: Ericeira to Peniche
+  [   0.0 s] loaded 202252 ways
+  [  96.8 s] shoreline
+  [ 140.4 s] graph 838164 nodes, 1559186 edges
+  [ 159.6 s] 232 possible stops
+  [ 167.1 s] route standard
+standard                 58.2 km   0.9 h  coverage 500m 22%  1km 46%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [ 171.1 s] route coastal_paved_land
+coastal_paved_land       78.6 km   1.8 h  coverage 500m 48%  1km 88%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [ 177.4 s] route coastal_paved_ferry
+coastal_paved_ferry      78.6 km   1.8 h  coverage 500m 48%  1km 88%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [ 181.2 s] route coastal_gravel_land
+coastal_gravel_land      80.4 km   2.0 h  coverage 500m 58%  1km 96%  unpaved 13.6 km  ferries 0  unverified 0.0 km
+  [ 185.1 s] route coastal_gravel_ferry
+coastal_gravel_ferry     80.4 km   2.0 h  coverage 500m 58%  1km 96%  unpaved 13.6 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [ 189.9 s] route exploration
+exploration              82.3 km   3.5 h  coverage 500m 70%  1km 98%  unpaved 26.6 km  ferries 0  unverified 16.4 km
+Traceback (most recent call last):
+  File "/home/runner/work/motocoaster/motocoaster/engine/build_route.py", line 674, in <module>
+    main()
+  File "/home/runner/work/motocoaster/motocoaster/engine/build_route.py", line 666, in main
+    write_basemap(os.path.join(out_dir, "basemap.geojson"), sea, ways, proj, light)
+  File "/home/runner/work/motocoaster/motocoaster/engine/build_route.py", line 561, in write_basemap
+    feats.append({"type": "Feature", "geometry": json.loads(shapely.to_geojson(shapely.set_precision(sea_ll, 1e-5))),
+                                                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/shapely/decorators.py", line 77, in wrapped
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/shapely/_geometry.py", line 814, in set_precision
+    return lib.set_precision(geometry, grid_size, np.intc(mode), **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+shapely.errors.GEOSException: TopologyException: side location conflict at -9.4735200000000006 38.752000000000002. This can occur if the input geometry is invalid.
+!! failed: window 17
+Command exited with non-zero status 1
+	Command being timed: "python engine/build_region.py window regions/portugal/config.json work/portugal 17"
+	User time (seconds): 196.62
+	System time (seconds): 2.72
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 3:19.76
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 5197692
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 1353431
+	Voluntary context switches: 640
+	Involuntary context switches: 2391
+	Swaps: 0
+	File system inputs: 960
+	File system outputs: 3520
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 1
+exit 1
+##### work/portugal/18/out/log.txt
+== window 18: Peniche to Nazaré
+  [   0.0 s] loaded 93839 ways
+  [  22.7 s] shoreline
+  [  48.4 s] graph 824255 nodes, 1639049 edges
+  [  59.7 s] 204 possible stops
+  [  64.0 s] route standard
+standard                 62.8 km   0.7 h  coverage 500m 3%  1km 7%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  69.3 s] route coastal_paved_land
+coastal_paved_land       73.8 km   1.5 h  coverage 500m 39%  1km 75%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  74.3 s] route coastal_paved_ferry
+coastal_paved_ferry      73.8 km   1.5 h  coverage 500m 39%  1km 75%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  78.8 s] route coastal_gravel_land
+coastal_gravel_land      71.0 km   1.9 h  coverage 500m 46%  1km 85%  unpaved 10.0 km  ferries 0  unverified 0.0 km
+  [  83.4 s] route coastal_gravel_ferry
+coastal_gravel_ferry     71.0 km   1.9 h  coverage 500m 46%  1km 85%  unpaved 10.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  90.2 s] route exploration
+exploration              72.3 km   3.5 h  coverage 500m 57%  1km 91%  unpaved 28.5 km  ferries 0  unverified 15.7 km
+Traceback (most recent call last):
+  File "/home/runner/work/motocoaster/motocoaster/engine/build_route.py", line 674, in <module>
+    main()
+  File "/home/runner/work/motocoaster/motocoaster/engine/build_route.py", line 666, in main
+    write_basemap(os.path.join(out_dir, "basemap.geojson"), sea, ways, proj, light)
+  File "/home/runner/work/motocoaster/motocoaster/engine/build_route.py", line 561, in write_basemap
+    feats.append({"type": "Feature", "geometry": json.loads(shapely.to_geojson(shapely.set_precision(sea_ll, 1e-5))),
+                                                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/shapely/decorators.py", line 77, in wrapped
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/shapely/_geometry.py", line 814, in set_precision
+    return lib.set_precision(geometry, grid_size, np.intc(mode), **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+shapely.errors.GEOSException: TopologyException: unable to assign free hole to a shell at -9.3819100000000013 39.352680000000007
+!! failed: window 18
+Command exited with non-zero status 1
+	Command being timed: "python engine/build_region.py window regions/portugal/config.json work/portugal 18"
+	User time (seconds): 94.30
+	System time (seconds): 2.48
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:36.98
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 4550716
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 1224507
+	Voluntary context switches: 439
+	Involuntary context switches: 1970
+	Swaps: 0
+	File system inputs: 960
+	File system outputs: 3352
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 1
+exit 1
+##### work/portugal/19/out/log.txt
+== window 19: Nazaré to Figueira da Foz
+  [   0.0 s] loaded 118510 ways
+  [   2.7 s] shoreline
+  [  31.4 s] graph 1073586 nodes, 2143803 edges
+  [  44.1 s] 269 possible stops
+  [  49.3 s] route standard
+standard                 90.2 km   0.9 h  coverage 500m 0%  1km 2%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  52.5 s] route coastal_paved_land
+coastal_paved_land       84.5 km   1.6 h  coverage 500m 28%  1km 56%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  55.7 s] route coastal_paved_ferry
+coastal_paved_ferry      84.5 km   1.6 h  coverage 500m 28%  1km 56%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  58.8 s] route coastal_gravel_land
+coastal_gravel_land      86.6 km   2.1 h  coverage 500m 34%  1km 59%  unpaved 6.7 km  ferries 0  unverified 0.0 km
+  [  62.0 s] route coastal_gravel_ferry
+coastal_gravel_ferry     86.6 km   2.1 h  coverage 500m 34%  1km 59%  unpaved 6.7 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  65.6 s] route exploration
+exploration              93.6 km   5.7 h  coverage 500m 56%  1km 83%  unpaved 42.0 km  ferries 0  unverified 38.0 km
+ok: window 19
+	Command being timed: "python engine/build_region.py window regions/portugal/config.json work/portugal 19"
+	User time (seconds): 67.93
+	System time (seconds): 1.97
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:10.25
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 4789476
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 1301502
+	Voluntary context switches: 426
+	Involuntary context switches: 1165
+	Swaps: 0
+	File system inputs: 952
+	File system outputs: 4568
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/portugal/20/out/log.txt
+== window 20: Figueira da Foz to Costa Nova
+  [   0.0 s] loaded 97250 ways
+  [   1.2 s] shoreline
+  [  26.0 s] graph 709752 nodes, 1403126 edges
+  [  37.1 s] 268 possible stops
+  [  41.2 s] route standard
+standard                 67.7 km   0.8 h  coverage 500m 0%  1km 10%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  44.0 s] route coastal_paved_land
+coastal_paved_land       64.0 km   1.3 h  coverage 500m 31%  1km 55%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  46.9 s] route coastal_paved_ferry
+coastal_paved_ferry      64.0 km   1.3 h  coverage 500m 31%  1km 55%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  49.5 s] route coastal_gravel_land
+coastal_gravel_land      68.2 km   1.5 h  coverage 500m 32%  1km 56%  unpaved 7.3 km  ferries 0  unverified 0.0 km
+  [  52.4 s] route coastal_gravel_ferry
+coastal_gravel_ferry     68.2 km   1.5 h  coverage 500m 32%  1km 56%  unpaved 7.3 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  54.8 s] route exploration
+exploration              64.6 km   3.9 h  coverage 500m 67%  1km 99%  unpaved 29.6 km  ferries 0  unverified 28.4 km
+ok: window 20
+	Command being timed: "python engine/build_region.py window regions/portugal/config.json work/portugal 20"
+	User time (seconds): 56.96
+	System time (seconds): 1.71
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:58.88
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 3185280
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 890221
+	Voluntary context switches: 199
+	Involuntary context switches: 682
+	Swaps: 0
+	File system inputs: 960
+	File system outputs: 3080
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/portugal/21/out/log.txt
+== window 21: Costa Nova to Espinho
+  [   0.0 s] loaded 213435 ways
+  [   3.6 s] shoreline
+  [  35.7 s] graph 1044986 nodes, 2009330 edges
+  [  62.5 s] 450 possible stops
+  [  69.1 s] route standard
+standard                 64.6 km   0.6 h  coverage 500m 6%  1km 10%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  80.9 s] route coastal_paved_land
+coastal_paved_land       81.2 km   2.0 h  coverage 500m 18%  1km 36%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  85.8 s] route coastal_paved_ferry
+coastal_paved_ferry      60.7 km   2.0 h  coverage 500m 21%  1km 44%  unpaved 0.0 km  ferries 1  unverified 0.0 km
+  [  95.0 s] route coastal_gravel_land
+coastal_gravel_land      78.7 km   2.7 h  coverage 500m 19%  1km 36%  unpaved 12.3 km  ferries 0  unverified 0.0 km
+  [  99.7 s] route coastal_gravel_ferry
+coastal_gravel_ferry     61.8 km   2.1 h  coverage 500m 22%  1km 44%  unpaved 2.2 km  ferries 1  unverified 0.0 km
+  [ 120.7 s] route exploration
+exploration              79.9 km   4.9 h  coverage 500m 42%  1km 56%  unpaved 34.5 km  ferries 0  unverified 24.7 km
+ok: window 21
+	Command being timed: "python engine/build_region.py window regions/portugal/config.json work/portugal 21"
+	User time (seconds): 117.67
+	System time (seconds): 4.65
+	Percent of CPU this job got: 75%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:41.38
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 7288840
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 67369
+	Minor (reclaiming a frame) page faults: 1984238
+	Voluntary context switches: 75994
+	Involuntary context switches: 2727
+	Swaps: 0
+	File system inputs: 1340384
+	File system outputs: 6456
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/portugal/22/out/log.txt
+== window 22: Espinho to Porto (Foz do Douro)
+  [   0.0 s] loaded 121641 ways
+  [   2.2 s] shoreline
+  [  10.7 s] graph 341177 nodes, 617268 edges
+  [  17.9 s] 108 possible stops
+  [  19.8 s] route standard
+standard                 23.8 km   0.3 h  coverage 500m 4%  1km 21%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  22.7 s] route coastal_paved_land
+coastal_paved_land       25.2 km   0.6 h  coverage 500m 90%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  24.8 s] route coastal_paved_ferry
+coastal_paved_ferry      25.2 km   0.6 h  coverage 500m 90%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  26.8 s] route coastal_gravel_land
+coastal_gravel_land      25.2 km   0.6 h  coverage 500m 90%  1km 100%  unpaved 0.3 km  ferries 0  unverified 0.0 km
+  [  28.9 s] route coastal_gravel_ferry
+coastal_gravel_ferry     25.2 km   0.6 h  coverage 500m 90%  1km 100%  unpaved 0.3 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  31.2 s] route exploration
+exploration              25.2 km   0.6 h  coverage 500m 90%  1km 100%  unpaved 0.3 km  ferries 0  unverified 0.0 km
+ok: window 22
+	Command being timed: "python engine/build_region.py window regions/portugal/config.json work/portugal 22"
+	User time (seconds): 33.22
+	System time (seconds): 0.75
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:33.98
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2111016
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 604134
+	Voluntary context switches: 448
+	Involuntary context switches: 270
+	Swaps: 0
+	File system inputs: 944
+	File system outputs: 3264
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/portugal/23/out/log.txt
+== window 23: Porto (Foz do Douro) to Vila do Conde
+  [   0.0 s] loaded 225925 ways
+  [   7.2 s] shoreline
+  [  32.0 s] graph 943640 nodes, 1804112 edges
+  [  57.1 s] 467 possible stops
+  [  61.3 s] route standard
+standard                 28.1 km   0.3 h  coverage 500m 13%  1km 21%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  65.0 s] route coastal_paved_land
+coastal_paved_land       31.2 km   0.7 h  coverage 500m 69%  1km 87%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  68.7 s] route coastal_paved_ferry
+coastal_paved_ferry      31.2 km   0.7 h  coverage 500m 69%  1km 87%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  72.2 s] route coastal_gravel_land
+coastal_gravel_land      31.1 km   0.7 h  coverage 500m 69%  1km 87%  unpaved 0.3 km  ferries 0  unverified 0.0 km
+  [  75.9 s] route coastal_gravel_ferry
+coastal_gravel_ferry     31.1 km   0.7 h  coverage 500m 69%  1km 87%  unpaved 0.3 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  79.5 s] route exploration
+exploration              31.1 km   0.7 h  coverage 500m 69%  1km 87%  unpaved 0.3 km  ferries 0  unverified 0.0 km
+ok: window 23
+	Command being timed: "python engine/build_region.py window regions/portugal/config.json work/portugal 23"
+	User time (seconds): 83.58
+	System time (seconds): 1.83
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:25.62
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 4905780
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 1272683
+	Voluntary context switches: 773
+	Involuntary context switches: 762
+	Swaps: 0
+	File system inputs: 944
+	File system outputs: 4424
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/portugal/24/out/log.txt
+== window 24: Vila do Conde to Viana do Castelo
+  [   0.0 s] loaded 185668 ways
+  [   0.6 s] shoreline
+Traceback (most recent call last):
+  File "/home/runner/work/motocoaster/motocoaster/engine/build_route.py", line 674, in <module>
+    main()
+  File "/home/runner/work/motocoaster/motocoaster/engine/build_route.py", line 613, in main
+    shore = substring(shore_full, s0, s1)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/shapely/ops.py", line 655, in substring
+    vertex_list = [tuple(*start_point.coords)]
+                          ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'coords'
+!! failed: window 24
+Command exited with non-zero status 1
+	Command being timed: "python engine/build_region.py window regions/portugal/config.json work/portugal 24"
+	User time (seconds): 3.09
+	System time (seconds): 0.40
+	Percent of CPU this job got: 104%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:03.34
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 826248
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 254581
+	Voluntary context switches: 26
+	Involuntary context switches: 202
+	Swaps: 0
+	File system inputs: 960
+	File system outputs: 232
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 1
+exit 1
+##### work/portugal/25/out/log.txt
+== window 25: Viana do Castelo to Caminha
+  [   0.0 s] loaded 52361 ways
+  [   0.1 s] shoreline
+Traceback (most recent call last):
+  File "/home/runner/work/motocoaster/motocoaster/engine/build_route.py", line 674, in <module>
+    main()
+  File "/home/runner/work/motocoaster/motocoaster/engine/build_route.py", line 613, in main
+    shore = substring(shore_full, s0, s1)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/shapely/ops.py", line 655, in substring
+    vertex_list = [tuple(*start_point.coords)]
+                          ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'coords'
+!! failed: window 25
+Command exited with non-zero status 1
+	Command being timed: "python engine/build_region.py window regions/portugal/config.json work/portugal 25"
+	User time (seconds): 1.12
+	System time (seconds): 0.16
+	Percent of CPU this job got: 116%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:01.10
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 340344
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 99292
+	Voluntary context switches: 25
+	Involuntary context switches: 81
+	Swaps: 0
+	File system inputs: 952
+	File system outputs: 232
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 1
+exit 1
+standard                 607.1 km    7.4 h  1km 8%  ferries 0  stops 148
+coastal_paved_land       677.1 km   14.4 h  1km 47%  ferries 0  stops 151
+coastal_paved_ferry      656.6 km   14.3 h  1km 48%  ferries 1  stops 129
+coastal_gravel_land      694.2 km   17.1 h  1km 50%  ferries 0  stops 148
+coastal_gravel_ferry     677.3 km   16.5 h  1km 51%  ferries 1  stops 129
+exploration              722.9 km   36.8 h  1km 73%  ferries 0  stops -
+windows failed: ['10', '11', '12', '13', '14', '15', '16', '17', '18', '24', '25']
+wrote outputs/portugal/map.html (6373 KB)

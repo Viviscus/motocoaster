@@ -1,0 +1,21 @@
+{
+ "id": "portugal",
+ "name": "Portugal: Vila Real de Santo António to Caminha",
+ "start": {
+  "name": "Vila Real de Santo António",
+  "lat": 37.1946,
+  "lon": -7.4167
+ },
+ "end": {
+  "name": "Caminha",
+  "lat": 41.8745,
+  "lon": -8.8381
+ },
+ "projected_crs": "EPSG:32629",
+ "bbox": {
+  "south": 36.6086,
+  "north": 42.274499999999996,
+  "west": -10.0215,
+  "east": -6.8167
+ }
+}
