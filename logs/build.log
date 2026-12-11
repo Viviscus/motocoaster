@@ -368,3 +368,37 @@ coastal_gravel_ferry     19.7 km   1.2 h  coverage 500m 10%  1km 23%  unpaved 0.
   [  26.5 s] route exploration
 exploration             116.8 km   8.8 h  coverage 500m 23%  1km 32%  unpaved 70.6 km  ferries 0  unverified 69.8 km
 wrote outputs/portugal-02/map.html (2401 KB)
+  [   0.0 s] loaded 4814 ways
+  [   5.0 s] shoreline
+  [   6.2 s] graph 40236 nodes, 81792 edges
+  [   6.5 s] 10 possible stops
+  [   6.6 s] route standard
+standard                 38.6 km   0.6 h  coverage 500m 1%  1km 6%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   6.8 s] route coastal_paved_land
+coastal_paved_land       37.7 km   0.8 h  coverage 500m 21%  1km 42%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   6.9 s] route coastal_paved_ferry
+coastal_paved_ferry      37.7 km   0.8 h  coverage 500m 21%  1km 42%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [   7.0 s] route coastal_gravel_land
+coastal_gravel_land      41.6 km   1.2 h  coverage 500m 33%  1km 60%  unpaved 8.6 km  ferries 0  unverified 0.0 km
+  [   7.2 s] route coastal_gravel_ferry
+coastal_gravel_ferry     41.6 km   1.2 h  coverage 500m 33%  1km 60%  unpaved 8.6 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [   7.3 s] route exploration
+exploration              43.7 km   2.7 h  coverage 500m 68%  1km 96%  unpaved 22.6 km  ferries 0  unverified 16.5 km
+wrote outputs/portugal-01/map.html (764 KB)
+  [   0.0 s] loaded 25238 ways
+  [  24.3 s] shoreline
+  [  29.1 s] graph 148805 nodes, 285707 edges
+  [  30.9 s] 29 possible stops
+  [  31.7 s] route standard
+standard                 88.2 km   1.0 h  coverage 500m 2%  1km 6%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  32.7 s] route coastal_paved_land
+coastal_paved_land      103.7 km   1.9 h  coverage 500m 4%  1km 12%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  33.3 s] route coastal_paved_ferry
+coastal_paved_ferry      19.7 km   1.2 h  coverage 500m 10%  1km 23%  unpaved 0.0 km  ferries 1  unverified 0.0 km
+  [  34.4 s] route coastal_gravel_land
+coastal_gravel_land     103.2 km   1.9 h  coverage 500m 4%  1km 12%  unpaved 0.3 km  ferries 0  unverified 0.0 km
+  [  34.9 s] route coastal_gravel_ferry
+coastal_gravel_ferry     19.7 km   1.2 h  coverage 500m 10%  1km 23%  unpaved 0.0 km  ferries 1  unverified 0.0 km
+  [  38.2 s] route exploration
+exploration             116.8 km   8.8 h  coverage 500m 23%  1km 32%  unpaved 70.6 km  ferries 0  unverified 69.8 km
+wrote outputs/portugal-02/map.html (2401 KB)
