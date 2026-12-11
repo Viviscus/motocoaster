@@ -185,6 +185,23 @@ def build_shoreline(coast_ways, bbox_poly, proj):
     return sea, gen_sea, shore
 
 
+def nearest_distance(points, line):
+    """Distance from each point to a (multi)line, via a spatial index of its segments.
+    Same result as shapely.distance(points, line), but fast for long, intricate lines."""
+    parts = line.geoms if hasattr(line, "geoms") else [line]
+    segs = []
+    for part in parts:
+        c = np.asarray(part.coords)
+        if len(c) >= 2:
+            segs.append(np.stack([c[:-1], c[1:]], axis=1))
+    segs = shapely.linestrings(np.concatenate(segs))
+    tree = shapely.STRtree(segs)
+    idx, dist = tree.query_nearest(points, return_distance=True, all_matches=False)
+    out = np.full(len(points), np.inf)
+    out[idx[0]] = dist
+    return out
+
+
 # ---------------------------------------------------------------- graph
 def ferry_allowed(tags):
     """A ferry is used only if it explicitly carries motor vehicles."""
@@ -256,7 +273,7 @@ def build_graph(ways, barrier_nodes, proj, shore, ferry_ways=()):
     unclear = {n["id"] for n in barrier_nodes
                if n.get("tags", {}).get("barrier") in BARRIER_UNCLEAR and access_value(n["tags"]) not in ALLOWING}
     mids = shapely.points(np.array([e["mid"] for e in edges]))
-    dists = shapely.distance(mids, shore)
+    dists = nearest_distance(mids, shore)
     for e, d in zip(edges, dists):
         if e["u"] in blocked or e["v"] in blocked:
             continue
@@ -441,7 +458,7 @@ def metrics(G, path, groups, shore_pts, variant):
     crossings = sum(e.get("terminal", 0) for e in edges if e["cls"] == "ferry") // 2
     hours = sum(e["length"] / 1000 / (SPEED_KMH.get(e["cls"], 30) * (0.6 if e["unpaved"] else 1)) for e in edges)
     hours += crossings * SETTINGS["ferry_wait_h"]
-    d_shore = shapely.distance(shore_pts, line)
+    d_shore = nearest_distance(shore_pts, line)
     by_class, by_status = {}, {}
     for e in edges:
         by_class[e["cls"]] = by_class.get(e["cls"], 0) + e["length"] / 1000
