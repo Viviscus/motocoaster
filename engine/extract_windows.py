@@ -9,6 +9,7 @@ import json
 import os
 import subprocess
 import sys
+import time
 
 import osmium
 
@@ -64,12 +65,21 @@ def main():
     cfg_path, pbf, out_dir = sys.argv[1:4]
     cfg = json.load(open(cfg_path))
     os.makedirs(out_dir, exist_ok=True)
-    for wid, p, q, b in windows(cfg):
+    wins = list(windows(cfg))
+    cut_dir = os.path.join(out_dir, "_cut")
+    os.makedirs(cut_dir, exist_ok=True)
+    # one pass over the country file for all windows
+    ext = {"directory": cut_dir, "extracts": [
+        {"output": f"{wid}.pbf", "bbox": [b["west"], b["south"], b["east"], b["north"]]} for wid, _, _, b in wins]}
+    json.dump(ext, open(os.path.join(cut_dir, "extracts.json"), "w"))
+    t0 = time.time()
+    subprocess.run(["osmium", "extract", "-c", os.path.join(cut_dir, "extracts.json"), "-s", "complete_ways",
+                    pbf, "--overwrite", "-q"], check=True)
+    print(f"cut {len(wins)} windows in {time.time() - t0:.0f} s", flush=True)
+    for wid, p, q, b in wins:
         wdir = os.path.join(out_dir, wid)
         os.makedirs(wdir, exist_ok=True)
-        cut, filt = os.path.join(wdir, "cut.pbf"), os.path.join(wdir, "filtered.pbf")
-        subprocess.run(["osmium", "extract", "-b", f"{b['west']},{b['south']},{b['east']},{b['north']}",
-                        "-s", "complete_ways", pbf, "-o", cut, "--overwrite", "-q"], check=True)
+        cut, filt = os.path.join(cut_dir, f"{wid}.pbf"), os.path.join(wdir, "filtered.pbf")
         subprocess.run(["osmium", "tags-filter", cut, "w/highway", "w/natural=coastline", "w/route=ferry",
                         "n/barrier", "n/place", "nwr/tourism", "nwr/amenity", "-o", filt, "--overwrite", "-q"], check=True)
         h = Collect()
@@ -81,6 +91,8 @@ def main():
         os.remove(filt)
         n_ways = sum(1 for e in h.el if e["type"] == "way" and "geometry" in e)
         print(f"window {wid} {p['name']} -> {q['name']}: {n_ways} ways", flush=True)
+    os.remove(os.path.join(cut_dir, "extracts.json"))
+    os.rmdir(cut_dir)
 
 
 if __name__ == "__main__":

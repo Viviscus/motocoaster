@@ -584,7 +584,12 @@ def main():
             dense.append(proj.xy(x1 + (x2 - x1) * k / 50, y1 + (y2 - y1) * k / 50))
     bbox_poly = Polygon(dense)
 
+    import time
+    t0 = time.time()
+    tick = lambda label: print(f"  [{time.time() - t0:6.1f} s] {label}", flush=True)
+    tick(f"loaded {len(ways)} ways")
     sea, gen_sea, shore_full = build_shoreline(coast_ways, bbox_poly, proj)
+    tick("shoreline")
     start_xy = proj.xy(config["start"]["lon"], config["start"]["lat"])
     end_xy = proj.xy(config["end"]["lon"], config["end"]["lat"])
     s0, s1 = sorted([shore_full.project(Point(start_xy)), shore_full.project(Point(end_xy))])
@@ -594,6 +599,7 @@ def main():
 
     ferry_ways = [w for w in ways if w.get("tags", {}).get("route") == "ferry"]
     G = build_graph(ways, barrier_nodes, proj, shore_full, ferry_ways)
+    tick(f"graph {G.number_of_nodes()} nodes, {G.number_of_edges()} edges")
     os.makedirs(out_dir, exist_ok=True)
     all_features, all_metrics = [], {}
     for f in os.listdir(out_dir):
@@ -603,12 +609,14 @@ def main():
     snap_nodes = main_network(G)
     places = select_places(raw["elements"], proj)
     reach = town_reach(G, places, proj, snap_nodes)
+    tick(f"{len(reach)} possible stops")
     lines = {}
     for spec in VARIANTS:
         variant = spec["name"]
         a, da = nearest_node(G, start_xy, spec["allowed"] - {"unverified"}, snap_nodes)
         z, dz = nearest_node(G, end_xy, spec["allowed"] - {"unverified"}, snap_nodes)
         path = nx.shortest_path(G, a, z, weight=edge_cost(spec))
+        tick(f"route {variant}")
         groups = group_by_way(path_edges(G, path), G, path, proj)
         m = metrics(G, path, groups, shore_pts, variant)
         m["snap_distance_m"] = {"start": round(da), "end": round(dz)}

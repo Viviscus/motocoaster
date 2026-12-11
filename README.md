@@ -35,4 +35,4 @@ Open `outputs/portugal-01/map.html` in a browser.
 
 ## Whole regions
 
-`regions/<name>/config.json` lists anchor towns along the coast. The `Build region` workflow downloads the country map file, cuts one window per pair of neighbouring anchors (`engine/extract_windows.py`), computes each window and joins them into one continuous route per version (`engine/build_region.py`). Results go to `outputs/<name>/`; the raw window data goes to the `data-cache` branch.
+`regions/<name>/config.json` lists anchor towns along the coast. The `Build region` workflow downloads the country map file and cuts one window per pair of neighbouring anchors in one pass (`engine/extract_windows.py`), computes all windows in parallel (`engine/build_region.py window`), then joins them into one continuous route per version (`engine/build_region.py join`). Results and per-window logs go to `outputs/<name>/` and `logs/`.

@@ -17,14 +17,17 @@ concurrency:
   group: region
   cancel-in-progress: true
 
+env:
+  REGION: portugal
+
 jobs:
-  portugal:
+  prepare:
     runs-on: ubuntu-latest
-    timeout-minutes: 330
+    timeout-minutes: 60
+    outputs:
+      wids: ${{ steps.list.outputs.wids }}
     steps:
       - uses: actions/checkout@v4
-        with:
-          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -32,36 +35,82 @@ jobs:
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq osmium-tool
           pip install -r requirements.txt osmium
-      - name: Download Portugal map data
+      - name: Download map data and cut windows
+        run: |
+          url=$(python -c "import json;print(json.load(open('regions/$REGION/config.json'))['pbf_url'])")
+          curl -sSL --retry 5 -o /tmp/country.osm.pbf "$url"
+          ls -lh /tmp/country.osm.pbf
+          python engine/extract_windows.py regions/$REGION/config.json /tmp/country.osm.pbf work/$REGION
+      - id: list
+        run: echo "wids=$(python -c "import json;c=json.load(open('regions/$REGION/config.json'));print(json.dumps([f'{i:02d}' for i in range(len(c['anchors'])-1)]))")" >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: windows-input
+          path: work/${{ env.REGION }}
+          retention-days: 7
+
+  window:
+    needs: prepare
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        wid: ${{ fromJson(needs.prepare.outputs.wids) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - uses: actions/download-artifact@v4
+        with:
+          name: windows-input
+          path: work/${{ env.REGION }}
+      - name: Compute window ${{ matrix.wid }}
+        run: |
+          mkdir -p work/$REGION/${{ matrix.wid }}/out
+          set -o pipefail
+          /usr/bin/time -v python engine/build_region.py window regions/$REGION/config.json work/$REGION ${{ matrix.wid }} 2>&1 | tee work/$REGION/${{ matrix.wid }}/out/log.txt
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: out-${{ matrix.wid }}
+          path: work/${{ env.REGION }}/${{ matrix.wid }}/out
+          retention-days: 7
+
+  join:
+    needs: window
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: out-*
+          path: work/outs
+      - name: Join windows
         run: |
           mkdir -p logs
-          curl -sSL --retry 5 -o /tmp/portugal.osm.pbf "$(python -c "import json;print(json.load(open('regions/portugal/config.json'))['pbf_url'])")"
-          ls -lh /tmp/portugal.osm.pbf | tee logs/region-portugal.log
-      - name: Cut windows
-        run: |
-          set -o pipefail
-          python engine/extract_windows.py regions/portugal/config.json /tmp/portugal.osm.pbf work/portugal 2>&1 | tee -a logs/region-portugal.log
-      - name: Compute and join
-        run: |
-          set -o pipefail
-          python engine/build_region.py regions/portugal/config.json work/portugal outputs/portugal 2>&1 | tee -a logs/region-portugal.log
-          python engine/make_map.py outputs/portugal/page_config.json outputs/portugal 2>&1 | tee -a logs/region-portugal.log
+          for d in work/outs/out-*; do wid=${d##*/out-}; mkdir -p work/$REGION/$wid; mv "$d" work/$REGION/$wid/out; done
+          : > logs/region-$REGION.log
+          for f in work/$REGION/*/out/log.txt; do echo "##### $f" >> logs/region-$REGION.log; grep -v "^\s*$" "$f" | tail -60 >> logs/region-$REGION.log; done
+          python engine/build_region.py join regions/$REGION/config.json work/$REGION outputs/$REGION 2>&1 | tee -a logs/region-$REGION.log
+          python engine/make_map.py outputs/$REGION/page_config.json outputs/$REGION 2>&1 | tee -a logs/region-$REGION.log
       - name: Commit results and log
         if: always()
         run: |
           git config user.name "motocoaster-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add outputs/portugal logs || true
-          git commit -m "Update Portugal region [skip ci]" || echo "nothing to commit"
+          git add outputs/$REGION logs || true
+          git commit -m "Update $REGION region [skip ci]" || echo "nothing to commit"
           git pull --rebase -X theirs origin main || true
           git push
-      - name: Save window data to the data-cache branch
-        if: always()
-        run: |
-          cd work
-          git init -q -b data-cache
-          git config user.name "motocoaster-bot"
-          git config user.email "actions@users.noreply.github.com"
-          git add -A
-          git commit -qm "Window data for $(date -u +%F)"
-          git push -fq "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" data-cache

@@ -39,27 +39,48 @@ def write_gpx(path, name, coords):
         f.write("  </trkseg></trk>\n</gpx>\n")
 
 
+def window_config(cfg, work_dir, wid):
+    w = json.load(open(os.path.join(work_dir, wid, "window.json")))
+    return {"id": f"{cfg['id']}-{wid}", "name": f"{w['start']['name']} to {w['end']['name']}",
+            "bbox": w["bbox"], "start": w["start"], "end": w["end"], "projected_crs": cfg["projected_crs"]}
+
+
+def compute_window(cfg, work_dir, wid):
+    wout = os.path.join(work_dir, wid, "out")
+    os.makedirs(wout, exist_ok=True)
+    wcfg = window_config(cfg, work_dir, wid)
+    wcfg_path = os.path.join(wout, "config.json")
+    json.dump(wcfg, open(wcfg_path, "w"), indent=1, ensure_ascii=False)
+    print(f"== window {wid}: {wcfg['name']}", flush=True)
+    r = subprocess.run([sys.executable, os.path.join(HERE, "build_route.py"), wcfg_path,
+                        os.path.join(work_dir, wid), wout, "--light"])
+    ok = r.returncode == 0 and os.path.exists(os.path.join(wout, "lines.json"))
+    open(os.path.join(wout, "STATUS"), "w").write("ok" if ok else "failed")
+    print(f"{'ok' if ok else '!! failed'}: window {wid}", flush=True)
+    return ok
+
+
 def main():
-    cfg_path, work_dir, out_dir = sys.argv[1:4]
+    mode = sys.argv[1]
+    if mode == "window":  # build_region.py window <cfg> <work_dir> <wid>
+        cfg = json.load(open(sys.argv[2]))
+        sys.exit(0 if compute_window(cfg, sys.argv[3], sys.argv[4]) else 1)
+    if mode == "all":  # build_region.py all <cfg> <work_dir> <out_dir>: compute every window, then join
+        cfg = json.load(open(sys.argv[2]))
+        for wid in sorted(d for d in os.listdir(sys.argv[3]) if os.path.exists(os.path.join(sys.argv[3], d, "window.json"))):
+            compute_window(cfg, sys.argv[3], wid)
+    join(*sys.argv[2:5])
+
+
+def join(cfg_path, work_dir, out_dir):
     cfg = json.load(open(cfg_path))
-    wins = sorted(d for d in os.listdir(work_dir) if os.path.exists(os.path.join(work_dir, d, "window.json")))
     os.makedirs(out_dir, exist_ok=True)
     done = []
-    for wid in wins:
-        w = json.load(open(os.path.join(work_dir, wid, "window.json")))
-        wout = os.path.join(work_dir, wid, "out")
-        os.makedirs(wout, exist_ok=True)
-        wcfg = {"id": f"{cfg['id']}-{wid}", "name": f"{w['start']['name']} to {w['end']['name']}",
-                "bbox": w["bbox"], "start": w["start"], "end": w["end"], "projected_crs": cfg["projected_crs"]}
-        wcfg_path = os.path.join(wout, "config.json")
-        json.dump(wcfg, open(wcfg_path, "w"), indent=1, ensure_ascii=False)
-        print(f"== window {wid}: {wcfg['name']}", flush=True)
-        r = subprocess.run([sys.executable, os.path.join(HERE, "build_route.py"), wcfg_path,
-                            os.path.join(work_dir, wid), wout, "--light"])
-        if r.returncode != 0:
-            print(f"!! window {wid} failed", flush=True)
-            continue
-        done.append((wid, wcfg, wout))
+    for wid in sorted(os.listdir(work_dir)):
+        st = os.path.join(work_dir, wid, "out", "STATUS")
+        if os.path.exists(st) and open(st).read() == "ok":
+            done.append((wid, json.load(open(os.path.join(work_dir, wid, "out", "config.json"))),
+                         os.path.join(work_dir, wid, "out")))
 
     # ---- join
     lines = {v: {"coords": [], "km": [], "h": [], "ferry_ends": [], "stops": []} for v in ROUTE_VARIANTS}
