@@ -1,4 +1,4 @@
-"""Write a self-contained interactive map page for one benchmark.
+"""Write a self-contained interactive map page for one benchmark or region.
 
 Usage: python engine/make_map.py benchmarks/portugal-01/config.json outputs/portugal-01
 """
