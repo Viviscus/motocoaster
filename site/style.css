@@ -31,7 +31,7 @@ a { color: inherit; }
 
 /* ---------- brand */
 .wordmark { display: inline-flex; align-items: center; gap: 10px; font-weight: 800; font-size: 30px; letter-spacing: -.01em; text-decoration: none; color: var(--paper); line-height: 1; }
-.wordmark .mark { width: 52px; height: 46px; flex: none; margin: -4px 0; }
+.wordmark .mark { width: 50px; height: 50px; flex: none; }
 .tagline { margin: 8px 0 0; font-size: 15px; color: var(--muted); max-width: 30ch; }
 
 /* ---------- controls */
