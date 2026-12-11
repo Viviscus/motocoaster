@@ -12,7 +12,7 @@ sequence,osm_way,osm_link,name,ref,highway,surface,unpaved,smoothness,access_sta
 11,104984120,https://www.openstreetmap.org/way/104984120,,,service,asphalt,False,,public,public road,158,38.521829,-8.887171,38.521773,-8.885401,152
 12,1191836463,https://www.openstreetmap.org/way/1191836463,,,service,,False,,public,public road,23,38.521773,-8.885401,38.521729,-8.885153,157
 13,140075641,https://www.openstreetmap.org/way/140075641,,,service,,False,,public,public road,35,38.521729,-8.885153,38.521419,-8.885183,139
-14,156520107,https://www.openstreetmap.org/way/156520107,Setúbal (Doca do Comércio) – Tróia (Cais Sul),,ferry,,False,,public,ferry carrying motor vehicles,6685,38.521419,-8.885183,38.467326,-8.863070,653
+14,156520107,https://www.openstreetmap.org/way/156520107,Ferry terminal,,ferry_link,,False,,public,boarding a ferry,6687,38.521419,-8.885183,38.467326,-8.863070,653
 15,156520090,https://www.openstreetmap.org/way/156520090,,,service,asphalt,False,,public,public road,51,38.467326,-8.863070,38.466955,-8.862865,13
 16,156520083,https://www.openstreetmap.org/way/156520083,,,service,asphalt,False,,public,public road,207,38.466955,-8.862865,38.465644,-8.864478,124
 17,340661110,https://www.openstreetmap.org/way/340661110,,,service,sett,False,,public,public road,262,38.465644,-8.864478,38.464333,-8.866630,309

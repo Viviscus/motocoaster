@@ -245,7 +245,8 @@
       "service": 1.45,
       "tertiary": 0.24,
       "primary": 0.1,
-      "residential": 0.06
+      "residential": 0.06,
+      "ferry_link": 0.0
     },
     "km_by_access_status": {
       "public": 19.71
@@ -433,7 +434,8 @@
       "service": 1.45,
       "tertiary": 0.24,
       "primary": 0.1,
-      "residential": 0.06
+      "residential": 0.06,
+      "ferry_link": 0.0
     },
     "km_by_access_status": {
       "public": 19.71
