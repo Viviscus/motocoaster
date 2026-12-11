@@ -83,7 +83,7 @@ def join(cfg_path, work_dir, out_dir):
                          os.path.join(work_dir, wid, "out")))
 
     # ---- join
-    lines = {v: {"coords": [], "km": [], "h": [], "ferry_ends": [], "stops": []} for v in ROUTE_VARIANTS}
+    lines = {v: {"coords": [], "km": [], "h": [], "ferry_ends": [], "unpaved_km": [], "stops": []} for v in ROUTE_VARIANTS}
     feats, base, agg, inland, failed = [], [], {v: None for v in ALL_VARIANTS}, [], []
     shore_feats = []
     expected = {f"{i:02d}" for i in range(len(cfg["anchors"]) - 1)}
@@ -97,6 +97,7 @@ def join(cfg_path, work_dir, out_dir):
             off_km = L["km"][-1] if L["km"] else 0
             off_h = L["h"][-1] if L["h"] else 0
             off_f = L["ferry_ends"][-1] if L["ferry_ends"] else 0
+            off_u = L["unpaved_km"][-1] if L["unpaved_km"] else 0
             skip = 1 if L["coords"] else 0
             base_idx = len(L["coords"]) - skip
             names = {st["name"] for st in L["stops"]}
@@ -109,6 +110,7 @@ def join(cfg_path, work_dir, out_dir):
             L["km"] += [round(x + off_km, 3) for x in src["km"][skip:]]
             L["h"] += [round(x + off_h, 3) for x in src["h"][skip:]]
             L["ferry_ends"] += [x + off_f for x in src["ferry_ends"][skip:]]
+            L["unpaved_km"] += [round(x + off_u, 3) for x in src.get("unpaved_km", [0] * len(src["km"]))[skip:]]
         for v in ALL_VARIANTS:
             m = wm[v]
             a = agg[v] or {"length_km": 0, "riding_time_h": 0, "km_unpaved": 0, "ferry_crossings": 0,
@@ -165,12 +167,14 @@ def join(cfg_path, work_dir, out_dir):
         if v.startswith("coastal_") and "same_as" not in metrics[v]:
             label = f"{'paved' if 'paved' in v else 'gravel allowed'}, {'with ferries' if 'ferry' in v else 'no ferries'}"
             write_gpx(os.path.join(out_dir, f"{v}.gpx"), f"Motocoaster {cfg['name']} ({label})", L["coords"])
-        keep = simplify_keep(L["coords"], 0.00012, [st["idx"] for st in L["stops"]])
+        keep = simplify_keep(L["coords"], 0.00005, [st["idx"] for st in L["stops"]])  # about 5 m
         remap = {i: k for k, i in enumerate(keep)}
         slim[v] = {"coords": [L["coords"][i] for i in keep], "km": [L["km"][i] for i in keep],
                    "h": [L["h"][i] for i in keep], "ferry_ends": [L["ferry_ends"][i] for i in keep],
+                   "unpaved_km": [L["unpaved_km"][i] for i in keep],
                    "stops": [dict(st, idx=remap[st["idx"]],
-                                  conn=[st["conn"][0], st["conn"][-1]] if len(st["conn"]) > 1 else st["conn"])
+                                  conn=[list(c) for c in LineString(st["conn"]).simplify(0.00005).coords]
+                                  if len(st["conn"]) > 1 else st["conn"])
                              for st in L["stops"]]}
         if "same_as" not in metrics[v]:
             feats.append({"type": "Feature", "geometry": {"type": "LineString", "coordinates": slim[v]["coords"]},

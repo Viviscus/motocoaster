@@ -394,7 +394,7 @@ def select_places(elements, proj):
 
 def route_line(G, path, proj):
     """Route as one polyline with cumulative km, hours and ferry crossings at each vertex."""
-    coords, km, h, fer = [], [0.0], [0.0], [0]
+    coords, km, h, fer, unp = [], [0.0], [0.0], [0], [0.0]
     for a, b in zip(path, path[1:]):
         e = G[a][b]
         speed = SPEED_KMH.get(e["cls"], 30) * (0.6 if e["unpaved"] else 1)
@@ -402,11 +402,12 @@ def route_line(G, path, proj):
         km.append(km[-1] + e["length"] / 1000)
         h.append(h[-1] + dh)
         fer.append(fer[-1] + (1 if e["cls"] == "ferry_link" else 0))
+        unp.append(unp[-1] + (e["length"] / 1000 if e["unpaved"] else 0))
     for n in path:
         lon, lat = proj.lonlat(*G.nodes[n]["xy"])
         coords.append([round(lon, 5), round(lat, 5)])
     return {"coords": coords, "km": [round(x, 3) for x in km], "h": [round(x, 3) for x in h],
-            "ferry_ends": fer}
+            "ferry_ends": fer, "unpaved_km": [round(x, 3) for x in unp]}
 
 
 def town_reach(G, places, proj, snap_nodes):
