@@ -26,6 +26,13 @@ def windows(cfg):
         m = max(p.get("margin_deg", cfg["default_margin_deg"]), q.get("margin_deg", cfg["default_margin_deg"]))
         bbox = {"south": min(p["lat"], q["lat"]) - m, "north": max(p["lat"], q["lat"]) + m,
                 "west": min(p["lon"], q["lon"]) - m, "east": max(p["lon"], q["lon"]) + m}
+        clip = cfg.get("clip", {})
+        for k in ("north", "east"):
+            if k in clip:
+                bbox[k] = min(bbox[k], clip[k])
+        for k in ("south", "west"):
+            if k in clip:
+                bbox[k] = max(bbox[k], clip[k])
         yield f"{i:02d}", p, q, bbox
 
 

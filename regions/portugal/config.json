@@ -151,5 +151,8 @@
       "lon": -8.8381
     }
   ],
-  "notes": "A window runs from each anchor to the next; its margin is the larger of the two anchors' margin_deg (default otherwise)."
+  "notes": "A window runs from each anchor to the next; its margin is the larger of the two anchors' margin_deg (default otherwise). Windows are clipped to 'clip' so they do not reach into Spain, where the Portugal map file has no coastline.",
+  "clip": {
+    "north": 41.885
+  }
 }

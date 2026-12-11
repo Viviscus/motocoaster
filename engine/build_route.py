@@ -171,7 +171,15 @@ def build_shoreline(coast_ways, bbox_poly, proj):
                 for idx in tree.query(Point(px, py), predicate="within"):
                     votes[idx] += 1
     sea_parts = [p for p, s, l in zip(polys, sea_votes, land_votes) if s > l]
-    sea = unary_union(sea_parts)
+    sea = unary_union(sea_parts) if sea_parts else Polygon()
+    if sea.is_empty or sea.area > 0.98 * bbox_poly.area:
+        # coastline does not cut the area in two (e.g. cut off at a national border):
+        # use the mapped coastline itself, without bridging river mouths
+        print("  note: incomplete coastline in this area, using raw coastline as shoreline", flush=True)
+        raw_shore = linemerge(unary_union(lines).intersection(bbox_poly))
+        if isinstance(raw_shore, MultiLineString):
+            raw_shore = max(raw_shore.geoms, key=lambda g: g.length)
+        return Polygon(), Polygon(), raw_shore
     w = SETTINGS["estuary_width_m"] / 2
     opened = sea.buffer(-w).buffer(w)
     parts = opened.geoms if hasattr(opened, "geoms") else [opened]
@@ -558,8 +566,10 @@ def write_basemap(path, sea, ways, proj, light=False):
         return shapely.transform(geom, lambda a: np.array([proj.lonlat(x, y) for x, y in a]))
     feats = []
     sea_ll = ll(sea.simplify(60 if light else 15))
-    feats.append({"type": "Feature", "geometry": json.loads(shapely.to_geojson(shapely.set_precision(sea_ll, 1e-5))),
-                  "properties": {"kind": "sea"}})
+    sea_ll = shapely.transform(sea_ll, lambda a: np.round(a, 5))  # rounding only, no topology operations
+    if not sea_ll.is_empty:
+        feats.append({"type": "Feature", "geometry": json.loads(shapely.to_geojson(sea_ll)),
+                      "properties": {"kind": "sea"}})
     groups = {}
     for w in ways:
         tags = w.get("tags", {})
@@ -610,7 +620,7 @@ def main():
     start_xy = proj.xy(config["start"]["lon"], config["start"]["lat"])
     end_xy = proj.xy(config["end"]["lon"], config["end"]["lat"])
     s0, s1 = sorted([shore_full.project(Point(start_xy)), shore_full.project(Point(end_xy))])
-    shore = substring(shore_full, s0, s1)
+    shore = substring(shore_full, s0, s1) if s1 - s0 > 1000 else shore_full
     spacing = SETTINGS["shore_sample_spacing_m"]
     shore_pts = shapely.points([shore.interpolate(d).coords[0] for d in np.arange(0, shore.length, spacing)])
 
