@@ -74,14 +74,14 @@ def main():
     json.dump(ext, open(os.path.join(cut_dir, "extracts.json"), "w"))
     t0 = time.time()
     subprocess.run(["osmium", "extract", "-c", os.path.join(cut_dir, "extracts.json"), "-s", "complete_ways",
-                    pbf, "--overwrite", "-q"], check=True)
+                    pbf, "--overwrite"], check=True)
     print(f"cut {len(wins)} windows in {time.time() - t0:.0f} s", flush=True)
     for wid, p, q, b in wins:
         wdir = os.path.join(out_dir, wid)
         os.makedirs(wdir, exist_ok=True)
         cut, filt = os.path.join(cut_dir, f"{wid}.pbf"), os.path.join(wdir, "filtered.pbf")
         subprocess.run(["osmium", "tags-filter", cut, "w/highway", "w/natural=coastline", "w/route=ferry",
-                        "n/barrier", "n/place", "nwr/tourism", "nwr/amenity", "-o", filt, "--overwrite", "-q"], check=True)
+                        "n/barrier", "n/place", "nwr/tourism", "nwr/amenity", "-o", filt, "--overwrite"], check=True)
         h = Collect()
         h.apply_file(filt, locations=True)
         with gzip.open(os.path.join(wdir, "osm.json.gz"), "wt") as f:
