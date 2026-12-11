@@ -565,9 +565,9 @@ def write_basemap(path, sea, ways, proj, light=False):
     def ll(geom):
         return shapely.transform(geom, lambda a: np.array([proj.lonlat(x, y) for x, y in a]))
     feats = []
-    sea_ll = ll(sea.simplify(60 if light else 15))
-    sea_ll = shapely.transform(sea_ll, lambda a: np.round(a, 5))  # rounding only, no topology operations
-    if not sea_ll.is_empty:
+    sea_s = sea.simplify(60 if light else 15)
+    if not sea_s.is_empty:
+        sea_ll = shapely.transform(ll(sea_s), lambda a: np.round(a, 5))  # rounding only, no topology operations
         feats.append({"type": "Feature", "geometry": json.loads(shapely.to_geojson(sea_ll)),
                       "properties": {"kind": "sea"}})
     groups = {}
