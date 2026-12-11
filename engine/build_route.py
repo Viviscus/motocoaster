@@ -37,6 +37,7 @@ SETTINGS = {
     "ferry_cost_per_m": 3.0,
     "ferry_wait_h": 0.5,                 # added to travel time per crossing
     "ferry_link_max_m": 1000,            # connect a ferry end to the nearest road within this distance
+    "ferry_terminal_radius_m": 150,      # ...and to every road node this close to a ferry stop
 }
 
 PUBLISHED = {"public", "confirmed"}
@@ -276,15 +277,17 @@ def build_graph(ways, barrier_nodes, proj, shore, ferry_ways=()):
                                   reason="ferry carrying motor vehicles", unpaved=False, dir=0, length=length,
                                   mid=((pts[i][0] + pts[i + 1][0]) / 2, (pts[i][1] + pts[i + 1][1]) / 2)))
             for i, n in enumerate(nodes):
-                if n in road_set:
-                    link(-n, n, pts[i], node_xy[n], w)
+                is_end = i in (0, len(nodes) - 1)
+                if not (is_end or n in road_set) or not len(road_xy):
+                    continue
+                # terminals often have separate entry and exit lanes: link to every road node close by
+                d = np.hypot(road_xy[:, 0] - pts[i][0], road_xy[:, 1] - pts[i][1])
+                near = [int(k) for k in np.argsort(d)[:12] if d[k] <= SETTINGS["ferry_terminal_radius_m"]]
+                if not near and is_end and d.min() <= SETTINGS["ferry_link_max_m"]:
+                    near = [int(d.argmin())]
+                for k in near:
+                    link(-n, road_nodes[k], pts[i], road_xy[k], w)
                     links += 1
-                elif i in (0, len(nodes) - 1) and len(road_xy):
-                    d = np.hypot(road_xy[:, 0] - pts[i][0], road_xy[:, 1] - pts[i][1])
-                    k = int(d.argmin())
-                    if d[k] <= SETTINGS["ferry_link_max_m"]:
-                        link(-n, road_nodes[k], pts[i], road_xy[k], w)
-                        links += 1
         print(f"  ferry {tags.get('name', w['id'])}: {'motor vehicles' if ok else 'not for motor vehicles'}"
               f"{f', {links} boarding points' if ok else ''}", flush=True)
     # barriers
