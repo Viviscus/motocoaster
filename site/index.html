@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Motocoaster: motorcycle routes that hug the coast</title>
+<meta name="description" content="Plan motorcycle rides along the coast on the smallest public roads closest to the sea. Pick a start and end town and download the GPX.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230f2f45'/%3E%3Cpath d='M4 22c5-9 9 2 13-6s8-6 11-3' fill='none' stroke='%23ffcc00' stroke-width='3.4' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="mobilebar">
+  <a href="./" class="wordmark" aria-label="Motocoaster home">
+    <svg viewBox="0 0 40 24" aria-hidden="true"><path d="M2 18c6-11 11 3 16-7s10-8 20-4" /></svg>
+    Motocoaster
+  </a>
+</header>
+<div class="app">
+  <aside class="panel" aria-label="Ride planner">
+    <header class="brand">
+      <a href="./" class="wordmark" aria-label="Motocoaster home">
+        <svg viewBox="0 0 40 24" aria-hidden="true"><path d="M2 18c6-11 11 3 16-7s10-8 20-4" /></svg>
+        Motocoaster
+      </a>
+      <p class="tagline">Motorcycle routes on the smallest public roads closest to the sea.</p>
+    </header>
+
+    <div class="field">
+      <label for="region">Coast</label>
+      <select id="region"></select>
+    </div>
+
+    <fieldset class="toggle">
+      <legend>Road surface</legend>
+      <div class="seg">
+        <input type="radio" name="surface" id="s-paved" value="paved"><label for="s-paved">Paved only</label>
+        <input type="radio" name="surface" id="s-gravel" value="gravel" checked><label for="s-gravel">Gravel allowed</label>
+      </div>
+    </fieldset>
+
+    <fieldset class="toggle">
+      <legend>Rivers and bays</legend>
+      <div class="seg">
+        <input type="radio" name="ferry" id="f-land" value="land" checked><label for="f-land">Ride around</label>
+        <input type="radio" name="ferry" id="f-ferry" value="ferry"><label for="f-ferry">Take ferries</label>
+      </div>
+    </fieldset>
+
+    <div class="ends">
+      <div class="field">
+        <label for="from">Start in</label>
+        <select id="from"></select>
+      </div>
+      <button type="button" class="swap" id="swap" aria-label="Swap start and end" title="Swap start and end">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v14m0 0-3-3m3 3 3-3M17 20V6m0 0-3 3m3-3 3 3"/></svg>
+      </button>
+      <div class="field">
+        <label for="to">End in</label>
+        <select id="to"></select>
+      </div>
+    </div>
+
+    <section class="ride" aria-live="polite">
+      <h1 id="ride-title">Loading the coast…</h1>
+      <dl class="stats">
+        <div><dt>Distance</dt><dd id="st-km">–</dd></div>
+        <div><dt>Riding time</dt><dd id="st-h">–</dd></div>
+        <div><dt>Gravel</dt><dd id="st-gravel">–</dd></div>
+        <div><dt>Ferries</dt><dd id="st-ferry">–</dd></div>
+      </dl>
+      <p class="note" id="ride-note"></p>
+      <div class="actions">
+        <button type="button" class="primary" id="gpx" disabled>Download GPX</button>
+        <button type="button" class="ghost" id="copy">Copy link</button>
+      </div>
+      <p class="hint">Tip: click any town on the map to start or end your ride there.</p>
+    </section>
+  </aside>
+
+  <main class="mapbox">
+    <div id="map" aria-label="Map of the coastal route"></div>
+    <div class="maperror" id="maperror" hidden></div>
+  </main>
+</div>
+
+<section class="about">
+  <div class="about-inner">
+    <h2>How the routes are made</h2>
+    <div class="cols">
+      <p>Every road in OpenStreetMap is weighted by how far it is from the sea and by its size. The route follows the coastline on the smallest roads it can, and only moves inland where no public road continues along the shore, for example to reach the next bridge.</p>
+      <p>Only public roads are used. Gravel tracks are included only where they are mapped as open to motor vehicles. Dead-end roads down to beaches are skipped, so the route never rides in and back out the same way.</p>
+      <p>With "Take ferries", short car ferries are used where they save a real detour, such as Setúbal to Tróia. Ferry times include 30 minutes of waiting per crossing. Riding times are estimates without stops.</p>
+    </div>
+    <p class="legal">Routes are computed automatically from map data and have not been checked on the ground. Road access, surfaces and ferry timetables change: always follow local signs and ride within the law. Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>, available under the Open Database License.</p>
+  </div>
+</section>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

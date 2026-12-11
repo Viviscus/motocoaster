@@ -1,0 +1,38 @@
+name: Deploy website branch
+
+# Copies site/ to the root of the `deploy` branch. Hostinger pulls that branch into public_html.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "site/**"
+      - ".github/workflows/deploy-site.yml"
+  workflow_run:
+    workflows: ["Build region"]
+    types: [completed]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: deploy-site
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Publish site/ to the deploy branch
+        run: |
+          cp -r site /tmp/site
+          cd /tmp/site
+          git init -q -b deploy
+          git config user.name "motocoaster-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A
+          git commit -qm "Website from main $(git -C $GITHUB_WORKSPACE rev-parse --short HEAD)"
+          git push -fq "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" deploy

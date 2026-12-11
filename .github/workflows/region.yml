@@ -121,12 +121,13 @@ jobs:
           for f in work/$REGION/*/out/log.txt; do echo "##### $f" >> logs/region-$REGION.log; grep -v "^\s*$" "$f" | tail -60 >> logs/region-$REGION.log; done
           python engine/build_region.py join regions/$REGION/config.json work/$REGION outputs/$REGION 2>&1 | tee -a logs/region-$REGION.log
           python engine/make_map.py outputs/$REGION/page_config.json outputs/$REGION 2>&1 | tee -a logs/region-$REGION.log
+          python engine/build_site.py outputs/$REGION site/data 2>&1 | tee -a logs/region-$REGION.log
       - name: Commit results and log
         if: always()
         run: |
           git config user.name "motocoaster-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add outputs/$REGION logs || true
+          git add outputs/$REGION logs site/data || true
           git commit -m "Update $REGION region [skip ci]" || echo "nothing to commit"
           git pull --rebase -X theirs origin main || true
           git push
