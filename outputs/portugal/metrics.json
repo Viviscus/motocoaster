@@ -1,72 +1,72 @@
 {
  "standard": {
   "variant": "standard",
-  "length_km": 991.7,
-  "riding_time_h": 12.19,
-  "average_speed_kmh": 81.4,
+  "length_km": 1089.3,
+  "riding_time_h": 13.34,
+  "average_speed_kmh": 81.7,
   "shoreline_coverage": {
-   "within_500m": 0.043,
-   "within_1km": 0.097,
-   "shore_points": 9760
+   "within_500m": 0.044,
+   "within_1km": 0.109,
+   "shore_points": 10794
   },
   "km_unpaved": 0.2,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 991.8
+   "public": 1089.3
   },
-  "stops": 233
+  "stops": 280
  },
  "coastal_paved_land": {
   "variant": "coastal_paved_land",
-  "length_km": 1157.2,
-  "riding_time_h": 23.94,
-  "average_speed_kmh": 48.3,
+  "length_km": 1273.8,
+  "riding_time_h": 26.59,
+  "average_speed_kmh": 47.9,
   "shoreline_coverage": {
-   "within_500m": 0.257,
-   "within_1km": 0.442,
-   "shore_points": 9760
+   "within_500m": 0.279,
+   "within_1km": 0.472,
+   "shore_points": 10794
   },
   "km_unpaved": 0.2,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 1157.4
+   "public": 1274.1
   },
-  "stops": 259
+  "stops": 309
  },
  "coastal_paved_ferry": {
   "variant": "coastal_paved_ferry",
-  "length_km": 1129.7,
-  "riding_time_h": 25.0,
-  "average_speed_kmh": 45.2,
+  "length_km": 1246.3,
+  "riding_time_h": 27.65,
+  "average_speed_kmh": 45.1,
   "shoreline_coverage": {
-   "within_500m": 0.26,
-   "within_1km": 0.446,
-   "shore_points": 9760
+   "within_500m": 0.281,
+   "within_1km": 0.475,
+   "shore_points": 10794
   },
   "km_unpaved": 0.2,
   "ferry_crossings": 3,
   "km_by_access_status": {
-   "public": 1130.0
+   "public": 1246.7
   },
-  "stops": 235
+  "stops": 285
  },
  "coastal_gravel_land": {
   "variant": "coastal_gravel_land",
-  "length_km": 1174.7,
-  "riding_time_h": 27.75,
-  "average_speed_kmh": 42.3,
+  "length_km": 1289.9,
+  "riding_time_h": 30.37,
+  "average_speed_kmh": 42.5,
   "shoreline_coverage": {
-   "within_500m": 0.284,
-   "within_1km": 0.47,
-   "shore_points": 9760
+   "within_500m": 0.305,
+   "within_1km": 0.496,
+   "shore_points": 10794
   },
-  "km_unpaved": 105.3,
+  "km_unpaved": 107.6,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 1158.1,
+   "public": 1273.4,
    "confirmed": 16.6
   },
-  "stops": 253,
+  "stops": 303,
   "inland_stretches": [
    {
     "km": 62.3,
@@ -276,51 +276,51 @@
     ]
    },
    {
-    "km": 10.0,
-    "max_distance_m": 3683,
+    "km": 10.2,
+    "max_distance_m": 2021,
     "roads": [
-     "Faro to Albufeira",
-     "Avenida Engenheiro João Meireles",
-     "Avenida Tivoli",
-     "Caminho da Fonte do Ulme",
-     "EM 526"
+     "Vila Real de Santo António to Tavira",
+     "EN 125",
+     "Estrada da Ribera do Junco",
+     "Largo Nossa Senhora do Livramento",
+     "Largo do Trem"
     ]
    }
   ]
  },
  "coastal_gravel_ferry": {
   "variant": "coastal_gravel_ferry",
-  "length_km": 1150.8,
-  "riding_time_h": 28.25,
-  "average_speed_kmh": 40.7,
+  "length_km": 1266.1,
+  "riding_time_h": 30.87,
+  "average_speed_kmh": 41.0,
   "shoreline_coverage": {
-   "within_500m": 0.287,
-   "within_1km": 0.474,
-   "shore_points": 9760
+   "within_500m": 0.307,
+   "within_1km": 0.499,
+   "shore_points": 10794
   },
-  "km_unpaved": 95.2,
+  "km_unpaved": 97.5,
   "ferry_crossings": 3,
   "km_by_access_status": {
-   "public": 1141.9,
+   "public": 1257.2,
    "confirmed": 9.0
   },
-  "stops": 232
+  "stops": 282
  },
  "exploration": {
   "variant": "exploration",
-  "length_km": 1241.5,
-  "riding_time_h": 66.58,
-  "average_speed_kmh": 18.6,
+  "length_km": 1365.5,
+  "riding_time_h": 71.87,
+  "average_speed_kmh": 19.0,
   "shoreline_coverage": {
-   "within_500m": 0.458,
-   "within_1km": 0.707,
-   "shore_points": 9760
+   "within_500m": 0.477,
+   "within_1km": 0.725,
+   "shore_points": 10794
   },
-  "km_unpaved": 496.1,
+  "km_unpaved": 525.2,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 821.8,
-   "unverified": 395.1,
+   "public": 918.2,
+   "unverified": 422.8,
    "confirmed": 24.5
   }
  },
@@ -329,12 +329,8 @@
  },
  "windows": {
   "total": 26,
-  "computed": 23,
-  "failed": [
-   "00",
-   "24",
-   "25"
-  ]
+  "computed": 26,
+  "failed": []
  },
  "benchmark": {
   "id": "portugal",
