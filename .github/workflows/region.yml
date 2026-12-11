@@ -37,11 +37,26 @@ jobs:
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq osmium-tool
           pip install -r requirements.txt osmium
-      - name: Download map data and cut windows
+      - name: Today's date
+        id: day
+        run: echo "d=$(date -u +%F)" >> "$GITHUB_OUTPUT"
+      - uses: actions/cache@v4
+        with:
+          path: /tmp/pbf
+          key: pbf-${{ env.REGION }}-${{ steps.day.outputs.d }}
+          restore-keys: pbf-${{ env.REGION }}-
+      - name: Download map data
         run: |
+          mkdir -p /tmp/pbf
           url=$(python -c "import json;print(json.load(open('regions/$REGION/config.json'))['pbf_url'])")
-          curl -sSL --retry 5 -o /tmp/country.osm.pbf "$url"
-          ls -lh /tmp/country.osm.pbf
+          if [ ! -s /tmp/pbf/country.osm.pbf ]; then
+            bash .github/scripts/run_with_progress.sh progress/prepare /tmp/download.log \
+              curl -SL --retry 5 --connect-timeout 30 --max-time 1500 -o /tmp/pbf/country.osm.pbf "$url"
+          fi
+          ls -lh /tmp/pbf/country.osm.pbf
+          ln -sf /tmp/pbf/country.osm.pbf /tmp/country.osm.pbf
+      - name: Cut windows
+        run: |
           bash .github/scripts/run_with_progress.sh progress/prepare /tmp/prepare.log python engine/extract_windows.py regions/$REGION/config.json /tmp/country.osm.pbf work/$REGION
       - id: list
         run: echo "wids=$(python -c "import json;c=json.load(open('regions/$REGION/config.json'));print(json.dumps([f'{i:02d}' for i in range(len(c['anchors'])-1)]))")" >> "$GITHUB_OUTPUT"
