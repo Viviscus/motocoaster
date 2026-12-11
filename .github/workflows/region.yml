@@ -9,6 +9,7 @@ on:
       - "engine/extract_windows.py"
       - "engine/build_region.py"
       - ".github/workflows/region.yml"
+      - ".github/scripts/**"
 
 permissions:
   contents: write
@@ -19,6 +20,7 @@ concurrency:
 
 env:
   REGION: portugal
+  GH_TOKEN: ${{ github.token }}
 
 jobs:
   prepare:
@@ -40,7 +42,7 @@ jobs:
           url=$(python -c "import json;print(json.load(open('regions/$REGION/config.json'))['pbf_url'])")
           curl -sSL --retry 5 -o /tmp/country.osm.pbf "$url"
           ls -lh /tmp/country.osm.pbf
-          python engine/extract_windows.py regions/$REGION/config.json /tmp/country.osm.pbf work/$REGION
+          bash .github/scripts/run_with_progress.sh progress/prepare /tmp/prepare.log python engine/extract_windows.py regions/$REGION/config.json /tmp/country.osm.pbf work/$REGION
       - id: list
         run: echo "wids=$(python -c "import json;c=json.load(open('regions/$REGION/config.json'));print(json.dumps([f'{i:02d}' for i in range(len(c['anchors'])-1)]))")" >> "$GITHUB_OUTPUT"
       - uses: actions/upload-artifact@v4
@@ -71,8 +73,7 @@ jobs:
       - name: Compute window ${{ matrix.wid }}
         run: |
           mkdir -p work/$REGION/${{ matrix.wid }}/out
-          set -o pipefail
-          /usr/bin/time -v python engine/build_region.py window regions/$REGION/config.json work/$REGION ${{ matrix.wid }} 2>&1 | tee work/$REGION/${{ matrix.wid }}/out/log.txt
+          bash .github/scripts/run_with_progress.sh progress/w-${{ matrix.wid }} work/$REGION/${{ matrix.wid }}/out/log.txt /usr/bin/time -v python engine/build_region.py window regions/$REGION/config.json work/$REGION ${{ matrix.wid }}
       - uses: actions/upload-artifact@v4
         if: always()
         with:
