@@ -68,14 +68,17 @@ def main():
     wins = list(windows(cfg))
     cut_dir = os.path.join(out_dir, "_cut")
     os.makedirs(cut_dir, exist_ok=True)
-    # one pass over the country file for all windows
-    ext = {"directory": cut_dir, "extracts": [
-        {"output": f"{wid}.pbf", "bbox": [b["west"], b["south"], b["east"], b["north"]]} for wid, _, _, b in wins]}
-    json.dump(ext, open(os.path.join(cut_dir, "extracts.json"), "w"))
+    # a few windows per pass over the country file: each extract keeps its own node-id set in memory
+    batch = int(os.environ.get("EXTRACT_BATCH", "2"))
     t0 = time.time()
-    subprocess.run(["osmium", "extract", "-c", os.path.join(cut_dir, "extracts.json"), "-s", "complete_ways",
-                    pbf, "--overwrite"], check=True)
-    print(f"cut {len(wins)} windows in {time.time() - t0:.0f} s", flush=True)
+    for k in range(0, len(wins), batch):
+        group = wins[k:k + batch]
+        ext = {"directory": cut_dir, "extracts": [
+            {"output": f"{wid}.pbf", "bbox": [b["west"], b["south"], b["east"], b["north"]]} for wid, _, _, b in group]}
+        json.dump(ext, open(os.path.join(cut_dir, "extracts.json"), "w"))
+        subprocess.run(["osmium", "extract", "-c", os.path.join(cut_dir, "extracts.json"), "-s", "complete_ways",
+                        pbf, "--overwrite"], check=True)
+        print(f"cut windows {', '.join(g[0] for g in group)} ({time.time() - t0:.0f} s)", flush=True)
     for wid, p, q, b in wins:
         wdir = os.path.join(out_dir, wid)
         os.makedirs(wdir, exist_ok=True)
