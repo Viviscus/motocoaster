@@ -247,34 +247,46 @@ def build_graph(ways, barrier_nodes, proj, shore, ferry_ways=()):
             edges.append(dict(u=a, v=b, way=w["id"], tags=tags, cls=cls, status=status, reason=reason,
                               unpaved=unpaved, dir=direction, length=length,
                               mid=((pa[0] + pb[0]) / 2, (pa[1] + pb[1]) / 2)))
-    # ferries carrying motor vehicles, linked to the nearest road at each end
+    # ferries carrying motor vehicles. Ferry nodes get their own ids (negative), so the only way on or off
+    # a ferry is a boarding link: at every stop the ferry shares with the road network, and from each
+    # end of the line to the nearest road. Each boarding and leaving costs half of the fixed ferry cost.
+    road_set = set(node_xy)
     road_nodes = list(node_xy)
     road_xy = np.array([node_xy[n] for n in road_nodes]) if road_nodes else np.zeros((0, 2))
+
+    def link(fn, rn, xy_f, xy_r, w):
+        edges.append(dict(u=fn, v=rn, way=w["id"], tags={"name": "Ferry terminal"}, cls="ferry_link",
+                          status="public", reason="boarding a ferry", unpaved=False, dir=0,
+                          length=max(math.dist(xy_f, xy_r), 1.0),
+                          mid=((xy_f[0] + xy_r[0]) / 2, (xy_f[1] + xy_r[1]) / 2)))
+
     for w in ferry_ways:
         tags = w.get("tags", {})
-        if not ferry_allowed(tags):
-            continue
+        ok = ferry_allowed(tags)
         nodes, geom = w["nodes"], w["geometry"]
         pts = [proj.xy(g["lon"], g["lat"]) for g in geom]
-        last = len(nodes) - 2
-        for i in range(len(nodes) - 1):
-            length = math.dist(pts[i], pts[i + 1])
-            if length <= 0:
-                continue
-            node_xy[nodes[i]], node_xy[nodes[i + 1]] = pts[i], pts[i + 1]
-            edges.append(dict(u=nodes[i], v=nodes[i + 1], way=w["id"], tags=tags, cls="ferry", status="public",
-                              reason="ferry carrying motor vehicles", unpaved=False, dir=0, length=length,
-                              terminal=(i == 0) + (i == last),
-                              mid=((pts[i][0] + pts[i + 1][0]) / 2, (pts[i][1] + pts[i + 1][1]) / 2)))
-        for n, xy in ((nodes[0], pts[0]), (nodes[-1], pts[-1])):
-            if n in road_nodes or not len(road_xy):
-                continue
-            d = np.hypot(road_xy[:, 0] - xy[0], road_xy[:, 1] - xy[1])
-            k = int(d.argmin())
-            if d[k] <= SETTINGS["ferry_link_max_m"]:
-                edges.append(dict(u=n, v=road_nodes[k], way=w["id"], tags={"name": "Ferry terminal"}, cls="ferry_link",
-                                  status="public", reason="link to ferry", unpaved=False, dir=0, length=max(float(d[k]), 1.0),
-                                  mid=((xy[0] + road_xy[k][0]) / 2, (xy[1] + road_xy[k][1]) / 2)))
+        links = 0
+        if ok:
+            for i in range(len(nodes) - 1):
+                length = math.dist(pts[i], pts[i + 1])
+                if length <= 0:
+                    continue
+                node_xy[-nodes[i]], node_xy[-nodes[i + 1]] = pts[i], pts[i + 1]
+                edges.append(dict(u=-nodes[i], v=-nodes[i + 1], way=w["id"], tags=tags, cls="ferry", status="public",
+                                  reason="ferry carrying motor vehicles", unpaved=False, dir=0, length=length,
+                                  mid=((pts[i][0] + pts[i + 1][0]) / 2, (pts[i][1] + pts[i + 1][1]) / 2)))
+            for i, n in enumerate(nodes):
+                if n in road_set:
+                    link(-n, n, pts[i], node_xy[n], w)
+                    links += 1
+                elif i in (0, len(nodes) - 1) and len(road_xy):
+                    d = np.hypot(road_xy[:, 0] - pts[i][0], road_xy[:, 1] - pts[i][1])
+                    k = int(d.argmin())
+                    if d[k] <= SETTINGS["ferry_link_max_m"]:
+                        link(-n, road_nodes[k], pts[i], road_xy[k], w)
+                        links += 1
+        print(f"  ferry {tags.get('name', w['id'])}: {'motor vehicles' if ok else 'not for motor vehicles'}"
+              f"{f', {links} boarding points' if ok else ''}", flush=True)
     # barriers
     blocked = {n["id"] for n in barrier_nodes
                if n.get("tags", {}).get("barrier") in BARRIER_BLOCKING and access_value(n["tags"]) not in ALLOWING}
@@ -308,8 +320,8 @@ def edge_cost(spec):
             if not spec["ferry"]:
                 return None
             if e["cls"] == "ferry_link":
-                return e["length"]
-            return e["length"] * s["ferry_cost_per_m"] + e.get("terminal", 0) * s["ferry_fixed_cost"] / 2
+                return e["length"] + s["ferry_fixed_cost"] / 2
+            return e["length"] * s["ferry_cost_per_m"]
         speed = SPEED_KMH.get(e["cls"], 30) * (0.6 if e["unpaved"] else 1.0)
         if spec["mode"] == "standard":
             return e["length"] / speed
@@ -383,10 +395,10 @@ def route_line(G, path, proj):
     for a, b in zip(path, path[1:]):
         e = G[a][b]
         speed = SPEED_KMH.get(e["cls"], 30) * (0.6 if e["unpaved"] else 1)
-        dh = e["length"] / 1000 / speed + e.get("terminal", 0) * SETTINGS["ferry_wait_h"] / 2 * (e["cls"] == "ferry")
+        dh = e["length"] / 1000 / speed + (SETTINGS["ferry_wait_h"] / 2 if e["cls"] == "ferry_link" else 0)
         km.append(km[-1] + e["length"] / 1000)
         h.append(h[-1] + dh)
-        fer.append(fer[-1] + (e.get("terminal", 0) if e["cls"] == "ferry" else 0))
+        fer.append(fer[-1] + (1 if e["cls"] == "ferry_link" else 0))
     for n in path:
         lon, lat = proj.lonlat(*G.nodes[n]["xy"])
         coords.append([round(lon, 5), round(lat, 5)])
@@ -463,7 +475,7 @@ def metrics(G, path, groups, shore_pts, variant):
     edges = path_edges(G, path)
     line = LineString([G.nodes[n]["xy"] for n in path])
     total = sum(e["length"] for e in edges)
-    crossings = sum(e.get("terminal", 0) for e in edges if e["cls"] == "ferry") // 2
+    crossings = sum(1 for e in edges if e["cls"] == "ferry_link") // 2
     hours = sum(e["length"] / 1000 / (SPEED_KMH.get(e["cls"], 30) * (0.6 if e["unpaved"] else 1)) for e in edges)
     hours += crossings * SETTINGS["ferry_wait_h"]
     d_shore = nearest_distance(shore_pts, line)
@@ -565,7 +577,7 @@ def write_basemap(path, sea, ways, proj, light=False):
     def ll(geom):
         return shapely.transform(geom, lambda a: np.array([proj.lonlat(x, y) for x, y in a]))
     feats = []
-    sea_s = sea.simplify(60 if light else 15)
+    sea_s = sea.simplify(150 if light else 15)
     if not sea_s.is_empty:
         sea_ll = shapely.transform(ll(sea_s), lambda a: np.round(a, 5))  # rounding only, no topology operations
         feats.append({"type": "Feature", "geometry": json.loads(shapely.to_geojson(sea_ll)),
@@ -579,11 +591,11 @@ def write_basemap(path, sea, ways, proj, light=False):
         if status == "excluded":
             continue
         cls = base_class(tags["highway"])
-        if light and cls not in {"motorway", "trunk", "primary", "secondary"}:
+        if light and cls not in {"motorway", "trunk", "primary"}:
             continue
         kind = ("main" if cls in {"motorway", "trunk", "primary", "secondary", "tertiary"} else
                 "track_" + status if cls == "track" else "minor_" + ("closed" if status == "prohibited" else "open"))
-        line = LineString([(g["lon"], g["lat"]) for g in w["geometry"]]).simplify(0.0004 if light else 0.00005)
+        line = LineString([(g["lon"], g["lat"]) for g in w["geometry"]]).simplify(0.0008 if light else 0.00005)
         groups.setdefault(kind, []).append([[round(x, 5), round(y, 5)] for x, y in line.coords])
     for kind, lines in groups.items():
         feats.append({"type": "Feature", "geometry": {"type": "MultiLineString", "coordinates": lines},
