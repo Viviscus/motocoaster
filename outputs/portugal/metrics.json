@@ -18,92 +18,92 @@
  },
  "coastal_paved_land": {
   "variant": "coastal_paved_land",
-  "length_km": 1269.4,
-  "riding_time_h": 26.33,
-  "average_speed_kmh": 48.2,
+  "length_km": 1245.2,
+  "riding_time_h": 24.58,
+  "average_speed_kmh": 50.7,
   "shoreline_coverage": {
-   "within_500m": 0.279,
-   "within_1km": 0.473,
+   "within_500m": 0.282,
+   "within_1km": 0.475,
    "shore_points": 10794
   },
   "km_unpaved": 0.2,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 1269.7
+   "public": 1245.0
   },
   "stops": 305
  },
  "coastal_paved_ferry": {
   "variant": "coastal_paved_ferry",
-  "length_km": 1173.9,
-  "riding_time_h": 27.21,
-  "average_speed_kmh": 43.1,
+  "length_km": 1153.8,
+  "riding_time_h": 25.69,
+  "average_speed_kmh": 44.9,
   "shoreline_coverage": {
-   "within_500m": 0.29,
-   "within_1km": 0.491,
+   "within_500m": 0.292,
+   "within_1km": 0.494,
    "shore_points": 10794
   },
   "km_unpaved": 0.2,
   "ferry_crossings": 4,
   "km_by_access_status": {
-   "public": 1174.2
+   "public": 1153.8
   },
-  "stops": 273
+  "stops": 274
  },
  "coastal_gravel_land": {
   "variant": "coastal_gravel_land",
-  "length_km": 1289.7,
-  "riding_time_h": 30.38,
-  "average_speed_kmh": 42.5,
+  "length_km": 1269.4,
+  "riding_time_h": 28.86,
+  "average_speed_kmh": 44.0,
   "shoreline_coverage": {
-   "within_500m": 0.307,
-   "within_1km": 0.504,
+   "within_500m": 0.311,
+   "within_1km": 0.506,
    "shore_points": 10794
   },
-  "km_unpaved": 113.6,
+  "km_unpaved": 106.6,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 1273.2,
-   "confirmed": 16.6
+   "public": 1253.6,
+   "confirmed": 15.8
   },
   "stops": 301,
   "inland_stretches": [
    {
-    "km": 59.4,
+    "km": 59.2,
     "max_distance_m": 4868,
     "roads": [
      "Sines to Comporta",
      "Avenida 18 de Dezembro",
-     "Avenida de Santiago",
-     "Avenida de Sines",
-     "CM 1086"
+     "CM 1086",
+     "EM 261-5",
+     "EN 261-1"
     ]
    },
    {
-    "km": 53.3,
+    "km": 51.5,
     "max_distance_m": 13243,
     "roads": [
      "Costa Nova to Espinho",
      "Avenida Doutor David Cristo",
      "Avenida Visconde de Salreu",
-     "Avenida da Régua",
-     "Cais das Pirâmides"
+     "Cais das Pirâmides",
+     "Cais de São Roque"
     ]
    },
    {
-    "km": 48.1,
+    "km": 45.9,
     "max_distance_m": 10219,
     "roads": [
      "Comporta to Setúbal",
-     "Avenida José Saramago",
      "Avenida da Liberdade",
      "EN 10",
-     "EN 10;EN 5"
+     "EN 10;EN 5",
+     "EN 5"
     ]
    },
    {
-    "km": 35.4,
-    "max_distance_m": 6354,
+    "km": 35.2,
+    "max_distance_m": 5983,
     "roads": [
      "Carrapateira to Odeceixe",
      "EN 120",
@@ -124,40 +124,38 @@
     ]
    },
    {
-    "km": 25.0,
+    "km": 23.9,
     "max_distance_m": 7963,
     "roads": [
      "Sesimbra to Costa da Caparica",
-     "Avenida do Alcaide",
-     "Avenida dos Pinheiros",
+     "Avenida 1 de Dezembro de 1640",
      "CM 1043",
-     "EM 515"
+     "EM 561",
+     "EM 561-1"
     ]
    },
    {
-    "km": 23.4,
-    "max_distance_m": 4991,
-    "roads": [
-     "Nazaré to Figueira da Foz",
-     "EN 109",
-     "Estrada Atlântica",
-     "Rua da Mocidade",
-     "Rua da Saudade"
-    ]
-   },
-   {
-    "km": 22.8,
+    "km": 22.7,
     "max_distance_m": 3801,
     "roads": [
      "Sagres to Carrapateira",
      "Bairro Social Sítio das Eiras",
      "ER 268",
-     "Rua da Portela",
      "Rua de Santa Fé"
     ]
    },
    {
-    "km": 18.2,
+    "km": 22.4,
+    "max_distance_m": 4991,
+    "roads": [
+     "Nazaré to Figueira da Foz",
+     "EN 109",
+     "Estrada Atlântica",
+     "Rua do Osso da Baleia"
+    ]
+   },
+   {
+    "km": 17.8,
     "max_distance_m": 6743,
     "roads": [
      "Peniche to Nazaré",
@@ -168,19 +166,29 @@
     ]
    },
    {
-    "km": 17.8,
-    "max_distance_m": 4291,
+    "km": 16.8,
+    "max_distance_m": 4828,
     "roads": [
-     "Lagos to Sagres",
-     "Largo 1° de Maio",
-     "Rua 25 de Abril",
-     "Rua Leonor Batista",
-     "Rua Ribeira do Poço"
+     "Portimão to Lagos",
+     "EM 531-1",
+     "EN 125",
+     "Estrada da Meia Praia",
+     "Estrada de Alvor"
     ]
    },
    {
-    "km": 17.2,
-    "max_distance_m": 7384,
+    "km": 16.3,
+    "max_distance_m": 4538,
+    "roads": [
+     "Lagos to Sagres",
+     "EN 125",
+     "EN 268",
+     "Largo 1° de Maio"
+    ]
+   },
+   {
+    "km": 15.5,
+    "max_distance_m": 6626,
     "roads": [
      "Faro to Albufeira",
      "Avenida Almirante Mendes Cabeçadas",
@@ -190,18 +198,7 @@
     ]
    },
    {
-    "km": 17.2,
-    "max_distance_m": 4828,
-    "roads": [
-     "Portimão to Lagos",
-     "EM 531-1",
-     "EM 539",
-     "EN 125",
-     "Estrada da Meia Praia"
-    ]
-   },
-   {
-    "km": 14.0,
+    "km": 13.3,
     "max_distance_m": 2953,
     "roads": [
      "Tavira to Faro",
@@ -212,18 +209,18 @@
     ]
    },
    {
-    "km": 14.0,
+    "km": 13.1,
     "max_distance_m": 2741,
     "roads": [
      "Cascais to Ericeira",
      "Avenida Doutor Brandão de Vasconcelos",
-     "Calçada da Brasileira",
+     "Caminho das Atalaias",
      "Caminho do Rio Touro",
      "EN 247"
     ]
    },
    {
-    "km": 12.7,
+    "km": 12.6,
     "max_distance_m": 2809,
     "roads": [
      "Vila Nova de Milfontes to Sines",
@@ -243,7 +240,7 @@
     ]
    },
    {
-    "km": 11.8,
+    "km": 11.7,
     "max_distance_m": 3080,
     "roads": [
      "Sesimbra to Costa da Caparica",
@@ -276,7 +273,7 @@
     ]
    },
    {
-    "km": 10.2,
+    "km": 10.0,
     "max_distance_m": 2021,
     "roads": [
      "Vila Real de Santo António to Tavira",
@@ -290,38 +287,38 @@
  },
  "coastal_gravel_ferry": {
   "variant": "coastal_gravel_ferry",
-  "length_km": 1197.5,
-  "riding_time_h": 30.68,
-  "average_speed_kmh": 39.0,
+  "length_km": 1179.7,
+  "riding_time_h": 29.27,
+  "average_speed_kmh": 40.3,
   "shoreline_coverage": {
-   "within_500m": 0.318,
-   "within_1km": 0.522,
+   "within_500m": 0.322,
+   "within_1km": 0.525,
    "shore_points": 10794
   },
-  "km_unpaved": 103.6,
+  "km_unpaved": 97.0,
   "ferry_crossings": 4,
   "km_by_access_status": {
-   "public": 1188.6,
-   "confirmed": 9.0
+   "public": 1171.6,
+   "confirmed": 8.3
   },
-  "stops": 272
+  "stops": 273
  },
  "exploration": {
   "variant": "exploration",
-  "length_km": 1381.5,
-  "riding_time_h": 73.21,
-  "average_speed_kmh": 18.9,
+  "length_km": 1344.6,
+  "riding_time_h": 67.11,
+  "average_speed_kmh": 20.0,
   "shoreline_coverage": {
-   "within_500m": 0.479,
-   "within_1km": 0.728,
+   "within_500m": 0.475,
+   "within_1km": 0.724,
    "shore_points": 10794
   },
-  "km_unpaved": 536.4,
+  "km_unpaved": 481.6,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 921.8,
-   "unverified": 435.3,
-   "confirmed": 24.5
+   "public": 935.9,
+   "unverified": 384.9,
+   "confirmed": 23.8
   }
  },
  "settings": {
