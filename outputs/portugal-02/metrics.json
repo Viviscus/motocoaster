@@ -83,9 +83,9 @@
   },
   "coastal_paved_land": {
     "variant": "coastal_paved_land",
-    "length_km": 103.7,
-    "riding_time_h": 1.93,
-    "average_speed_kmh": 53.8,
+    "length_km": 89.2,
+    "riding_time_h": 1.54,
+    "average_speed_kmh": 57.8,
     "shoreline_coverage": {
       "within_500m": 0.04,
       "within_1km": 0.119,
@@ -94,26 +94,26 @@
     },
     "route_near_sea": {
       "share_within_100m": 0.003,
-      "share_within_500m": 0.048,
-      "share_within_1km": 0.159,
-      "mean_distance_m": 6598
+      "share_within_500m": 0.056,
+      "share_within_1km": 0.185,
+      "mean_distance_m": 3836
     },
     "km_by_road_class": {
-      "tertiary": 44.88,
+      "trunk": 25.11,
       "secondary": 22.91,
-      "primary": 17.58,
-      "residential": 11.7,
-      "trunk": 3.28,
+      "primary": 15.02,
+      "residential": 12.99,
+      "tertiary": 9.68,
       "unclassified": 2.53,
-      "service": 0.83
+      "service": 0.93
     },
     "km_by_access_status": {
-      "public": 103.71
+      "public": 89.18
     },
     "ferry_crossings": 0,
     "km_ferry": 0.0,
     "km_unpaved": 0.0,
-    "km_surface_unknown": 40.27,
+    "km_surface_unknown": 34.86,
     "inland_stretches": [
       {
         "km": 3.4,
@@ -140,14 +140,12 @@
         ]
       },
       {
-        "km": 62.8,
-        "max_distance_m": 21770,
+        "km": 48.3,
+        "max_distance_m": 10219,
         "roads": [
           "Avenida Jos\u00e9 Saramago",
           "Avenida da Liberdade",
           "Cal\u00e7ada da Consola\u00e7\u00e3o",
-          "EM 519",
-          "EM 539",
           "EN 10",
           "EN 10;EN 5",
           "EN 120",
@@ -163,10 +161,16 @@
           "Rua Doutor Ac\u00e1cio de Abreu Faria",
           "Rua Hermenegildo Capelo",
           "Rua Her\u00f3is do Ultramar",
+          "Rua Nova",
           "Rua Padre Ac\u00edlio",
           "Rua Vitorino Oliveira",
+          "Rua da Entrada da Aldeia",
+          "Rua da Escola",
           "Rua da Restaura\u00e7\u00e3o",
+          "Rua das Oficinas",
+          "Rua das Traseiras",
           "Rua do Pa\u00e7o",
+          "Rua do Posto",
           "Travessa do Lagar de Santiago"
         ]
       },
@@ -205,7 +209,7 @@
         ]
       }
     ],
-    "osm_ways": 267,
+    "osm_ways": 263,
     "snap_distance_m": {
       "start": 20,
       "end": 626
@@ -220,7 +224,7 @@
         "public"
       ]
     },
-    "stops": 13
+    "stops": 10
   },
   "coastal_paved_ferry": {
     "variant": "coastal_paved_ferry",
@@ -275,9 +279,9 @@
   },
   "coastal_gravel_land": {
     "variant": "coastal_gravel_land",
-    "length_km": 103.2,
-    "riding_time_h": 1.93,
-    "average_speed_kmh": 53.4,
+    "length_km": 89.2,
+    "riding_time_h": 1.55,
+    "average_speed_kmh": 57.5,
     "shoreline_coverage": {
       "within_500m": 0.04,
       "within_1km": 0.119,
@@ -286,26 +290,26 @@
     },
     "route_near_sea": {
       "share_within_100m": 0.003,
-      "share_within_500m": 0.048,
-      "share_within_1km": 0.161,
-      "mean_distance_m": 6605
+      "share_within_500m": 0.056,
+      "share_within_1km": 0.186,
+      "mean_distance_m": 3836
     },
     "km_by_road_class": {
-      "tertiary": 44.88,
+      "trunk": 25.11,
       "secondary": 22.83,
-      "primary": 16.64,
-      "residential": 11.78,
-      "trunk": 3.28,
-      "unclassified": 2.87,
-      "service": 0.9
+      "primary": 14.98,
+      "residential": 12.99,
+      "tertiary": 9.68,
+      "unclassified": 2.65,
+      "service": 1.0
     },
     "km_by_access_status": {
-      "public": 103.18
+      "public": 89.24
     },
     "ferry_crossings": 0,
     "km_ferry": 0.0,
-    "km_unpaved": 0.34,
-    "km_surface_unknown": 40.16,
+    "km_unpaved": 0.21,
+    "km_surface_unknown": 34.86,
     "inland_stretches": [
       {
         "km": 3.4,
@@ -332,14 +336,14 @@
         ]
       },
       {
-        "km": 62.2,
-        "max_distance_m": 21770,
+        "km": 48.3,
+        "max_distance_m": 10219,
         "roads": [
           "Avenida Jos\u00e9 Saramago",
+          "Avenida da Liberdade",
           "Cal\u00e7ada da Consola\u00e7\u00e3o",
-          "EM 519",
-          "EM 539",
           "EN 10",
+          "EN 10;EN 5",
           "EN 120",
           "EN 253",
           "EN 5",
@@ -353,9 +357,16 @@
           "Rua Doutor Ac\u00e1cio de Abreu Faria",
           "Rua Hermenegildo Capelo",
           "Rua Her\u00f3is do Ultramar",
+          "Rua Nova",
           "Rua Padre Ac\u00edlio",
+          "Rua Vitorino Oliveira",
+          "Rua da Entrada da Aldeia",
+          "Rua da Escola",
           "Rua da Restaura\u00e7\u00e3o",
+          "Rua das Oficinas",
+          "Rua das Traseiras",
           "Rua do Pa\u00e7o",
+          "Rua do Posto",
           "Travessa do Lagar de Santiago"
         ]
       },
@@ -394,7 +405,7 @@
         ]
       }
     ],
-    "osm_ways": 262,
+    "osm_ways": 267,
     "snap_distance_m": {
       "start": 20,
       "end": 626
@@ -409,7 +420,7 @@
         "public"
       ]
     },
-    "stops": 13
+    "stops": 10
   },
   "coastal_gravel_ferry": {
     "variant": "coastal_gravel_ferry",
@@ -464,39 +475,39 @@
   },
   "exploration": {
     "variant": "exploration",
-    "length_km": 116.8,
-    "riding_time_h": 8.78,
-    "average_speed_kmh": 13.3,
+    "length_km": 129.6,
+    "riding_time_h": 10.02,
+    "average_speed_kmh": 12.9,
     "shoreline_coverage": {
-      "within_500m": 0.229,
-      "within_1km": 0.315,
-      "median_gap_m": 2240,
+      "within_500m": 0.239,
+      "within_1km": 0.32,
+      "median_gap_m": 2011,
       "shore_points": 1339
     },
     "route_near_sea": {
-      "share_within_100m": 0.141,
-      "share_within_500m": 0.291,
-      "share_within_1km": 0.338,
-      "mean_distance_m": 5191
+      "share_within_100m": 0.145,
+      "share_within_500m": 0.288,
+      "share_within_1km": 0.348,
+      "mean_distance_m": 2846
     },
     "km_by_road_class": {
-      "track": 69.8,
-      "tertiary": 19.8,
+      "track": 81.46,
       "primary": 10.99,
-      "residential": 10.23,
-      "unclassified": 3.78,
-      "service": 1.39,
-      "secondary": 0.8,
-      "trunk": 0.06
+      "trunk": 10.98,
+      "residential": 9.52,
+      "tertiary": 8.72,
+      "unclassified": 5.58,
+      "service": 1.59,
+      "secondary": 0.8
     },
     "km_by_access_status": {
-      "public": 47.02,
-      "unverified": 69.83
+      "public": 48.11,
+      "unverified": 81.53
     },
     "ferry_crossings": 0,
     "km_ferry": 0.0,
-    "km_unpaved": 70.58,
-    "km_surface_unknown": 74.34,
+    "km_unpaved": 82.24,
+    "km_surface_unknown": 96.38,
     "inland_stretches": [
       {
         "km": 3.4,
@@ -529,31 +540,42 @@
         ]
       },
       {
-        "km": 64.0,
-        "max_distance_m": 17837,
+        "km": 16.3,
+        "max_distance_m": 6912,
+        "roads": [
+          "EN 10",
+          "EN 5",
+          "ER 5",
+          "IC 1;EN 5",
+          "Rua Hermenegildo Capelo",
+          "Rua Her\u00f3is do Ultramar",
+          "Rua Padre Ac\u00edlio"
+        ]
+      },
+      {
+        "km": 30.4,
+        "max_distance_m": 10219,
+        "roads": [
+          "EM 540",
+          "IC 1;EN 5"
+        ]
+      },
+      {
+        "km": 24.5,
+        "max_distance_m": 8492,
         "roads": [
           "Avenida Jos\u00e9 Saramago",
           "Azinhaga das Sete Voltas",
           "Cal\u00e7ada da Consola\u00e7\u00e3o",
-          "EM 519",
-          "EM 539",
-          "EN 10",
           "EN 120",
           "EN 253",
-          "EN 5",
-          "ER 5",
-          "IC 1;EN 5",
           "Largo 25 de Abril",
           "Rua Arlindo Passos",
           "Rua Comandante Jo\u00e3o Bico",
           "Rua Dom Afonso Henriques",
           "Rua Dona Eug\u00e9nia Marreiros",
           "Rua Doutor Ac\u00e1cio de Abreu Faria",
-          "Rua Hermenegildo Capelo",
-          "Rua Her\u00f3is do Ultramar",
-          "Rua Padre Ac\u00edlio",
           "Rua Principal",
-          "Rua da Horta Nova",
           "Rua da Restaura\u00e7\u00e3o",
           "Rua do Pa\u00e7o",
           "Travessa do Lagar de Santiago"
@@ -568,7 +590,7 @@
         ]
       }
     ],
-    "osm_ways": 301,
+    "osm_ways": 314,
     "snap_distance_m": {
       "start": 20,
       "end": 626
@@ -588,7 +610,7 @@
   "settings": {
     "estuary_width_m": 400,
     "coast_scale_m": 150,
-    "coast_penalty_cap_m": 4000,
+    "coast_penalty_cap_m": 60000,
     "shore_sample_spacing_m": 100,
     "paved_only_unpaved_penalty": 1000,
     "ferry_fixed_cost": 30000,

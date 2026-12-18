@@ -518,7 +518,7 @@
   "settings": {
     "estuary_width_m": 400,
     "coast_scale_m": 150,
-    "coast_penalty_cap_m": 4000,
+    "coast_penalty_cap_m": 60000,
     "shore_sample_spacing_m": 100,
     "paved_only_unpaved_penalty": 1000,
     "ferry_fixed_cost": 30000,

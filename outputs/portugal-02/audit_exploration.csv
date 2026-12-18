@@ -133,174 +133,188 @@ sequence,osm_way,osm_link,name,ref,highway,surface,unpaved,smoothness,access_sta
 132,320511899,https://www.openstreetmap.org/way/320511899,,,track,,True,,unverified,track without motor vehicle access tag,665,38.584338,-8.678824,38.578879,-8.676059,5639
 133,833915792,https://www.openstreetmap.org/way/833915792,,,service,asphalt,False,good,public,public road,235,38.578879,-8.676059,38.578274,-8.673476,5727
 134,833915793,https://www.openstreetmap.org/way/833915793,,,service,concrete,False,,public,public road,103,38.578274,-8.673476,38.578022,-8.672342,5870
-135,833915794,https://www.openstreetmap.org/way/833915794,,,service,asphalt,False,good,public,public road,39,38.578022,-8.672342,38.577909,-8.671919,5930
-136,1359907029,https://www.openstreetmap.org/way/1359907029,,,service,asphalt,False,good,public,public road,109,38.577909,-8.671919,38.578584,-8.671026,5993
-137,384842119,https://www.openstreetmap.org/way/384842119,,,track,,True,,unverified,track without motor vehicle access tag,5488,38.578584,-8.671026,38.578417,-8.620792,8225
-138,384844220,https://www.openstreetmap.org/way/384844220,,,track,,True,,unverified,track without motor vehicle access tag,50,38.578417,-8.620792,38.578469,-8.620223,10345
-139,384844223,https://www.openstreetmap.org/way/384844223,,,track,,True,,unverified,track without motor vehicle access tag,114,38.578469,-8.620223,38.578597,-8.618926,10426
-140,384844218,https://www.openstreetmap.org/way/384844218,,,track,,True,,unverified,track without motor vehicle access tag,147,38.578597,-8.618926,38.579919,-8.618862,10498
-141,384844217,https://www.openstreetmap.org/way/384844217,,,track,,True,,unverified,track without motor vehicle access tag,31,38.579919,-8.618862,38.580194,-8.618854,10516
-142,384844219,https://www.openstreetmap.org/way/384844219,,,track,,True,,unverified,track without motor vehicle access tag,8,38.580194,-8.618854,38.580264,-8.618821,10521
-143,384844214,https://www.openstreetmap.org/way/384844214,,,track,,True,,unverified,track without motor vehicle access tag,582,38.580264,-8.618821,38.583716,-8.617322,10644
-144,1489551213,https://www.openstreetmap.org/way/1489551213,,,track,,True,,unverified,track without motor vehicle access tag,7,38.583716,-8.617322,38.583775,-8.617297,10725
-145,384844225,https://www.openstreetmap.org/way/384844225,,,track,,True,,unverified,track without motor vehicle access tag,57,38.583775,-8.617297,38.583700,-8.616664,10752
-146,92348878,https://www.openstreetmap.org/way/92348878,,EM 519,tertiary,,False,,public,public road,426,38.583700,-8.616664,38.583338,-8.611825,10978
-147,92348872,https://www.openstreetmap.org/way/92348872,,EM 519,tertiary,,False,,public,public road,31,38.583338,-8.611825,38.583347,-8.611469,11199
-148,184019980,https://www.openstreetmap.org/way/184019980,,EM 519,tertiary,asphalt,False,,public,public road,2808,38.583347,-8.611469,38.585689,-8.581820,12520
-149,159975973,https://www.openstreetmap.org/way/159975973,,,track,,True,,unverified,track without motor vehicle access tag,999,38.585689,-8.581820,38.581844,-8.574404,13984
-150,1042897384,https://www.openstreetmap.org/way/1042897384,,,track,,True,,unverified,track without motor vehicle access tag,1888,38.581844,-8.574404,38.577345,-8.557905,15143
-151,1446965054,https://www.openstreetmap.org/way/1446965054,,,track,,True,,unverified,track without motor vehicle access tag,1182,38.577345,-8.557905,38.582417,-8.547961,16107
-152,1151033490,https://www.openstreetmap.org/way/1151033490,,,track,,True,,unverified,track without motor vehicle access tag,5326,38.582417,-8.547961,38.547171,-8.520454,17339
-153,161873879,https://www.openstreetmap.org/way/161873879,,,track,dirt,True,,unverified,track without motor vehicle access tag,333,38.547171,-8.520454,38.546064,-8.517156,16467
-154,1441613535,https://www.openstreetmap.org/way/1441613535,,,track,,True,,unverified,track without motor vehicle access tag,225,38.546064,-8.517156,38.545008,-8.514973,16483
-155,161873868,https://www.openstreetmap.org/way/161873868,,,track,dirt,True,,unverified,track without motor vehicle access tag,2570,38.545008,-8.514973,38.527459,-8.500164,16043
-156,161873884,https://www.openstreetmap.org/way/161873884,,,track,,True,,unverified,track without motor vehicle access tag,248,38.527459,-8.500164,38.525305,-8.499422,15262
-157,161871725,https://www.openstreetmap.org/way/161871725,,,unclassified,,False,,public,public road,47,38.525305,-8.499422,38.525126,-8.499447,15163
-158,161871723,https://www.openstreetmap.org/way/161871723,Rua da Horta Nova,,residential,,False,,public,public road,516,38.525126,-8.499447,38.524077,-8.494404,15167
-159,806896111,https://www.openstreetmap.org/way/806896111,,EM 539,tertiary,,False,,public,public road,189,38.524077,-8.494404,38.522384,-8.494468,15221
-160,683578667,https://www.openstreetmap.org/way/683578667,,EM 539,tertiary,,False,,public,public road,21,38.522384,-8.494468,38.522197,-8.494461,15135
-161,1377462047,https://www.openstreetmap.org/way/1377462047,,EM 539,tertiary,,False,,public,public road,371,38.522197,-8.494461,38.518963,-8.494462,14983
-162,1377462048,https://www.openstreetmap.org/way/1377462048,,EM 539,tertiary,,False,,public,public road,14,38.518963,-8.494462,38.518883,-8.494579,14825
-163,165085555,https://www.openstreetmap.org/way/165085555,,EM 539,tertiary,,False,,public,public road,10471,38.518883,-8.494579,38.429886,-8.523453,10458
-164,638522890,https://www.openstreetmap.org/way/638522890,,,tertiary,,False,,public,public road,19,38.429886,-8.523453,38.429742,-8.523549,6367
-165,678487738,https://www.openstreetmap.org/way/678487738,,IC 1;EN 5,trunk,,False,,public,public road,17,38.429742,-8.523549,38.429670,-8.523376,6366
-166,678487743,https://www.openstreetmap.org/way/678487743,,IC 1;EN 5,trunk,,False,,public,public road,45,38.429670,-8.523376,38.429473,-8.522929,6386
-167,677181815,https://www.openstreetmap.org/way/677181815,,,unclassified,,False,,public,public road,29,38.429473,-8.522929,38.429257,-8.523115,6388
-168,1021659436,https://www.openstreetmap.org/way/1021659436,,,residential,,False,,public,public road,192,38.429257,-8.523115,38.427697,-8.524048,6305
-169,806896110,https://www.openstreetmap.org/way/806896110,,,unclassified,,False,,public,public road,1122,38.427697,-8.524048,38.420289,-8.531793,5757
-170,1131551998,https://www.openstreetmap.org/way/1131551998,,,track,,True,,unverified,track without motor vehicle access tag,39,38.420289,-8.531793,38.420343,-8.532171,5337
-171,1131552001,https://www.openstreetmap.org/way/1131552001,,,track,,True,,unverified,track without motor vehicle access tag,706,38.420343,-8.532171,38.415151,-8.536663,5066
-172,766001268,https://www.openstreetmap.org/way/766001268,,,unclassified,,False,,public,public road,6,38.415151,-8.536663,38.415102,-8.536639,4823
-173,1131552002,https://www.openstreetmap.org/way/1131552002,,,track,,True,,unverified,track without motor vehicle access tag,163,38.415102,-8.536639,38.413926,-8.536858,4829
-174,806896106,https://www.openstreetmap.org/way/806896106,,,track,sand,True,,unverified,track without motor vehicle access tag,263,38.413926,-8.536858,38.411695,-8.535855,4819
-175,477693207,https://www.openstreetmap.org/way/477693207,,,track,sand,True,,unverified,track without motor vehicle access tag,620,38.411695,-8.535855,38.406871,-8.538354,4777
-176,477693204,https://www.openstreetmap.org/way/477693204,,,unclassified,,False,,public,public road,13,38.406871,-8.538354,38.406812,-8.538486,4610
-177,477693203,https://www.openstreetmap.org/way/477693203,,,track,sand,True,,unverified,track without motor vehicle access tag,17,38.406812,-8.538486,38.406684,-8.538439,4605
-178,1131552018,https://www.openstreetmap.org/way/1131552018,,,track,unpaved,True,,unverified,track without motor vehicle access tag,9,38.406684,-8.538439,38.406642,-8.538356,4613
-179,1131552020,https://www.openstreetmap.org/way/1131552020,,,track,,True,,unverified,track without motor vehicle access tag,94,38.406642,-8.538356,38.406031,-8.537659,4644
-180,806896104,https://www.openstreetmap.org/way/806896104,,,track,,True,,unverified,track without motor vehicle access tag,490,38.406031,-8.537659,38.401960,-8.537640,4705
-181,1151994996,https://www.openstreetmap.org/way/1151994996,,,track,,True,,unverified,track without motor vehicle access tag,104,38.401960,-8.537640,38.401055,-8.537367,4742
-182,1151995000,https://www.openstreetmap.org/way/1151995000,,,track,,True,,unverified,track without motor vehicle access tag,1278,38.401055,-8.537367,38.390331,-8.532313,5097
-183,1151995008,https://www.openstreetmap.org/way/1151995008,,,track,,True,,unverified,track without motor vehicle access tag,36,38.390331,-8.532313,38.390076,-8.532075,5510
-184,1151995010,https://www.openstreetmap.org/way/1151995010,,,track,,True,,unverified,track without motor vehicle access tag,815,38.390076,-8.532075,38.383929,-8.530444,5676
-185,144310931,https://www.openstreetmap.org/way/144310931,,,track,,True,,unverified,track without motor vehicle access tag,330,38.383929,-8.530444,38.381153,-8.530230,5975
-186,136005505,https://www.openstreetmap.org/way/136005505,Azinhaga das Sete Voltas,,unclassified,,False,,public,public road,592,38.381153,-8.530230,38.377688,-8.526555,6315
-187,136005506,https://www.openstreetmap.org/way/136005506,,,unclassified,asphalt,False,,public,public road,17,38.377688,-8.526555,38.377719,-8.526364,6557
-188,877986238,https://www.openstreetmap.org/way/877986238,Azinhaga das Sete Voltas,,unclassified,,False,,public,public road,127,38.377719,-8.526364,38.377836,-8.524939,6611
-189,136005504,https://www.openstreetmap.org/way/136005504,Azinhaga das Sete Voltas,,unclassified,,False,,public,public road,723,38.377836,-8.524939,38.374745,-8.518593,6995
-190,1278273589,https://www.openstreetmap.org/way/1278273589,Rua Dom Afonso Henriques,,residential,,False,,public,public road,336,38.374745,-8.518593,38.374875,-8.514929,7461
-191,1019201661,https://www.openstreetmap.org/way/1019201661,Rua Dom Afonso Henriques,,residential,,False,,public,public road,108,38.374875,-8.514929,38.375093,-8.513740,7631
-192,135731705,https://www.openstreetmap.org/way/135731705,Rua Principal,,residential,,False,,public,public road,89,38.375093,-8.513740,38.374410,-8.513206,7708
-193,135732549,https://www.openstreetmap.org/way/135732549,Rua Principal,,residential,,False,,public,public road,59,38.374410,-8.513206,38.373973,-8.512831,7772
-194,1278273585,https://www.openstreetmap.org/way/1278273585,Rua Dona Eugénia Marreiros,,residential,,False,,public,public road,30,38.373973,-8.512831,38.374024,-8.512498,7810
-195,806896092,https://www.openstreetmap.org/way/806896092,,,residential,,False,,public,public road,16,38.374024,-8.512498,38.374054,-8.512317,7827
-196,806892522,https://www.openstreetmap.org/way/806892522,Rua Arlindo Passos,,residential,,False,,public,public road,59,38.374054,-8.512317,38.373606,-8.511953,7859
-197,877986250,https://www.openstreetmap.org/way/877986250,Rua Arlindo Passos,,residential,,False,,public,public road,32,38.373606,-8.511953,38.373441,-8.511668,7900
-198,18948147,https://www.openstreetmap.org/way/18948147,Rua Comandante João Bico,,residential,,False,,public,public road,147,38.373441,-8.511668,38.373229,-8.510023,7984
-199,1287169582,https://www.openstreetmap.org/way/1287169582,Rua do Paço,,residential,,False,,public,public road,110,38.373229,-8.510023,38.372365,-8.509621,8099
-200,142289867,https://www.openstreetmap.org/way/142289867,Calçada da Consolação,,residential,,False,,public,public road,78,38.372365,-8.509621,38.372490,-8.508755,8160
-201,159030336,https://www.openstreetmap.org/way/159030336,Rua da Restauração,,residential,,False,,public,public road,36,38.372490,-8.508755,38.372758,-8.508978,8174
-202,197832691,https://www.openstreetmap.org/way/197832691,Travessa do Lagar de Santiago,,residential,,False,,public,public road,106,38.372758,-8.508978,38.372281,-8.507997,8209
-203,1021293144,https://www.openstreetmap.org/way/1021293144,Rua Doutor Acácio de Abreu Faria,,residential,,False,,public,public road,156,38.372281,-8.507997,38.371408,-8.506646,8333
-204,531223479,https://www.openstreetmap.org/way/531223479,,,residential,,False,,public,public road,20,38.371408,-8.506646,38.371485,-8.506441,8414
-205,531223480,https://www.openstreetmap.org/way/531223480,Avenida José Saramago,,primary,asphalt,False,,public,public road,77,38.371485,-8.506441,38.370894,-8.506074,8454
-206,834325661,https://www.openstreetmap.org/way/834325661,,,primary,,False,,public,public road,38,38.370894,-8.506074,38.370598,-8.506234,8485
-207,18948216,https://www.openstreetmap.org/way/18948216,Largo 25 de Abril,EN 253,primary,sett,False,,public,public road,2,38.370598,-8.506234,38.370592,-8.506255,8483
-208,834325663,https://www.openstreetmap.org/way/834325663,Largo 25 de Abril,,primary,sett,False,,public,public road,7,38.370592,-8.506255,38.370546,-8.506314,8481
-209,806892515,https://www.openstreetmap.org/way/806892515,Largo 25 de Abril,EN 253,primary,sett,False,,public,public road,17,38.370546,-8.506314,38.370405,-8.506293,8483
-210,307078622,https://www.openstreetmap.org/way/307078622,,EN 253,primary,,False,,public,public road,21,38.370405,-8.506293,38.370228,-8.506373,8491
-211,18948202,https://www.openstreetmap.org/way/18948202,,EN 253,primary,,False,,public,public road,10,38.370228,-8.506373,38.370199,-8.506481,8489
-212,1474347408,https://www.openstreetmap.org/way/1474347408,,EN 120,primary,,False,,public,public road,3,38.370199,-8.506481,38.370191,-8.506514,8485
-213,18948226,https://www.openstreetmap.org/way/18948226,,EN 120,primary,,False,,public,public road,103,38.370191,-8.506514,38.369934,-8.507643,8448
-214,18948229,https://www.openstreetmap.org/way/18948229,Estrada do Porto Santana,EN 120,primary,asphalt,False,good,public,public road,110,38.369934,-8.507643,38.369672,-8.508859,8372
-215,1393055024,https://www.openstreetmap.org/way/1393055024,,,service,,False,,public,public road,103,38.369672,-8.508859,38.369441,-8.509802,8298
-216,18948229,https://www.openstreetmap.org/way/18948229,Estrada do Porto Santana,EN 120,primary,asphalt,False,good,public,public road,309,38.369441,-8.509802,38.367140,-8.511433,8255
-217,638851535,https://www.openstreetmap.org/way/638851535,,,track,,True,,unverified,track without motor vehicle access tag,881,38.367140,-8.511433,38.367493,-8.520000,7982
-218,1151030793,https://www.openstreetmap.org/way/1151030793,,,track,,True,,unverified,track without motor vehicle access tag,935,38.367493,-8.520000,38.367432,-8.530149,7290
-219,725947755,https://www.openstreetmap.org/way/725947755,,,track,,True,,unverified,track without motor vehicle access tag,498,38.367432,-8.530149,38.368481,-8.535648,6718
-220,725947756,https://www.openstreetmap.org/way/725947756,,,track,,True,,unverified,track without motor vehicle access tag,125,38.368481,-8.535648,38.367450,-8.536164,6516
-221,725947757,https://www.openstreetmap.org/way/725947757,,,track,,True,,unverified,track without motor vehicle access tag,11,38.367450,-8.536164,38.367358,-8.536214,6541
-222,725947758,https://www.openstreetmap.org/way/725947758,,,track,,True,,unverified,track without motor vehicle access tag,356,38.367358,-8.536214,38.365504,-8.535897,6648
-223,625098106,https://www.openstreetmap.org/way/625098106,,,track,,True,,unverified,track without motor vehicle access tag,363,38.365504,-8.535897,38.363352,-8.538850,6717
-224,1151030795,https://www.openstreetmap.org/way/1151030795,,,track,,True,,unverified,track without motor vehicle access tag,678,38.363352,-8.538850,38.368465,-8.540250,6467
-225,296782975,https://www.openstreetmap.org/way/296782975,,,track,,True,,unverified,track without motor vehicle access tag,9,38.368465,-8.540250,38.368547,-8.540238,6198
-226,367249056,https://www.openstreetmap.org/way/367249056,,,track,,True,,unverified,track without motor vehicle access tag,10,38.368547,-8.540238,38.368640,-8.540226,6192
-227,367249133,https://www.openstreetmap.org/way/367249133,,,track,,True,,unverified,track without motor vehicle access tag,3,38.368640,-8.540226,38.368668,-8.540214,6189
-228,1151030796,https://www.openstreetmap.org/way/1151030796,,,track,,True,,unverified,track without motor vehicle access tag,4227,38.368668,-8.540214,38.397614,-8.551856,4961
-229,1151030799,https://www.openstreetmap.org/way/1151030799,,,track,,True,,unverified,track without motor vehicle access tag,4,38.397614,-8.551856,38.397646,-8.551829,3618
-230,1151030800,https://www.openstreetmap.org/way/1151030800,,,track,,True,,unverified,track without motor vehicle access tag,997,38.397646,-8.551829,38.402372,-8.560686,3183
-231,234901192,https://www.openstreetmap.org/way/234901192,,,track,,True,,unverified,track without motor vehicle access tag,1419,38.402372,-8.560686,38.402279,-8.576466,2077
-232,367249098,https://www.openstreetmap.org/way/367249098,,,track,,True,,unverified,track without motor vehicle access tag,35,38.402279,-8.576466,38.401959,-8.576475,1428
-233,1151030801,https://www.openstreetmap.org/way/1151030801,,,track,,True,,unverified,track without motor vehicle access tag,2154,38.401959,-8.576475,38.402840,-8.596591,851
-234,620604362,https://www.openstreetmap.org/way/620604362,,,track,,True,,unverified,track without motor vehicle access tag,211,38.402840,-8.596591,38.401818,-8.598602,401
-235,1151030802,https://www.openstreetmap.org/way/1151030802,,,track,,True,,unverified,track without motor vehicle access tag,120,38.401818,-8.598602,38.402313,-8.599732,433
-236,367248989,https://www.openstreetmap.org/way/367248989,,,track,sand,True,,unverified,track without motor vehicle access tag,585,38.402313,-8.599732,38.402987,-8.602421,259
-237,566340419,https://www.openstreetmap.org/way/566340419,,,track,,True,,unverified,track without motor vehicle access tag,1059,38.402987,-8.602421,38.402273,-8.605385,230
-238,566339948,https://www.openstreetmap.org/way/566339948,,,track,,True,,unverified,track without motor vehicle access tag,18,38.402273,-8.605385,38.402306,-8.605583,447
-239,566340881,https://www.openstreetmap.org/way/566340881,,,track,,True,,unverified,track without motor vehicle access tag,690,38.402306,-8.605583,38.406257,-8.607114,211
-240,367248980,https://www.openstreetmap.org/way/367248980,,,track,,True,,unverified,track without motor vehicle access tag,788,38.406257,-8.607114,38.401780,-8.611070,224
-241,367249104,https://www.openstreetmap.org/way/367249104,,,track,sand,True,,unverified,track without motor vehicle access tag,879,38.401780,-8.611070,38.405262,-8.618184,424
-242,367248964,https://www.openstreetmap.org/way/367248964,,,track,sand,True,,unverified,track without motor vehicle access tag,442,38.405262,-8.618184,38.407226,-8.619982,89
-243,367249073,https://www.openstreetmap.org/way/367249073,,,track,sand,True,,unverified,track without motor vehicle access tag,357,38.407226,-8.619982,38.406948,-8.623886,11
-244,367249083,https://www.openstreetmap.org/way/367249083,,,track,sand,True,,unverified,track without motor vehicle access tag,241,38.406948,-8.623886,38.405775,-8.625831,45
-245,1215014469,https://www.openstreetmap.org/way/1215014469,,,track,,True,,unverified,track without motor vehicle access tag,416,38.405775,-8.625831,38.404242,-8.630180,60
-246,1215014468,https://www.openstreetmap.org/way/1215014468,,,track,,True,,unverified,track without motor vehicle access tag,69,38.404242,-8.630180,38.403671,-8.629879,82
-247,367249124,https://www.openstreetmap.org/way/367249124,,,track,sand,True,,unverified,track without motor vehicle access tag,696,38.403671,-8.629879,38.399394,-8.634716,215
-248,1151030805,https://www.openstreetmap.org/way/1151030805,,,track,sand,True,,unverified,track without motor vehicle access tag,102,38.399394,-8.634716,38.399650,-8.635829,396
-249,808047116,https://www.openstreetmap.org/way/808047116,,,track,,True,,unverified,track without motor vehicle access tag,537,38.399650,-8.635829,38.402292,-8.638835,158
-250,808046711,https://www.openstreetmap.org/way/808046711,,,track,,True,,unverified,track without motor vehicle access tag,375,38.402292,-8.638835,38.401867,-8.642810,23
-251,808047008,https://www.openstreetmap.org/way/808047008,,,track,,True,,unverified,track without motor vehicle access tag,164,38.401867,-8.642810,38.402306,-8.644591,20
-252,360948697,https://www.openstreetmap.org/way/360948697,,,track,sand,True,,unverified,track without motor vehicle access tag,191,38.402306,-8.644591,38.400658,-8.645205,104
-253,291707274,https://www.openstreetmap.org/way/291707274,,,track,sand,True,,unverified,track without motor vehicle access tag,351,38.400658,-8.645205,38.400897,-8.648995,177
-254,1215014466,https://www.openstreetmap.org/way/1215014466,,,track,,True,,unverified,track without motor vehicle access tag,379,38.400897,-8.648995,38.402918,-8.651801,86
-255,808046900,https://www.openstreetmap.org/way/808046900,,,track,,True,,unverified,track without motor vehicle access tag,94,38.402918,-8.651801,38.403220,-8.652802,77
-256,1215014465,https://www.openstreetmap.org/way/1215014465,,,track,,True,,unverified,track without motor vehicle access tag,748,38.403220,-8.652802,38.405319,-8.660454,59
-257,1215014464,https://www.openstreetmap.org/way/1215014464,,,track,,True,,unverified,track without motor vehicle access tag,50,38.405319,-8.660454,38.405500,-8.660975,23
-258,808052219,https://www.openstreetmap.org/way/808052219,,,track,,True,,unverified,track without motor vehicle access tag,57,38.405500,-8.660975,38.405735,-8.661552,24
-259,316599700,https://www.openstreetmap.org/way/316599700,,,track,sand,True,,unverified,track without motor vehicle access tag,673,38.405735,-8.661552,38.405827,-8.667298,64
-260,367249142,https://www.openstreetmap.org/way/367249142,,,track,sand,True,,unverified,track without motor vehicle access tag,146,38.405827,-8.667298,38.406136,-8.668746,243
-261,360930832,https://www.openstreetmap.org/way/360930832,,,track,sand,True,,unverified,track without motor vehicle access tag,339,38.406136,-8.668746,38.408515,-8.670067,127
-262,360930823,https://www.openstreetmap.org/way/360930823,,,track,,True,,unverified,track without motor vehicle access tag,1134,38.408515,-8.670067,38.410656,-8.681769,83
-263,360930828,https://www.openstreetmap.org/way/360930828,,,track,,True,,unverified,track without motor vehicle access tag,89,38.410656,-8.681769,38.409876,-8.681963,73
-264,808047172,https://www.openstreetmap.org/way/808047172,,,track,,True,,unverified,track without motor vehicle access tag,156,38.409876,-8.681963,38.410435,-8.683587,60
-265,808046792,https://www.openstreetmap.org/way/808046792,,,track,,True,,unverified,track without motor vehicle access tag,196,38.410435,-8.683587,38.410500,-8.685821,28
-266,808046757,https://www.openstreetmap.org/way/808046757,,,track,,True,,unverified,track without motor vehicle access tag,295,38.410500,-8.685821,38.411330,-8.688968,27
-267,808046815,https://www.openstreetmap.org/way/808046815,,,track,,True,,unverified,track without motor vehicle access tag,218,38.411330,-8.688968,38.409393,-8.689398,149
-268,360930834,https://www.openstreetmap.org/way/360930834,,,track,,True,,unverified,track without motor vehicle access tag,473,38.409393,-8.689398,38.409408,-8.694778,402
-269,808046779,https://www.openstreetmap.org/way/808046779,,,track,,True,,unverified,track without motor vehicle access tag,623,38.409408,-8.694778,38.414954,-8.693662,282
-270,808046941,https://www.openstreetmap.org/way/808046941,,,track,,True,,unverified,track without motor vehicle access tag,298,38.414954,-8.693662,38.414474,-8.696927,26
-271,316855515,https://www.openstreetmap.org/way/316855515,,,track,,True,,unverified,track without motor vehicle access tag,429,38.414474,-8.696927,38.415526,-8.700808,111
-272,291023410,https://www.openstreetmap.org/way/291023410,,,track,,True,,unverified,track without motor vehicle access tag,3,38.415526,-8.700808,38.415547,-8.700790,170
-273,296702853,https://www.openstreetmap.org/way/296702853,,,track,,True,,unverified,track without motor vehicle access tag,981,38.415547,-8.700790,38.417274,-8.709019,88
-274,291023408,https://www.openstreetmap.org/way/291023408,,,track,,True,,unverified,track without motor vehicle access tag,445,38.417274,-8.709019,38.417047,-8.714003,85
-275,291023414,https://www.openstreetmap.org/way/291023414,,,track,,True,,unverified,track without motor vehicle access tag,292,38.417047,-8.714003,38.417039,-8.717337,58
-276,1151030812,https://www.openstreetmap.org/way/1151030812,,,track,,True,,unverified,track without motor vehicle access tag,829,38.417039,-8.717337,38.418323,-8.726511,78
-277,291023412,https://www.openstreetmap.org/way/291023412,,,track,,True,,unverified,track without motor vehicle access tag,693,38.418323,-8.726511,38.418977,-8.734111,48
-278,1151030813,https://www.openstreetmap.org/way/1151030813,,,track,,True,,unverified,track without motor vehicle access tag,686,38.418977,-8.734111,38.417896,-8.741759,53
-279,808047047,https://www.openstreetmap.org/way/808047047,,,track,,True,,unverified,track without motor vehicle access tag,1226,38.417896,-8.741759,38.412120,-8.752936,115
-280,146511647,https://www.openstreetmap.org/way/146511647,,,unclassified,unpaved,True,,public,public road,524,38.412120,-8.752936,38.412368,-8.757844,46
-281,808052172,https://www.openstreetmap.org/way/808052172,,,track,,True,,unverified,track without motor vehicle access tag,174,38.412368,-8.757844,38.411186,-8.758748,17
-282,808047077,https://www.openstreetmap.org/way/808047077,,,track,,True,,unverified,track without motor vehicle access tag,135,38.411186,-8.758748,38.410542,-8.760052,21
-283,808052217,https://www.openstreetmap.org/way/808052217,,,track,,True,,unverified,track without motor vehicle access tag,361,38.410542,-8.760052,38.408133,-8.759346,64
-284,296654643,https://www.openstreetmap.org/way/296654643,,,track,,True,,unverified,track without motor vehicle access tag,657,38.408133,-8.759346,38.405774,-8.765714,120
-285,296654656,https://www.openstreetmap.org/way/296654656,,,track,,True,,unverified,track without motor vehicle access tag,243,38.405774,-8.765714,38.405934,-8.768237,136
-286,1126645684,https://www.openstreetmap.org/way/1126645684,,,track,,True,,unverified,track without motor vehicle access tag,840,38.405934,-8.768237,38.409200,-8.773007,32
-287,1126645682,https://www.openstreetmap.org/way/1126645682,,,track,,True,,unverified,track without motor vehicle access tag,847,38.409200,-8.773007,38.413199,-8.777290,73
-288,1126645681,https://www.openstreetmap.org/way/1126645681,,,unclassified,,False,,public,public road,7,38.413199,-8.777290,38.413219,-8.777363,28
-289,1126645680,https://www.openstreetmap.org/way/1126645680,,,track,,True,,unverified,track without motor vehicle access tag,4,38.413219,-8.777363,38.413227,-8.777408,33
-290,1126645706,https://www.openstreetmap.org/way/1126645706,,,track,,True,,unverified,track without motor vehicle access tag,485,38.413227,-8.777408,38.416699,-8.775768,32
-291,296678611,https://www.openstreetmap.org/way/296678611,,,track,,True,,unverified,track without motor vehicle access tag,514,38.416699,-8.775768,38.415598,-8.781484,222
-292,296678615,https://www.openstreetmap.org/way/296678615,,,track,,True,,unverified,track without motor vehicle access tag,443,38.415598,-8.781484,38.414647,-8.786407,269
-293,296654646,https://www.openstreetmap.org/way/296654646,,,track,,True,,unverified,track without motor vehicle access tag,12,38.414647,-8.786407,38.414542,-8.786363,51
-294,1151926706,https://www.openstreetmap.org/way/1151926706,,,track,,True,,unverified,track without motor vehicle access tag,1830,38.414542,-8.786363,38.404249,-8.790255,47
-295,1151926707,https://www.openstreetmap.org/way/1151926707,,,track,,True,,unverified,track without motor vehicle access tag,858,38.404249,-8.790255,38.399580,-8.792384,64
-296,1151030816,https://www.openstreetmap.org/way/1151030816,,,track,,True,,unverified,track without motor vehicle access tag,973,38.399580,-8.792384,38.392477,-8.792592,185
-297,1151030817,https://www.openstreetmap.org/way/1151030817,,,track,,True,,unverified,track without motor vehicle access tag,327,38.392477,-8.792592,38.393090,-8.788931,551
-298,291698089,https://www.openstreetmap.org/way/291698089,,,track,,True,,unverified,track without motor vehicle access tag,1256,38.393090,-8.788931,38.381917,-8.788456,1065
-299,1082443535,https://www.openstreetmap.org/way/1082443535,,,residential,,False,,public,public road,38,38.381917,-8.788456,38.381578,-8.788369,1313
-300,130581650,https://www.openstreetmap.org/way/130581650,Rua da Comporta,,residential,asphalt,False,,public,public road,126,38.381578,-8.788369,38.381499,-8.789806,1249
-301,327057140,https://www.openstreetmap.org/way/327057140,,ER 253-1,secondary,asphalt,False,,public,public road,156,38.381499,-8.789806,38.381640,-8.791576,1123
-302,1112715077,https://www.openstreetmap.org/way/1112715077,,,unclassified,unpaved,True,,public,public road,6,38.381640,-8.791576,38.381583,-8.791578,1050
-303,856969511,https://www.openstreetmap.org/way/856969511,,,unclassified,unpaved,True,,public,public road,114,38.381583,-8.791578,38.381646,-8.792500,1001
-304,327057140,https://www.openstreetmap.org/way/327057140,,ER 253-1,secondary,asphalt,False,,public,public road,641,38.381646,-8.792500,38.384363,-8.798302,727
-305,64441385,https://www.openstreetmap.org/way/64441385,,,service,sett,False,,public,public road,325,38.384363,-8.798302,38.382482,-8.800360,495
+135,833915794,https://www.openstreetmap.org/way/833915794,,,service,asphalt,False,good,public,public road,355,38.578022,-8.672342,38.576395,-8.668962,6050
+136,833915795,https://www.openstreetmap.org/way/833915795,,,track,,True,,unverified,track without motor vehicle access tag,176,38.576395,-8.668962,38.575180,-8.667676,6199
+137,888455083,https://www.openstreetmap.org/way/888455083,,IC 1;EN 5,trunk,,False,,public,public road,1240,38.575180,-8.667676,38.566659,-8.658500,6571
+138,249784922,https://www.openstreetmap.org/way/249784922,,,track,,True,,unverified,track without motor vehicle access tag,6008,38.566659,-8.658500,38.565187,-8.723902,4104
+139,249784923,https://www.openstreetmap.org/way/249784923,,,track,,True,,unverified,track without motor vehicle access tag,42,38.565187,-8.723902,38.565165,-8.724385,1198
+140,249784924,https://www.openstreetmap.org/way/249784924,,,track,,True,,unverified,track without motor vehicle access tag,287,38.565165,-8.724385,38.565222,-8.727667,1035
+141,314275992,https://www.openstreetmap.org/way/314275992,,,track,,True,,unverified,track without motor vehicle access tag,189,38.565222,-8.727667,38.564275,-8.729140,830
+142,1049264790,https://www.openstreetmap.org/way/1049264790,,,unclassified,,False,,public,public road,2912,38.564275,-8.729140,38.540914,-8.714263,1400
+143,1163065288,https://www.openstreetmap.org/way/1163065288,,,unclassified,,False,,public,public road,14,38.540914,-8.714263,38.540796,-8.714296,2014
+144,560806327,https://www.openstreetmap.org/way/560806327,,,track,,True,,unverified,track without motor vehicle access tag,63,38.540796,-8.714296,38.540234,-8.714252,2026
+145,560806331,https://www.openstreetmap.org/way/560806331,,,track,,True,,unverified,track without motor vehicle access tag,821,38.540234,-8.714252,38.535340,-8.719885,1973
+146,1153279472,https://www.openstreetmap.org/way/1153279472,,,track,,True,,unverified,track without motor vehicle access tag,1873,38.535340,-8.719885,38.524101,-8.706518,1392
+147,316592078,https://www.openstreetmap.org/way/316592078,,,track,,True,,unverified,track without motor vehicle access tag,321,38.524101,-8.706518,38.524987,-8.703472,1462
+148,249784207,https://www.openstreetmap.org/way/249784207,,,unclassified,,False,,unverified,gate or chain on this road,45,38.524987,-8.703472,38.525168,-8.703016,1637
+149,249784210,https://www.openstreetmap.org/way/249784210,,,track,,True,,unverified,track without motor vehicle access tag,6203,38.525168,-8.703016,38.549221,-8.648964,4350
+150,888455083,https://www.openstreetmap.org/way/888455083,,IC 1;EN 5,trunk,,False,,public,public road,60,38.549221,-8.648964,38.548709,-8.648745,7068
+151,888455084,https://www.openstreetmap.org/way/888455084,,IC 1;EN 5,trunk,,False,,public,public road,47,38.548709,-8.648745,38.548309,-8.648577,7059
+152,1559889338,https://www.openstreetmap.org/way/1559889338,,IC 1;EN 5,trunk,,False,,public,public road,1637,38.548309,-8.648577,38.536712,-8.637711,7129
+153,320511900,https://www.openstreetmap.org/way/320511900,,IC 1;EN 5,trunk,,False,,public,public road,3471,38.536712,-8.637711,38.513445,-8.612805,8449
+154,1193022193,https://www.openstreetmap.org/way/1193022193,,IC 1;EN 5,trunk,,False,,public,public road,351,38.513445,-8.612805,38.510988,-8.610263,9383
+155,1193022192,https://www.openstreetmap.org/way/1193022192,,IC 1;EN 5,trunk,,False,,public,public road,1690,38.510988,-8.610263,38.497848,-8.601429,9892
+156,678485996,https://www.openstreetmap.org/way/678485996,,IC 1;EN 5,trunk,,False,,public,public road,853,38.497848,-8.601429,38.490302,-8.599563,9233
+157,678485997,https://www.openstreetmap.org/way/678485997,,IC 1;EN 5,trunk,,False,,public,public road,178,38.490302,-8.599563,38.488728,-8.599169,8744
+158,678485999,https://www.openstreetmap.org/way/678485999,,IC 1;EN 5,trunk,,False,,public,public road,425,38.488728,-8.599169,38.484970,-8.598203,8460
+159,678485995,https://www.openstreetmap.org/way/678485995,,IC 1;EN 5,trunk,,False,,public,public road,51,38.484970,-8.598203,38.484514,-8.598121,8237
+160,678486000,https://www.openstreetmap.org/way/678486000,,IC 1;EN 5,trunk,,False,,public,public road,414,38.484514,-8.598121,38.480925,-8.596892,8021
+161,678485988,https://www.openstreetmap.org/way/678485988,,IC 1;EN 5,trunk,,False,,public,public road,94,38.480925,-8.596892,38.480167,-8.596423,7801
+162,678485989,https://www.openstreetmap.org/way/678485989,,IC 1;EN 5,trunk,,False,,public,public road,69,38.480167,-8.596423,38.479613,-8.596059,7737
+163,678485990,https://www.openstreetmap.org/way/678485990,,IC 1;EN 5,trunk,asphalt,False,,public,public road,347,38.479613,-8.596059,38.476799,-8.594336,7570
+164,296688398,https://www.openstreetmap.org/way/296688398,,,trunk_link,asphalt,False,,public,public road,57,38.476799,-8.594336,38.476302,-8.594266,7394
+165,1464462060,https://www.openstreetmap.org/way/1464462060,,,tertiary,asphalt,False,,public,public road,40,38.476302,-8.594266,38.476006,-8.594521,7351
+166,296688393,https://www.openstreetmap.org/way/296688393,,EM 540,tertiary,asphalt,False,,public,public road,3229,38.476006,-8.594521,38.456919,-8.621413,6183
+167,756020927,https://www.openstreetmap.org/way/756020927,,,track,,True,,unverified,track without motor vehicle access tag,535,38.456919,-8.621413,38.453009,-8.618067,4829
+168,756020930,https://www.openstreetmap.org/way/756020930,,,track,,True,,unverified,track without motor vehicle access tag,7,38.453009,-8.618067,38.452952,-8.618029,4592
+169,316592052,https://www.openstreetmap.org/way/316592052,,,track,,True,,unverified,track without motor vehicle access tag,1640,38.452952,-8.618029,38.442552,-8.621370,3975
+170,367249069,https://www.openstreetmap.org/way/367249069,,,track,,True,,unverified,track without motor vehicle access tag,902,38.442552,-8.621370,38.436622,-8.625605,3154
+171,367249010,https://www.openstreetmap.org/way/367249010,,,unclassified,,False,,public,public road,19,38.436622,-8.625605,38.436489,-8.625467,2826
+172,367249175,https://www.openstreetmap.org/way/367249175,,,track,,True,,unverified,track without motor vehicle access tag,1455,38.436489,-8.625467,38.427734,-8.628695,2303
+173,625601338,https://www.openstreetmap.org/way/625601338,,,track,,True,,unverified,track without motor vehicle access tag,1750,38.427734,-8.628695,38.414126,-8.623720,1107
+174,625605749,https://www.openstreetmap.org/way/625605749,,,track,,True,,unverified,track without motor vehicle access tag,339,38.414126,-8.623720,38.411095,-8.623231,181
+175,625601307,https://www.openstreetmap.org/way/625601307,,,track,,True,,unverified,track without motor vehicle access tag,2248,38.411095,-8.623231,38.409941,-8.597817,14
+176,766001271,https://www.openstreetmap.org/way/766001271,,,track,,True,,unverified,track without motor vehicle access tag,414,38.409941,-8.597817,38.413673,-8.597805,218
+177,766001265,https://www.openstreetmap.org/way/766001265,,,unclassified,,False,,public,public road,9,38.413673,-8.597805,38.413750,-8.597803,429
+178,625601345,https://www.openstreetmap.org/way/625601345,,,track,,True,,unverified,track without motor vehicle access tag,188,38.413750,-8.597803,38.415315,-8.597209,524
+179,466516955,https://www.openstreetmap.org/way/466516955,,,track,,True,,unverified,track without motor vehicle access tag,363,38.415315,-8.597209,38.418451,-8.596594,776
+180,1131552006,https://www.openstreetmap.org/way/1131552006,,,track,,True,,unverified,track without motor vehicle access tag,821,38.418451,-8.596594,38.420532,-8.588954,993
+181,1131552007,https://www.openstreetmap.org/way/1131552007,,,track,,True,,unverified,track without motor vehicle access tag,1225,38.420532,-8.588954,38.418713,-8.577258,1358
+182,1131552008,https://www.openstreetmap.org/way/1131552008,,,track,,True,,unverified,track without motor vehicle access tag,598,38.418713,-8.577258,38.419409,-8.571719,1888
+183,1131552014,https://www.openstreetmap.org/way/1131552014,,,track,,True,,unverified,track without motor vehicle access tag,248,38.419409,-8.571719,38.418385,-8.569435,2126
+184,1131552013,https://www.openstreetmap.org/way/1131552013,,,track,,True,,unverified,track without motor vehicle access tag,562,38.418385,-8.569435,38.416870,-8.564275,2293
+185,1131552012,https://www.openstreetmap.org/way/1131552012,,,unclassified,,False,,public,public road,14,38.416870,-8.564275,38.416896,-8.564122,2536
+186,1131551952,https://www.openstreetmap.org/way/1131551952,,,track,,True,,unverified,track without motor vehicle access tag,1489,38.416896,-8.564122,38.417148,-8.548531,3217
+187,765974524,https://www.openstreetmap.org/way/765974524,,,track,,True,,unverified,track without motor vehicle access tag,99,38.417148,-8.548531,38.416331,-8.548678,3826
+188,1131551976,https://www.openstreetmap.org/way/1131551976,,,track,,True,,unverified,track without motor vehicle access tag,747,38.416331,-8.548678,38.411828,-8.545412,3842
+189,1151995020,https://www.openstreetmap.org/way/1151995020,,,track,,True,,unverified,track without motor vehicle access tag,433,38.411828,-8.545412,38.408703,-8.542495,4139
+190,1151995021,https://www.openstreetmap.org/way/1151995021,,,track,,True,,unverified,track without motor vehicle access tag,268,38.408703,-8.542495,38.406812,-8.542303,4227
+191,1151995023,https://www.openstreetmap.org/way/1151995023,,,track,,True,,unverified,track without motor vehicle access tag,157,38.406812,-8.542303,38.405930,-8.541212,4312
+192,1151995038,https://www.openstreetmap.org/way/1151995038,,,track,,True,,unverified,track without motor vehicle access tag,689,38.405930,-8.541212,38.402431,-8.539032,4453
+193,1151995019,https://www.openstreetmap.org/way/1151995019,,,track,,True,,unverified,track without motor vehicle access tag,96,38.402431,-8.539032,38.402364,-8.538025,4640
+194,806896104,https://www.openstreetmap.org/way/806896104,,,track,,True,,unverified,track without motor vehicle access tag,56,38.402364,-8.538025,38.401960,-8.537640,4704
+195,1151994996,https://www.openstreetmap.org/way/1151994996,,,track,,True,,unverified,track without motor vehicle access tag,104,38.401960,-8.537640,38.401055,-8.537367,4742
+196,1151995000,https://www.openstreetmap.org/way/1151995000,,,track,,True,,unverified,track without motor vehicle access tag,1278,38.401055,-8.537367,38.390331,-8.532313,5097
+197,1151995008,https://www.openstreetmap.org/way/1151995008,,,track,,True,,unverified,track without motor vehicle access tag,36,38.390331,-8.532313,38.390076,-8.532075,5510
+198,1151995010,https://www.openstreetmap.org/way/1151995010,,,track,,True,,unverified,track without motor vehicle access tag,815,38.390076,-8.532075,38.383929,-8.530444,5676
+199,144310931,https://www.openstreetmap.org/way/144310931,,,track,,True,,unverified,track without motor vehicle access tag,330,38.383929,-8.530444,38.381153,-8.530230,5975
+200,136005505,https://www.openstreetmap.org/way/136005505,Azinhaga das Sete Voltas,,unclassified,,False,,public,public road,592,38.381153,-8.530230,38.377688,-8.526555,6315
+201,136005506,https://www.openstreetmap.org/way/136005506,,,unclassified,asphalt,False,,public,public road,17,38.377688,-8.526555,38.377719,-8.526364,6557
+202,877986238,https://www.openstreetmap.org/way/877986238,Azinhaga das Sete Voltas,,unclassified,,False,,public,public road,127,38.377719,-8.526364,38.377836,-8.524939,6611
+203,136005504,https://www.openstreetmap.org/way/136005504,Azinhaga das Sete Voltas,,unclassified,,False,,public,public road,723,38.377836,-8.524939,38.374745,-8.518593,6995
+204,1278273589,https://www.openstreetmap.org/way/1278273589,Rua Dom Afonso Henriques,,residential,,False,,public,public road,336,38.374745,-8.518593,38.374875,-8.514929,7461
+205,1019201661,https://www.openstreetmap.org/way/1019201661,Rua Dom Afonso Henriques,,residential,,False,,public,public road,108,38.374875,-8.514929,38.375093,-8.513740,7631
+206,135731705,https://www.openstreetmap.org/way/135731705,Rua Principal,,residential,,False,,public,public road,89,38.375093,-8.513740,38.374410,-8.513206,7708
+207,135732549,https://www.openstreetmap.org/way/135732549,Rua Principal,,residential,,False,,public,public road,59,38.374410,-8.513206,38.373973,-8.512831,7772
+208,1278273585,https://www.openstreetmap.org/way/1278273585,Rua Dona Eugénia Marreiros,,residential,,False,,public,public road,30,38.373973,-8.512831,38.374024,-8.512498,7810
+209,806896092,https://www.openstreetmap.org/way/806896092,,,residential,,False,,public,public road,16,38.374024,-8.512498,38.374054,-8.512317,7827
+210,806892522,https://www.openstreetmap.org/way/806892522,Rua Arlindo Passos,,residential,,False,,public,public road,59,38.374054,-8.512317,38.373606,-8.511953,7859
+211,877986250,https://www.openstreetmap.org/way/877986250,Rua Arlindo Passos,,residential,,False,,public,public road,32,38.373606,-8.511953,38.373441,-8.511668,7900
+212,18948147,https://www.openstreetmap.org/way/18948147,Rua Comandante João Bico,,residential,,False,,public,public road,147,38.373441,-8.511668,38.373229,-8.510023,7984
+213,1287169582,https://www.openstreetmap.org/way/1287169582,Rua do Paço,,residential,,False,,public,public road,110,38.373229,-8.510023,38.372365,-8.509621,8099
+214,142289867,https://www.openstreetmap.org/way/142289867,Calçada da Consolação,,residential,,False,,public,public road,78,38.372365,-8.509621,38.372490,-8.508755,8160
+215,159030336,https://www.openstreetmap.org/way/159030336,Rua da Restauração,,residential,,False,,public,public road,36,38.372490,-8.508755,38.372758,-8.508978,8174
+216,197832691,https://www.openstreetmap.org/way/197832691,Travessa do Lagar de Santiago,,residential,,False,,public,public road,106,38.372758,-8.508978,38.372281,-8.507997,8209
+217,1021293144,https://www.openstreetmap.org/way/1021293144,Rua Doutor Acácio de Abreu Faria,,residential,,False,,public,public road,156,38.372281,-8.507997,38.371408,-8.506646,8333
+218,531223479,https://www.openstreetmap.org/way/531223479,,,residential,,False,,public,public road,20,38.371408,-8.506646,38.371485,-8.506441,8414
+219,531223480,https://www.openstreetmap.org/way/531223480,Avenida José Saramago,,primary,asphalt,False,,public,public road,77,38.371485,-8.506441,38.370894,-8.506074,8454
+220,834325661,https://www.openstreetmap.org/way/834325661,,,primary,,False,,public,public road,38,38.370894,-8.506074,38.370598,-8.506234,8485
+221,18948216,https://www.openstreetmap.org/way/18948216,Largo 25 de Abril,EN 253,primary,sett,False,,public,public road,2,38.370598,-8.506234,38.370592,-8.506255,8483
+222,834325663,https://www.openstreetmap.org/way/834325663,Largo 25 de Abril,,primary,sett,False,,public,public road,7,38.370592,-8.506255,38.370546,-8.506314,8481
+223,806892515,https://www.openstreetmap.org/way/806892515,Largo 25 de Abril,EN 253,primary,sett,False,,public,public road,17,38.370546,-8.506314,38.370405,-8.506293,8483
+224,307078622,https://www.openstreetmap.org/way/307078622,,EN 253,primary,,False,,public,public road,21,38.370405,-8.506293,38.370228,-8.506373,8491
+225,18948202,https://www.openstreetmap.org/way/18948202,,EN 253,primary,,False,,public,public road,10,38.370228,-8.506373,38.370199,-8.506481,8489
+226,1474347408,https://www.openstreetmap.org/way/1474347408,,EN 120,primary,,False,,public,public road,3,38.370199,-8.506481,38.370191,-8.506514,8485
+227,18948226,https://www.openstreetmap.org/way/18948226,,EN 120,primary,,False,,public,public road,103,38.370191,-8.506514,38.369934,-8.507643,8448
+228,18948229,https://www.openstreetmap.org/way/18948229,Estrada do Porto Santana,EN 120,primary,asphalt,False,good,public,public road,110,38.369934,-8.507643,38.369672,-8.508859,8372
+229,1393055024,https://www.openstreetmap.org/way/1393055024,,,service,,False,,public,public road,103,38.369672,-8.508859,38.369441,-8.509802,8298
+230,18948229,https://www.openstreetmap.org/way/18948229,Estrada do Porto Santana,EN 120,primary,asphalt,False,good,public,public road,309,38.369441,-8.509802,38.367140,-8.511433,8255
+231,638851535,https://www.openstreetmap.org/way/638851535,,,track,,True,,unverified,track without motor vehicle access tag,881,38.367140,-8.511433,38.367493,-8.520000,7982
+232,1151030793,https://www.openstreetmap.org/way/1151030793,,,track,,True,,unverified,track without motor vehicle access tag,935,38.367493,-8.520000,38.367432,-8.530149,7290
+233,725947755,https://www.openstreetmap.org/way/725947755,,,track,,True,,unverified,track without motor vehicle access tag,498,38.367432,-8.530149,38.368481,-8.535648,6718
+234,725947756,https://www.openstreetmap.org/way/725947756,,,track,,True,,unverified,track without motor vehicle access tag,125,38.368481,-8.535648,38.367450,-8.536164,6516
+235,725947757,https://www.openstreetmap.org/way/725947757,,,track,,True,,unverified,track without motor vehicle access tag,11,38.367450,-8.536164,38.367358,-8.536214,6541
+236,725947758,https://www.openstreetmap.org/way/725947758,,,track,,True,,unverified,track without motor vehicle access tag,356,38.367358,-8.536214,38.365504,-8.535897,6648
+237,625098106,https://www.openstreetmap.org/way/625098106,,,track,,True,,unverified,track without motor vehicle access tag,363,38.365504,-8.535897,38.363352,-8.538850,6717
+238,1151030795,https://www.openstreetmap.org/way/1151030795,,,track,,True,,unverified,track without motor vehicle access tag,678,38.363352,-8.538850,38.368465,-8.540250,6467
+239,296782975,https://www.openstreetmap.org/way/296782975,,,track,,True,,unverified,track without motor vehicle access tag,9,38.368465,-8.540250,38.368547,-8.540238,6198
+240,367249056,https://www.openstreetmap.org/way/367249056,,,track,,True,,unverified,track without motor vehicle access tag,10,38.368547,-8.540238,38.368640,-8.540226,6192
+241,367249133,https://www.openstreetmap.org/way/367249133,,,track,,True,,unverified,track without motor vehicle access tag,3,38.368640,-8.540226,38.368668,-8.540214,6189
+242,1151030796,https://www.openstreetmap.org/way/1151030796,,,track,,True,,unverified,track without motor vehicle access tag,4227,38.368668,-8.540214,38.397614,-8.551856,4961
+243,1151030799,https://www.openstreetmap.org/way/1151030799,,,track,,True,,unverified,track without motor vehicle access tag,4,38.397614,-8.551856,38.397646,-8.551829,3618
+244,1151030800,https://www.openstreetmap.org/way/1151030800,,,track,,True,,unverified,track without motor vehicle access tag,997,38.397646,-8.551829,38.402372,-8.560686,3183
+245,234901192,https://www.openstreetmap.org/way/234901192,,,track,,True,,unverified,track without motor vehicle access tag,1419,38.402372,-8.560686,38.402279,-8.576466,2077
+246,367249098,https://www.openstreetmap.org/way/367249098,,,track,,True,,unverified,track without motor vehicle access tag,35,38.402279,-8.576466,38.401959,-8.576475,1428
+247,1151030801,https://www.openstreetmap.org/way/1151030801,,,track,,True,,unverified,track without motor vehicle access tag,2154,38.401959,-8.576475,38.402840,-8.596591,851
+248,620604362,https://www.openstreetmap.org/way/620604362,,,track,,True,,unverified,track without motor vehicle access tag,211,38.402840,-8.596591,38.401818,-8.598602,401
+249,1151030802,https://www.openstreetmap.org/way/1151030802,,,track,,True,,unverified,track without motor vehicle access tag,120,38.401818,-8.598602,38.402313,-8.599732,433
+250,367248989,https://www.openstreetmap.org/way/367248989,,,track,sand,True,,unverified,track without motor vehicle access tag,585,38.402313,-8.599732,38.402987,-8.602421,259
+251,566340419,https://www.openstreetmap.org/way/566340419,,,track,,True,,unverified,track without motor vehicle access tag,1059,38.402987,-8.602421,38.402273,-8.605385,230
+252,566339948,https://www.openstreetmap.org/way/566339948,,,track,,True,,unverified,track without motor vehicle access tag,18,38.402273,-8.605385,38.402306,-8.605583,447
+253,566340881,https://www.openstreetmap.org/way/566340881,,,track,,True,,unverified,track without motor vehicle access tag,690,38.402306,-8.605583,38.406257,-8.607114,211
+254,367248980,https://www.openstreetmap.org/way/367248980,,,track,,True,,unverified,track without motor vehicle access tag,788,38.406257,-8.607114,38.401780,-8.611070,224
+255,367249104,https://www.openstreetmap.org/way/367249104,,,track,sand,True,,unverified,track without motor vehicle access tag,879,38.401780,-8.611070,38.405262,-8.618184,424
+256,367248964,https://www.openstreetmap.org/way/367248964,,,track,sand,True,,unverified,track without motor vehicle access tag,442,38.405262,-8.618184,38.407226,-8.619982,89
+257,367249073,https://www.openstreetmap.org/way/367249073,,,track,sand,True,,unverified,track without motor vehicle access tag,357,38.407226,-8.619982,38.406948,-8.623886,11
+258,367249083,https://www.openstreetmap.org/way/367249083,,,track,sand,True,,unverified,track without motor vehicle access tag,241,38.406948,-8.623886,38.405775,-8.625831,45
+259,1215014469,https://www.openstreetmap.org/way/1215014469,,,track,,True,,unverified,track without motor vehicle access tag,416,38.405775,-8.625831,38.404242,-8.630180,60
+260,1215014468,https://www.openstreetmap.org/way/1215014468,,,track,,True,,unverified,track without motor vehicle access tag,69,38.404242,-8.630180,38.403671,-8.629879,82
+261,367249124,https://www.openstreetmap.org/way/367249124,,,track,sand,True,,unverified,track without motor vehicle access tag,696,38.403671,-8.629879,38.399394,-8.634716,215
+262,1151030805,https://www.openstreetmap.org/way/1151030805,,,track,sand,True,,unverified,track without motor vehicle access tag,102,38.399394,-8.634716,38.399650,-8.635829,396
+263,808047116,https://www.openstreetmap.org/way/808047116,,,track,,True,,unverified,track without motor vehicle access tag,537,38.399650,-8.635829,38.402292,-8.638835,158
+264,808046711,https://www.openstreetmap.org/way/808046711,,,track,,True,,unverified,track without motor vehicle access tag,375,38.402292,-8.638835,38.401867,-8.642810,23
+265,808047008,https://www.openstreetmap.org/way/808047008,,,track,,True,,unverified,track without motor vehicle access tag,164,38.401867,-8.642810,38.402306,-8.644591,20
+266,360948697,https://www.openstreetmap.org/way/360948697,,,track,sand,True,,unverified,track without motor vehicle access tag,191,38.402306,-8.644591,38.400658,-8.645205,104
+267,291707274,https://www.openstreetmap.org/way/291707274,,,track,sand,True,,unverified,track without motor vehicle access tag,351,38.400658,-8.645205,38.400897,-8.648995,177
+268,1215014466,https://www.openstreetmap.org/way/1215014466,,,track,,True,,unverified,track without motor vehicle access tag,379,38.400897,-8.648995,38.402918,-8.651801,86
+269,808046900,https://www.openstreetmap.org/way/808046900,,,track,,True,,unverified,track without motor vehicle access tag,94,38.402918,-8.651801,38.403220,-8.652802,77
+270,1215014465,https://www.openstreetmap.org/way/1215014465,,,track,,True,,unverified,track without motor vehicle access tag,748,38.403220,-8.652802,38.405319,-8.660454,59
+271,1215014464,https://www.openstreetmap.org/way/1215014464,,,track,,True,,unverified,track without motor vehicle access tag,50,38.405319,-8.660454,38.405500,-8.660975,23
+272,808052219,https://www.openstreetmap.org/way/808052219,,,track,,True,,unverified,track without motor vehicle access tag,57,38.405500,-8.660975,38.405735,-8.661552,24
+273,316599700,https://www.openstreetmap.org/way/316599700,,,track,sand,True,,unverified,track without motor vehicle access tag,673,38.405735,-8.661552,38.405827,-8.667298,64
+274,367249142,https://www.openstreetmap.org/way/367249142,,,track,sand,True,,unverified,track without motor vehicle access tag,146,38.405827,-8.667298,38.406136,-8.668746,243
+275,360930832,https://www.openstreetmap.org/way/360930832,,,track,sand,True,,unverified,track without motor vehicle access tag,339,38.406136,-8.668746,38.408515,-8.670067,127
+276,360930823,https://www.openstreetmap.org/way/360930823,,,track,,True,,unverified,track without motor vehicle access tag,1134,38.408515,-8.670067,38.410656,-8.681769,83
+277,360930828,https://www.openstreetmap.org/way/360930828,,,track,,True,,unverified,track without motor vehicle access tag,89,38.410656,-8.681769,38.409876,-8.681963,73
+278,808047172,https://www.openstreetmap.org/way/808047172,,,track,,True,,unverified,track without motor vehicle access tag,156,38.409876,-8.681963,38.410435,-8.683587,60
+279,808046792,https://www.openstreetmap.org/way/808046792,,,track,,True,,unverified,track without motor vehicle access tag,196,38.410435,-8.683587,38.410500,-8.685821,28
+280,808046757,https://www.openstreetmap.org/way/808046757,,,track,,True,,unverified,track without motor vehicle access tag,295,38.410500,-8.685821,38.411330,-8.688968,27
+281,808046815,https://www.openstreetmap.org/way/808046815,,,track,,True,,unverified,track without motor vehicle access tag,218,38.411330,-8.688968,38.409393,-8.689398,149
+282,360930834,https://www.openstreetmap.org/way/360930834,,,track,,True,,unverified,track without motor vehicle access tag,473,38.409393,-8.689398,38.409408,-8.694778,402
+283,808046779,https://www.openstreetmap.org/way/808046779,,,track,,True,,unverified,track without motor vehicle access tag,623,38.409408,-8.694778,38.414954,-8.693662,282
+284,808046941,https://www.openstreetmap.org/way/808046941,,,track,,True,,unverified,track without motor vehicle access tag,298,38.414954,-8.693662,38.414474,-8.696927,26
+285,316855515,https://www.openstreetmap.org/way/316855515,,,track,,True,,unverified,track without motor vehicle access tag,429,38.414474,-8.696927,38.415526,-8.700808,111
+286,291023410,https://www.openstreetmap.org/way/291023410,,,track,,True,,unverified,track without motor vehicle access tag,3,38.415526,-8.700808,38.415547,-8.700790,170
+287,296702853,https://www.openstreetmap.org/way/296702853,,,track,,True,,unverified,track without motor vehicle access tag,981,38.415547,-8.700790,38.417274,-8.709019,88
+288,291023408,https://www.openstreetmap.org/way/291023408,,,track,,True,,unverified,track without motor vehicle access tag,445,38.417274,-8.709019,38.417047,-8.714003,85
+289,291023414,https://www.openstreetmap.org/way/291023414,,,track,,True,,unverified,track without motor vehicle access tag,292,38.417047,-8.714003,38.417039,-8.717337,58
+290,1151030812,https://www.openstreetmap.org/way/1151030812,,,track,,True,,unverified,track without motor vehicle access tag,829,38.417039,-8.717337,38.418323,-8.726511,78
+291,291023412,https://www.openstreetmap.org/way/291023412,,,track,,True,,unverified,track without motor vehicle access tag,693,38.418323,-8.726511,38.418977,-8.734111,48
+292,1151030813,https://www.openstreetmap.org/way/1151030813,,,track,,True,,unverified,track without motor vehicle access tag,686,38.418977,-8.734111,38.417896,-8.741759,53
+293,808047047,https://www.openstreetmap.org/way/808047047,,,track,,True,,unverified,track without motor vehicle access tag,1226,38.417896,-8.741759,38.412120,-8.752936,115
+294,146511647,https://www.openstreetmap.org/way/146511647,,,unclassified,unpaved,True,,public,public road,524,38.412120,-8.752936,38.412368,-8.757844,46
+295,808052172,https://www.openstreetmap.org/way/808052172,,,track,,True,,unverified,track without motor vehicle access tag,174,38.412368,-8.757844,38.411186,-8.758748,17
+296,808047077,https://www.openstreetmap.org/way/808047077,,,track,,True,,unverified,track without motor vehicle access tag,135,38.411186,-8.758748,38.410542,-8.760052,21
+297,808052217,https://www.openstreetmap.org/way/808052217,,,track,,True,,unverified,track without motor vehicle access tag,361,38.410542,-8.760052,38.408133,-8.759346,64
+298,296654643,https://www.openstreetmap.org/way/296654643,,,track,,True,,unverified,track without motor vehicle access tag,657,38.408133,-8.759346,38.405774,-8.765714,120
+299,296654656,https://www.openstreetmap.org/way/296654656,,,track,,True,,unverified,track without motor vehicle access tag,243,38.405774,-8.765714,38.405934,-8.768237,136
+300,1126645684,https://www.openstreetmap.org/way/1126645684,,,track,,True,,unverified,track without motor vehicle access tag,840,38.405934,-8.768237,38.409200,-8.773007,32
+301,1126645682,https://www.openstreetmap.org/way/1126645682,,,track,,True,,unverified,track without motor vehicle access tag,847,38.409200,-8.773007,38.413199,-8.777290,73
+302,1126645681,https://www.openstreetmap.org/way/1126645681,,,unclassified,,False,,public,public road,7,38.413199,-8.777290,38.413219,-8.777363,28
+303,1126645680,https://www.openstreetmap.org/way/1126645680,,,track,,True,,unverified,track without motor vehicle access tag,4,38.413219,-8.777363,38.413227,-8.777408,33
+304,1126645706,https://www.openstreetmap.org/way/1126645706,,,track,,True,,unverified,track without motor vehicle access tag,485,38.413227,-8.777408,38.416699,-8.775768,32
+305,296678611,https://www.openstreetmap.org/way/296678611,,,track,,True,,unverified,track without motor vehicle access tag,514,38.416699,-8.775768,38.415598,-8.781484,222
+306,296678615,https://www.openstreetmap.org/way/296678615,,,track,,True,,unverified,track without motor vehicle access tag,443,38.415598,-8.781484,38.414647,-8.786407,269
+307,296654646,https://www.openstreetmap.org/way/296654646,,,track,,True,,unverified,track without motor vehicle access tag,12,38.414647,-8.786407,38.414542,-8.786363,51
+308,1151926706,https://www.openstreetmap.org/way/1151926706,,,track,,True,,unverified,track without motor vehicle access tag,1830,38.414542,-8.786363,38.404249,-8.790255,47
+309,1151926707,https://www.openstreetmap.org/way/1151926707,,,track,,True,,unverified,track without motor vehicle access tag,858,38.404249,-8.790255,38.399580,-8.792384,64
+310,1151030816,https://www.openstreetmap.org/way/1151030816,,,track,,True,,unverified,track without motor vehicle access tag,973,38.399580,-8.792384,38.392477,-8.792592,185
+311,1151030817,https://www.openstreetmap.org/way/1151030817,,,track,,True,,unverified,track without motor vehicle access tag,327,38.392477,-8.792592,38.393090,-8.788931,551
+312,291698089,https://www.openstreetmap.org/way/291698089,,,track,,True,,unverified,track without motor vehicle access tag,1256,38.393090,-8.788931,38.381917,-8.788456,1065
+313,1082443535,https://www.openstreetmap.org/way/1082443535,,,residential,,False,,public,public road,38,38.381917,-8.788456,38.381578,-8.788369,1313
+314,130581650,https://www.openstreetmap.org/way/130581650,Rua da Comporta,,residential,asphalt,False,,public,public road,126,38.381578,-8.788369,38.381499,-8.789806,1249
+315,327057140,https://www.openstreetmap.org/way/327057140,,ER 253-1,secondary,asphalt,False,,public,public road,156,38.381499,-8.789806,38.381640,-8.791576,1123
+316,1112715077,https://www.openstreetmap.org/way/1112715077,,,unclassified,unpaved,True,,public,public road,6,38.381640,-8.791576,38.381583,-8.791578,1050
+317,856969511,https://www.openstreetmap.org/way/856969511,,,unclassified,unpaved,True,,public,public road,114,38.381583,-8.791578,38.381646,-8.792500,1001
+318,327057140,https://www.openstreetmap.org/way/327057140,,ER 253-1,secondary,asphalt,False,,public,public road,641,38.381646,-8.792500,38.384363,-8.798302,727
+319,64441385,https://www.openstreetmap.org/way/64441385,,,service,sett,False,,public,public road,325,38.384363,-8.798302,38.382482,-8.800360,495
