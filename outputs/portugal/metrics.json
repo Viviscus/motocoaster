@@ -18,67 +18,56 @@
  },
  "coastal_paved_land": {
   "variant": "coastal_paved_land",
-  "length_km": 1273.8,
-  "riding_time_h": 26.59,
-  "average_speed_kmh": 47.9,
+  "length_km": 1269.4,
+  "riding_time_h": 26.33,
+  "average_speed_kmh": 48.2,
   "shoreline_coverage": {
    "within_500m": 0.279,
-   "within_1km": 0.472,
+   "within_1km": 0.473,
    "shore_points": 10794
   },
   "km_unpaved": 0.2,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 1274.1
+   "public": 1269.7
   },
-  "stops": 309
+  "stops": 305
  },
  "coastal_paved_ferry": {
   "variant": "coastal_paved_ferry",
-  "length_km": 1163.7,
-  "riding_time_h": 27.07,
-  "average_speed_kmh": 43.0,
+  "length_km": 1173.9,
+  "riding_time_h": 27.21,
+  "average_speed_kmh": 43.1,
   "shoreline_coverage": {
-   "within_500m": 0.289,
-   "within_1km": 0.49,
+   "within_500m": 0.29,
+   "within_1km": 0.491,
    "shore_points": 10794
   },
   "km_unpaved": 0.2,
   "ferry_crossings": 4,
   "km_by_access_status": {
-   "public": 1164.0
+   "public": 1174.2
   },
-  "stops": 274
+  "stops": 273
  },
  "coastal_gravel_land": {
   "variant": "coastal_gravel_land",
-  "length_km": 1289.9,
-  "riding_time_h": 30.37,
+  "length_km": 1289.7,
+  "riding_time_h": 30.38,
   "average_speed_kmh": 42.5,
   "shoreline_coverage": {
-   "within_500m": 0.305,
-   "within_1km": 0.496,
+   "within_500m": 0.307,
+   "within_1km": 0.504,
    "shore_points": 10794
   },
-  "km_unpaved": 107.6,
+  "km_unpaved": 113.6,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 1273.4,
+   "public": 1273.2,
    "confirmed": 16.6
   },
-  "stops": 303,
+  "stops": 301,
   "inland_stretches": [
-   {
-    "km": 62.3,
-    "max_distance_m": 21770,
-    "roads": [
-     "Comporta to Setúbal",
-     "Avenida José Saramago",
-     "EM 519",
-     "EM 539",
-     "EN 10"
-    ]
-   },
    {
     "km": 59.4,
     "max_distance_m": 4868,
@@ -91,7 +80,7 @@
     ]
    },
    {
-    "km": 53.0,
+    "km": 53.3,
     "max_distance_m": 13243,
     "roads": [
      "Costa Nova to Espinho",
@@ -102,14 +91,25 @@
     ]
    },
    {
-    "km": 35.5,
+    "km": 48.1,
+    "max_distance_m": 10219,
+    "roads": [
+     "Comporta to Setúbal",
+     "Avenida José Saramago",
+     "Avenida da Liberdade",
+     "EN 10",
+     "EN 10;EN 5"
+    ]
+   },
+   {
+    "km": 35.4,
     "max_distance_m": 6354,
     "roads": [
      "Carrapateira to Odeceixe",
-     "Beco das Oficinas",
-     "CM 1002",
      "EN 120",
-     "ER 268"
+     "ER 268",
+     "Estrada da Baía dos Tiros",
+     "Estrada da Carriagem"
     ]
    },
    {
@@ -124,6 +124,17 @@
     ]
    },
    {
+    "km": 25.0,
+    "max_distance_m": 7963,
+    "roads": [
+     "Sesimbra to Costa da Caparica",
+     "Avenida do Alcaide",
+     "Avenida dos Pinheiros",
+     "CM 1043",
+     "EM 515"
+    ]
+   },
+   {
     "km": 23.4,
     "max_distance_m": 4991,
     "roads": [
@@ -132,17 +143,6 @@
      "Estrada Atlântica",
      "Rua da Mocidade",
      "Rua da Saudade"
-    ]
-   },
-   {
-    "km": 23.2,
-    "max_distance_m": 9658,
-    "roads": [
-     "Sesimbra to Costa da Caparica",
-     "Avenida Aureliano Mira Fernandes",
-     "Avenida Pinhal dos Couceiros",
-     "Avenida Vasco da Gama",
-     "Avenida do Seixal"
     ]
    },
    {
@@ -179,17 +179,6 @@
     ]
    },
    {
-    "km": 17.7,
-    "max_distance_m": 4877,
-    "roads": [
-     "Portimão to Lagos",
-     "CM 1051",
-     "EM 531-1",
-     "EM 539",
-     "EN 125"
-    ]
-   },
-   {
     "km": 17.2,
     "max_distance_m": 7384,
     "roads": [
@@ -198,6 +187,17 @@
      "Avenida André Jordan - Rotunda 1",
      "Avenida da Gondra",
      "Avenida do Mar"
+    ]
+   },
+   {
+    "km": 17.2,
+    "max_distance_m": 4828,
+    "roads": [
+     "Portimão to Lagos",
+     "EM 531-1",
+     "EM 539",
+     "EN 125",
+     "Estrada da Meia Praia"
     ]
    },
    {
@@ -290,37 +290,37 @@
  },
  "coastal_gravel_ferry": {
   "variant": "coastal_gravel_ferry",
-  "length_km": 1183.8,
-  "riding_time_h": 30.29,
-  "average_speed_kmh": 39.1,
+  "length_km": 1197.5,
+  "riding_time_h": 30.68,
+  "average_speed_kmh": 39.0,
   "shoreline_coverage": {
-   "within_500m": 0.316,
-   "within_1km": 0.514,
+   "within_500m": 0.318,
+   "within_1km": 0.522,
    "shore_points": 10794
   },
-  "km_unpaved": 97.5,
+  "km_unpaved": 103.6,
   "ferry_crossings": 4,
   "km_by_access_status": {
-   "public": 1174.9,
+   "public": 1188.6,
    "confirmed": 9.0
   },
-  "stops": 271
+  "stops": 272
  },
  "exploration": {
   "variant": "exploration",
-  "length_km": 1365.5,
-  "riding_time_h": 71.87,
-  "average_speed_kmh": 19.0,
+  "length_km": 1381.5,
+  "riding_time_h": 73.21,
+  "average_speed_kmh": 18.9,
   "shoreline_coverage": {
-   "within_500m": 0.477,
-   "within_1km": 0.725,
+   "within_500m": 0.479,
+   "within_1km": 0.728,
    "shore_points": 10794
   },
-  "km_unpaved": 525.2,
+  "km_unpaved": 536.4,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 918.2,
-   "unverified": 422.8,
+   "public": 921.8,
+   "unverified": 435.3,
    "confirmed": 24.5
   }
  },
