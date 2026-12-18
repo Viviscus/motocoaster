@@ -27,273 +27,277 @@ sequence,osm_way,osm_link,name,ref,highway,surface,unpaved,smoothness,access_sta
 26,944603187,https://www.openstreetmap.org/way/944603187,Rotunda do Fórum,,primary,asphalt,False,,public,public road,37,37.027336,-7.945146,37.027624,-7.945285,504
 27,944603188,https://www.openstreetmap.org/way/944603188,Rotunda do Fórum,,primary,asphalt,False,,public,public road,33,37.027624,-7.945285,37.027820,-7.945566,513
 28,1580572195,https://www.openstreetmap.org/way/1580572195,,,primary,asphalt,False,,public,public road,85,37.027820,-7.945566,37.028357,-7.946239,529
-29,190941337,https://www.openstreetmap.org/way/190941337,,,primary,asphalt,False,,public,public road,89,37.028357,-7.946239,37.029009,-7.946804,561
-30,182859342,https://www.openstreetmap.org/way/182859342,,,unclassified,asphalt,False,,public,public road,71,37.029009,-7.946804,37.029622,-7.946797,619
-31,182859331,https://www.openstreetmap.org/way/182859331,,,unclassified,,False,,public,public road,38,37.029622,-7.946797,37.029723,-7.947000,663
-32,284192353,https://www.openstreetmap.org/way/284192353,,,residential,asphalt,False,,public,public road,31,37.029723,-7.947000,37.029728,-7.947310,651
-33,284190664,https://www.openstreetmap.org/way/284190664,,,service,asphalt,False,,public,public road,14,37.029728,-7.947310,37.029839,-7.947264,657
-34,284190670,https://www.openstreetmap.org/way/284190670,,,service,asphalt,False,,public,public road,69,37.029839,-7.947264,37.030389,-7.947634,690
-35,284190664,https://www.openstreetmap.org/way/284190664,,,service,asphalt,False,,public,public road,25,37.030389,-7.947634,37.030498,-7.947870,720
-36,190941337,https://www.openstreetmap.org/way/190941337,,,primary,asphalt,False,,public,public road,409,37.030498,-7.947870,37.033880,-7.949679,892
-37,94543531,https://www.openstreetmap.org/way/94543531,,,primary,asphalt,False,,public,public road,22,37.033880,-7.949679,37.034065,-7.949762,1073
-38,672346647,https://www.openstreetmap.org/way/672346647,,,primary,asphalt,False,,public,public road,91,37.034065,-7.949762,37.034841,-7.950094,1122
-39,1060123940,https://www.openstreetmap.org/way/1060123940,,,primary,asphalt,False,,public,public road,72,37.034841,-7.950094,37.035483,-7.950175,1196
-40,1060123939,https://www.openstreetmap.org/way/1060123939,,,primary,asphalt,False,,public,public road,91,37.035483,-7.950175,37.036295,-7.950008,1277
-41,94543567,https://www.openstreetmap.org/way/94543567,,,primary,asphalt,False,,public,public road,713,37.036295,-7.950008,37.042489,-7.951498,1666
-42,713388243,https://www.openstreetmap.org/way/713388243,,EN 125,primary,asphalt,False,,public,public road,86,37.042489,-7.951498,37.043230,-7.951790,2036
-43,1060123938,https://www.openstreetmap.org/way/1060123938,,EN 125,primary,asphalt,False,,public,public road,119,37.043230,-7.951790,37.044265,-7.952130,2134
-44,122968950,https://www.openstreetmap.org/way/122968950,,,residential,asphalt,False,,public,public road,212,37.044265,-7.952130,37.046140,-7.952482,2296
-45,806125438,https://www.openstreetmap.org/way/806125438,,,residential,,False,,public,public road,39,37.046140,-7.952482,37.046478,-7.952588,2418
-46,92037883,https://www.openstreetmap.org/way/92037883,,,residential,,False,,public,public road,140,37.046478,-7.952588,37.047726,-7.952740,2506
-47,806125436,https://www.openstreetmap.org/way/806125436,,,residential,asphalt,False,,public,public road,397,37.047726,-7.952740,37.051287,-7.952988,2774
-48,182861198,https://www.openstreetmap.org/way/182861198,Rua de Santa Bárbara,EM 520,tertiary,asphalt,False,,public,public road,29,37.051287,-7.952988,37.051544,-7.953004,2985
-49,182867920,https://www.openstreetmap.org/way/182867920,,,service,asphalt,False,,public,public road,43,37.051544,-7.953004,37.051885,-7.953060,3018
-50,182862976,https://www.openstreetmap.org/way/182862976,Rua de Santa Bárbara,EM 520,tertiary,asphalt,False,,public,public road,40,37.051885,-7.953060,37.052238,-7.953129,3057
-51,900951010,https://www.openstreetmap.org/way/900951010,Rua de Santa Bárbara,EM 520,tertiary,asphalt,False,,public,public road,195,37.052238,-7.953129,37.053918,-7.953741,3171
-52,1056636321,https://www.openstreetmap.org/way/1056636321,,,service,,False,,public,public road,140,37.053918,-7.953741,37.053796,-7.955162,3271
-53,1056636322,https://www.openstreetmap.org/way/1056636322,,,service,compacted,True,,public,public road,26,37.053796,-7.955162,37.053704,-7.955429,3253
-54,182867947,https://www.openstreetmap.org/way/182867947,,EN 125,primary,asphalt,False,,public,public road,707,37.053704,-7.955429,37.057851,-7.961470,3512
-55,778920948,https://www.openstreetmap.org/way/778920948,,EN 125,primary,asphalt,False,,public,public road,118,37.057851,-7.961470,37.058503,-7.962524,3825
-56,92032583,https://www.openstreetmap.org/way/92032583,Sítio do Arneiro,,unclassified,,False,,public,public road,753,37.058503,-7.962524,37.064777,-7.963349,4198
-57,1151124113,https://www.openstreetmap.org/way/1151124113,,,unclassified,,False,,public,public road,2048,37.064777,-7.963349,37.075730,-7.978698,5420
-58,92032577,https://www.openstreetmap.org/way/92032577,,,unclassified,,False,,public,public road,10,37.075730,-7.978698,37.075804,-7.978751,6133
-59,1462068997,https://www.openstreetmap.org/way/1462068997,,,unclassified,,False,,public,public road,80,37.075804,-7.978751,37.076236,-7.978035,6148
-60,92032604,https://www.openstreetmap.org/way/92032604,,,unclassified,asphalt,False,,public,public road,122,37.076236,-7.978035,37.076998,-7.978851,6215
-61,92032582,https://www.openstreetmap.org/way/92032582,,,unclassified,,False,,public,public road,51,37.076998,-7.978851,37.077111,-7.979406,6279
-62,184056612,https://www.openstreetmap.org/way/184056612,,,unclassified,asphalt,False,,public,public road,150,37.077111,-7.979406,37.076937,-7.980977,6325
-63,443258476,https://www.openstreetmap.org/way/443258476,,,unclassified,,False,,public,public road,40,37.076937,-7.980977,37.076966,-7.981388,6334
-64,94547223,https://www.openstreetmap.org/way/94547223,,EM125-4,tertiary,asphalt,False,,public,public road,1256,37.076966,-7.981388,37.086025,-7.989854,6930
-65,595092375,https://www.openstreetmap.org/way/595092375,,EM125-4,tertiary,asphalt,False,,public,public road,27,37.086025,-7.989854,37.086263,-7.989853,7359
-66,1462068999,https://www.openstreetmap.org/way/1462068999,,EM 125-4,tertiary,asphalt,False,,public,public road,37,37.086263,-7.989853,37.086446,-7.990042,7379
-67,595092371,https://www.openstreetmap.org/way/595092371,,EM 125-4,tertiary,asphalt,False,,public,public road,18,37.086446,-7.990042,37.086485,-7.990239,7372
-68,595092361,https://www.openstreetmap.org/way/595092361,,,tertiary,,False,,public,public road,5,37.086485,-7.990239,37.086478,-7.990290,7367
-69,595092369,https://www.openstreetmap.org/way/595092369,,EM 520-3,tertiary,,False,,public,public road,15,37.086478,-7.990290,37.086437,-7.990451,7359
-70,1193424350,https://www.openstreetmap.org/way/1193424350,Caminho do Troto,EM 520-3,tertiary,,False,,public,public road,187,37.086437,-7.990451,37.086005,-7.992486,7279
-71,1193424347,https://www.openstreetmap.org/way/1193424347,Caminho do Troto,EM 520-3,tertiary,,False,,public,public road,31,37.086005,-7.992486,37.085923,-7.992823,7193
-72,1193424348,https://www.openstreetmap.org/way/1193424348,Caminho do Troto,EM 520-3,tertiary,,False,,public,public road,16,37.085923,-7.992823,37.085886,-7.992995,7174
-73,1193424349,https://www.openstreetmap.org/way/1193424349,Caminho do Troto,EM 520-3,tertiary,,False,,public,public road,11,37.085886,-7.992995,37.085833,-7.993094,7163
-74,560829967,https://www.openstreetmap.org/way/560829967,Caminho do Troto,EM 520-3,tertiary,,False,,public,public road,589,37.085833,-7.993094,37.082873,-7.997820,6882
-75,505556731,https://www.openstreetmap.org/way/505556731,Caminho do Troto,EM 520-3,tertiary,,False,,public,public road,291,37.082873,-7.997820,37.080387,-7.998768,6509
-76,414240744,https://www.openstreetmap.org/way/414240744,,EM 520-3,tertiary,asphalt,False,,public,public road,27,37.080387,-7.998768,37.080155,-7.998854,6360
-77,571288898,https://www.openstreetmap.org/way/571288898,,,secondary,asphalt,False,,public,public road,42,37.080155,-7.998854,37.080233,-7.999313,6339
-78,878422679,https://www.openstreetmap.org/way/878422679,,,secondary,asphalt,False,,public,public road,44,37.080233,-7.999313,37.080327,-7.999797,6322
-79,878422678,https://www.openstreetmap.org/way/878422678,,,secondary,asphalt,False,,public,public road,57,37.080327,-7.999797,37.080463,-8.000418,6303
-80,878422680,https://www.openstreetmap.org/way/878422680,,,unclassified,asphalt,False,,public,public road,11,37.080463,-8.000418,37.080433,-8.000536,6289
-81,550911324,https://www.openstreetmap.org/way/550911324,,,unclassified,asphalt,False,,public,public road,15,37.080433,-8.000536,37.080323,-8.000623,6277
-82,219160237,https://www.openstreetmap.org/way/219160237,,,unclassified,asphalt,False,,public,public road,15,37.080323,-8.000623,37.080192,-8.000624,6264
-83,204826611,https://www.openstreetmap.org/way/204826611,Estrada do Ludo,,unclassified,asphalt,False,good,public,public road,1166,37.080192,-8.000624,37.070092,-8.003280,5722
-84,204826608,https://www.openstreetmap.org/way/204826608,,,unclassified,asphalt,False,,public,public road,47,37.070092,-8.003280,37.069738,-8.003580,5198
-85,82075273,https://www.openstreetmap.org/way/82075273,,,unclassified,asphalt,False,,public,public road,20,37.069738,-8.003580,37.069659,-8.003780,5166
-86,82075270,https://www.openstreetmap.org/way/82075270,Caminho Árabe,,unclassified,sett,False,,public,public road,18,37.069659,-8.003780,37.069617,-8.003981,5149
-87,78057672,https://www.openstreetmap.org/way/78057672,Caminho Árabe,,unclassified,asphalt,False,,public,public road,43,37.069617,-8.003981,37.069914,-8.004301,5146
-88,38232937,https://www.openstreetmap.org/way/38232937,,,unclassified,,False,,public,public road,389,37.069914,-8.004301,37.067413,-8.006155,4996
-89,449519013,https://www.openstreetmap.org/way/449519013,,,unclassified,,False,,public,public road,1705,37.067413,-8.006155,37.058690,-8.017193,4212
-90,449519012,https://www.openstreetmap.org/way/449519012,Avenida da Gondra,,tertiary,,False,,public,public road,22,37.058690,-8.017193,37.058768,-8.017422,3461
-91,449743085,https://www.openstreetmap.org/way/449743085,Avenida da Gondra,,tertiary,,False,,public,public road,622,37.058768,-8.017422,37.060048,-8.024222,3329
-92,595026493,https://www.openstreetmap.org/way/595026493,Avenida da Gondra,,tertiary,,False,,public,public road,219,37.060048,-8.024222,37.060579,-8.026563,3174
-93,449743087,https://www.openstreetmap.org/way/449743087,,,tertiary,,False,,public,public road,22,37.060579,-8.026563,37.060575,-8.026812,3126
-94,1481652952,https://www.openstreetmap.org/way/1481652952,Avenida André Jordan - Rotunda 1,,tertiary,,False,,public,public road,22,37.060575,-8.026812,37.060654,-8.027020,3120
-95,1481652954,https://www.openstreetmap.org/way/1481652954,Avenida André Jordan - Rotunda 1,,tertiary,,False,,public,public road,14,37.060654,-8.027020,37.060576,-8.027143,3109
-96,52833222,https://www.openstreetmap.org/way/52833222,Avenida André Jordan - Rotunda 1,,tertiary,,False,,public,public road,3,37.060576,-8.027143,37.060550,-8.027155,3101
-97,449741839,https://www.openstreetmap.org/way/449741839,,,unclassified,,False,,public,public road,24,37.060550,-8.027155,37.060470,-8.027410,3089
-98,780900545,https://www.openstreetmap.org/way/780900545,Rua Nabão,,unclassified,,False,,public,public road,135,37.060470,-8.027410,37.060373,-8.028913,3034
-99,927781458,https://www.openstreetmap.org/way/927781458,,,unclassified,,False,,public,public road,3,37.060373,-8.028913,37.060391,-8.028933,2992
-100,927781461,https://www.openstreetmap.org/way/927781461,,,unclassified,,False,,public,public road,6,37.060391,-8.028933,37.060427,-8.028988,2993
-101,442783680,https://www.openstreetmap.org/way/442783680,Rua Nabão,,unclassified,,False,,public,public road,246,37.060427,-8.028988,37.061043,-8.031601,2959
-102,91762308,https://www.openstreetmap.org/way/91762308,Caminho do Rasmalho,,unclassified,unpaved,True,,public,public road,112,37.061043,-8.031601,37.062049,-8.031619,2958
-103,842426438,https://www.openstreetmap.org/way/842426438,Avenida Almirante Mendes Cabeçadas,,tertiary,,False,,public,public road,1245,37.062049,-8.031619,37.061802,-8.045601,2638
-104,595026489,https://www.openstreetmap.org/way/595026489,Avenida Almirante Mendes Cabeçadas,,tertiary,,False,,public,public road,34,37.061802,-8.045601,37.061791,-8.045982,2239
-105,1481652992,https://www.openstreetmap.org/way/1481652992,,,tertiary,,False,,public,public road,26,37.061791,-8.045982,37.061747,-8.046233,2222
-106,52833237,https://www.openstreetmap.org/way/52833237,Avenida Almirante Mendes Cabeçadas,,tertiary,,False,,public,public road,266,37.061747,-8.046233,37.061609,-8.049208,2123
-107,1481653372,https://www.openstreetmap.org/way/1481653372,,,tertiary,,False,,public,public road,26,37.061609,-8.049208,37.061595,-8.049462,2036
-108,52833235,https://www.openstreetmap.org/way/52833235,Avenida Almirante Mendes Cabeçadas,,tertiary,,False,,public,public road,154,37.061595,-8.049462,37.061542,-8.051176,1975
-109,1481653377,https://www.openstreetmap.org/way/1481653377,,,tertiary,,False,,public,public road,21,37.061542,-8.051176,37.061525,-8.051387,1926
-110,91635250,https://www.openstreetmap.org/way/91635250,Avenida Almirante Mendes Cabeçadas,,tertiary,,False,,public,public road,633,37.061525,-8.051387,37.060322,-8.058222,1697
-111,91635216,https://www.openstreetmap.org/way/91635216,,,tertiary,,False,,public,public road,35,37.060322,-8.058222,37.060254,-8.058557,1442
-112,1481653379,https://www.openstreetmap.org/way/1481653379,,,tertiary,,False,,public,public road,14,37.060254,-8.058557,37.060135,-8.058599,1421
-113,1481653378,https://www.openstreetmap.org/way/1481653378,,,tertiary,,False,,public,public road,31,37.060135,-8.058599,37.059958,-8.058386,1408
-114,38058322,https://www.openstreetmap.org/way/38058322,Avenida do Mar,,residential,,False,,public,public road,34,37.059958,-8.058386,37.059681,-8.058255,1403
-115,722469388,https://www.openstreetmap.org/way/722469388,Avenida do Mar,,residential,,False,,public,public road,299,37.059681,-8.058255,37.057124,-8.059250,1256
-116,442864657,https://www.openstreetmap.org/way/442864657,,,residential,,False,,public,public road,33,37.057124,-8.059250,37.056985,-8.059580,1100
-117,442864655,https://www.openstreetmap.org/way/442864655,,,residential,,False,,public,public road,5,37.056985,-8.059580,37.057002,-8.059635,1084
-118,442864652,https://www.openstreetmap.org/way/442864652,,,residential,,False,,public,public road,23,37.057002,-8.059635,37.057130,-8.059834,1083
-119,91635246,https://www.openstreetmap.org/way/91635246,Rua das Palmeiras,,residential,asphalt,False,,public,public road,641,37.057130,-8.059834,37.060184,-8.062840,1035
-120,442934857,https://www.openstreetmap.org/way/442934857,Rua das Palmeiras,,residential,,False,,public,public road,44,37.060184,-8.062840,37.060569,-8.062725,1219
-121,442934852,https://www.openstreetmap.org/way/442934852,,,residential,,False,,public,public road,10,37.060569,-8.062725,37.060648,-8.062669,1243
-122,442934856,https://www.openstreetmap.org/way/442934856,,,residential,,False,,public,public road,8,37.060648,-8.062669,37.060691,-8.062603,1252
-123,1481653515,https://www.openstreetmap.org/way/1481653515,,,residential,,False,,public,public road,11,37.060691,-8.062603,37.060778,-8.062628,1260
-124,1481653513,https://www.openstreetmap.org/way/1481653513,,,residential,,False,,public,public road,14,37.060778,-8.062628,37.060763,-8.062768,1259
-125,442934850,https://www.openstreetmap.org/way/442934850,,,residential,,False,,public,public road,13,37.060763,-8.062768,37.060712,-8.062894,1248
-126,442934855,https://www.openstreetmap.org/way/442934855,Rua do Bispo,,residential,,False,,public,public road,169,37.060712,-8.062894,37.060754,-8.064781,1194
-127,38058321,https://www.openstreetmap.org/way/38058321,,,residential,,False,,public,public road,449,37.060754,-8.064781,37.060144,-8.069638,1007
-128,261532265,https://www.openstreetmap.org/way/261532265,,,residential,,False,,public,public road,18,37.060144,-8.069638,37.060153,-8.069794,835
-129,505082643,https://www.openstreetmap.org/way/505082643,,EV1,unclassified,,False,,public,public road,9,37.060153,-8.069794,37.060210,-8.069867,829
-130,505082644,https://www.openstreetmap.org/way/505082644,,EV1,unclassified,,False,,public,public road,11,37.060210,-8.069867,37.060295,-8.069932,832
-131,78057790,https://www.openstreetmap.org/way/78057790,Rua do Trafal,EV1,unclassified,asphalt,False,,public,public road,914,37.060295,-8.069932,37.065763,-8.073807,1005
-132,78057800,https://www.openstreetmap.org/way/78057800,,,unclassified,asphalt,False,,public,public road,47,37.065763,-8.073807,37.066170,-8.073938,1155
-133,91758391,https://www.openstreetmap.org/way/91758391,Rua da Fonte Santa,,residential,asphalt,False,,public,public road,172,37.066170,-8.073938,37.067016,-8.075356,1157
-134,91758410,https://www.openstreetmap.org/way/91758410,Travessa da Fonte Santa,,residential,asphalt,False,,public,public road,230,37.067016,-8.075356,37.066070,-8.077655,1079
-135,91758357,https://www.openstreetmap.org/way/91758357,Rua de Loulé Velho,,residential,asphalt,False,,public,public road,341,37.066070,-8.077655,37.068499,-8.079117,1094
-136,204826600,https://www.openstreetmap.org/way/204826600,,,residential,,False,,public,public road,30,37.068499,-8.079117,37.068764,-8.079061,1145
-137,91758333,https://www.openstreetmap.org/way/91758333,Rua da Fonte Santa,,residential,asphalt,False,,public,public road,484,37.068764,-8.079061,37.073101,-8.078510,1370
-138,943838380,https://www.openstreetmap.org/way/943838380,Rua da Fonte Santa,,residential,asphalt,False,,public,public road,24,37.073101,-8.078510,37.073318,-8.078477,1598
-139,1028757926,https://www.openstreetmap.org/way/1028757926,,,secondary,asphalt,False,,public,public road,4,37.073318,-8.078477,37.073339,-8.078442,1611
-140,1028757925,https://www.openstreetmap.org/way/1028757925,,,secondary,asphalt,False,,public,public road,16,37.073339,-8.078442,37.073472,-8.078415,1620
-141,311440752,https://www.openstreetmap.org/way/311440752,,,secondary,asphalt,False,,public,public road,22,37.073472,-8.078415,37.073523,-8.078627,1626
-142,452854249,https://www.openstreetmap.org/way/452854249,Avenida da Fonte Santa,EM 527-2,secondary,asphalt,False,,public,public road,630,37.073523,-8.078627,37.070615,-8.084289,1381
-143,520283594,https://www.openstreetmap.org/way/520283594,Rua da Pernada,,residential,asphalt,False,,public,public road,27,37.070615,-8.084289,37.070580,-8.084572,1084
-144,520283593,https://www.openstreetmap.org/way/520283593,Rua da Pernada,,residential,asphalt,False,,public,public road,22,37.070580,-8.084572,37.070390,-8.084596,1069
-145,686040393,https://www.openstreetmap.org/way/686040393,,,secondary,asphalt,False,,public,public road,33,37.070390,-8.084596,37.070163,-8.084753,1044
-146,216028638,https://www.openstreetmap.org/way/216028638,Avenida da Fonte Santa,EM 527-2,secondary,asphalt,False,,public,public road,555,37.070163,-8.084753,37.066196,-8.088549,764
-147,318002705,https://www.openstreetmap.org/way/318002705,,,secondary,asphalt,False,,public,public road,29,37.066196,-8.088549,37.066028,-8.088717,496
-148,318002708,https://www.openstreetmap.org/way/318002708,Avenida Francisco Sá Carneiro,EM 527-2,secondary,asphalt,False,,public,public road,194,37.066028,-8.088717,37.064867,-8.090315,404
-149,318006230,https://www.openstreetmap.org/way/318006230,Rua Forte Novo,,residential,asphalt,False,,public,public road,19,37.064867,-8.090315,37.065004,-8.090442,348
-150,281893726,https://www.openstreetmap.org/way/281893726,Avenida Francisco Sá Carneiro,,service,asphalt,False,,public,public road,271,37.065004,-8.090442,37.065177,-8.093306,279
-151,311947659,https://www.openstreetmap.org/way/311947659,Avenida Francisco Sá Carneiro,,service,asphalt,False,,public,public road,164,37.065177,-8.093306,37.065732,-8.095006,226
-152,311947673,https://www.openstreetmap.org/way/311947673,,,service,asphalt,False,,public,public road,137,37.065732,-8.095006,37.066335,-8.096333,227
-153,311947675,https://www.openstreetmap.org/way/311947675,,,service,asphalt,False,,public,public road,206,37.066335,-8.096333,37.067086,-8.098438,219
-154,1590287414,https://www.openstreetmap.org/way/1590287414,,,residential,asphalt,False,,public,public road,13,37.067086,-8.098438,37.066977,-8.098496,216
-155,281893745,https://www.openstreetmap.org/way/281893745,Avenida Francisco Sá Carneiro,EM 527-2,secondary,asphalt,False,,public,public road,98,37.066977,-8.098496,37.067367,-8.099479,221
-156,61479220,https://www.openstreetmap.org/way/61479220,,,secondary,asphalt,False,,public,public road,23,37.067367,-8.099479,37.067432,-8.099688,235
-157,1028758484,https://www.openstreetmap.org/way/1028758484,Avenida Francisco Sá Carneiro,,secondary,asphalt,False,,public,public road,14,37.067432,-8.099688,37.067476,-8.099840,226
-158,61996161,https://www.openstreetmap.org/way/61996161,,,service,asphalt,False,,public,public road,8,37.067476,-8.099840,37.067549,-8.099860,227
-159,664535751,https://www.openstreetmap.org/way/664535751,,,service,asphalt,False,,public,public road,63,37.067549,-8.099860,37.067830,-8.100465,229
-160,664535752,https://www.openstreetmap.org/way/664535752,,,residential,asphalt,False,,public,public road,217,37.067830,-8.100465,37.068673,-8.102655,241
-161,61479218,https://www.openstreetmap.org/way/61479218,,,secondary,asphalt,False,,public,public road,10,37.068673,-8.102655,37.068714,-8.102753,248
-162,841370996,https://www.openstreetmap.org/way/841370996,Rua da Cabine,,residential,asphalt,False,,public,public road,19,37.068714,-8.102753,37.068858,-8.102633,256
-163,236026901,https://www.openstreetmap.org/way/236026901,,,residential,asphalt,False,,public,public road,263,37.068858,-8.102633,37.070572,-8.104408,300
-164,236026900,https://www.openstreetmap.org/way/236026900,Avenida Doutor Carlos Alberto da Mota Pinto,,residential,,False,,public,public road,59,37.070572,-8.104408,37.070904,-8.104903,384
-165,142592081,https://www.openstreetmap.org/way/142592081,Avenida Doutor Carlos Alberto da Mota Pinto,,residential,asphalt,False,,public,public road,71,37.070904,-8.104903,37.071298,-8.105532,420
-166,1492173106,https://www.openstreetmap.org/way/1492173106,Rua Luis de Camões,,residential,asphalt,False,,public,public road,26,37.071298,-8.105532,37.071531,-8.105546,453
-167,234994073,https://www.openstreetmap.org/way/234994073,Rua Ermenegildo da Piedade,,residential,asphalt,False,,public,public road,73,37.071531,-8.105546,37.071715,-8.106339,475
-168,841634345,https://www.openstreetmap.org/way/841634345,Rua Ermenegildo da Piedade,,residential,asphalt,False,,public,public road,15,37.071715,-8.106339,37.071756,-8.106498,490
-169,841634346,https://www.openstreetmap.org/way/841634346,Rua Ermenegildo da Piedade,,residential,asphalt,False,,public,public road,6,37.071756,-8.106498,37.071774,-8.106564,494
-170,235156175,https://www.openstreetmap.org/way/235156175,Rua Dom João V,,residential,asphalt,False,,public,public road,9,37.071774,-8.106564,37.071797,-8.106665,497
-171,841634347,https://www.openstreetmap.org/way/841634347,Rua Dom João V,,residential,asphalt,False,,public,public road,12,37.071797,-8.106665,37.071830,-8.106799,501
-172,841634348,https://www.openstreetmap.org/way/841634348,Rua Dom João V,,residential,asphalt,False,,public,public road,71,37.071830,-8.106799,37.072410,-8.106862,532
-173,142592080,https://www.openstreetmap.org/way/142592080,Rua Almirante Lopo F. Mendonça,,residential,asphalt,False,,public,public road,103,37.072410,-8.106862,37.073245,-8.106996,605
-174,234994498,https://www.openstreetmap.org/way/234994498,Rua Almirante Lopo F. Mendonça,,residential,asphalt,False,,public,public road,74,37.073245,-8.106996,37.073903,-8.107055,672
-175,234997057,https://www.openstreetmap.org/way/234997057,Rua do Sol Posto,,residential,asphalt,False,,public,public road,50,37.073903,-8.107055,37.073762,-8.107591,672
-176,105462871,https://www.openstreetmap.org/way/105462871,Rua do Sol Posto,,residential,asphalt,False,,public,public road,22,37.073762,-8.107591,37.073764,-8.107833,642
-177,842426414,https://www.openstreetmap.org/way/842426414,Avenida Doutor Carlos Alberto da Mota Pinto,,secondary,asphalt,False,,public,public road,28,37.073764,-8.107833,37.073708,-8.108082,628
-178,105462870,https://www.openstreetmap.org/way/105462870,,,residential,,False,,public,public road,17,37.073708,-8.108082,37.073675,-8.108265,609
-179,842426421,https://www.openstreetmap.org/way/842426421,,,residential,,False,,public,public road,18,37.073675,-8.108265,37.073733,-8.108457,599
-180,1051312783,https://www.openstreetmap.org/way/1051312783,Rua Dom Dinis,,residential,,False,,public,public road,16,37.073733,-8.108457,37.073876,-8.108488,602
-181,92476984,https://www.openstreetmap.org/way/92476984,Rua José Pires Barroso,,residential,,False,,public,public road,104,37.073876,-8.108488,37.073705,-8.109639,569
-182,92476976,https://www.openstreetmap.org/way/92476976,Rua da Quinta do Romão,,residential,,False,,public,public road,172,37.073705,-8.109639,37.075227,-8.109981,597
-183,858823899,https://www.openstreetmap.org/way/858823899,Rua Dom Duarte,,residential,,False,,public,public road,254,37.075227,-8.109981,37.075968,-8.112662,643
-184,1589993292,https://www.openstreetmap.org/way/1589993292,Rua da Comporta,,residential,,False,,public,public road,8,37.075968,-8.112662,37.075913,-8.112715,640
-185,311439049,https://www.openstreetmap.org/way/311439049,,,residential,,False,,public,public road,62,37.075913,-8.112715,37.076442,-8.112670,664
-186,1547753553,https://www.openstreetmap.org/way/1547753553,,,residential,,False,,public,public road,42,37.076442,-8.112670,37.076563,-8.112987,704
-187,1547753554,https://www.openstreetmap.org/way/1547753554,,,residential,,False,,public,public road,153,37.076563,-8.112987,37.076431,-8.114701,665
-188,61565403,https://www.openstreetmap.org/way/61565403,Avenida Tivoli,,residential,asphalt,False,,public,public road,243,37.076431,-8.114701,37.078405,-8.115191,715
-189,862074410,https://www.openstreetmap.org/way/862074410,Avenida Tivoli,,residential,asphalt,False,,public,public road,25,37.078405,-8.115191,37.078334,-8.115453,799
-190,862960431,https://www.openstreetmap.org/way/862960431,Avenida Tivoli,,residential,,False,,public,public road,22,37.078334,-8.115453,37.078422,-8.115675,792
-191,862074409,https://www.openstreetmap.org/way/862074409,Avenida Tivoli,,residential,asphalt,False,,public,public road,229,37.078422,-8.115675,37.080420,-8.116081,887
-192,878401971,https://www.openstreetmap.org/way/878401971,Avenida Tivoli,,residential,asphalt,False,,public,public road,70,37.080420,-8.116081,37.081017,-8.115852,1026
-193,878401973,https://www.openstreetmap.org/way/878401973,Praça Cupertino de Miranda,,secondary,asphalt,False,,public,public road,7,37.081017,-8.115852,37.081061,-8.115801,1064
-194,35786385,https://www.openstreetmap.org/way/35786385,Praça Cupertino de Miranda,,secondary,asphalt,False,,public,public road,51,37.081061,-8.115801,37.081471,-8.115950,1090
-195,61565352,https://www.openstreetmap.org/way/61565352,Avenida Engenheiro João Meireles,,secondary,asphalt,False,,public,public road,192,37.081471,-8.115950,37.082744,-8.117364,1149
-196,1028727933,https://www.openstreetmap.org/way/1028727933,Avenida Engenheiro João Meireles,,secondary,,False,,public,public road,80,37.082744,-8.117364,37.083340,-8.117868,1238
-197,924949585,https://www.openstreetmap.org/way/924949585,Avenida Engenheiro João Meireles,,secondary,asphalt,False,,public,public road,65,37.083340,-8.117868,37.083830,-8.118264,1291
-198,924949586,https://www.openstreetmap.org/way/924949586,Avenida Engenheiro João Meireles,,secondary,asphalt,False,,public,public road,387,37.083830,-8.118264,37.087110,-8.118693,1485
-199,924949582,https://www.openstreetmap.org/way/924949582,Avenida Engenheiro João Meireles,,secondary,asphalt,False,,public,public road,39,37.087110,-8.118693,37.087457,-8.118616,1693
-200,607912591,https://www.openstreetmap.org/way/607912591,Avenida Engenheiro João Meireles,,secondary,asphalt,False,,public,public road,26,37.087457,-8.118616,37.087689,-8.118557,1725
-201,607912592,https://www.openstreetmap.org/way/607912592,Avenida Engenheiro João Meireles,,secondary,asphalt,False,,public,public road,96,37.087689,-8.118557,37.088414,-8.119053,1781
-202,924949591,https://www.openstreetmap.org/way/924949591,Avenida Engenheiro João Meireles,,secondary,asphalt,False,,public,public road,22,37.088414,-8.119053,37.088509,-8.119265,1820
-203,42943498,https://www.openstreetmap.org/way/42943498,Avenida Engenheiro João Meireles,,secondary,asphalt,False,,public,public road,376,37.088509,-8.119265,37.090051,-8.123032,1843
-204,924949593,https://www.openstreetmap.org/way/924949593,Avenida Engenheiro João Meireles,,secondary,asphalt,False,,public,public road,75,37.090051,-8.123032,37.090361,-8.123778,1860
-205,686128416,https://www.openstreetmap.org/way/686128416,Avenida Engenheiro João Meireles,,secondary,asphalt,False,,public,public road,25,37.090361,-8.123778,37.090465,-8.124030,1864
-206,924949595,https://www.openstreetmap.org/way/924949595,Avenida Engenheiro João Meireles,,secondary,asphalt,False,,public,public road,35,37.090465,-8.124030,37.090608,-8.124381,1866
-207,924949594,https://www.openstreetmap.org/way/924949594,Avenida Engenheiro João Meireles,,secondary,asphalt,False,,public,public road,36,37.090608,-8.124381,37.090758,-8.124742,1869
-208,205642581,https://www.openstreetmap.org/way/205642581,Avenida Engenheiro João Meireles,,secondary,asphalt,False,,public,public road,263,37.090758,-8.124742,37.092244,-8.126954,1895
-209,61497355,https://www.openstreetmap.org/way/61497355,Avenida Engenheiro João Meireles,,secondary,asphalt,False,,public,public road,70,37.092244,-8.126954,37.092845,-8.127168,1976
-210,172946058,https://www.openstreetmap.org/way/172946058,,,secondary,,False,,public,public road,31,37.092845,-8.127168,37.092724,-8.127395,1997
-211,686128418,https://www.openstreetmap.org/way/686128418,Avenida Engenheiro João Meireles,,secondary,asphalt,False,,public,public road,17,37.092724,-8.127395,37.092579,-8.127347,1977
-212,61413982,https://www.openstreetmap.org/way/61413982,Caminho da Fonte do Ulme,,tertiary,,False,,public,public road,27,37.092579,-8.127347,37.092543,-8.127643,1963
-213,686128420,https://www.openstreetmap.org/way/686128420,Caminho da Fonte do Ulme,,tertiary,,False,,public,public road,48,37.092543,-8.127643,37.092459,-8.128175,1943
-214,92313810,https://www.openstreetmap.org/way/92313810,Caminho da Fonte do Ulme,,tertiary,,False,,public,public road,45,37.092459,-8.128175,37.092384,-8.128674,1918
-215,92313798,https://www.openstreetmap.org/way/92313798,Caminho da Fonte do Ulme,,tertiary,,False,,public,public road,2054,37.092384,-8.128674,37.105282,-8.134991,2180
-216,35786387,https://www.openstreetmap.org/way/35786387,Estrada de Albufeira,,tertiary,asphalt,False,,public,public road,78,37.105282,-8.134991,37.105421,-8.135169,3058
-217,686127035,https://www.openstreetmap.org/way/686127035,Estrada de Albufeira,,tertiary,asphalt,False,,public,public road,512,37.105421,-8.135169,37.108371,-8.139063,3114
-218,35786396,https://www.openstreetmap.org/way/35786396,Estrada de Albufeira,,tertiary,,False,,public,public road,6,37.108371,-8.139063,37.108398,-8.139119,3239
-219,35786388,https://www.openstreetmap.org/way/35786388,Estrada de Albufeira,,tertiary,asphalt,False,,public,public road,50,37.108398,-8.139119,37.108585,-8.139406,3254
-220,35786395,https://www.openstreetmap.org/way/35786395,Estrada de Albufeira,,tertiary,asphalt,False,,public,public road,329,37.108585,-8.139406,37.110719,-8.141972,3318
-221,35786390,https://www.openstreetmap.org/way/35786390,Estrada de Albufeira,,tertiary,asphalt,False,,public,public road,47,37.110719,-8.141972,37.110929,-8.142200,3404
-222,452272018,https://www.openstreetmap.org/way/452272018,Estrada de Albufeira,,tertiary,asphalt,False,,public,public road,246,37.110929,-8.142200,37.111558,-8.144718,3415
-223,102452520,https://www.openstreetmap.org/way/102452520,Estrada de Albufeira,,tertiary,asphalt,False,,public,public road,199,37.111558,-8.144718,37.111327,-8.146936,3336
-224,35786394,https://www.openstreetmap.org/way/35786394,Estrada de Albufeira,,tertiary,asphalt,False,,public,public road,170,37.111327,-8.146936,37.111100,-8.148823,3254
-225,35786391,https://www.openstreetmap.org/way/35786391,,,tertiary,asphalt,False,,public,public road,45,37.111100,-8.148823,37.111095,-8.149151,3218
-226,35786393,https://www.openstreetmap.org/way/35786393,Estrada de Albufeira,,tertiary,asphalt,False,,public,public road,140,37.111095,-8.149151,37.111644,-8.150562,3210
-227,313750606,https://www.openstreetmap.org/way/313750606,Estrada de Albufeira,,tertiary,asphalt,False,,public,public road,19,37.111644,-8.150562,37.111741,-8.150670,3228
-228,313750608,https://www.openstreetmap.org/way/313750608,Estrada de Albufeira,,tertiary,asphalt,False,,public,public road,343,37.111741,-8.150670,37.114770,-8.149930,3398
-229,1481656874,https://www.openstreetmap.org/way/1481656874,Estrada de Albufeira,,tertiary,asphalt,False,,public,public road,34,37.114770,-8.149930,37.115067,-8.149848,3584
-230,1353417776,https://www.openstreetmap.org/way/1353417776,,,tertiary,asphalt,False,,public,public road,52,37.115067,-8.149848,37.115466,-8.149545,3627
-231,1353417788,https://www.openstreetmap.org/way/1353417788,,,tertiary,asphalt,False,,public,public road,74,37.115466,-8.149545,37.115643,-8.149796,3672
-232,1353417782,https://www.openstreetmap.org/way/1353417782,,,tertiary,asphalt,False,,public,public road,30,37.115643,-8.149796,37.115504,-8.150078,3651
-233,1353417780,https://www.openstreetmap.org/way/1353417780,,EM 526,tertiary,asphalt,False,,public,public road,8,37.115504,-8.150078,37.115479,-8.150160,3638
-234,760621744,https://www.openstreetmap.org/way/760621744,,EM 526,tertiary,asphalt,False,,public,public road,28,37.115479,-8.150160,37.115368,-8.150443,3626
-235,760621745,https://www.openstreetmap.org/way/760621745,,EM 526,tertiary,asphalt,False,,public,public road,37,37.115368,-8.150443,37.115206,-8.150804,3602
-236,204826539,https://www.openstreetmap.org/way/204826539,,EM 526,tertiary,asphalt,False,excellent,public,public road,1116,37.115206,-8.150804,37.108818,-8.160312,3096
-237,81082889,https://www.openstreetmap.org/way/81082889,Ponte do Barão,EM 526,tertiary,asphalt,False,good,public,public road,86,37.108818,-8.160312,37.108304,-8.161036,2565
-238,1160240379,https://www.openstreetmap.org/way/1160240379,,EM 526,tertiary,asphalt,False,,public,public road,16,37.108304,-8.161036,37.108220,-8.161182,2519
-239,1277903703,https://www.openstreetmap.org/way/1277903703,,EM 526,tertiary,asphalt,False,,public,public road,65,37.108220,-8.161182,37.108160,-8.161913,2494
-240,1160240378,https://www.openstreetmap.org/way/1160240378,,EM 526,tertiary,asphalt,False,excellent,public,public road,130,37.108160,-8.161913,37.108094,-8.163378,2446
-241,81082890,https://www.openstreetmap.org/way/81082890,,EM 526,tertiary,asphalt,False,excellent,public,public road,619,37.108094,-8.163378,37.108565,-8.170298,2305
-242,1160240380,https://www.openstreetmap.org/way/1160240380,,EM 526,tertiary,asphalt,False,,public,public road,19,37.108565,-8.170298,37.108612,-8.170507,2215
-243,136430031,https://www.openstreetmap.org/way/136430031,,,tertiary,,False,,public,public road,1027,37.108612,-8.170507,37.101317,-8.173761,1772
-244,62749942,https://www.openstreetmap.org/way/62749942,,,tertiary,,False,,public,public road,393,37.101317,-8.173761,37.098080,-8.175551,1159
-245,92327453,https://www.openstreetmap.org/way/92327453,,,unclassified,,False,,public,public road,136,37.098080,-8.175551,37.098602,-8.176935,970
-246,1500208785,https://www.openstreetmap.org/way/1500208785,,,service,,False,,public,public road,227,37.098602,-8.176935,37.096871,-8.178276,870
-247,78061167,https://www.openstreetmap.org/way/78061167,Estrada das Açoteias,,tertiary,asphalt,False,,public,public road,326,37.096871,-8.178276,37.097691,-8.181738,764
-248,42896768,https://www.openstreetmap.org/way/42896768,,,unclassified,,False,,public,public road,60,37.097691,-8.181738,37.097441,-8.182333,784
-249,42896767,https://www.openstreetmap.org/way/42896767,Rua Nossa Senhora de Fátima,,residential,asphalt,False,,public,public road,567,37.097441,-8.182333,37.094786,-8.185175,572
-250,296175353,https://www.openstreetmap.org/way/296175353,,,service,compacted,True,,public,public road,264,37.094786,-8.185175,37.093524,-8.187518,436
-251,42896799,https://www.openstreetmap.org/way/42896799,,,unclassified,,False,,public,public road,26,37.093524,-8.187518,37.093483,-8.187804,404
-252,42896796,https://www.openstreetmap.org/way/42896796,Rua 25 de Abril,,unclassified,asphalt,False,,public,public road,397,37.093483,-8.187804,37.090869,-8.190369,255
-253,1215784733,https://www.openstreetmap.org/way/1215784733,Rua da Ladeira,,residential,asphalt,False,,public,public road,56,37.090869,-8.190369,37.091245,-8.190781,156
-254,42940555,https://www.openstreetmap.org/way/42940555,Rua da Ladeira,,residential,asphalt,False,,public,public road,163,37.091245,-8.190781,37.092174,-8.192201,239
-255,42896801,https://www.openstreetmap.org/way/42896801,Rua Torre da Medronheira,,unclassified,asphalt,False,,public,public road,126,37.092174,-8.192201,37.092786,-8.191009,326
-256,93272179,https://www.openstreetmap.org/way/93272179,,,service,asphalt,False,,public,public road,84,37.092786,-8.191009,37.093369,-8.191461,389
-257,42896800,https://www.openstreetmap.org/way/42896800,Estrada de Albufeira,CM 1287,tertiary,asphalt,False,,public,public road,796,37.093369,-8.191461,37.093434,-8.200282,530
-258,1481666576,https://www.openstreetmap.org/way/1481666576,Estrada de Albufeira,CM 1287,tertiary,,False,,public,public road,12,37.093434,-8.200282,37.093384,-8.200402,487
-259,78061304,https://www.openstreetmap.org/way/78061304,Estrada de Albufeira,CM 1287,tertiary,asphalt,False,good,public,public road,718,37.093384,-8.200402,37.092008,-8.208210,411
-260,182281441,https://www.openstreetmap.org/way/182281441,,,service,,False,,public,public road,13,37.092008,-8.208210,37.091899,-8.208152,391
-261,62749947,https://www.openstreetmap.org/way/62749947,,,service,,False,,public,public road,214,37.091899,-8.208152,37.091101,-8.210260,380
-262,42946594,https://www.openstreetmap.org/way/42946594,Estrada de Albufeira,CM 1287,tertiary,asphalt,False,,public,public road,541,37.091101,-8.210260,37.091356,-8.216295,378
-263,182281440,https://www.openstreetmap.org/way/182281440,Estrada de Santa Eulália,CM 1287,tertiary,asphalt,False,,public,public road,264,37.091356,-8.216295,37.090281,-8.218869,433
-264,908696855,https://www.openstreetmap.org/way/908696855,Estrada de Santa Eulália,CM 1287,tertiary,,False,,public,public road,227,37.090281,-8.218869,37.089234,-8.221015,448
-265,180844922,https://www.openstreetmap.org/way/180844922,Estrada de Santa Eulália,CM 1287,tertiary,asphalt,False,,public,public road,25,37.089234,-8.221015,37.089298,-8.221283,478
-266,42946595,https://www.openstreetmap.org/way/42946595,Estrada de Santa Eulália,,tertiary,asphalt,False,,public,public road,29,37.089298,-8.221283,37.089254,-8.221524,479
-267,180844919,https://www.openstreetmap.org/way/180844919,Rua de Oliveira Martins,,tertiary,asphalt,False,,public,public road,51,37.089254,-8.221524,37.089186,-8.222059,454
-268,180845628,https://www.openstreetmap.org/way/180845628,Rua de Oliveira Martins,,tertiary,asphalt,False,,public,public road,104,37.089186,-8.222059,37.089438,-8.223181,440
-269,393507670,https://www.openstreetmap.org/way/393507670,Rua José Fontana,,tertiary,asphalt,False,excellent,public,public road,53,37.089438,-8.223181,37.089525,-8.223766,438
-270,180853927,https://www.openstreetmap.org/way/180853927,Rua José Fontana,,tertiary,,False,,public,public road,313,37.089525,-8.223766,37.089027,-8.227186,386
-271,42946598,https://www.openstreetmap.org/way/42946598,Rua José Fontana,,tertiary,asphalt,False,,public,public road,14,37.089027,-8.227186,37.089006,-8.227346,348
-272,42946597,https://www.openstreetmap.org/way/42946597,,,tertiary,asphalt,False,,public,public road,13,37.089006,-8.227346,37.088999,-8.227478,349
-273,62955202,https://www.openstreetmap.org/way/62955202,Avenida Infante Dom Henrique,,tertiary,asphalt,False,,public,public road,32,37.088999,-8.227478,37.088907,-8.227815,346
-274,180857865,https://www.openstreetmap.org/way/180857865,Avenida Infante Dom Henrique,,tertiary,asphalt,False,,public,public road,16,37.088907,-8.227815,37.088879,-8.227995,344
-275,629522166,https://www.openstreetmap.org/way/629522166,Avenida Infante Dom Henrique,,tertiary,,False,,public,public road,33,37.088879,-8.227995,37.088819,-8.228354,346
-276,180857864,https://www.openstreetmap.org/way/180857864,Avenida Infante Dom Henrique,,tertiary,,False,,public,public road,25,37.088819,-8.228354,37.088779,-8.228635,349
-277,180853250,https://www.openstreetmap.org/way/180853250,,,residential,,False,,public,public road,31,37.088779,-8.228635,37.088700,-8.228966,352
-278,180853254,https://www.openstreetmap.org/way/180853254,,,residential,,False,,public,public road,32,37.088700,-8.228966,37.088724,-8.229316,361
-279,180857864,https://www.openstreetmap.org/way/180857864,Avenida Infante Dom Henrique,,tertiary,,False,,public,public road,21,37.088724,-8.229316,37.088707,-8.229546,373
-280,180853249,https://www.openstreetmap.org/way/180853249,Avenida Infante Dom Henrique,,tertiary,asphalt,False,,public,public road,453,37.088707,-8.229546,37.088349,-8.234614,495
-281,180853246,https://www.openstreetmap.org/way/180853246,,,tertiary_link,,False,,public,public road,27,37.088349,-8.234614,37.088467,-8.234862,577
-282,71291841,https://www.openstreetmap.org/way/71291841,Rotunda das Três Palmeiras,,tertiary,asphalt,False,,public,public road,62,37.088467,-8.234862,37.088465,-8.235266,588
-283,131992364,https://www.openstreetmap.org/way/131992364,,,tertiary,,False,,public,public road,76,37.088465,-8.235266,37.088042,-8.235919,536
-284,71291876,https://www.openstreetmap.org/way/71291876,Avenida Infante Dom Henrique,,tertiary,,False,,public,public road,720,37.088042,-8.235919,37.086268,-8.243610,281
-285,170152538,https://www.openstreetmap.org/way/170152538,Avenida Infante Dom Henrique,,tertiary,asphalt,False,,public,public road,14,37.086268,-8.243610,37.086329,-8.243749,111
-286,170152540,https://www.openstreetmap.org/way/170152540,,,tertiary,asphalt,False,,public,public road,35,37.086329,-8.243749,37.086442,-8.243997,123
-287,170152543,https://www.openstreetmap.org/way/170152543,Rua do Oceano,,tertiary,asphalt,False,,public,public road,14,37.086442,-8.243997,37.086441,-8.244158,118
-288,170151473,https://www.openstreetmap.org/way/170151473,Rua do Oceano,,tertiary,asphalt,False,,public,public road,218,37.086441,-8.244158,37.087730,-8.245307,147
-289,103176966,https://www.openstreetmap.org/way/103176966,Travessa do Oceano,,residential,,False,,public,public road,91,37.087730,-8.245307,37.087908,-8.246299,232
-290,74357627,https://www.openstreetmap.org/way/74357627,Rotunda dos Pescadores,,tertiary,,False,,public,public road,40,37.087908,-8.246299,37.088112,-8.246565,244
-291,153090855,https://www.openstreetmap.org/way/153090855,Rua Manuel Bentes Junior,,tertiary,,False,,public,public road,89,37.088112,-8.246565,37.088776,-8.247026,285
-292,62955223,https://www.openstreetmap.org/way/62955223,Bairro dos Pescadores,,tertiary,asphalt,False,excellent,public,public road,222,37.088776,-8.247026,37.087003,-8.248105,222
-293,90171379,https://www.openstreetmap.org/way/90171379,Rua Sacadura Cabral,,residential,asphalt,False,,public,public road,141,37.087003,-8.248105,37.088080,-8.248806,187
-294,131992367,https://www.openstreetmap.org/way/131992367,Rua dos Telheiros,,residential,asphalt,False,,public,public road,112,37.088080,-8.248806,37.088535,-8.249869,259
-295,91751662,https://www.openstreetmap.org/way/91751662,Rua dos Telheiros,,service,sett,False,intermediate,public,public road,81,37.088535,-8.249869,37.088755,-8.250726,280
-296,153104916,https://www.openstreetmap.org/way/153104916,rua Ferreira de Castro,,residential,asphalt,False,,public,public road,10,37.088755,-8.250726,37.088828,-8.250666,298
-297,153104926,https://www.openstreetmap.org/way/153104926,Rua Alves Correia,,residential,asphalt,False,,public,public road,19,37.088828,-8.250666,37.088780,-8.250458,299
-298,153104923,https://www.openstreetmap.org/way/153104923,Travessa Alves Correia,,residential,asphalt,False,,public,public road,27,37.088780,-8.250458,37.088967,-8.250276,306
+29,190941337,https://www.openstreetmap.org/way/190941337,,,primary,asphalt,False,,public,public road,180,37.028357,-7.946239,37.029728,-7.947310,590
+30,284190664,https://www.openstreetmap.org/way/284190664,,,service,asphalt,False,,public,public road,14,37.029728,-7.947310,37.029839,-7.947264,657
+31,284190670,https://www.openstreetmap.org/way/284190670,,,service,asphalt,False,,public,public road,69,37.029839,-7.947264,37.030389,-7.947634,690
+32,284190664,https://www.openstreetmap.org/way/284190664,,,service,asphalt,False,,public,public road,25,37.030389,-7.947634,37.030498,-7.947870,720
+33,190941337,https://www.openstreetmap.org/way/190941337,,,primary,asphalt,False,,public,public road,409,37.030498,-7.947870,37.033880,-7.949679,892
+34,94543531,https://www.openstreetmap.org/way/94543531,,,primary,asphalt,False,,public,public road,22,37.033880,-7.949679,37.034065,-7.949762,1073
+35,672346647,https://www.openstreetmap.org/way/672346647,,,primary,asphalt,False,,public,public road,91,37.034065,-7.949762,37.034841,-7.950094,1122
+36,1060123940,https://www.openstreetmap.org/way/1060123940,,,primary,asphalt,False,,public,public road,72,37.034841,-7.950094,37.035483,-7.950175,1196
+37,1060123939,https://www.openstreetmap.org/way/1060123939,,,primary,asphalt,False,,public,public road,91,37.035483,-7.950175,37.036295,-7.950008,1277
+38,94543567,https://www.openstreetmap.org/way/94543567,,,primary,asphalt,False,,public,public road,713,37.036295,-7.950008,37.042489,-7.951498,1666
+39,713388243,https://www.openstreetmap.org/way/713388243,,EN 125,primary,asphalt,False,,public,public road,86,37.042489,-7.951498,37.043230,-7.951790,2036
+40,1060123938,https://www.openstreetmap.org/way/1060123938,,EN 125,primary,asphalt,False,,public,public road,119,37.043230,-7.951790,37.044265,-7.952130,2134
+41,122968950,https://www.openstreetmap.org/way/122968950,,,residential,asphalt,False,,public,public road,212,37.044265,-7.952130,37.046140,-7.952482,2296
+42,806125438,https://www.openstreetmap.org/way/806125438,,,residential,,False,,public,public road,39,37.046140,-7.952482,37.046478,-7.952588,2418
+43,92037883,https://www.openstreetmap.org/way/92037883,,,residential,,False,,public,public road,140,37.046478,-7.952588,37.047726,-7.952740,2506
+44,806125436,https://www.openstreetmap.org/way/806125436,,,residential,asphalt,False,,public,public road,397,37.047726,-7.952740,37.051287,-7.952988,2774
+45,182861198,https://www.openstreetmap.org/way/182861198,Rua de Santa Bárbara,EM 520,tertiary,asphalt,False,,public,public road,67,37.051287,-7.952988,37.051885,-7.953060,3004
+46,370170887,https://www.openstreetmap.org/way/370170887,,,tertiary,asphalt,False,,public,public road,30,37.051885,-7.953060,37.052051,-7.953280,3049
+47,699852580,https://www.openstreetmap.org/way/699852580,,EN 125,primary_link,asphalt,False,,public,public road,10,37.052051,-7.953280,37.052040,-7.953391,3056
+48,122968935,https://www.openstreetmap.org/way/122968935,,EN 125,primary_link,asphalt,False,,public,public road,71,37.052040,-7.953391,37.052384,-7.954024,3070
+49,607912586,https://www.openstreetmap.org/way/607912586,,EN 125,primary_link,asphalt,False,,public,public road,158,37.052384,-7.954024,37.053480,-7.955148,3160
+50,182867947,https://www.openstreetmap.org/way/182867947,,EN 125,primary,asphalt,False,,public,public road,743,37.053480,-7.955148,37.057851,-7.961470,3499
+51,778920948,https://www.openstreetmap.org/way/778920948,,EN 125,primary,asphalt,False,,public,public road,118,37.057851,-7.961470,37.058503,-7.962524,3825
+52,778920949,https://www.openstreetmap.org/way/778920949,,EN 125,primary,asphalt,False,,public,public road,85,37.058503,-7.962524,37.058968,-7.963280,3903
+53,778920950,https://www.openstreetmap.org/way/778920950,,EN 125,primary,asphalt,False,,public,public road,85,37.058968,-7.963280,37.059433,-7.964034,3969
+54,778920951,https://www.openstreetmap.org/way/778920951,,EN 125,primary,asphalt,False,,public,public road,100,37.059433,-7.964034,37.059982,-7.964924,4042
+55,713045890,https://www.openstreetmap.org/way/713045890,,EN 125,primary,asphalt,False,,public,public road,133,37.059982,-7.964924,37.060711,-7.966110,4134
+56,713045891,https://www.openstreetmap.org/way/713045891,,EN 125,primary,asphalt,False,,public,public road,100,37.060711,-7.966110,37.061255,-7.967001,4227
+57,585897974,https://www.openstreetmap.org/way/585897974,,EN 125,primary,asphalt,False,,public,public road,47,37.061255,-7.967001,37.061510,-7.967425,4287
+58,778920966,https://www.openstreetmap.org/way/778920966,,EN 125,primary,asphalt,False,,public,public road,291,37.061510,-7.967425,37.063118,-7.970013,4425
+59,778920962,https://www.openstreetmap.org/way/778920962,,EN 125,primary,asphalt,False,,public,public road,86,37.063118,-7.970013,37.063660,-7.970698,4585
+60,778920963,https://www.openstreetmap.org/way/778920963,,EN 125,primary,asphalt,False,,public,public road,30,37.063660,-7.970698,37.063852,-7.970942,4638
+61,778920964,https://www.openstreetmap.org/way/778920964,,EN 125,primary,asphalt,False,,public,public road,135,37.063852,-7.970942,37.064704,-7.972020,4712
+62,595035700,https://www.openstreetmap.org/way/595035700,,,service,asphalt,False,,public,public road,11,37.064704,-7.972020,37.064803,-7.972046,4779
+63,182695649,https://www.openstreetmap.org/way/182695649,,,service,asphalt,False,,public,public road,82,37.064803,-7.972046,37.065203,-7.972552,4817
+64,182695648,https://www.openstreetmap.org/way/182695648,,,service,asphalt,False,,public,public road,10,37.065203,-7.972552,37.065215,-7.972666,4845
+65,778920965,https://www.openstreetmap.org/way/778920965,,EN 125,primary,asphalt,False,,public,public road,12,37.065215,-7.972666,37.065289,-7.972760,4852
+66,778920957,https://www.openstreetmap.org/way/778920957,,EN 125,primary,asphalt,False,,public,public road,29,37.065289,-7.972760,37.065474,-7.972992,4870
+67,585897971,https://www.openstreetmap.org/way/585897971,,EN 125,primary,asphalt,False,,public,public road,53,37.065474,-7.972992,37.065810,-7.973417,4908
+68,184056039,https://www.openstreetmap.org/way/184056039,,,service,asphalt,False,,public,public road,84,37.065810,-7.973417,37.066335,-7.974075,4971
+69,585897971,https://www.openstreetmap.org/way/585897971,,EN 125,primary,asphalt,False,,public,public road,133,37.066335,-7.974075,37.067240,-7.975046,5070
+70,778920959,https://www.openstreetmap.org/way/778920959,,EN 125,primary,asphalt,False,,public,public road,71,37.067240,-7.975046,37.067767,-7.975495,5168
+71,778920960,https://www.openstreetmap.org/way/778920960,,EN 125,primary,asphalt,False,,public,public road,32,37.067767,-7.975495,37.068009,-7.975700,5218
+72,778920961,https://www.openstreetmap.org/way/778920961,,EN 125,primary,asphalt,False,,public,public road,224,37.068009,-7.975700,37.069829,-7.976762,5345
+73,778920958,https://www.openstreetmap.org/way/778920958,,,trunk_link,asphalt,False,,public,public road,24,37.069829,-7.976762,37.070033,-7.976842,5469
+74,80727545,https://www.openstreetmap.org/way/80727545,,,trunk_link,asphalt,False,,public,public road,408,37.070033,-7.976842,37.073304,-7.978108,5673
+75,80727539,https://www.openstreetmap.org/way/80727539,,,trunk_link,asphalt,False,,public,public road,53,37.073304,-7.978108,37.073505,-7.978644,5878
+76,80727540,https://www.openstreetmap.org/way/80727540,,,trunk_link,asphalt,False,,public,public road,152,37.073505,-7.978644,37.074092,-7.980186,5954
+77,1124518522,https://www.openstreetmap.org/way/1124518522,,,secondary,asphalt,False,,public,public road,22,37.074092,-7.980186,37.074177,-7.980411,6019
+78,80727538,https://www.openstreetmap.org/way/80727538,,,secondary,asphalt,False,,public,public road,29,37.074177,-7.980411,37.074295,-7.980700,6039
+79,80727541,https://www.openstreetmap.org/way/80727541,,,secondary,asphalt,False,,public,public road,147,37.074295,-7.980700,37.074858,-7.982192,6105
+80,38233768,https://www.openstreetmap.org/way/38233768,,,secondary,asphalt,False,,public,public road,346,37.074858,-7.982192,37.076689,-7.985330,6311
+81,879284766,https://www.openstreetmap.org/way/879284766,,,secondary,asphalt,False,,public,public road,24,37.076689,-7.985330,37.076779,-7.985580,6473
+82,879284769,https://www.openstreetmap.org/way/879284769,,,secondary,asphalt,False,,public,public road,39,37.076779,-7.985580,37.076854,-7.986005,6495
+83,879284768,https://www.openstreetmap.org/way/879284768,,,secondary,asphalt,False,,public,public road,62,37.076854,-7.986005,37.076894,-7.986703,6523
+84,1213128066,https://www.openstreetmap.org/way/1213128066,,,secondary,asphalt,False,,public,public road,24,37.076894,-7.986703,37.076907,-7.986971,6545
+85,571282644,https://www.openstreetmap.org/way/571282644,,,secondary,asphalt,False,,public,public road,34,37.076907,-7.986971,37.076936,-7.987357,6560
+86,571282646,https://www.openstreetmap.org/way/571282646,,,secondary,asphalt,False,,public,public road,44,37.076936,-7.987357,37.076976,-7.987845,6581
+87,878428993,https://www.openstreetmap.org/way/878428993,,,secondary,asphalt,False,,public,public road,18,37.076976,-7.987845,37.076998,-7.988045,6598
+88,878428995,https://www.openstreetmap.org/way/878428995,,,secondary,asphalt,False,,public,public road,13,37.076998,-7.988045,37.077019,-7.988191,6608
+89,571282642,https://www.openstreetmap.org/way/571282642,,,secondary,asphalt,False,,public,public road,10,37.077019,-7.988191,37.077040,-7.988304,6615
+90,219160236,https://www.openstreetmap.org/way/219160236,,,secondary,asphalt,False,,public,public road,359,37.077040,-7.988304,37.078760,-7.991693,6615
+91,1213128069,https://www.openstreetmap.org/way/1213128069,,,secondary,asphalt,False,,public,public road,203,37.078760,-7.991693,37.079357,-7.993847,6586
+92,219160230,https://www.openstreetmap.org/way/219160230,,,secondary,asphalt,False,,public,public road,364,37.079357,-7.993847,37.079983,-7.997871,6465
+93,571288899,https://www.openstreetmap.org/way/571288899,,,secondary,asphalt,False,,public,public road,89,37.079983,-7.997871,37.080155,-7.998854,6365
+94,571288898,https://www.openstreetmap.org/way/571288898,,,secondary,asphalt,False,,public,public road,42,37.080155,-7.998854,37.080233,-7.999313,6339
+95,878422679,https://www.openstreetmap.org/way/878422679,,,secondary,asphalt,False,,public,public road,44,37.080233,-7.999313,37.080327,-7.999797,6322
+96,878422678,https://www.openstreetmap.org/way/878422678,,,secondary,asphalt,False,,public,public road,57,37.080327,-7.999797,37.080463,-8.000418,6303
+97,878422680,https://www.openstreetmap.org/way/878422680,,,unclassified,asphalt,False,,public,public road,11,37.080463,-8.000418,37.080433,-8.000536,6289
+98,550911324,https://www.openstreetmap.org/way/550911324,,,unclassified,asphalt,False,,public,public road,15,37.080433,-8.000536,37.080323,-8.000623,6277
+99,219160237,https://www.openstreetmap.org/way/219160237,,,unclassified,asphalt,False,,public,public road,15,37.080323,-8.000623,37.080192,-8.000624,6264
+100,204826611,https://www.openstreetmap.org/way/204826611,Estrada do Ludo,,unclassified,asphalt,False,good,public,public road,1166,37.080192,-8.000624,37.070092,-8.003280,5722
+101,204826608,https://www.openstreetmap.org/way/204826608,,,unclassified,asphalt,False,,public,public road,47,37.070092,-8.003280,37.069738,-8.003580,5198
+102,82075273,https://www.openstreetmap.org/way/82075273,,,unclassified,asphalt,False,,public,public road,20,37.069738,-8.003580,37.069659,-8.003780,5166
+103,82075270,https://www.openstreetmap.org/way/82075270,Caminho Árabe,,unclassified,sett,False,,public,public road,18,37.069659,-8.003780,37.069617,-8.003981,5149
+104,78057672,https://www.openstreetmap.org/way/78057672,Caminho Árabe,,unclassified,asphalt,False,,public,public road,43,37.069617,-8.003981,37.069914,-8.004301,5146
+105,38232937,https://www.openstreetmap.org/way/38232937,,,unclassified,,False,,public,public road,389,37.069914,-8.004301,37.067413,-8.006155,4996
+106,449519013,https://www.openstreetmap.org/way/449519013,,,unclassified,,False,,public,public road,1705,37.067413,-8.006155,37.058690,-8.017193,4212
+107,449519012,https://www.openstreetmap.org/way/449519012,Avenida da Gondra,,tertiary,,False,,public,public road,22,37.058690,-8.017193,37.058768,-8.017422,3461
+108,449743085,https://www.openstreetmap.org/way/449743085,Avenida da Gondra,,tertiary,,False,,public,public road,622,37.058768,-8.017422,37.060048,-8.024222,3329
+109,595026493,https://www.openstreetmap.org/way/595026493,Avenida da Gondra,,tertiary,,False,,public,public road,219,37.060048,-8.024222,37.060579,-8.026563,3174
+110,449743087,https://www.openstreetmap.org/way/449743087,,,tertiary,,False,,public,public road,22,37.060579,-8.026563,37.060575,-8.026812,3126
+111,1481652952,https://www.openstreetmap.org/way/1481652952,Avenida André Jordan - Rotunda 1,,tertiary,,False,,public,public road,22,37.060575,-8.026812,37.060654,-8.027020,3120
+112,449741843,https://www.openstreetmap.org/way/449741843,,,tertiary,,False,,public,public road,27,37.060654,-8.027020,37.060772,-8.027290,3114
+113,52833238,https://www.openstreetmap.org/way/52833238,Avenida Almirante Mendes Cabeçadas,,tertiary,,False,,public,public road,413,37.060772,-8.027290,37.062049,-8.031619,3069
+114,842426438,https://www.openstreetmap.org/way/842426438,Avenida Almirante Mendes Cabeçadas,,tertiary,,False,,public,public road,1245,37.062049,-8.031619,37.061802,-8.045601,2638
+115,595026489,https://www.openstreetmap.org/way/595026489,Avenida Almirante Mendes Cabeçadas,,tertiary,,False,,public,public road,34,37.061802,-8.045601,37.061791,-8.045982,2239
+116,1481652992,https://www.openstreetmap.org/way/1481652992,,,tertiary,,False,,public,public road,26,37.061791,-8.045982,37.061747,-8.046233,2222
+117,52833237,https://www.openstreetmap.org/way/52833237,Avenida Almirante Mendes Cabeçadas,,tertiary,,False,,public,public road,266,37.061747,-8.046233,37.061609,-8.049208,2123
+118,1481653372,https://www.openstreetmap.org/way/1481653372,,,tertiary,,False,,public,public road,26,37.061609,-8.049208,37.061595,-8.049462,2036
+119,52833235,https://www.openstreetmap.org/way/52833235,Avenida Almirante Mendes Cabeçadas,,tertiary,,False,,public,public road,154,37.061595,-8.049462,37.061542,-8.051176,1975
+120,1481653377,https://www.openstreetmap.org/way/1481653377,,,tertiary,,False,,public,public road,21,37.061542,-8.051176,37.061525,-8.051387,1926
+121,91635250,https://www.openstreetmap.org/way/91635250,Avenida Almirante Mendes Cabeçadas,,tertiary,,False,,public,public road,633,37.061525,-8.051387,37.060322,-8.058222,1697
+122,91635216,https://www.openstreetmap.org/way/91635216,,,tertiary,,False,,public,public road,35,37.060322,-8.058222,37.060254,-8.058557,1442
+123,1481653379,https://www.openstreetmap.org/way/1481653379,,,tertiary,,False,,public,public road,14,37.060254,-8.058557,37.060135,-8.058599,1421
+124,1481653378,https://www.openstreetmap.org/way/1481653378,,,tertiary,,False,,public,public road,31,37.060135,-8.058599,37.059958,-8.058386,1408
+125,38058322,https://www.openstreetmap.org/way/38058322,Avenida do Mar,,residential,,False,,public,public road,34,37.059958,-8.058386,37.059681,-8.058255,1403
+126,722469388,https://www.openstreetmap.org/way/722469388,Avenida do Mar,,residential,,False,,public,public road,299,37.059681,-8.058255,37.057124,-8.059250,1256
+127,442864657,https://www.openstreetmap.org/way/442864657,,,residential,,False,,public,public road,33,37.057124,-8.059250,37.056985,-8.059580,1100
+128,442864655,https://www.openstreetmap.org/way/442864655,,,residential,,False,,public,public road,5,37.056985,-8.059580,37.057002,-8.059635,1084
+129,442864652,https://www.openstreetmap.org/way/442864652,,,residential,,False,,public,public road,23,37.057002,-8.059635,37.057130,-8.059834,1083
+130,91635246,https://www.openstreetmap.org/way/91635246,Rua das Palmeiras,,residential,asphalt,False,,public,public road,641,37.057130,-8.059834,37.060184,-8.062840,1035
+131,442934857,https://www.openstreetmap.org/way/442934857,Rua das Palmeiras,,residential,,False,,public,public road,44,37.060184,-8.062840,37.060569,-8.062725,1219
+132,442934852,https://www.openstreetmap.org/way/442934852,,,residential,,False,,public,public road,10,37.060569,-8.062725,37.060648,-8.062669,1243
+133,442934856,https://www.openstreetmap.org/way/442934856,,,residential,,False,,public,public road,8,37.060648,-8.062669,37.060691,-8.062603,1252
+134,1481653515,https://www.openstreetmap.org/way/1481653515,,,residential,,False,,public,public road,11,37.060691,-8.062603,37.060778,-8.062628,1260
+135,1481653513,https://www.openstreetmap.org/way/1481653513,,,residential,,False,,public,public road,14,37.060778,-8.062628,37.060763,-8.062768,1259
+136,442934850,https://www.openstreetmap.org/way/442934850,,,residential,,False,,public,public road,13,37.060763,-8.062768,37.060712,-8.062894,1248
+137,442934855,https://www.openstreetmap.org/way/442934855,Rua do Bispo,,residential,,False,,public,public road,169,37.060712,-8.062894,37.060754,-8.064781,1194
+138,38058321,https://www.openstreetmap.org/way/38058321,,,residential,,False,,public,public road,449,37.060754,-8.064781,37.060144,-8.069638,1007
+139,261532265,https://www.openstreetmap.org/way/261532265,,,residential,,False,,public,public road,18,37.060144,-8.069638,37.060153,-8.069794,835
+140,505082643,https://www.openstreetmap.org/way/505082643,,EV1,unclassified,,False,,public,public road,9,37.060153,-8.069794,37.060210,-8.069867,829
+141,505082644,https://www.openstreetmap.org/way/505082644,,EV1,unclassified,,False,,public,public road,11,37.060210,-8.069867,37.060295,-8.069932,832
+142,78057790,https://www.openstreetmap.org/way/78057790,Rua do Trafal,EV1,unclassified,asphalt,False,,public,public road,914,37.060295,-8.069932,37.065763,-8.073807,1005
+143,78057800,https://www.openstreetmap.org/way/78057800,,,unclassified,asphalt,False,,public,public road,47,37.065763,-8.073807,37.066170,-8.073938,1155
+144,91758391,https://www.openstreetmap.org/way/91758391,Rua da Fonte Santa,,residential,asphalt,False,,public,public road,172,37.066170,-8.073938,37.067016,-8.075356,1157
+145,91758410,https://www.openstreetmap.org/way/91758410,Travessa da Fonte Santa,,residential,asphalt,False,,public,public road,230,37.067016,-8.075356,37.066070,-8.077655,1079
+146,91758357,https://www.openstreetmap.org/way/91758357,Rua de Loulé Velho,,residential,asphalt,False,,public,public road,341,37.066070,-8.077655,37.068499,-8.079117,1094
+147,204826600,https://www.openstreetmap.org/way/204826600,,,residential,,False,,public,public road,30,37.068499,-8.079117,37.068764,-8.079061,1145
+148,91758333,https://www.openstreetmap.org/way/91758333,Rua da Fonte Santa,,residential,asphalt,False,,public,public road,484,37.068764,-8.079061,37.073101,-8.078510,1370
+149,943838380,https://www.openstreetmap.org/way/943838380,Rua da Fonte Santa,,residential,asphalt,False,,public,public road,24,37.073101,-8.078510,37.073318,-8.078477,1598
+150,1028757926,https://www.openstreetmap.org/way/1028757926,,,secondary,asphalt,False,,public,public road,4,37.073318,-8.078477,37.073339,-8.078442,1611
+151,1028757925,https://www.openstreetmap.org/way/1028757925,,,secondary,asphalt,False,,public,public road,16,37.073339,-8.078442,37.073472,-8.078415,1620
+152,311440752,https://www.openstreetmap.org/way/311440752,,,secondary,asphalt,False,,public,public road,22,37.073472,-8.078415,37.073523,-8.078627,1626
+153,452854249,https://www.openstreetmap.org/way/452854249,Avenida da Fonte Santa,EM 527-2,secondary,asphalt,False,,public,public road,662,37.073523,-8.078627,37.070394,-8.084524,1366
+154,686040393,https://www.openstreetmap.org/way/686040393,,,secondary,asphalt,False,,public,public road,39,37.070394,-8.084524,37.070163,-8.084753,1047
+155,216028638,https://www.openstreetmap.org/way/216028638,Avenida da Fonte Santa,EM 527-2,secondary,asphalt,False,,public,public road,555,37.070163,-8.084753,37.066196,-8.088549,764
+156,318002705,https://www.openstreetmap.org/way/318002705,,,secondary,asphalt,False,,public,public road,29,37.066196,-8.088549,37.066028,-8.088717,496
+157,318002708,https://www.openstreetmap.org/way/318002708,Avenida Francisco Sá Carneiro,EM 527-2,secondary,asphalt,False,,public,public road,194,37.066028,-8.088717,37.064867,-8.090315,404
+158,318006230,https://www.openstreetmap.org/way/318006230,Rua Forte Novo,,residential,asphalt,False,,public,public road,19,37.064867,-8.090315,37.065004,-8.090442,348
+159,281893726,https://www.openstreetmap.org/way/281893726,Avenida Francisco Sá Carneiro,,service,asphalt,False,,public,public road,271,37.065004,-8.090442,37.065177,-8.093306,279
+160,311947659,https://www.openstreetmap.org/way/311947659,Avenida Francisco Sá Carneiro,,service,asphalt,False,,public,public road,164,37.065177,-8.093306,37.065732,-8.095006,226
+161,311947673,https://www.openstreetmap.org/way/311947673,,,service,asphalt,False,,public,public road,137,37.065732,-8.095006,37.066335,-8.096333,227
+162,311947675,https://www.openstreetmap.org/way/311947675,,,service,asphalt,False,,public,public road,206,37.066335,-8.096333,37.067086,-8.098438,219
+163,1590287414,https://www.openstreetmap.org/way/1590287414,,,residential,asphalt,False,,public,public road,13,37.067086,-8.098438,37.066977,-8.098496,216
+164,281893745,https://www.openstreetmap.org/way/281893745,Avenida Francisco Sá Carneiro,EM 527-2,secondary,asphalt,False,,public,public road,98,37.066977,-8.098496,37.067367,-8.099479,221
+165,61479220,https://www.openstreetmap.org/way/61479220,,,secondary,asphalt,False,,public,public road,23,37.067367,-8.099479,37.067432,-8.099688,235
+166,1028758484,https://www.openstreetmap.org/way/1028758484,Avenida Francisco Sá Carneiro,,secondary,asphalt,False,,public,public road,14,37.067432,-8.099688,37.067476,-8.099840,226
+167,61996161,https://www.openstreetmap.org/way/61996161,,,service,asphalt,False,,public,public road,8,37.067476,-8.099840,37.067549,-8.099860,227
+168,664535751,https://www.openstreetmap.org/way/664535751,,,service,asphalt,False,,public,public road,63,37.067549,-8.099860,37.067830,-8.100465,229
+169,664535752,https://www.openstreetmap.org/way/664535752,,,residential,asphalt,False,,public,public road,217,37.067830,-8.100465,37.068673,-8.102655,241
+170,61479218,https://www.openstreetmap.org/way/61479218,,,secondary,asphalt,False,,public,public road,13,37.068673,-8.102655,37.068709,-8.102787,248
+171,61479904,https://www.openstreetmap.org/way/61479904,Avenida Francisco Sá Carneiro,,secondary,asphalt,False,,public,public road,43,37.068709,-8.102787,37.068950,-8.103164,244
+172,236026902,https://www.openstreetmap.org/way/236026902,,,residential,asphalt,False,,public,public road,21,37.068950,-8.103164,37.069135,-8.103142,256
+173,236026901,https://www.openstreetmap.org/way/236026901,,,residential,asphalt,False,,public,public road,134,37.069135,-8.103142,37.070080,-8.104078,294
+174,236026903,https://www.openstreetmap.org/way/236026903,,,residential,asphalt,False,,public,public road,21,37.070080,-8.104078,37.070138,-8.104298,328
+175,61479904,https://www.openstreetmap.org/way/61479904,Avenida Francisco Sá Carneiro,,secondary,asphalt,False,,public,public road,37,37.070138,-8.104298,37.070404,-8.104555,340
+176,105463437,https://www.openstreetmap.org/way/105463437,Avenida Doutor Carlos Alberto da Mota Pinto,,secondary,asphalt,False,,public,public road,23,37.070404,-8.104555,37.070537,-8.104704,360
+177,105463436,https://www.openstreetmap.org/way/105463436,Avenida Doutor Carlos Alberto da Mota Pinto,,secondary,asphalt,False,,public,public road,272,37.070537,-8.104704,37.071716,-8.107310,432
+178,1028761640,https://www.openstreetmap.org/way/1028761640,Avenida Doutor Carlos Alberto da Mota Pinto,,secondary,asphalt,False,,public,public road,9,37.071716,-8.107310,37.071786,-8.107363,491
+179,1481655709,https://www.openstreetmap.org/way/1481655709,Avenida Doutor Carlos Alberto da Mota Pinto,,secondary,asphalt,False,,public,public road,18,37.071786,-8.107363,37.071930,-8.107459,502
+180,61497115,https://www.openstreetmap.org/way/61497115,Avenida Doutor Carlos Alberto da Mota Pinto,,secondary,asphalt,False,,public,public road,189,37.071930,-8.107459,37.073603,-8.107823,567
+181,842426414,https://www.openstreetmap.org/way/842426414,Avenida Doutor Carlos Alberto da Mota Pinto,,secondary,asphalt,False,,public,public road,47,37.073603,-8.107823,37.073708,-8.108082,629
+182,105462870,https://www.openstreetmap.org/way/105462870,,,residential,,False,,public,public road,17,37.073708,-8.108082,37.073675,-8.108265,609
+183,842426421,https://www.openstreetmap.org/way/842426421,,,residential,,False,,public,public road,18,37.073675,-8.108265,37.073733,-8.108457,599
+184,1051312783,https://www.openstreetmap.org/way/1051312783,Rua Dom Dinis,,residential,,False,,public,public road,16,37.073733,-8.108457,37.073876,-8.108488,602
+185,92476984,https://www.openstreetmap.org/way/92476984,Rua José Pires Barroso,,residential,,False,,public,public road,104,37.073876,-8.108488,37.073705,-8.109639,569
+186,92476976,https://www.openstreetmap.org/way/92476976,Rua da Quinta do Romão,,residential,,False,,public,public road,172,37.073705,-8.109639,37.075227,-8.109981,597
+187,858823899,https://www.openstreetmap.org/way/858823899,Rua Dom Duarte,,residential,,False,,public,public road,254,37.075227,-8.109981,37.075968,-8.112662,643
+188,1589993292,https://www.openstreetmap.org/way/1589993292,Rua da Comporta,,residential,,False,,public,public road,8,37.075968,-8.112662,37.075913,-8.112715,640
+189,311439049,https://www.openstreetmap.org/way/311439049,,,residential,,False,,public,public road,62,37.075913,-8.112715,37.076442,-8.112670,664
+190,1547753553,https://www.openstreetmap.org/way/1547753553,,,residential,,False,,public,public road,42,37.076442,-8.112670,37.076563,-8.112987,704
+191,1547753554,https://www.openstreetmap.org/way/1547753554,,,residential,,False,,public,public road,153,37.076563,-8.112987,37.076431,-8.114701,665
+192,61565403,https://www.openstreetmap.org/way/61565403,Avenida Tivoli,,residential,asphalt,False,,public,public road,243,37.076431,-8.114701,37.078405,-8.115191,715
+193,862074410,https://www.openstreetmap.org/way/862074410,Avenida Tivoli,,residential,asphalt,False,,public,public road,25,37.078405,-8.115191,37.078334,-8.115453,799
+194,862960431,https://www.openstreetmap.org/way/862960431,Avenida Tivoli,,residential,,False,,public,public road,22,37.078334,-8.115453,37.078422,-8.115675,792
+195,862074409,https://www.openstreetmap.org/way/862074409,Avenida Tivoli,,residential,asphalt,False,,public,public road,229,37.078422,-8.115675,37.080420,-8.116081,887
+196,878401971,https://www.openstreetmap.org/way/878401971,Avenida Tivoli,,residential,asphalt,False,,public,public road,70,37.080420,-8.116081,37.081017,-8.115852,1026
+197,878401973,https://www.openstreetmap.org/way/878401973,Praça Cupertino de Miranda,,secondary,asphalt,False,,public,public road,7,37.081017,-8.115852,37.081061,-8.115801,1064
+198,35786385,https://www.openstreetmap.org/way/35786385,Praça Cupertino de Miranda,,secondary,asphalt,False,,public,public road,51,37.081061,-8.115801,37.081471,-8.115950,1090
+199,61565352,https://www.openstreetmap.org/way/61565352,Avenida Engenheiro João Meireles,,secondary,asphalt,False,,public,public road,192,37.081471,-8.115950,37.082744,-8.117364,1149
+200,1028727933,https://www.openstreetmap.org/way/1028727933,Avenida Engenheiro João Meireles,,secondary,,False,,public,public road,80,37.082744,-8.117364,37.083340,-8.117868,1238
+201,924949585,https://www.openstreetmap.org/way/924949585,Avenida Engenheiro João Meireles,,secondary,asphalt,False,,public,public road,65,37.083340,-8.117868,37.083830,-8.118264,1291
+202,924949586,https://www.openstreetmap.org/way/924949586,Avenida Engenheiro João Meireles,,secondary,asphalt,False,,public,public road,387,37.083830,-8.118264,37.087110,-8.118693,1485
+203,924949582,https://www.openstreetmap.org/way/924949582,Avenida Engenheiro João Meireles,,secondary,asphalt,False,,public,public road,39,37.087110,-8.118693,37.087457,-8.118616,1693
+204,607912591,https://www.openstreetmap.org/way/607912591,Avenida Engenheiro João Meireles,,secondary,asphalt,False,,public,public road,26,37.087457,-8.118616,37.087689,-8.118557,1725
+205,607912592,https://www.openstreetmap.org/way/607912592,Avenida Engenheiro João Meireles,,secondary,asphalt,False,,public,public road,96,37.087689,-8.118557,37.088414,-8.119053,1781
+206,924949591,https://www.openstreetmap.org/way/924949591,Avenida Engenheiro João Meireles,,secondary,asphalt,False,,public,public road,22,37.088414,-8.119053,37.088509,-8.119265,1820
+207,42943498,https://www.openstreetmap.org/way/42943498,Avenida Engenheiro João Meireles,,secondary,asphalt,False,,public,public road,376,37.088509,-8.119265,37.090051,-8.123032,1843
+208,924949593,https://www.openstreetmap.org/way/924949593,Avenida Engenheiro João Meireles,,secondary,asphalt,False,,public,public road,75,37.090051,-8.123032,37.090361,-8.123778,1860
+209,686128416,https://www.openstreetmap.org/way/686128416,Avenida Engenheiro João Meireles,,secondary,asphalt,False,,public,public road,25,37.090361,-8.123778,37.090465,-8.124030,1864
+210,924949595,https://www.openstreetmap.org/way/924949595,Avenida Engenheiro João Meireles,,secondary,asphalt,False,,public,public road,35,37.090465,-8.124030,37.090608,-8.124381,1866
+211,924949594,https://www.openstreetmap.org/way/924949594,Avenida Engenheiro João Meireles,,secondary,asphalt,False,,public,public road,36,37.090608,-8.124381,37.090758,-8.124742,1869
+212,205642581,https://www.openstreetmap.org/way/205642581,Avenida Engenheiro João Meireles,,secondary,asphalt,False,,public,public road,263,37.090758,-8.124742,37.092244,-8.126954,1895
+213,61497355,https://www.openstreetmap.org/way/61497355,Avenida Engenheiro João Meireles,,secondary,asphalt,False,,public,public road,70,37.092244,-8.126954,37.092845,-8.127168,1976
+214,172946058,https://www.openstreetmap.org/way/172946058,,,secondary,,False,,public,public road,31,37.092845,-8.127168,37.092724,-8.127395,1997
+215,686128418,https://www.openstreetmap.org/way/686128418,Avenida Engenheiro João Meireles,,secondary,asphalt,False,,public,public road,17,37.092724,-8.127395,37.092579,-8.127347,1977
+216,61413982,https://www.openstreetmap.org/way/61413982,Caminho da Fonte do Ulme,,tertiary,,False,,public,public road,27,37.092579,-8.127347,37.092543,-8.127643,1963
+217,686128420,https://www.openstreetmap.org/way/686128420,Caminho da Fonte do Ulme,,tertiary,,False,,public,public road,48,37.092543,-8.127643,37.092459,-8.128175,1943
+218,92313810,https://www.openstreetmap.org/way/92313810,Caminho da Fonte do Ulme,,tertiary,,False,,public,public road,45,37.092459,-8.128175,37.092384,-8.128674,1918
+219,92313798,https://www.openstreetmap.org/way/92313798,Caminho da Fonte do Ulme,,tertiary,,False,,public,public road,2054,37.092384,-8.128674,37.105282,-8.134991,2180
+220,35786387,https://www.openstreetmap.org/way/35786387,Estrada de Albufeira,,tertiary,asphalt,False,,public,public road,78,37.105282,-8.134991,37.105421,-8.135169,3058
+221,686127035,https://www.openstreetmap.org/way/686127035,Estrada de Albufeira,,tertiary,asphalt,False,,public,public road,512,37.105421,-8.135169,37.108371,-8.139063,3114
+222,35786396,https://www.openstreetmap.org/way/35786396,Estrada de Albufeira,,tertiary,,False,,public,public road,6,37.108371,-8.139063,37.108398,-8.139119,3239
+223,35786388,https://www.openstreetmap.org/way/35786388,Estrada de Albufeira,,tertiary,asphalt,False,,public,public road,50,37.108398,-8.139119,37.108585,-8.139406,3254
+224,35786395,https://www.openstreetmap.org/way/35786395,Estrada de Albufeira,,tertiary,asphalt,False,,public,public road,329,37.108585,-8.139406,37.110719,-8.141972,3318
+225,35786390,https://www.openstreetmap.org/way/35786390,Estrada de Albufeira,,tertiary,asphalt,False,,public,public road,47,37.110719,-8.141972,37.110929,-8.142200,3404
+226,452272018,https://www.openstreetmap.org/way/452272018,Estrada de Albufeira,,tertiary,asphalt,False,,public,public road,246,37.110929,-8.142200,37.111558,-8.144718,3415
+227,102452520,https://www.openstreetmap.org/way/102452520,Estrada de Albufeira,,tertiary,asphalt,False,,public,public road,199,37.111558,-8.144718,37.111327,-8.146936,3336
+228,35786394,https://www.openstreetmap.org/way/35786394,Estrada de Albufeira,,tertiary,asphalt,False,,public,public road,170,37.111327,-8.146936,37.111100,-8.148823,3254
+229,35786391,https://www.openstreetmap.org/way/35786391,,,tertiary,asphalt,False,,public,public road,45,37.111100,-8.148823,37.111095,-8.149151,3218
+230,35786393,https://www.openstreetmap.org/way/35786393,Estrada de Albufeira,,tertiary,asphalt,False,,public,public road,140,37.111095,-8.149151,37.111644,-8.150562,3210
+231,313750606,https://www.openstreetmap.org/way/313750606,Estrada de Albufeira,,tertiary,asphalt,False,,public,public road,19,37.111644,-8.150562,37.111741,-8.150670,3228
+232,313750608,https://www.openstreetmap.org/way/313750608,Estrada de Albufeira,,tertiary,asphalt,False,,public,public road,343,37.111741,-8.150670,37.114770,-8.149930,3398
+233,1481656874,https://www.openstreetmap.org/way/1481656874,Estrada de Albufeira,,tertiary,asphalt,False,,public,public road,34,37.114770,-8.149930,37.115067,-8.149848,3584
+234,1353417776,https://www.openstreetmap.org/way/1353417776,,,tertiary,asphalt,False,,public,public road,52,37.115067,-8.149848,37.115466,-8.149545,3627
+235,1353417788,https://www.openstreetmap.org/way/1353417788,,,tertiary,asphalt,False,,public,public road,74,37.115466,-8.149545,37.115643,-8.149796,3672
+236,1353417782,https://www.openstreetmap.org/way/1353417782,,,tertiary,asphalt,False,,public,public road,30,37.115643,-8.149796,37.115504,-8.150078,3651
+237,1353417780,https://www.openstreetmap.org/way/1353417780,,EM 526,tertiary,asphalt,False,,public,public road,8,37.115504,-8.150078,37.115479,-8.150160,3638
+238,760621744,https://www.openstreetmap.org/way/760621744,,EM 526,tertiary,asphalt,False,,public,public road,28,37.115479,-8.150160,37.115368,-8.150443,3626
+239,760621745,https://www.openstreetmap.org/way/760621745,,EM 526,tertiary,asphalt,False,,public,public road,37,37.115368,-8.150443,37.115206,-8.150804,3602
+240,204826539,https://www.openstreetmap.org/way/204826539,,EM 526,tertiary,asphalt,False,excellent,public,public road,1116,37.115206,-8.150804,37.108818,-8.160312,3096
+241,81082889,https://www.openstreetmap.org/way/81082889,Ponte do Barão,EM 526,tertiary,asphalt,False,good,public,public road,86,37.108818,-8.160312,37.108304,-8.161036,2565
+242,1160240379,https://www.openstreetmap.org/way/1160240379,,EM 526,tertiary,asphalt,False,,public,public road,16,37.108304,-8.161036,37.108220,-8.161182,2519
+243,1277903703,https://www.openstreetmap.org/way/1277903703,,EM 526,tertiary,asphalt,False,,public,public road,65,37.108220,-8.161182,37.108160,-8.161913,2494
+244,1160240378,https://www.openstreetmap.org/way/1160240378,,EM 526,tertiary,asphalt,False,excellent,public,public road,130,37.108160,-8.161913,37.108094,-8.163378,2446
+245,81082890,https://www.openstreetmap.org/way/81082890,,EM 526,tertiary,asphalt,False,excellent,public,public road,619,37.108094,-8.163378,37.108565,-8.170298,2305
+246,1160240380,https://www.openstreetmap.org/way/1160240380,,EM 526,tertiary,asphalt,False,,public,public road,19,37.108565,-8.170298,37.108612,-8.170507,2215
+247,136430031,https://www.openstreetmap.org/way/136430031,,,tertiary,,False,,public,public road,1027,37.108612,-8.170507,37.101317,-8.173761,1772
+248,62749942,https://www.openstreetmap.org/way/62749942,,,tertiary,,False,,public,public road,393,37.101317,-8.173761,37.098080,-8.175551,1159
+249,92327453,https://www.openstreetmap.org/way/92327453,,,unclassified,,False,,public,public road,136,37.098080,-8.175551,37.098602,-8.176935,970
+250,1500208785,https://www.openstreetmap.org/way/1500208785,,,service,,False,,public,public road,227,37.098602,-8.176935,37.096871,-8.178276,870
+251,78061167,https://www.openstreetmap.org/way/78061167,Estrada das Açoteias,,tertiary,asphalt,False,,public,public road,326,37.096871,-8.178276,37.097691,-8.181738,764
+252,42896768,https://www.openstreetmap.org/way/42896768,,,unclassified,,False,,public,public road,60,37.097691,-8.181738,37.097441,-8.182333,784
+253,42896767,https://www.openstreetmap.org/way/42896767,Rua Nossa Senhora de Fátima,,residential,asphalt,False,,public,public road,567,37.097441,-8.182333,37.094786,-8.185175,572
+254,296175353,https://www.openstreetmap.org/way/296175353,,,service,compacted,True,,public,public road,264,37.094786,-8.185175,37.093524,-8.187518,436
+255,42896799,https://www.openstreetmap.org/way/42896799,,,unclassified,,False,,public,public road,26,37.093524,-8.187518,37.093483,-8.187804,404
+256,42896796,https://www.openstreetmap.org/way/42896796,Rua 25 de Abril,,unclassified,asphalt,False,,public,public road,397,37.093483,-8.187804,37.090869,-8.190369,255
+257,1215784733,https://www.openstreetmap.org/way/1215784733,Rua da Ladeira,,residential,asphalt,False,,public,public road,56,37.090869,-8.190369,37.091245,-8.190781,156
+258,42940555,https://www.openstreetmap.org/way/42940555,Rua da Ladeira,,residential,asphalt,False,,public,public road,163,37.091245,-8.190781,37.092174,-8.192201,239
+259,42896801,https://www.openstreetmap.org/way/42896801,Rua Torre da Medronheira,,unclassified,asphalt,False,,public,public road,126,37.092174,-8.192201,37.092786,-8.191009,326
+260,93272179,https://www.openstreetmap.org/way/93272179,,,service,asphalt,False,,public,public road,84,37.092786,-8.191009,37.093369,-8.191461,389
+261,42896800,https://www.openstreetmap.org/way/42896800,Estrada de Albufeira,CM 1287,tertiary,asphalt,False,,public,public road,796,37.093369,-8.191461,37.093434,-8.200282,530
+262,1481666576,https://www.openstreetmap.org/way/1481666576,Estrada de Albufeira,CM 1287,tertiary,,False,,public,public road,12,37.093434,-8.200282,37.093384,-8.200402,487
+263,78061304,https://www.openstreetmap.org/way/78061304,Estrada de Albufeira,CM 1287,tertiary,asphalt,False,good,public,public road,718,37.093384,-8.200402,37.092008,-8.208210,411
+264,182281441,https://www.openstreetmap.org/way/182281441,,,service,,False,,public,public road,13,37.092008,-8.208210,37.091899,-8.208152,391
+265,62749947,https://www.openstreetmap.org/way/62749947,,,service,,False,,public,public road,214,37.091899,-8.208152,37.091101,-8.210260,380
+266,42946594,https://www.openstreetmap.org/way/42946594,Estrada de Albufeira,CM 1287,tertiary,asphalt,False,,public,public road,541,37.091101,-8.210260,37.091356,-8.216295,378
+267,182281440,https://www.openstreetmap.org/way/182281440,Estrada de Santa Eulália,CM 1287,tertiary,asphalt,False,,public,public road,264,37.091356,-8.216295,37.090281,-8.218869,433
+268,908696855,https://www.openstreetmap.org/way/908696855,Estrada de Santa Eulália,CM 1287,tertiary,,False,,public,public road,227,37.090281,-8.218869,37.089234,-8.221015,448
+269,180844922,https://www.openstreetmap.org/way/180844922,Estrada de Santa Eulália,CM 1287,tertiary,asphalt,False,,public,public road,25,37.089234,-8.221015,37.089298,-8.221283,478
+270,42946595,https://www.openstreetmap.org/way/42946595,Estrada de Santa Eulália,,tertiary,asphalt,False,,public,public road,29,37.089298,-8.221283,37.089254,-8.221524,479
+271,180844919,https://www.openstreetmap.org/way/180844919,Rua de Oliveira Martins,,tertiary,asphalt,False,,public,public road,51,37.089254,-8.221524,37.089186,-8.222059,454
+272,180845628,https://www.openstreetmap.org/way/180845628,Rua de Oliveira Martins,,tertiary,asphalt,False,,public,public road,104,37.089186,-8.222059,37.089438,-8.223181,440
+273,393507670,https://www.openstreetmap.org/way/393507670,Rua José Fontana,,tertiary,asphalt,False,excellent,public,public road,53,37.089438,-8.223181,37.089525,-8.223766,438
+274,180853927,https://www.openstreetmap.org/way/180853927,Rua José Fontana,,tertiary,,False,,public,public road,313,37.089525,-8.223766,37.089027,-8.227186,386
+275,42946598,https://www.openstreetmap.org/way/42946598,Rua José Fontana,,tertiary,asphalt,False,,public,public road,14,37.089027,-8.227186,37.089006,-8.227346,348
+276,42946597,https://www.openstreetmap.org/way/42946597,,,tertiary,asphalt,False,,public,public road,13,37.089006,-8.227346,37.088999,-8.227478,349
+277,62955202,https://www.openstreetmap.org/way/62955202,Avenida Infante Dom Henrique,,tertiary,asphalt,False,,public,public road,32,37.088999,-8.227478,37.088907,-8.227815,346
+278,180857865,https://www.openstreetmap.org/way/180857865,Avenida Infante Dom Henrique,,tertiary,asphalt,False,,public,public road,16,37.088907,-8.227815,37.088879,-8.227995,344
+279,629522166,https://www.openstreetmap.org/way/629522166,Avenida Infante Dom Henrique,,tertiary,,False,,public,public road,33,37.088879,-8.227995,37.088819,-8.228354,346
+280,180857864,https://www.openstreetmap.org/way/180857864,Avenida Infante Dom Henrique,,tertiary,,False,,public,public road,25,37.088819,-8.228354,37.088779,-8.228635,349
+281,180853250,https://www.openstreetmap.org/way/180853250,,,residential,,False,,public,public road,31,37.088779,-8.228635,37.088700,-8.228966,352
+282,180853254,https://www.openstreetmap.org/way/180853254,,,residential,,False,,public,public road,32,37.088700,-8.228966,37.088724,-8.229316,361
+283,180857864,https://www.openstreetmap.org/way/180857864,Avenida Infante Dom Henrique,,tertiary,,False,,public,public road,21,37.088724,-8.229316,37.088707,-8.229546,373
+284,180853249,https://www.openstreetmap.org/way/180853249,Avenida Infante Dom Henrique,,tertiary,asphalt,False,,public,public road,453,37.088707,-8.229546,37.088349,-8.234614,495
+285,180853246,https://www.openstreetmap.org/way/180853246,,,tertiary_link,,False,,public,public road,27,37.088349,-8.234614,37.088467,-8.234862,577
+286,71291841,https://www.openstreetmap.org/way/71291841,Rotunda das Três Palmeiras,,tertiary,asphalt,False,,public,public road,62,37.088467,-8.234862,37.088465,-8.235266,588
+287,131992364,https://www.openstreetmap.org/way/131992364,,,tertiary,,False,,public,public road,76,37.088465,-8.235266,37.088042,-8.235919,536
+288,71291876,https://www.openstreetmap.org/way/71291876,Avenida Infante Dom Henrique,,tertiary,,False,,public,public road,720,37.088042,-8.235919,37.086268,-8.243610,281
+289,170152538,https://www.openstreetmap.org/way/170152538,Avenida Infante Dom Henrique,,tertiary,asphalt,False,,public,public road,14,37.086268,-8.243610,37.086329,-8.243749,111
+290,170152540,https://www.openstreetmap.org/way/170152540,,,tertiary,asphalt,False,,public,public road,35,37.086329,-8.243749,37.086442,-8.243997,123
+291,170152543,https://www.openstreetmap.org/way/170152543,Rua do Oceano,,tertiary,asphalt,False,,public,public road,14,37.086442,-8.243997,37.086441,-8.244158,118
+292,170151473,https://www.openstreetmap.org/way/170151473,Rua do Oceano,,tertiary,asphalt,False,,public,public road,218,37.086441,-8.244158,37.087730,-8.245307,147
+293,103176966,https://www.openstreetmap.org/way/103176966,Travessa do Oceano,,residential,,False,,public,public road,91,37.087730,-8.245307,37.087908,-8.246299,232
+294,74357627,https://www.openstreetmap.org/way/74357627,Rotunda dos Pescadores,,tertiary,,False,,public,public road,40,37.087908,-8.246299,37.088112,-8.246565,244
+295,153090855,https://www.openstreetmap.org/way/153090855,Rua Manuel Bentes Junior,,tertiary,,False,,public,public road,89,37.088112,-8.246565,37.088776,-8.247026,285
+296,62955223,https://www.openstreetmap.org/way/62955223,Bairro dos Pescadores,,tertiary,asphalt,False,excellent,public,public road,222,37.088776,-8.247026,37.087003,-8.248105,222
+297,90171379,https://www.openstreetmap.org/way/90171379,Rua Sacadura Cabral,,residential,asphalt,False,,public,public road,141,37.087003,-8.248105,37.088080,-8.248806,187
+298,131992367,https://www.openstreetmap.org/way/131992367,Rua dos Telheiros,,residential,asphalt,False,,public,public road,112,37.088080,-8.248806,37.088535,-8.249869,259
+299,91751662,https://www.openstreetmap.org/way/91751662,Rua dos Telheiros,,service,sett,False,intermediate,public,public road,81,37.088535,-8.249869,37.088755,-8.250726,280
+300,153104916,https://www.openstreetmap.org/way/153104916,rua Ferreira de Castro,,residential,asphalt,False,,public,public road,10,37.088755,-8.250726,37.088828,-8.250666,298
+301,153104926,https://www.openstreetmap.org/way/153104926,Rua Alves Correia,,residential,asphalt,False,,public,public road,19,37.088828,-8.250666,37.088780,-8.250458,299
+302,153104923,https://www.openstreetmap.org/way/153104923,Travessa Alves Correia,,residential,asphalt,False,,public,public road,27,37.088780,-8.250458,37.088967,-8.250276,306

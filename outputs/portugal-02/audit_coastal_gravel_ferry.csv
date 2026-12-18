@@ -20,16 +20,13 @@ sequence,osm_way,osm_link,name,ref,highway,surface,unpaved,smoothness,access_sta
 19,327057164,https://www.openstreetmap.org/way/327057164,,ER 253-1,secondary,asphalt,False,,public,public road,562,38.462572,-8.863560,38.459762,-8.858245,208
 20,1358893114,https://www.openstreetmap.org/way/1358893114,,ER 253-1,secondary,asphalt,False,,public,public road,693,38.459762,-8.858245,38.454750,-8.853587,205
 21,1358893118,https://www.openstreetmap.org/way/1358893118,,ER 253-1,secondary,asphalt,False,,public,public road,80,38.454750,-8.853587,38.454060,-8.853385,330
-22,1358893119,https://www.openstreetmap.org/way/1358893119,,ER 253-1,secondary,asphalt,False,,public,public road,13,38.454060,-8.853385,38.453958,-8.853307,352
-23,1358893125,https://www.openstreetmap.org/way/1358893125,,,service,,False,,public,public road,17,38.453958,-8.853307,38.453804,-8.853331,361
-24,1358893126,https://www.openstreetmap.org/way/1358893126,,,service,,False,,public,public road,14,38.453804,-8.853331,38.453783,-8.853173,364
-25,1358893119,https://www.openstreetmap.org/way/1358893119,,ER 253-1,secondary,asphalt,False,,public,public road,48,38.453783,-8.853173,38.453416,-8.852892,369
-26,1358893120,https://www.openstreetmap.org/way/1358893120,,ER 253-1,secondary,asphalt,False,,public,public road,68,38.453416,-8.852892,38.453034,-8.852293,382
-27,1358894258,https://www.openstreetmap.org/way/1358894258,,ER 253-1,secondary,asphalt,False,,public,public road,666,38.453034,-8.852293,38.448756,-8.846999,517
-28,1358894264,https://www.openstreetmap.org/way/1358894264,,ER 253-1,secondary,asphalt,False,,public,public road,94,38.448756,-8.846999,38.448076,-8.846411,604
-29,1358894265,https://www.openstreetmap.org/way/1358894265,,ER 253-1,secondary,asphalt,False,,public,public road,67,38.448076,-8.846411,38.447683,-8.845832,628
-30,1358894260,https://www.openstreetmap.org/way/1358894260,,ER 253-1,secondary,asphalt,False,,public,public road,75,38.447683,-8.845832,38.447446,-8.845051,640
-31,1358895698,https://www.openstreetmap.org/way/1358895698,,ER 253-1,secondary,asphalt,False,,public,public road,998,38.447446,-8.845051,38.441590,-8.836378,701
-32,1358895700,https://www.openstreetmap.org/way/1358895700,,ER 253-1,secondary,asphalt,False,,public,public road,68,38.441590,-8.836378,38.441311,-8.835991,526
-33,327057140,https://www.openstreetmap.org/way/327057140,,ER 253-1,secondary,asphalt,False,,public,public road,7225,38.441311,-8.835991,38.384363,-8.798302,223
-34,64441385,https://www.openstreetmap.org/way/64441385,,,service,sett,False,,public,public road,325,38.384363,-8.798302,38.382482,-8.800360,495
+22,1358893119,https://www.openstreetmap.org/way/1358893119,,ER 253-1,secondary,asphalt,False,,public,public road,83,38.454060,-8.853385,38.453416,-8.852892,363
+23,1358893120,https://www.openstreetmap.org/way/1358893120,,ER 253-1,secondary,asphalt,False,,public,public road,68,38.453416,-8.852892,38.453034,-8.852293,382
+24,1358894258,https://www.openstreetmap.org/way/1358894258,,ER 253-1,secondary,asphalt,False,,public,public road,666,38.453034,-8.852293,38.448756,-8.846999,517
+25,1358894264,https://www.openstreetmap.org/way/1358894264,,ER 253-1,secondary,asphalt,False,,public,public road,94,38.448756,-8.846999,38.448076,-8.846411,604
+26,1358894265,https://www.openstreetmap.org/way/1358894265,,ER 253-1,secondary,asphalt,False,,public,public road,67,38.448076,-8.846411,38.447683,-8.845832,628
+27,1358894260,https://www.openstreetmap.org/way/1358894260,,ER 253-1,secondary,asphalt,False,,public,public road,75,38.447683,-8.845832,38.447446,-8.845051,640
+28,1358895698,https://www.openstreetmap.org/way/1358895698,,ER 253-1,secondary,asphalt,False,,public,public road,998,38.447446,-8.845051,38.441590,-8.836378,701
+29,1358895700,https://www.openstreetmap.org/way/1358895700,,ER 253-1,secondary,asphalt,False,,public,public road,68,38.441590,-8.836378,38.441311,-8.835991,526
+30,327057140,https://www.openstreetmap.org/way/327057140,,ER 253-1,secondary,asphalt,False,,public,public road,7225,38.441311,-8.835991,38.384363,-8.798302,223
+31,64441385,https://www.openstreetmap.org/way/64441385,,,service,sett,False,,public,public road,325,38.384363,-8.798302,38.382482,-8.800360,495

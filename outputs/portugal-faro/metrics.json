@@ -67,9 +67,9 @@
   },
   "coastal_paved_land": {
     "variant": "coastal_paved_land",
-    "length_km": 46.3,
-    "riding_time_h": 1.0,
-    "average_speed_kmh": 46.1,
+    "length_km": 44.7,
+    "riding_time_h": 0.93,
+    "average_speed_kmh": 47.8,
     "shoreline_coverage": {
       "within_500m": 0.191,
       "within_1km": 0.369,
@@ -78,43 +78,40 @@
     },
     "route_near_sea": {
       "share_within_100m": 0.0,
-      "share_within_500m": 0.196,
-      "share_within_1km": 0.339,
-      "mean_distance_m": 2308
+      "share_within_500m": 0.204,
+      "share_within_1km": 0.349,
+      "mean_distance_m": 2153
     },
     "km_by_road_class": {
-      "tertiary": 22.12,
-      "unclassified": 7.91,
-      "residential": 7.22,
-      "secondary": 4.24,
-      "primary": 3.31,
-      "service": 1.53
+      "tertiary": 19.65,
+      "secondary": 6.73,
+      "residential": 6.44,
+      "primary": 5.05,
+      "unclassified": 4.55,
+      "service": 1.68,
+      "trunk": 0.64
     },
     "km_by_access_status": {
-      "public": 46.34
+      "public": 44.73
     },
     "ferry_crossings": 0,
     "km_ferry": 0.0,
     "km_unpaved": 0.0,
-    "km_surface_unknown": 18.97,
+    "km_surface_unknown": 14.74,
     "inland_stretches": [
       {
-        "km": 17.0,
-        "max_distance_m": 7384,
+        "km": 15.5,
+        "max_distance_m": 6626,
         "roads": [
           "Avenida Almirante Mendes Cabe\u00e7adas",
           "Avenida Andr\u00e9 Jordan - Rotunda 1",
           "Avenida da Gondra",
           "Avenida do Mar",
           "Caminho \u00c1rabe",
-          "EM 125-4",
           "EM 520",
-          "EM 520-3",
-          "EM125-4",
           "EN 125",
           "Estrada do Ludo",
-          "Rua das Palmeiras",
-          "S\u00edtio do Arneiro"
+          "Rua das Palmeiras"
         ]
       },
       {
@@ -132,7 +129,6 @@
           "EM 527-2",
           "EV1",
           "Rua da Fonte Santa",
-          "Rua da Pernada",
           "Rua de Loul\u00e9 Velho",
           "Travessa da Fonte Santa"
         ]
@@ -150,7 +146,7 @@
         ]
       }
     ],
-    "osm_ways": 290,
+    "osm_ways": 298,
     "snap_distance_m": {
       "start": 5,
       "end": 8
@@ -169,9 +165,9 @@
   },
   "coastal_paved_ferry": {
     "variant": "coastal_paved_ferry",
-    "length_km": 46.3,
-    "riding_time_h": 1.0,
-    "average_speed_kmh": 46.1,
+    "length_km": 44.7,
+    "riding_time_h": 0.93,
+    "average_speed_kmh": 47.8,
     "shoreline_coverage": {
       "within_500m": 0.191,
       "within_1km": 0.369,
@@ -180,43 +176,40 @@
     },
     "route_near_sea": {
       "share_within_100m": 0.0,
-      "share_within_500m": 0.196,
-      "share_within_1km": 0.339,
-      "mean_distance_m": 2308
+      "share_within_500m": 0.204,
+      "share_within_1km": 0.349,
+      "mean_distance_m": 2153
     },
     "km_by_road_class": {
-      "tertiary": 22.12,
-      "unclassified": 7.91,
-      "residential": 7.22,
-      "secondary": 4.24,
-      "primary": 3.31,
-      "service": 1.53
+      "tertiary": 19.65,
+      "secondary": 6.73,
+      "residential": 6.44,
+      "primary": 5.05,
+      "unclassified": 4.55,
+      "service": 1.68,
+      "trunk": 0.64
     },
     "km_by_access_status": {
-      "public": 46.34
+      "public": 44.73
     },
     "ferry_crossings": 0,
     "km_ferry": 0.0,
     "km_unpaved": 0.0,
-    "km_surface_unknown": 18.97,
+    "km_surface_unknown": 14.74,
     "inland_stretches": [
       {
-        "km": 17.0,
-        "max_distance_m": 7384,
+        "km": 15.5,
+        "max_distance_m": 6626,
         "roads": [
           "Avenida Almirante Mendes Cabe\u00e7adas",
           "Avenida Andr\u00e9 Jordan - Rotunda 1",
           "Avenida da Gondra",
           "Avenida do Mar",
           "Caminho \u00c1rabe",
-          "EM 125-4",
           "EM 520",
-          "EM 520-3",
-          "EM125-4",
           "EN 125",
           "Estrada do Ludo",
-          "Rua das Palmeiras",
-          "S\u00edtio do Arneiro"
+          "Rua das Palmeiras"
         ]
       },
       {
@@ -234,7 +227,6 @@
           "EM 527-2",
           "EV1",
           "Rua da Fonte Santa",
-          "Rua da Pernada",
           "Rua de Loul\u00e9 Velho",
           "Travessa da Fonte Santa"
         ]
@@ -252,7 +244,7 @@
         ]
       }
     ],
-    "osm_ways": 290,
+    "osm_ways": 298,
     "snap_distance_m": {
       "start": 5,
       "end": 8
@@ -271,9 +263,9 @@
   },
   "coastal_gravel_land": {
     "variant": "coastal_gravel_land",
-    "length_km": 46.7,
-    "riding_time_h": 1.06,
-    "average_speed_kmh": 44.2,
+    "length_km": 44.9,
+    "riding_time_h": 0.97,
+    "average_speed_kmh": 46.2,
     "shoreline_coverage": {
       "within_500m": 0.2,
       "within_1km": 0.369,
@@ -282,45 +274,40 @@
     },
     "route_near_sea": {
       "share_within_100m": 0.0,
-      "share_within_500m": 0.215,
-      "share_within_1km": 0.347,
-      "mean_distance_m": 2291
+      "share_within_500m": 0.224,
+      "share_within_1km": 0.358,
+      "mean_distance_m": 2133
     },
     "km_by_road_class": {
-      "tertiary": 20.36,
-      "unclassified": 9.04,
-      "residential": 8.0,
-      "secondary": 4.24,
-      "primary": 3.04,
-      "service": 2.05
+      "tertiary": 18.11,
+      "residential": 7.23,
+      "secondary": 6.73,
+      "unclassified": 5.16,
+      "primary": 5.05,
+      "service": 2.03,
+      "trunk": 0.64
     },
     "km_by_access_status": {
-      "public": 46.74
+      "public": 44.93
     },
     "ferry_crossings": 0,
     "km_ferry": 0.0,
-    "km_unpaved": 0.4,
-    "km_surface_unknown": 18.73,
+    "km_unpaved": 0.26,
+    "km_surface_unknown": 14.38,
     "inland_stretches": [
       {
-        "km": 17.2,
-        "max_distance_m": 7384,
+        "km": 15.5,
+        "max_distance_m": 6626,
         "roads": [
           "Avenida Almirante Mendes Cabe\u00e7adas",
           "Avenida Andr\u00e9 Jordan - Rotunda 1",
           "Avenida da Gondra",
           "Avenida do Mar",
-          "Caminho do Rasmalho",
           "Caminho \u00c1rabe",
-          "EM 125-4",
           "EM 520",
-          "EM 520-3",
-          "EM125-4",
           "EN 125",
           "Estrada do Ludo",
-          "Rua Nab\u00e3o",
-          "Rua das Palmeiras",
-          "S\u00edtio do Arneiro"
+          "Rua das Palmeiras"
         ]
       },
       {
@@ -338,7 +325,6 @@
           "EM 527-2",
           "EV1",
           "Rua da Fonte Santa",
-          "Rua da Pernada",
           "Rua de Loul\u00e9 Velho",
           "Travessa da Fonte Santa"
         ]
@@ -356,7 +342,7 @@
         ]
       }
     ],
-    "osm_ways": 295,
+    "osm_ways": 297,
     "snap_distance_m": {
       "start": 5,
       "end": 8
@@ -375,9 +361,9 @@
   },
   "coastal_gravel_ferry": {
     "variant": "coastal_gravel_ferry",
-    "length_km": 46.7,
-    "riding_time_h": 1.06,
-    "average_speed_kmh": 44.2,
+    "length_km": 44.9,
+    "riding_time_h": 0.97,
+    "average_speed_kmh": 46.2,
     "shoreline_coverage": {
       "within_500m": 0.2,
       "within_1km": 0.369,
@@ -386,45 +372,40 @@
     },
     "route_near_sea": {
       "share_within_100m": 0.0,
-      "share_within_500m": 0.215,
-      "share_within_1km": 0.347,
-      "mean_distance_m": 2291
+      "share_within_500m": 0.224,
+      "share_within_1km": 0.358,
+      "mean_distance_m": 2133
     },
     "km_by_road_class": {
-      "tertiary": 20.36,
-      "unclassified": 9.04,
-      "residential": 8.0,
-      "secondary": 4.24,
-      "primary": 3.04,
-      "service": 2.05
+      "tertiary": 18.11,
+      "residential": 7.23,
+      "secondary": 6.73,
+      "unclassified": 5.16,
+      "primary": 5.05,
+      "service": 2.03,
+      "trunk": 0.64
     },
     "km_by_access_status": {
-      "public": 46.74
+      "public": 44.93
     },
     "ferry_crossings": 0,
     "km_ferry": 0.0,
-    "km_unpaved": 0.4,
-    "km_surface_unknown": 18.73,
+    "km_unpaved": 0.26,
+    "km_surface_unknown": 14.38,
     "inland_stretches": [
       {
-        "km": 17.2,
-        "max_distance_m": 7384,
+        "km": 15.5,
+        "max_distance_m": 6626,
         "roads": [
           "Avenida Almirante Mendes Cabe\u00e7adas",
           "Avenida Andr\u00e9 Jordan - Rotunda 1",
           "Avenida da Gondra",
           "Avenida do Mar",
-          "Caminho do Rasmalho",
           "Caminho \u00c1rabe",
-          "EM 125-4",
           "EM 520",
-          "EM 520-3",
-          "EM125-4",
           "EN 125",
           "Estrada do Ludo",
-          "Rua Nab\u00e3o",
-          "Rua das Palmeiras",
-          "S\u00edtio do Arneiro"
+          "Rua das Palmeiras"
         ]
       },
       {
@@ -442,7 +423,6 @@
           "EM 527-2",
           "EV1",
           "Rua da Fonte Santa",
-          "Rua da Pernada",
           "Rua de Loul\u00e9 Velho",
           "Travessa da Fonte Santa"
         ]
@@ -460,7 +440,7 @@
         ]
       }
     ],
-    "osm_ways": 295,
+    "osm_ways": 297,
     "snap_distance_m": {
       "start": 5,
       "end": 8
@@ -479,9 +459,9 @@
   },
   "exploration": {
     "variant": "exploration",
-    "length_km": 46.3,
-    "riding_time_h": 1.29,
-    "average_speed_kmh": 36.0,
+    "length_km": 46.0,
+    "riding_time_h": 1.26,
+    "average_speed_kmh": 36.4,
     "shoreline_coverage": {
       "within_500m": 0.222,
       "within_1km": 0.49,
@@ -490,28 +470,28 @@
     },
     "route_near_sea": {
       "share_within_100m": 0.0,
-      "share_within_500m": 0.23,
+      "share_within_500m": 0.232,
       "share_within_1km": 0.464,
-      "mean_distance_m": 1329
+      "mean_distance_m": 1327
     },
     "km_by_road_class": {
-      "tertiary": 22.64,
-      "residential": 9.0,
-      "secondary": 4.1,
-      "unclassified": 3.46,
+      "tertiary": 23.06,
+      "residential": 8.23,
+      "secondary": 4.76,
+      "unclassified": 2.79,
       "track": 2.78,
-      "primary": 2.49,
+      "primary": 2.61,
       "service": 1.81
     },
     "km_by_access_status": {
-      "public": 43.21,
+      "public": 42.95,
       "unverified": 3.08,
       "confirmed": 0.01
     },
     "ferry_crossings": 0,
     "km_ferry": 0.0,
-    "km_unpaved": 2.89,
-    "km_surface_unknown": 17.64,
+    "km_unpaved": 2.78,
+    "km_surface_unknown": 17.55,
     "inland_stretches": [
       {
         "km": 2.8,
@@ -531,7 +511,7 @@
         ]
       },
       {
-        "km": 7.9,
+        "km": 7.8,
         "max_distance_m": 3205,
         "roads": [
           "Avenida Almirante Mendes Cabe\u00e7adas",
@@ -542,9 +522,7 @@
           "Avenida Andr\u00e9 Jordan - Rotunda 4",
           "Avenida Andr\u00e9 Jordan - Rotunda 5",
           "Avenida Andr\u00e9 Jordan - Rotunda 6",
-          "Caminho do Rasmalho",
           "Rua Douro",
-          "Rua Nab\u00e3o",
           "Rua do Bispo"
         ]
       },
@@ -555,7 +533,6 @@
           "EM 527-2",
           "EV1",
           "Rua da Fonte Santa",
-          "Rua da Pernada",
           "Rua de Loul\u00e9 Velho",
           "Travessa da Fonte Santa"
         ]
@@ -573,7 +550,7 @@
         ]
       }
     ],
-    "osm_ways": 325,
+    "osm_ways": 307,
     "snap_distance_m": {
       "start": 5,
       "end": 8
