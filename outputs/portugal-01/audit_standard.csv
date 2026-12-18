@@ -18,23 +18,23 @@ sequence,osm_way,osm_link,name,ref,highway,surface,unpaved,smoothness,access_sta
 17,83721116,https://www.openstreetmap.org/way/83721116,,EN 120,primary,asphalt,False,good,public,public road,199,37.433747,-8.766198,37.435143,-8.764789,3131
 18,83721160,https://www.openstreetmap.org/way/83721160,,EN 120,primary,asphalt,False,good,public,public road,20,37.435143,-8.764789,37.435250,-8.764605,3180
 19,1153343724,https://www.openstreetmap.org/way/1153343724,,EN 120,primary,asphalt,False,good,public,public road,93,37.435250,-8.764605,37.435082,-8.763621,3231
-20,250741752,https://www.openstreetmap.org/way/250741752,Estrada Nacional 120,EN 120,primary,asphalt,False,,public,public road,455,37.435082,-8.763621,37.433911,-8.758954,3491
+20,250741752,https://www.openstreetmap.org/way/250741752,,EN 120,primary,asphalt,False,,public,public road,455,37.435082,-8.763621,37.433911,-8.758954,3491
 21,1286298725,https://www.openstreetmap.org/way/1286298725,,EN 120,primary,asphalt,False,,public,public road,828,37.433911,-8.758954,37.440085,-8.757099,3851
 22,24005487,https://www.openstreetmap.org/way/24005487,,EN 120,primary,asphalt,False,good,public,public road,9914,37.440085,-8.757099,37.509961,-8.717659,5074
 23,1153084775,https://www.openstreetmap.org/way/1153084775,,EN 120,primary,asphalt,False,good,public,public road,40,37.509961,-8.717659,37.510178,-8.717298,6382
 24,144340720,https://www.openstreetmap.org/way/144340720,,EN 120,primary,asphalt,False,,public,public road,20,37.510178,-8.717298,37.510331,-8.717221,6401
 25,1153084772,https://www.openstreetmap.org/way/1153084772,,EN 120,primary,asphalt,False,good,public,public road,37,37.510331,-8.717221,37.510603,-8.716989,6408
 26,504272640,https://www.openstreetmap.org/way/504272640,,EN 120,primary,asphalt,False,good,public,public road,869,37.510603,-8.716989,37.515737,-8.710028,6724
-27,504272042,https://www.openstreetmap.org/way/504272042,,EN 120,primary,asphalt,False,good,public,public road,36,37.515737,-8.710028,37.516015,-8.709815,6983
-28,504272034,https://www.openstreetmap.org/way/504272034,,EN 120,primary,asphalt,False,good,public,public road,6,37.516015,-8.709815,37.516061,-8.709780,6993
-29,504272040,https://www.openstreetmap.org/way/504272040,,EN 120,primary,asphalt,False,good,public,public road,5,37.516061,-8.709780,37.516097,-8.709753,6996
-30,504272038,https://www.openstreetmap.org/way/504272038,,EN 120,primary,asphalt,False,good,public,public road,36,37.516097,-8.709753,37.516378,-8.709543,7004
-31,504272036,https://www.openstreetmap.org/way/504272036,,EN 120,primary,asphalt,False,good,public,public road,93,37.516378,-8.709543,37.517030,-8.708893,7034
-32,95926255,https://www.openstreetmap.org/way/95926255,,EN 120,primary,asphalt,False,,public,public road,43,37.517030,-8.708893,37.517190,-8.708457,7078
-33,95926256,https://www.openstreetmap.org/way/95926256,,EN 120,primary,asphalt,False,,public,public road,50,37.517190,-8.708457,37.517442,-8.708458,7106
-34,95926234,https://www.openstreetmap.org/way/95926234,,EM 502-1,secondary,asphalt,False,,public,public road,31,37.517442,-8.708458,37.517596,-8.708742,7079
-35,95926251,https://www.openstreetmap.org/way/95926251,,EM 502-1,secondary,asphalt,False,good,public,public road,41,37.517596,-8.708742,37.517896,-8.709006,7050
-36,33179043,https://www.openstreetmap.org/way/33179043,,EM 502-1,secondary,asphalt,False,good,public,public road,1524,37.517896,-8.709006,37.530298,-8.716241,6581
+27,504272042,https://www.openstreetmap.org/way/504272042,,EN 120,primary,asphalt,False,good,public,public road,36,37.515737,-8.710028,37.516015,-8.709815,6978
+28,504272034,https://www.openstreetmap.org/way/504272034,,EN 120,primary,asphalt,False,good,public,public road,6,37.516015,-8.709815,37.516061,-8.709780,6984
+29,504272040,https://www.openstreetmap.org/way/504272040,,EN 120,primary,asphalt,False,good,public,public road,5,37.516061,-8.709780,37.516097,-8.709753,6986
+30,504272038,https://www.openstreetmap.org/way/504272038,,EN 120,primary,asphalt,False,good,public,public road,36,37.516097,-8.709753,37.516378,-8.709543,6992
+31,504272036,https://www.openstreetmap.org/way/504272036,,EN 120,primary,asphalt,False,good,public,public road,93,37.516378,-8.709543,37.517030,-8.708893,7015
+32,95926255,https://www.openstreetmap.org/way/95926255,,EN 120,primary,asphalt,False,,public,public road,43,37.517030,-8.708893,37.517190,-8.708457,7053
+33,95926256,https://www.openstreetmap.org/way/95926256,,EN 120,primary,asphalt,False,,public,public road,50,37.517190,-8.708457,37.517442,-8.708458,7078
+34,95926234,https://www.openstreetmap.org/way/95926234,,EM 502-1,secondary,asphalt,False,,public,public road,31,37.517442,-8.708458,37.517596,-8.708742,7051
+35,95926251,https://www.openstreetmap.org/way/95926251,,EM 502-1,secondary,asphalt,False,good,public,public road,41,37.517596,-8.708742,37.517896,-8.709006,7022
+36,33179043,https://www.openstreetmap.org/way/33179043,,EM 502-1,secondary,asphalt,False,good,public,public road,1524,37.517896,-8.709006,37.530298,-8.716241,6563
 37,1358631831,https://www.openstreetmap.org/way/1358631831,Rua Principal,EM 502-1,secondary,asphalt,False,good,public,public road,486,37.530298,-8.716241,37.534338,-8.718327,6103
 38,1358631830,https://www.openstreetmap.org/way/1358631830,,EM 502-1,secondary,asphalt,False,good,public,public road,2119,37.534338,-8.718327,37.548553,-8.733979,5443
 39,376587627,https://www.openstreetmap.org/way/376587627,,EM 502-1,secondary,asphalt,False,,public,public road,49,37.548553,-8.733979,37.548980,-8.734120,4858
@@ -68,8 +68,8 @@ sequence,osm_way,osm_link,name,ref,highway,surface,unpaved,smoothness,access_sta
 67,1481673258,https://www.openstreetmap.org/way/1481673258,,CM 1123,tertiary,asphalt,False,,public,public road,160,37.656330,-8.775082,37.656324,-8.776899,2241
 68,495411094,https://www.openstreetmap.org/way/495411094,,CM 1123,tertiary,asphalt,False,,public,public road,996,37.656324,-8.776899,37.655428,-8.788108,1672
 69,1358242181,https://www.openstreetmap.org/way/1358242181,,CM 1123,tertiary,asphalt,False,,public,public road,8,37.655428,-8.788108,37.655421,-8.788200,1183
-70,1358242180,https://www.openstreetmap.org/way/1358242180,,CM 1123,tertiary,asphalt,False,,public,public road,159,37.655421,-8.788200,37.654516,-8.789535,1123
-71,250741853,https://www.openstreetmap.org/way/250741853,,CM 1123,tertiary,asphalt,False,,public,public road,56,37.654516,-8.789535,37.654187,-8.790011,1068
+70,1358242180,https://www.openstreetmap.org/way/1358242180,,CM 1123,tertiary,asphalt,False,,public,public road,159,37.655421,-8.788200,37.654524,-8.789547,1123
+71,250741853,https://www.openstreetmap.org/way/250741853,,CM 1123,tertiary,asphalt,False,,public,public road,56,37.654524,-8.789547,37.654187,-8.790011,1067
 72,855201330,https://www.openstreetmap.org/way/855201330,Rua do Chafariz,CM 1123,tertiary,asphalt,False,,public,public road,274,37.654187,-8.790011,37.652945,-8.792689,937
 73,155173921,https://www.openstreetmap.org/way/155173921,Largo do Comércio,,tertiary,asphalt,False,,public,public road,13,37.652945,-8.792689,37.652960,-8.792826,822
 74,641195307,https://www.openstreetmap.org/way/641195307,Largo do Comércio,,tertiary,asphalt,False,,public,public road,15,37.652960,-8.792826,37.652843,-8.792840,814

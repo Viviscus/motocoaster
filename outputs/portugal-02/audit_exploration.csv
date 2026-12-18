@@ -121,10 +121,10 @@ sequence,osm_way,osm_link,name,ref,highway,surface,unpaved,smoothness,access_sta
 120,1023301234,https://www.openstreetmap.org/way/1023301234,Avenida da Liberdade,EN 5,primary,asphalt,False,good,public,public road,25,38.584512,-8.692980,38.584542,-8.692695,4527
 121,1365343103,https://www.openstreetmap.org/way/1365343103,Avenida da Liberdade,EN 5,primary,asphalt,False,,public,public road,30,38.584542,-8.692695,38.584490,-8.692353,4550
 122,440929028,https://www.openstreetmap.org/way/440929028,Avenida da Liberdade,ER 5,primary,asphalt,False,,public,public road,21,38.584490,-8.692353,38.584550,-8.692129,4571
-123,440929032,https://www.openstreetmap.org/way/440929032,Rua Fundação Gulbenkian,EN 5,primary,asphalt,False,,public,public road,24,38.584550,-8.692129,38.584766,-8.692182,4586
-124,185998998,https://www.openstreetmap.org/way/185998998,Rua Hermenegildo Capelo,,residential,,False,,public,public road,183,38.584766,-8.692182,38.584328,-8.690157,4655
-125,166220965,https://www.openstreetmap.org/way/166220965,Rua Heróis do Ultramar,,residential,,False,,public,public road,65,38.584328,-8.690157,38.583743,-8.690137,4709
-126,440929029,https://www.openstreetmap.org/way/440929029,Avenida da Liberdade,EN 5,primary,asphalt,False,,public,public road,5,38.583743,-8.690137,38.583718,-8.690089,4694
+123,440929032,https://www.openstreetmap.org/way/440929032,Rua Fundação Gulbenkian,EN 5,primary,asphalt,False,,public,public road,22,38.584550,-8.692129,38.584739,-8.692182,4585
+124,185998998,https://www.openstreetmap.org/way/185998998,Rua Hermenegildo Capelo,,residential,asphalt,False,,public,public road,182,38.584739,-8.692182,38.584354,-8.690157,4655
+125,1593987273,https://www.openstreetmap.org/way/1593987273,Rua Heróis do Ultramar,,residential,,False,,public,public road,68,38.584354,-8.690157,38.583747,-8.690158,4709
+126,440929029,https://www.openstreetmap.org/way/440929029,Avenida da Liberdade,EN 5,primary,asphalt,False,,public,public road,7,38.583747,-8.690158,38.583718,-8.690089,4693
 127,166220964,https://www.openstreetmap.org/way/166220964,Rua Padre Acílio,,residential,asphalt,False,,public,public road,490,38.583718,-8.690089,38.584137,-8.684536,4918
 128,166220963,https://www.openstreetmap.org/way/166220963,,,unclassified,asphalt,False,,public,public road,321,38.584137,-8.684536,38.584409,-8.680884,5303
 129,1007828470,https://www.openstreetmap.org/way/1007828470,,,unclassified,unpaved,True,,public,public road,135,38.584409,-8.680884,38.584290,-8.679341,5509

@@ -1,0 +1,620 @@
+{
+  "standard": {
+    "variant": "standard",
+    "length_km": 41.0,
+    "riding_time_h": 0.5,
+    "average_speed_kmh": 81.8,
+    "shoreline_coverage": {
+      "within_500m": 0.045,
+      "within_1km": 0.085,
+      "median_gap_m": 4294,
+      "shore_points": 445
+    },
+    "route_near_sea": {
+      "share_within_100m": 0.002,
+      "share_within_500m": 0.052,
+      "share_within_1km": 0.102,
+      "mean_distance_m": 4972
+    },
+    "km_by_road_class": {
+      "primary": 18.23,
+      "motorway": 14.47,
+      "trunk": 3.49,
+      "secondary": 3.15,
+      "tertiary": 1.0,
+      "residential": 0.62
+    },
+    "km_by_access_status": {
+      "public": 40.96
+    },
+    "ferry_crossings": 0,
+    "km_ferry": 0.0,
+    "km_unpaved": 0.0,
+    "km_surface_unknown": 5.36,
+    "inland_stretches": [
+      {
+        "km": 36.8,
+        "max_distance_m": 8078,
+        "roads": [
+          "A 22",
+          "Avenida Salgado Zenha",
+          "EM 526",
+          "EN 125",
+          "EN 269",
+          "EN125",
+          "ER 270",
+          "Estrada de Vale Pedras",
+          "IC 4"
+        ]
+      }
+    ],
+    "osm_ways": 215,
+    "snap_distance_m": {
+      "start": 5,
+      "end": 8
+    },
+    "spec": {
+      "name": "standard",
+      "mode": "standard",
+      "surface": "gravel",
+      "ferry": false,
+      "allowed": [
+        "confirmed",
+        "public"
+      ]
+    },
+    "stops": 8
+  },
+  "coastal_paved_land": {
+    "variant": "coastal_paved_land",
+    "length_km": 46.3,
+    "riding_time_h": 1.0,
+    "average_speed_kmh": 46.1,
+    "shoreline_coverage": {
+      "within_500m": 0.191,
+      "within_1km": 0.369,
+      "median_gap_m": 1713,
+      "shore_points": 445
+    },
+    "route_near_sea": {
+      "share_within_100m": 0.0,
+      "share_within_500m": 0.196,
+      "share_within_1km": 0.339,
+      "mean_distance_m": 2308
+    },
+    "km_by_road_class": {
+      "tertiary": 22.12,
+      "unclassified": 7.91,
+      "residential": 7.22,
+      "secondary": 4.24,
+      "primary": 3.31,
+      "service": 1.53
+    },
+    "km_by_access_status": {
+      "public": 46.34
+    },
+    "ferry_crossings": 0,
+    "km_ferry": 0.0,
+    "km_unpaved": 0.0,
+    "km_surface_unknown": 18.97,
+    "inland_stretches": [
+      {
+        "km": 17.0,
+        "max_distance_m": 7384,
+        "roads": [
+          "Avenida Almirante Mendes Cabe\u00e7adas",
+          "Avenida Andr\u00e9 Jordan - Rotunda 1",
+          "Avenida da Gondra",
+          "Avenida do Mar",
+          "Caminho \u00c1rabe",
+          "EM 125-4",
+          "EM 520",
+          "EM 520-3",
+          "EM125-4",
+          "EN 125",
+          "Estrada do Ludo",
+          "Rua das Palmeiras",
+          "S\u00edtio do Arneiro"
+        ]
+      },
+      {
+        "km": 0.7,
+        "max_distance_m": 1262,
+        "roads": [
+          "Rua das Palmeiras",
+          "Rua do Bispo"
+        ]
+      },
+      {
+        "km": 2.6,
+        "max_distance_m": 1628,
+        "roads": [
+          "EM 527-2",
+          "EV1",
+          "Rua da Fonte Santa",
+          "Rua da Pernada",
+          "Rua de Loul\u00e9 Velho",
+          "Travessa da Fonte Santa"
+        ]
+      },
+      {
+        "km": 10.0,
+        "max_distance_m": 3683,
+        "roads": [
+          "Avenida Engenheiro Jo\u00e3o Meireles",
+          "Avenida Tivoli",
+          "Caminho da Fonte do Ulme",
+          "EM 526",
+          "Estrada de Albufeira",
+          "Pra\u00e7a Cupertino de Miranda"
+        ]
+      }
+    ],
+    "osm_ways": 290,
+    "snap_distance_m": {
+      "start": 5,
+      "end": 8
+    },
+    "spec": {
+      "name": "coastal_paved_land",
+      "mode": "coastal",
+      "surface": "paved",
+      "ferry": false,
+      "allowed": [
+        "confirmed",
+        "public"
+      ]
+    },
+    "stops": 9
+  },
+  "coastal_paved_ferry": {
+    "variant": "coastal_paved_ferry",
+    "length_km": 46.3,
+    "riding_time_h": 1.0,
+    "average_speed_kmh": 46.1,
+    "shoreline_coverage": {
+      "within_500m": 0.191,
+      "within_1km": 0.369,
+      "median_gap_m": 1713,
+      "shore_points": 445
+    },
+    "route_near_sea": {
+      "share_within_100m": 0.0,
+      "share_within_500m": 0.196,
+      "share_within_1km": 0.339,
+      "mean_distance_m": 2308
+    },
+    "km_by_road_class": {
+      "tertiary": 22.12,
+      "unclassified": 7.91,
+      "residential": 7.22,
+      "secondary": 4.24,
+      "primary": 3.31,
+      "service": 1.53
+    },
+    "km_by_access_status": {
+      "public": 46.34
+    },
+    "ferry_crossings": 0,
+    "km_ferry": 0.0,
+    "km_unpaved": 0.0,
+    "km_surface_unknown": 18.97,
+    "inland_stretches": [
+      {
+        "km": 17.0,
+        "max_distance_m": 7384,
+        "roads": [
+          "Avenida Almirante Mendes Cabe\u00e7adas",
+          "Avenida Andr\u00e9 Jordan - Rotunda 1",
+          "Avenida da Gondra",
+          "Avenida do Mar",
+          "Caminho \u00c1rabe",
+          "EM 125-4",
+          "EM 520",
+          "EM 520-3",
+          "EM125-4",
+          "EN 125",
+          "Estrada do Ludo",
+          "Rua das Palmeiras",
+          "S\u00edtio do Arneiro"
+        ]
+      },
+      {
+        "km": 0.7,
+        "max_distance_m": 1262,
+        "roads": [
+          "Rua das Palmeiras",
+          "Rua do Bispo"
+        ]
+      },
+      {
+        "km": 2.6,
+        "max_distance_m": 1628,
+        "roads": [
+          "EM 527-2",
+          "EV1",
+          "Rua da Fonte Santa",
+          "Rua da Pernada",
+          "Rua de Loul\u00e9 Velho",
+          "Travessa da Fonte Santa"
+        ]
+      },
+      {
+        "km": 10.0,
+        "max_distance_m": 3683,
+        "roads": [
+          "Avenida Engenheiro Jo\u00e3o Meireles",
+          "Avenida Tivoli",
+          "Caminho da Fonte do Ulme",
+          "EM 526",
+          "Estrada de Albufeira",
+          "Pra\u00e7a Cupertino de Miranda"
+        ]
+      }
+    ],
+    "osm_ways": 290,
+    "snap_distance_m": {
+      "start": 5,
+      "end": 8
+    },
+    "spec": {
+      "name": "coastal_paved_ferry",
+      "mode": "coastal",
+      "surface": "paved",
+      "ferry": true,
+      "allowed": [
+        "confirmed",
+        "public"
+      ]
+    },
+    "same_as": "coastal_paved_land"
+  },
+  "coastal_gravel_land": {
+    "variant": "coastal_gravel_land",
+    "length_km": 46.7,
+    "riding_time_h": 1.06,
+    "average_speed_kmh": 44.2,
+    "shoreline_coverage": {
+      "within_500m": 0.2,
+      "within_1km": 0.369,
+      "median_gap_m": 1713,
+      "shore_points": 445
+    },
+    "route_near_sea": {
+      "share_within_100m": 0.0,
+      "share_within_500m": 0.215,
+      "share_within_1km": 0.347,
+      "mean_distance_m": 2291
+    },
+    "km_by_road_class": {
+      "tertiary": 20.36,
+      "unclassified": 9.04,
+      "residential": 8.0,
+      "secondary": 4.24,
+      "primary": 3.04,
+      "service": 2.05
+    },
+    "km_by_access_status": {
+      "public": 46.74
+    },
+    "ferry_crossings": 0,
+    "km_ferry": 0.0,
+    "km_unpaved": 0.4,
+    "km_surface_unknown": 18.73,
+    "inland_stretches": [
+      {
+        "km": 17.2,
+        "max_distance_m": 7384,
+        "roads": [
+          "Avenida Almirante Mendes Cabe\u00e7adas",
+          "Avenida Andr\u00e9 Jordan - Rotunda 1",
+          "Avenida da Gondra",
+          "Avenida do Mar",
+          "Caminho do Rasmalho",
+          "Caminho \u00c1rabe",
+          "EM 125-4",
+          "EM 520",
+          "EM 520-3",
+          "EM125-4",
+          "EN 125",
+          "Estrada do Ludo",
+          "Rua Nab\u00e3o",
+          "Rua das Palmeiras",
+          "S\u00edtio do Arneiro"
+        ]
+      },
+      {
+        "km": 0.7,
+        "max_distance_m": 1262,
+        "roads": [
+          "Rua das Palmeiras",
+          "Rua do Bispo"
+        ]
+      },
+      {
+        "km": 2.6,
+        "max_distance_m": 1628,
+        "roads": [
+          "EM 527-2",
+          "EV1",
+          "Rua da Fonte Santa",
+          "Rua da Pernada",
+          "Rua de Loul\u00e9 Velho",
+          "Travessa da Fonte Santa"
+        ]
+      },
+      {
+        "km": 10.0,
+        "max_distance_m": 3683,
+        "roads": [
+          "Avenida Engenheiro Jo\u00e3o Meireles",
+          "Avenida Tivoli",
+          "Caminho da Fonte do Ulme",
+          "EM 526",
+          "Estrada de Albufeira",
+          "Pra\u00e7a Cupertino de Miranda"
+        ]
+      }
+    ],
+    "osm_ways": 295,
+    "snap_distance_m": {
+      "start": 5,
+      "end": 8
+    },
+    "spec": {
+      "name": "coastal_gravel_land",
+      "mode": "coastal",
+      "surface": "gravel",
+      "ferry": false,
+      "allowed": [
+        "confirmed",
+        "public"
+      ]
+    },
+    "stops": 9
+  },
+  "coastal_gravel_ferry": {
+    "variant": "coastal_gravel_ferry",
+    "length_km": 46.7,
+    "riding_time_h": 1.06,
+    "average_speed_kmh": 44.2,
+    "shoreline_coverage": {
+      "within_500m": 0.2,
+      "within_1km": 0.369,
+      "median_gap_m": 1713,
+      "shore_points": 445
+    },
+    "route_near_sea": {
+      "share_within_100m": 0.0,
+      "share_within_500m": 0.215,
+      "share_within_1km": 0.347,
+      "mean_distance_m": 2291
+    },
+    "km_by_road_class": {
+      "tertiary": 20.36,
+      "unclassified": 9.04,
+      "residential": 8.0,
+      "secondary": 4.24,
+      "primary": 3.04,
+      "service": 2.05
+    },
+    "km_by_access_status": {
+      "public": 46.74
+    },
+    "ferry_crossings": 0,
+    "km_ferry": 0.0,
+    "km_unpaved": 0.4,
+    "km_surface_unknown": 18.73,
+    "inland_stretches": [
+      {
+        "km": 17.2,
+        "max_distance_m": 7384,
+        "roads": [
+          "Avenida Almirante Mendes Cabe\u00e7adas",
+          "Avenida Andr\u00e9 Jordan - Rotunda 1",
+          "Avenida da Gondra",
+          "Avenida do Mar",
+          "Caminho do Rasmalho",
+          "Caminho \u00c1rabe",
+          "EM 125-4",
+          "EM 520",
+          "EM 520-3",
+          "EM125-4",
+          "EN 125",
+          "Estrada do Ludo",
+          "Rua Nab\u00e3o",
+          "Rua das Palmeiras",
+          "S\u00edtio do Arneiro"
+        ]
+      },
+      {
+        "km": 0.7,
+        "max_distance_m": 1262,
+        "roads": [
+          "Rua das Palmeiras",
+          "Rua do Bispo"
+        ]
+      },
+      {
+        "km": 2.6,
+        "max_distance_m": 1628,
+        "roads": [
+          "EM 527-2",
+          "EV1",
+          "Rua da Fonte Santa",
+          "Rua da Pernada",
+          "Rua de Loul\u00e9 Velho",
+          "Travessa da Fonte Santa"
+        ]
+      },
+      {
+        "km": 10.0,
+        "max_distance_m": 3683,
+        "roads": [
+          "Avenida Engenheiro Jo\u00e3o Meireles",
+          "Avenida Tivoli",
+          "Caminho da Fonte do Ulme",
+          "EM 526",
+          "Estrada de Albufeira",
+          "Pra\u00e7a Cupertino de Miranda"
+        ]
+      }
+    ],
+    "osm_ways": 295,
+    "snap_distance_m": {
+      "start": 5,
+      "end": 8
+    },
+    "spec": {
+      "name": "coastal_gravel_ferry",
+      "mode": "coastal",
+      "surface": "gravel",
+      "ferry": true,
+      "allowed": [
+        "confirmed",
+        "public"
+      ]
+    },
+    "same_as": "coastal_gravel_land"
+  },
+  "exploration": {
+    "variant": "exploration",
+    "length_km": 46.3,
+    "riding_time_h": 1.29,
+    "average_speed_kmh": 36.0,
+    "shoreline_coverage": {
+      "within_500m": 0.222,
+      "within_1km": 0.49,
+      "median_gap_m": 1031,
+      "shore_points": 445
+    },
+    "route_near_sea": {
+      "share_within_100m": 0.0,
+      "share_within_500m": 0.23,
+      "share_within_1km": 0.464,
+      "mean_distance_m": 1329
+    },
+    "km_by_road_class": {
+      "tertiary": 22.64,
+      "residential": 9.0,
+      "secondary": 4.1,
+      "unclassified": 3.46,
+      "track": 2.78,
+      "primary": 2.49,
+      "service": 1.81
+    },
+    "km_by_access_status": {
+      "public": 43.21,
+      "unverified": 3.08,
+      "confirmed": 0.01
+    },
+    "ferry_crossings": 0,
+    "km_ferry": 0.0,
+    "km_unpaved": 2.89,
+    "km_surface_unknown": 17.64,
+    "inland_stretches": [
+      {
+        "km": 2.8,
+        "max_distance_m": 1835,
+        "roads": [
+          "EN 125-10",
+          "Largo do Povo",
+          "Rua J\u00falio Dinis",
+          "Rua Professor Doutor Egas Moniz"
+        ]
+      },
+      {
+        "km": 1.4,
+        "max_distance_m": 1557,
+        "roads": [
+          "Avenida Nelson Mandela"
+        ]
+      },
+      {
+        "km": 7.9,
+        "max_distance_m": 3205,
+        "roads": [
+          "Avenida Almirante Mendes Cabe\u00e7adas",
+          "Avenida Andr\u00e9 Jordan",
+          "Avenida Andr\u00e9 Jordan - Rotunda 1",
+          "Avenida Andr\u00e9 Jordan - Rotunda 2",
+          "Avenida Andr\u00e9 Jordan - Rotunda 3",
+          "Avenida Andr\u00e9 Jordan - Rotunda 4",
+          "Avenida Andr\u00e9 Jordan - Rotunda 5",
+          "Avenida Andr\u00e9 Jordan - Rotunda 6",
+          "Caminho do Rasmalho",
+          "Rua Douro",
+          "Rua Nab\u00e3o",
+          "Rua do Bispo"
+        ]
+      },
+      {
+        "km": 2.6,
+        "max_distance_m": 1628,
+        "roads": [
+          "EM 527-2",
+          "EV1",
+          "Rua da Fonte Santa",
+          "Rua da Pernada",
+          "Rua de Loul\u00e9 Velho",
+          "Travessa da Fonte Santa"
+        ]
+      },
+      {
+        "km": 10.0,
+        "max_distance_m": 3683,
+        "roads": [
+          "Avenida Engenheiro Jo\u00e3o Meireles",
+          "Avenida Tivoli",
+          "Caminho da Fonte do Ulme",
+          "EM 526",
+          "Estrada de Albufeira",
+          "Pra\u00e7a Cupertino de Miranda"
+        ]
+      }
+    ],
+    "osm_ways": 325,
+    "snap_distance_m": {
+      "start": 5,
+      "end": 8
+    },
+    "spec": {
+      "name": "exploration",
+      "mode": "coastal",
+      "surface": "gravel",
+      "ferry": false,
+      "allowed": [
+        "confirmed",
+        "public",
+        "unverified"
+      ]
+    }
+  },
+  "settings": {
+    "estuary_width_m": 400,
+    "coast_scale_m": 150,
+    "coast_penalty_cap_m": 60000,
+    "shore_sample_spacing_m": 100,
+    "paved_only_unpaved_penalty": 1000,
+    "ferry_fixed_cost": 30000,
+    "ferry_cost_per_m": 3.0,
+    "ferry_wait_h": 0.5,
+    "ferry_link_max_m": 1000,
+    "ferry_terminal_radius_m": 150
+  },
+  "benchmark": {
+    "id": "portugal-faro",
+    "name": "Faro to Albufeira (debug copy of Portugal window 02)",
+    "start": {
+      "name": "Faro",
+      "lat": 37.0163,
+      "lon": -7.9351
+    },
+    "end": {
+      "name": "Albufeira",
+      "lat": 37.0889,
+      "lon": -8.2503
+    },
+    "reference": null
+  }
+}

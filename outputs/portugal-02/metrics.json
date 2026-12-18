@@ -113,7 +113,7 @@
     "ferry_crossings": 0,
     "km_ferry": 0.0,
     "km_unpaved": 0.0,
-    "km_surface_unknown": 34.86,
+    "km_surface_unknown": 34.68,
     "inland_stretches": [
       {
         "km": 3.4,
@@ -209,7 +209,7 @@
         ]
       }
     ],
-    "osm_ways": 263,
+    "osm_ways": 264,
     "snap_distance_m": {
       "start": 20,
       "end": 626
@@ -304,12 +304,12 @@
       "service": 1.0
     },
     "km_by_access_status": {
-      "public": 89.24
+      "public": 89.25
     },
     "ferry_crossings": 0,
     "km_ferry": 0.0,
     "km_unpaved": 0.21,
-    "km_surface_unknown": 34.86,
+    "km_surface_unknown": 34.68,
     "inland_stretches": [
       {
         "km": 3.4,
@@ -405,7 +405,7 @@
         ]
       }
     ],
-    "osm_ways": 267,
+    "osm_ways": 268,
     "snap_distance_m": {
       "start": 20,
       "end": 626
@@ -494,7 +494,7 @@
       "track": 81.46,
       "primary": 10.99,
       "trunk": 10.98,
-      "residential": 9.52,
+      "residential": 9.53,
       "tertiary": 8.72,
       "unclassified": 5.58,
       "service": 1.59,
@@ -507,7 +507,7 @@
     "ferry_crossings": 0,
     "km_ferry": 0.0,
     "km_unpaved": 82.24,
-    "km_surface_unknown": 96.38,
+    "km_surface_unknown": 96.2,
     "inland_stretches": [
       {
         "km": 3.4,
