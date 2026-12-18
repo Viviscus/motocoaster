@@ -30,7 +30,7 @@ from shapely.ops import linemerge, polygonize, substring, unary_union
 SETTINGS = {
     "estuary_width_m": 400,         # inlets narrower than this are bridged by the generalized shoreline
     "coast_scale_m": 150,           # distance at which the coast penalty doubles
-    "coast_penalty_cap_m": 4000,
+    "coast_penalty_cap_m": 60000,          # effectively no cap: further from the sea is always worse
     "shore_sample_spacing_m": 100,
     "paved_only_unpaved_penalty": 1000,  # paved version: unpaved only if there is no paved way through
     "ferry_fixed_cost": 30000,           # per crossing, in coast-cost metres: a ferry must save a real detour
