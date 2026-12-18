@@ -58,8 +58,13 @@ def main():
                 if not ways:
                     raise RuntimeError("empty result")
                 os.makedirs(out_dir, exist_ok=True)
-                with open(os.path.join(out_dir, "osm.json"), "w") as f:
-                    json.dump(payload, f, separators=(",", ":"))
+                if config.get("gzip"):
+                    import gzip
+                    with gzip.open(os.path.join(out_dir, "osm.json.gz"), "wt") as f:
+                        json.dump(payload, f, separators=(",", ":"))
+                else:
+                    with open(os.path.join(out_dir, "osm.json"), "w") as f:
+                        json.dump(payload, f, separators=(",", ":"))
                 n_coast = sum(1 for w in ways if w.get("tags", {}).get("natural") == "coastline")
                 print(f"Saved {len(ways)} ways ({n_coast} coastline) to {out_dir}/osm.json")
                 return

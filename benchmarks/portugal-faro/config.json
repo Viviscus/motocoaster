@@ -1,0 +1,11 @@
+{
+  "id": "portugal-faro",
+  "name": "Faro to Albufeira (debug copy of Portugal window 02)",
+  "country": "PT",
+  "purpose": "Reproduce the inland detour north of Faro reported on motocoaster.com",
+  "gzip": true,
+  "bbox": {"south": 36.7163, "west": -8.5503, "north": 37.3889, "east": -7.6351},
+  "start": {"name": "Faro", "lat": 37.0163, "lon": -7.9351},
+  "end": {"name": "Albufeira", "lat": 37.0889, "lon": -8.2503},
+  "projected_crs": "EPSG:32629"
+}
