@@ -62,7 +62,8 @@ SPEED_KMH = {
 }
 # smaller roads are preferred: multiplier on cost
 CLASS_FACTOR = {
-    "motorway": 6.0, "trunk": 3.0, "primary": 2.0, "secondary": 1.5, "tertiary": 1.2,
+    # closeness to the sea comes first; road size only decides between roads at a similar distance
+    "motorway": 3.0, "trunk": 1.6, "primary": 1.3, "secondary": 1.2, "tertiary": 1.1,
     "unclassified": 1.0, "residential": 1.0, "living_street": 1.2, "service": 1.0,
     "track": 1.0, "road": 1.0, "ferry_link": 1.0,
 }
