@@ -4,12 +4,14 @@
  "start": {
   "name": "Vila Real de Santo António",
   "lat": 37.1946,
-  "lon": -7.4167
+  "lon": -7.4167,
+  "area": "Algarve"
  },
  "end": {
   "name": "Caminha",
   "lat": 41.8745,
-  "lon": -8.8381
+  "lon": -8.8381,
+  "area": "Green Coast"
  },
  "projected_crs": "EPSG:32629",
  "bbox": {

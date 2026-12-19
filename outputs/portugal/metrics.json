@@ -5,9 +5,9 @@
   "riding_time_h": 14.33,
   "average_speed_kmh": 79.1,
   "shoreline_coverage": {
-   "within_500m": 0.059,
-   "within_1km": 0.132,
-   "shore_points": 10793
+   "within_500m": 0.063,
+   "within_1km": 0.136,
+   "shore_points": 10862
   },
   "km_unpaved": 2.2,
   "ferry_crossings": 0,
@@ -18,55 +18,55 @@
  },
  "coastal_paved_land": {
   "variant": "coastal_paved_land",
-  "length_km": 1271.3,
-  "riding_time_h": 25.04,
-  "average_speed_kmh": 50.8,
+  "length_km": 1260.7,
+  "riding_time_h": 24.87,
+  "average_speed_kmh": 50.7,
   "shoreline_coverage": {
-   "within_500m": 0.297,
-   "within_1km": 0.496,
-   "shore_points": 10793
+   "within_500m": 0.301,
+   "within_1km": 0.501,
+   "shore_points": 10862
   },
   "km_unpaved": 0.2,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 1271.2
+   "public": 1260.6
   },
-  "stops": 308
+  "stops": 307
  },
  "coastal_paved_ferry": {
   "variant": "coastal_paved_ferry",
-  "length_km": 1182.9,
-  "riding_time_h": 26.25,
-  "average_speed_kmh": 45.1,
+  "length_km": 1169.4,
+  "riding_time_h": 25.36,
+  "average_speed_kmh": 46.1,
   "shoreline_coverage": {
    "within_500m": 0.308,
-   "within_1km": 0.515,
-   "shore_points": 10793
+   "within_1km": 0.517,
+   "shore_points": 10862
   },
   "km_unpaved": 0.2,
-  "ferry_crossings": 4,
+  "ferry_crossings": 3,
   "km_by_access_status": {
-   "public": 1182.9
+   "public": 1169.4
   },
-  "stops": 277
+  "stops": 269
  },
  "coastal_gravel_land": {
   "variant": "coastal_gravel_land",
-  "length_km": 1285.8,
-  "riding_time_h": 29.12,
-  "average_speed_kmh": 44.2,
+  "length_km": 1275.4,
+  "riding_time_h": 28.9,
+  "average_speed_kmh": 44.1,
   "shoreline_coverage": {
-   "within_500m": 0.323,
-   "within_1km": 0.525,
-   "shore_points": 10793
+   "within_500m": 0.327,
+   "within_1km": 0.531,
+   "shore_points": 10862
   },
-  "km_unpaved": 101.6,
+  "km_unpaved": 101.5,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 1269.9,
+   "public": 1259.5,
    "confirmed": 15.8
   },
-  "stops": 304,
+  "stops": 303,
   "inland_stretches": [
    {
     "km": 59.2,
@@ -113,6 +113,17 @@
     ]
    },
    {
+    "km": 33.8,
+    "max_distance_m": 8723,
+    "roads": [
+     "Sesimbra to Lisbon (Belém)",
+     "Avenida Central",
+     "Avenida Pinhal de Catelas",
+     "Avenida do Bonfim",
+     "CM 1043"
+    ]
+   },
+   {
     "km": 33.0,
     "max_distance_m": 3542,
     "roads": [
@@ -121,17 +132,6 @@
      "Estrada Florestal 1",
      "Rua António Custódio de Sousa",
      "Rua Carlos Alberto da Silva Nobreza"
-    ]
-   },
-   {
-    "km": 23.9,
-    "max_distance_m": 7963,
-    "roads": [
-     "Sesimbra to Lisbon (Belém)",
-     "Avenida 1 de Dezembro de 1640",
-     "CM 1043",
-     "EM 561",
-     "EM 561-1"
     ]
    },
    {
@@ -231,17 +231,6 @@
    },
    {
     "km": 11.7,
-    "max_distance_m": 3080,
-    "roads": [
-     "Sesimbra to Lisbon (Belém)",
-     "Alameda 25 de Abril",
-     "Avenida 6 de Novembro de 1836",
-     "Avenida Quinta da Atalaia",
-     "Avenida Silva Gomes"
-    ]
-   },
-   {
-    "km": 11.7,
     "max_distance_m": 3952,
     "roads": [
      "Cascais to Ericeira",
@@ -283,41 +272,52 @@
      "Caminho da Fonte do Ulme",
      "EM 526"
     ]
+   },
+   {
+    "km": 9.0,
+    "max_distance_m": 1984,
+    "roads": [
+     "Cascais to Ericeira",
+     "Caminho do Rio Touro",
+     "EN 247",
+     "EN 247-4",
+     "Rua Ocidental"
+    ]
    }
   ]
  },
  "coastal_gravel_ferry": {
   "variant": "coastal_gravel_ferry",
-  "length_km": 1199.1,
-  "riding_time_h": 29.62,
-  "average_speed_kmh": 40.5,
+  "length_km": 1185.7,
+  "riding_time_h": 28.7,
+  "average_speed_kmh": 41.3,
   "shoreline_coverage": {
    "within_500m": 0.334,
-   "within_1km": 0.545,
-   "shore_points": 10793
+   "within_1km": 0.547,
+   "shore_points": 10862
   },
-  "km_unpaved": 92.2,
-  "ferry_crossings": 4,
+  "km_unpaved": 91.9,
+  "ferry_crossings": 3,
   "km_by_access_status": {
-   "public": 1190.8,
+   "public": 1177.4,
    "confirmed": 8.3
   },
-  "stops": 276
+  "stops": 268
  },
  "exploration": {
   "variant": "exploration",
-  "length_km": 1348.1,
-  "riding_time_h": 67.01,
+  "length_km": 1348.7,
+  "riding_time_h": 67.03,
   "average_speed_kmh": 20.1,
   "shoreline_coverage": {
-   "within_500m": 0.483,
+   "within_500m": 0.484,
    "within_1km": 0.735,
-   "shore_points": 10793
+   "shore_points": 10862
   },
   "km_unpaved": 479.3,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 941.8,
+   "public": 942.4,
    "unverified": 382.6,
    "confirmed": 23.8
   }
@@ -336,12 +336,14 @@
   "start": {
    "name": "Vila Real de Santo António",
    "lat": 37.1946,
-   "lon": -7.4167
+   "lon": -7.4167,
+   "area": "Algarve"
   },
   "end": {
    "name": "Caminha",
    "lat": 41.8745,
-   "lon": -8.8381
+   "lon": -8.8381,
+   "area": "Green Coast"
   },
   "projected_crs": "EPSG:32629",
   "bbox": {
