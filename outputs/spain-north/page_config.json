@@ -5,7 +5,8 @@
   "name": "Caminha",
   "lat": 41.8745,
   "lon": -8.8381,
-  "area": "Rías Baixas"
+  "area": "Rías Baixas",
+  "margin_deg": 0.2
  },
  "end": {
   "name": "Hondarribia",
