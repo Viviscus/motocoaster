@@ -120,7 +120,10 @@ def find_extremes(cfg, pbf, work):
             found.append(dict(pt, dirs=[name]))
     country = cfg.get("country_name", cfg["name"].split(":")[0])
     for x in found:
-        named = sorted((kind, km(x, {"lat": la, "lon": lo}), nm) for kind, la, lo, nm in h.named)
+        # a cape riders know ("Cabo ...", "Cap ...") before a nearby headland with a local name ("Punta ...")
+        big = lambda kind, nm: 0 if kind == 0 and nm.split()[0].lower() in ("cabo", "cap", "cape", "capo", "kap", "kapp") else 1
+        named = sorted((big(kind, nm), kind, km(x, {"lat": la, "lon": lo}), nm) for kind, la, lo, nm in h.named)
+        named = [(kind, d, nm) for _, kind, d, nm in named]
         named = [(kind, d, nm) for kind, d, nm in named if d < (2 if kind < 2 else 3)]
         dirs = x.pop("dirs")
         label = " and ".join(d + "most" for d in dirs)
