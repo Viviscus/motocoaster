@@ -128,7 +128,7 @@ def find_extremes(cfg, pbf, work):
         dirs = x.pop("dirs")
         label = " and ".join(d + "most" for d in dirs)
         x["note"] = f"{label[0].upper() + label[1:]} point of mainland {country} you can ride to"
-        x["name"] = min(named)[2] if named else f"{label[0].upper() + label[1:]} point"
+        x["name"] = named[0][2] if named else f"{label[0].upper() + label[1:]} point"
         x["extreme"] = dirs[0]
         print(f"  {x['name']}: {x['note']} ({x['lat']}, {x['lon']})", flush=True)
     return found
