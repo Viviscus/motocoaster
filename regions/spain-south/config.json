@@ -16,7 +16,7 @@
   "north-eastern"
  ],
  "day_ride_hours": 5,
- "notes": "Spain's south and Mediterranean coast, from the start of the Portugal route at Vila Real de Santo António (the first window crosses the Guadiana with both countries' map data) to the French border at Portbou. No road crosses the Guadalquivir between Seville and the sea, so the windows around Doñana are wide enough to reach the bridges in Seville. Only this coast's own extremes are marked (south: Tarifa, south-east, east: Cap de Creus, north-east). Anchors marked via are waypoints on peninsulas. Each anchor's area names the stretch of coast from it to the next.",
+ "notes": "Spain's south and Mediterranean coast, from the start of the Portugal route at Vila Real de Santo António (the first window crosses the Guadiana with both countries' map data) to the French border at Portbou. No road crosses the Guadalquivir between Seville and the sea, so the windows around Doñana are wide enough to reach the bridges in Seville. Only this coast's own extremes are marked (south: Tarifa, south-east, east: Cap de Creus, north-east). Anchors marked via are waypoints on peninsulas. Each anchor's area names the stretch of coast from it to the next. Windows are clipped at 35.97° N: the Spain map file includes Ceuta on the African coast, which must not count as this coast's southernmost point.",
  "anchors": [
   {
    "name": "Vila Real de Santo António",
@@ -479,5 +479,8 @@
    "lon": 3.159,
    "area": "Costa Brava"
   }
- ]
+ ],
+ "clip": {
+  "south": 35.97
+ }
 }
