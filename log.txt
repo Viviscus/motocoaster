@@ -1,0 +1,44 @@
+== window 07: Odeceixe to Vila Nova de Milfontes
+  [   0.0 s] loaded 35986 ways
+  [  34.2 s] shoreline
+  ferry 765942796: not for motor vehicles
+  ferry 1382006821: not for motor vehicles
+  [  43.8 s] graph 378928 nodes, 756521 edges
+  [  45.9 s] 51 possible stops
+  [  46.8 s] route standard
+standard                 42.2 km   0.6 h  coverage 500m 0%  1km 3%  unpaved 0.1 km  ferries 0  unverified 0.0 km
+  [  47.4 s] route coastal_paved_land
+coastal_paved_land       47.8 km   0.9 h  coverage 500m 15%  1km 33%  unpaved 0.1 km  ferries 0  unverified 0.0 km
+  [  48.0 s] route coastal_paved_ferry
+coastal_paved_ferry      47.8 km   0.9 h  coverage 500m 15%  1km 33%  unpaved 0.1 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  48.6 s] route coastal_gravel_land
+coastal_gravel_land      47.9 km   1.3 h  coverage 500m 24%  1km 46%  unpaved 9.4 km  ferries 0  unverified 0.0 km
+  [  49.3 s] route coastal_gravel_ferry
+coastal_gravel_ferry     47.9 km   1.3 h  coverage 500m 24%  1km 46%  unpaved 9.4 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  50.3 s] route exploration
+exploration              51.5 km   2.7 h  coverage 500m 44%  1km 72%  unpaved 22.6 km  ferries 0  unverified 14.0 km
+ok: window 07
+	Command being timed: "python engine/build_region.py window regions/portugal/config.json work/portugal 07"
+	User time (seconds): 51.42
+	System time (seconds): 0.67
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:52.00
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1474952
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 394327
+	Voluntary context switches: 42
+	Involuntary context switches: 667
+	Swaps: 0
+	File system inputs: 944
+	File system outputs: 1808
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
