@@ -1,0 +1,43 @@
+== window 16: Nazaré to Figueira da Foz
+  [   0.0 s] loaded 118510 ways
+  [   7.3 s] shoreline
+  ferry Figueira da Foz - Cabedelo: not for motor vehicles
+  [  50.1 s] graph 1073586 nodes, 2143803 edges
+  [  66.2 s] 269 possible stops
+  [  74.1 s] route standard
+standard                 90.2 km   0.9 h  coverage 500m 0%  1km 2%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  78.2 s] route coastal_paved_land
+coastal_paved_land       83.4 km   1.5 h  coverage 500m 28%  1km 57%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  82.4 s] route coastal_paved_ferry
+coastal_paved_ferry      83.4 km   1.5 h  coverage 500m 28%  1km 57%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  86.4 s] route coastal_gravel_land
+coastal_gravel_land      84.7 km   2.0 h  coverage 500m 33%  1km 59%  unpaved 6.7 km  ferries 0  unverified 0.0 km
+  [  90.5 s] route coastal_gravel_ferry
+coastal_gravel_ferry     84.7 km   2.0 h  coverage 500m 33%  1km 59%  unpaved 6.7 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  95.1 s] route exploration
+exploration              92.2 km   5.4 h  coverage 500m 55%  1km 83%  unpaved 39.0 km  ferries 0  unverified 35.0 km
+ok: window 16
+	Command being timed: "python engine/build_region.py window regions/portugal/config.json work/portugal 16"
+	User time (seconds): 98.69
+	System time (seconds): 2.62
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:41.75
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 4805696
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 1546764
+	Voluntary context switches: 387
+	Involuntary context switches: 3430
+	Swaps: 0
+	File system inputs: 952
+	File system outputs: 3880
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
