@@ -1,0 +1,45 @@
+== window 22: Viana do Castelo to Caminha
+  [   0.0 s] loaded 43347 ways
+  note: incomplete coastline in this area, using raw coastline as shoreline
+  [   0.2 s] shoreline
+  ferry A Guarda - Caminha: not for motor vehicles
+  ferry Viana do Castelo - Praia do Cabedelo: not for motor vehicles
+  [  11.6 s] graph 387983 nodes, 775513 edges
+  [  19.5 s] 223 possible stops
+  [  21.4 s] route standard
+standard                 24.9 km   0.3 h  coverage 500m 18%  1km 72%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  23.0 s] route coastal_paved_land
+coastal_paved_land       29.6 km   0.8 h  coverage 500m 55%  1km 84%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  24.7 s] route coastal_paved_ferry
+coastal_paved_ferry      29.6 km   0.8 h  coverage 500m 55%  1km 84%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  26.2 s] route coastal_gravel_land
+coastal_gravel_land      29.3 km   0.8 h  coverage 500m 58%  1km 84%  unpaved 0.1 km  ferries 0  unverified 0.0 km
+  [  27.7 s] route coastal_gravel_ferry
+coastal_gravel_ferry     29.3 km   0.8 h  coverage 500m 58%  1km 84%  unpaved 0.1 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  29.3 s] route exploration
+exploration              30.1 km   1.3 h  coverage 500m 74%  1km 87%  unpaved 6.2 km  ferries 0  unverified 6.0 km
+ok: window 22
+	Command being timed: "python engine/build_region.py window regions/portugal/config.json work/portugal 22"
+	User time (seconds): 30.81
+	System time (seconds): 0.99
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:31.71
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1684124
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 446254
+	Voluntary context switches: 213
+	Involuntary context switches: 520
+	Swaps: 0
+	File system inputs: 952
+	File system outputs: 1888
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
