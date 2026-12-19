@@ -1,0 +1,47 @@
+== window 21: Vila do Conde to Viana do Castelo
+  [   0.0 s] loaded 178741 ways
+  note: incomplete coastline in this area, using raw coastline as shoreline
+  [   0.8 s] shoreline
+  ferry A Guarda - Caminha: not for motor vehicles
+  ferry Viana do Castelo - Praia do Cabedelo: not for motor vehicles
+  ferry Cais do Ouro – Afurada: not for motor vehicles
+  ferry Cais da Estiva - Cais do Choupelo: not for motor vehicles
+  [  28.1 s] graph 876361 nodes, 1688926 edges
+  [  51.5 s] 450 possible stops
+  [  57.1 s] route standard
+standard                 49.5 km   0.5 h  coverage 500m 0%  1km 1%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  61.4 s] route coastal_paved_land
+coastal_paved_land       55.3 km   1.1 h  coverage 500m 59%  1km 80%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  65.7 s] route coastal_paved_ferry
+coastal_paved_ferry      55.3 km   1.1 h  coverage 500m 59%  1km 80%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  69.9 s] route coastal_gravel_land
+coastal_gravel_land      54.3 km   1.1 h  coverage 500m 62%  1km 76%  unpaved 1.6 km  ferries 0  unverified 0.0 km
+  [  74.2 s] route coastal_gravel_ferry
+coastal_gravel_ferry     54.3 km   1.1 h  coverage 500m 62%  1km 76%  unpaved 1.6 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  78.7 s] route exploration
+exploration              59.1 km   2.8 h  coverage 500m 77%  1km 95%  unpaved 17.5 km  ferries 0  unverified 16.2 km
+ok: window 21
+	Command being timed: "python engine/build_region.py window regions/portugal/config.json work/portugal 21"
+	User time (seconds): 82.08
+	System time (seconds): 2.22
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:24.40
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 4457668
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 1258268
+	Voluntary context switches: 572
+	Involuntary context switches: 1315
+	Swaps: 0
+	File system inputs: 952
+	File system outputs: 4240
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
