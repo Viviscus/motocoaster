@@ -33,6 +33,7 @@ jobs:
           set -o pipefail
           for cfg in benchmarks/*/config.json; do
             id=$(basename $(dirname "$cfg"))
+            ls data/$id/osm.json* >/dev/null 2>&1 || { echo "no data yet for $id"; continue; }
             python engine/build_route.py "$cfg" "data/$id" "outputs/$id" 2>&1 | tee -a logs/build.log
             python engine/make_map.py "$cfg" "outputs/$id" 2>&1 | tee -a logs/build.log
           done

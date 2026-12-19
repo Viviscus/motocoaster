@@ -1,164 +1,162 @@
 {
-  "id": "portugal",
-  "name": "Portugal: Vila Real de Santo António to Caminha",
-  "country": "PT",
-  "pbf_url": "https://download.geofabrik.de/europe/portugal-latest.osm.pbf",
-  "projected_crs": "EPSG:32629",
-  "default_margin_deg": 0.3,
-  "anchors": [
-    {
-      "name": "Vila Real de Santo António",
-      "lat": 37.1946,
-      "lon": -7.4167
-    },
-    {
-      "name": "Tavira",
-      "lat": 37.1264,
-      "lon": -7.6486
-    },
-    {
-      "name": "Faro",
-      "lat": 37.0163,
-      "lon": -7.9351
-    },
-    {
-      "name": "Albufeira",
-      "lat": 37.0889,
-      "lon": -8.2503
-    },
-    {
-      "name": "Portimão",
-      "lat": 37.1366,
-      "lon": -8.5377
-    },
-    {
-      "name": "Lagos",
-      "lat": 37.1028,
-      "lon": -8.673
-    },
-    {
-      "name": "Sagres",
-      "lat": 37.0086,
-      "lon": -8.9403
-    },
-    {
-      "name": "Carrapateira",
-      "lat": 37.193,
-      "lon": -8.89
-    },
-    {
-      "name": "Odeceixe",
-      "lat": 37.4318,
-      "lon": -8.77
-    },
-    {
-      "name": "Vila Nova de Milfontes",
-      "lat": 37.7247,
-      "lon": -8.7833
-    },
-    {
-      "name": "Sines",
-      "lat": 37.9561,
-      "lon": -8.8697
-    },
-    {
-      "name": "Comporta",
-      "lat": 38.38,
-      "lon": -8.786,
-      "margin_deg": 0.35
-    },
-    {
-      "name": "Setúbal",
-      "lat": 38.5244,
-      "lon": -8.8882,
-      "margin_deg": 0.2
-    },
-    {
-      "name": "Sesimbra",
-      "lat": 38.4445,
-      "lon": -9.1015,
-      "margin_deg": 0.15
-    },
-    {
-      "name": "Costa da Caparica",
-      "lat": 38.6446,
-      "lon": -9.2356,
-      "margin_deg": 0.12
-    },
-    {
-      "name": "Lisbon (Belém)",
-      "lat": 38.697,
-      "lon": -9.206,
-      "margin_deg": 0.12
-    },
-    {
-      "name": "Cascais",
-      "lat": 38.6979,
-      "lon": -9.4215,
-      "margin_deg": 0.15
-    },
-    {
-      "name": "Ericeira",
-      "lat": 38.9625,
-      "lon": -9.4153,
-      "margin_deg": 0.2
-    },
-    {
-      "name": "Peniche",
-      "lat": 39.3558,
-      "lon": -9.3811
-    },
-    {
-      "name": "Nazaré",
-      "lat": 39.6012,
-      "lon": -9.07
-    },
-    {
-      "name": "Figueira da Foz",
-      "lat": 40.1508,
-      "lon": -8.8618
-    },
-    {
-      "name": "Costa Nova",
-      "lat": 40.611,
-      "lon": -8.749
-    },
-    {
-      "name": "Espinho",
-      "lat": 41.0072,
-      "lon": -8.6411,
-      "margin_deg": 0.15
-    },
-    {
-      "name": "Porto (Foz do Douro)",
-      "lat": 41.1496,
-      "lon": -8.677,
-      "margin_deg": 0.12
-    },
-    {
-      "name": "Vila do Conde",
-      "lat": 41.353,
-      "lon": -8.745
-    },
-    {
-      "name": "Viana do Castelo",
-      "lat": 41.6932,
-      "lon": -8.8329
-    },
-    {
-      "name": "Caminha",
-      "lat": 41.8745,
-      "lon": -8.8381
-    }
-  ],
-  "notes": "A window runs from each anchor to the next; its margin is the larger of the two anchors' margin_deg (default otherwise). Windows are clipped to 'clip' so they do not reach into Spain, where the Portugal map file has no coastline.",
-  "clip": {
-    "north": 41.885
+ "id": "portugal",
+ "name": "Portugal: Vila Real de Santo António to Caminha",
+ "country": "PT",
+ "pbf_url": "https://download.geofabrik.de/europe/portugal-latest.osm.pbf",
+ "projected_crs": "EPSG:32629",
+ "default_margin_deg": 0.3,
+ "anchors": [
+  {
+   "name": "Vila Real de Santo António",
+   "lat": 37.1946,
+   "lon": -7.4167
+  },
+  {
+   "name": "Tavira",
+   "lat": 37.1264,
+   "lon": -7.6486
+  },
+  {
+   "name": "Faro",
+   "lat": 37.0163,
+   "lon": -7.9351
+  },
+  {
+   "name": "Albufeira",
+   "lat": 37.0889,
+   "lon": -8.2503
+  },
+  {
+   "name": "Portimão",
+   "lat": 37.1366,
+   "lon": -8.5377
+  },
+  {
+   "name": "Lagos",
+   "lat": 37.1028,
+   "lon": -8.673
+  },
+  {
+   "name": "Sagres",
+   "lat": 37.0086,
+   "lon": -8.9403,
+   "via": true
+  },
+  {
+   "name": "Carrapateira",
+   "lat": 37.193,
+   "lon": -8.89
+  },
+  {
+   "name": "Odeceixe",
+   "lat": 37.4318,
+   "lon": -8.77
+  },
+  {
+   "name": "Vila Nova de Milfontes",
+   "lat": 37.7247,
+   "lon": -8.7833
+  },
+  {
+   "name": "Sines",
+   "lat": 37.9561,
+   "lon": -8.8697
+  },
+  {
+   "name": "Comporta",
+   "lat": 38.38,
+   "lon": -8.786,
+   "margin_deg": 0.35
+  },
+  {
+   "name": "Setúbal",
+   "lat": 38.5244,
+   "lon": -8.8882,
+   "margin_deg": 0.2
+  },
+  {
+   "name": "Sesimbra",
+   "lat": 38.4445,
+   "lon": -9.1015,
+   "margin_deg": 0.15
+  },
+  {
+   "name": "Costa da Caparica",
+   "lat": 38.6446,
+   "lon": -9.2356,
+   "margin_deg": 0.12,
+   "via": true
+  },
+  {
+   "name": "Lisbon (Belém)",
+   "lat": 38.697,
+   "lon": -9.206,
+   "margin_deg": 0.12
+  },
+  {
+   "name": "Cascais",
+   "lat": 38.6979,
+   "lon": -9.4215,
+   "margin_deg": 0.15
+  },
+  {
+   "name": "Ericeira",
+   "lat": 38.9625,
+   "lon": -9.4153,
+   "margin_deg": 0.2
+  },
+  {
+   "name": "Peniche",
+   "lat": 39.3558,
+   "lon": -9.3811,
+   "via": true
+  },
+  {
+   "name": "Nazaré",
+   "lat": 39.6012,
+   "lon": -9.07
+  },
+  {
+   "name": "Figueira da Foz",
+   "lat": 40.1508,
+   "lon": -8.8618
+  },
+  {
+   "name": "Costa Nova",
+   "lat": 40.611,
+   "lon": -8.749
+  },
+  {
+   "name": "Espinho",
+   "lat": 41.0072,
+   "lon": -8.6411,
+   "margin_deg": 0.15
+  },
+  {
+   "name": "Porto (Foz do Douro)",
+   "lat": 41.1496,
+   "lon": -8.677,
+   "margin_deg": 0.12
+  },
+  {
+   "name": "Vila do Conde",
+   "lat": 41.353,
+   "lon": -8.745
+  },
+  {
+   "name": "Viana do Castelo",
+   "lat": 41.6932,
+   "lon": -8.8329
+  },
+  {
+   "name": "Caminha",
+   "lat": 41.8745,
+   "lon": -8.8381
   }
+ ],
+ "notes": "A window runs from each anchor to the next, except anchors marked via, which are waypoints inside the window around them (towns on a peninsula: the route comes in on one road and leaves on another). The coast's extreme points (westernmost, southernmost and so on) are found from the map data and added as waypoints. A window's margin is the largest margin_deg of its anchors (default otherwise). Windows are clipped to 'clip' so they do not reach into Spain, where the Portugal map file has no coastline.",
+ "clip": {
+  "north": 41.885
+ },
+ "country_name": "Portugal"
 }
-
-
-
-
-
-

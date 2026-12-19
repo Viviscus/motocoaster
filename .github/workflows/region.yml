@@ -8,6 +8,7 @@ on:
       - "regions/**"
       - "engine/extract_windows.py"
       - "engine/build_region.py"
+      - "engine/region_windows.py"
       - ".github/workflows/region.yml"
       - ".github/scripts/**"
 
@@ -59,7 +60,7 @@ jobs:
         run: |
           bash .github/scripts/run_with_progress.sh progress/prepare /tmp/prepare.log python engine/extract_windows.py regions/$REGION/config.json /tmp/country.osm.pbf work/$REGION
       - id: list
-        run: echo "wids=$(python -c "import json;c=json.load(open('regions/$REGION/config.json'));print(json.dumps([f'{i:02d}' for i in range(len(c['anchors'])-1)]))")" >> "$GITHUB_OUTPUT"
+        run: echo "wids=$(python -c "import json,sys;sys.path.insert(0,'engine');from region_windows import windows;print(json.dumps([w['id'] for w in windows(json.load(open('regions/$REGION/config.json')))]))")" >> "$GITHUB_OUTPUT"
       - uses: actions/upload-artifact@v4
         with:
           name: windows-input

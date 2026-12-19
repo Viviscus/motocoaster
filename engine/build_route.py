@@ -32,6 +32,8 @@ SETTINGS = {
     "coast_scale_m": 150,           # distance at which the coast penalty doubles
     "coast_penalty_cap_m": 60000,          # effectively no cap: further from the sea is always worse
     "shore_sample_spacing_m": 100,
+    "reuse_penalty": 30,            # riding a road a second time (out and back to a waypoint) costs this much more
+    "via_snap_max_m": 2000,         # a waypoint further than this from a paved public road is skipped
     "paved_only_unpaved_penalty": 1000,  # paved version: unpaved only if there is no paved way through
     "ferry_fixed_cost": 30000,           # per crossing, in coast-cost metres: a ferry must save a real detour
     "ferry_cost_per_m": 3.0,
@@ -313,11 +315,20 @@ def build_graph(ways, barrier_nodes, proj, shore, ferry_ways=()):
     return G
 
 
-def edge_cost(spec):
+def edge_cost(spec, used=None):
+    """Cost function for one route version. `used`: road edges ridden on an earlier leg of the same window;
+    riding them again costs reuse_penalty times more, so the route comes back on another road where one exists."""
     s = SETTINGS
     allowed = spec["allowed"]
+    used = used or set()
 
     def cost(u, v, e):
+        c = base(u, v, e)
+        if c is not None and (u, v) in used:
+            c *= s["reuse_penalty"]
+        return c
+
+    def base(u, v, e):
         if e["status"] not in allowed:
             return None
         if e["cls"] in {"ferry", "ferry_link"}:
@@ -654,12 +665,27 @@ def main():
     places = select_places(raw["elements"], proj)
     reach = town_reach(G, places, proj, snap_nodes)
     tick(f"{len(reach)} possible stops")
+    # waypoints the route must visit, in order (extreme points of the coast, towns on a peninsula)
+    paved_nodes = {n for u, v, e in G.edges(data=True) if e["status"] == "public" and not e["unpaved"]
+                   and e["cls"] not in {"ferry", "ferry_link"} for n in (u, v)} & snap_nodes
+    via_nodes = []
+    for w in config.get("via", []):
+        n, d = nearest_node(G, proj.xy(w["lon"], w["lat"]), {"public"}, paved_nodes)
+        if n is None or d > SETTINGS["via_snap_max_m"]:
+            print(f"  skipped waypoint {w['name']}: {d:.0f} m from a paved public road", flush=True)
+            continue
+        via_nodes.append((n, w))
+        tick(f"waypoint {w['name']} ({d:.0f} m from the road)")
     lines = {}
     for spec in VARIANTS:
         variant = spec["name"]
         a, da = nearest_node(G, start_xy, spec["allowed"] - {"unverified"}, snap_nodes)
         z, dz = nearest_node(G, end_xy, spec["allowed"] - {"unverified"}, snap_nodes)
-        path = nx.shortest_path(G, a, z, weight=edge_cost(spec))
+        path, used = [a], set()
+        for nxt in [n for n, _ in via_nodes] + [z]:
+            leg = nx.shortest_path(G, path[-1], nxt, weight=edge_cost(spec, used))
+            used |= {(p, q) for p, q in zip(leg, leg[1:])} | {(q, p) for p, q in zip(leg, leg[1:])}
+            path += leg[1:]
         tick(f"route {variant}")
         groups = group_by_way(path_edges(G, path), G, path, proj)
         m = metrics(G, path, groups, shore_pts, variant)
@@ -674,7 +700,12 @@ def main():
             all_features += features(groups, variant)
             if variant != "exploration":
                 lines[variant] = route_line(G, path, proj)
-                lines[variant]["stops"] = find_stops(G, path, reach, proj)
+                stops = find_stops(G, path, reach, proj)
+                for n, w in via_nodes:
+                    if w.get("extreme") and n in path:
+                        stops.append(dict(name=w["name"], place="extreme", note=w.get("note", ""), idx=path.index(n),
+                                          conn_m=0, conn=[[round(c, 5) for c in proj.lonlat(*G.nodes[n]["xy"])]]))
+                lines[variant]["stops"] = sorted(stops, key=lambda st: st["idx"])
                 m["stops"] = len(lines[variant]["stops"])
         write_audit(os.path.join(out_dir, f"audit_{variant}.csv"), groups)
         if variant.startswith("coastal_"):

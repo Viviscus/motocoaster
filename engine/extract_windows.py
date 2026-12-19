@@ -11,29 +11,121 @@ import subprocess
 import sys
 import time
 
+import math
+
+import numpy as np
 import osmium
+from scipy.spatial import cKDTree
 
 sys.path.insert(0, os.path.dirname(__file__))
-from build_route import EAT, SLEEP  # noqa: E402
+from build_route import EAT, SLEEP, classify, is_unpaved  # noqa: E402
+from region_windows import DIRECTIONS, km, windows  # noqa: E402
 
 PLACES = {"city", "town", "village", "hamlet"}
 
 
-def windows(cfg):
-    a = cfg["anchors"]
-    for i in range(len(a) - 1):
-        p, q = a[i], a[i + 1]
-        m = max(p.get("margin_deg", cfg["default_margin_deg"]), q.get("margin_deg", cfg["default_margin_deg"]))
-        bbox = {"south": min(p["lat"], q["lat"]) - m, "north": max(p["lat"], q["lat"]) + m,
-                "west": min(p["lon"], q["lon"]) - m, "east": max(p["lon"], q["lon"]) + m}
-        clip = cfg.get("clip", {})
-        for k in ("north", "east"):
-            if k in clip:
-                bbox[k] = min(bbox[k], clip[k])
-        for k in ("south", "west"):
-            if k in clip:
-                bbox[k] = max(bbox[k], clip[k])
-        yield f"{i:02d}", p, q, bbox
+class Extremes(osmium.SimpleHandler):
+    """Coastline ways, paved public road nodes and named capes, lighthouses and places, inside one bbox."""
+
+    def __init__(self, bbox):
+        super().__init__()
+        self.bbox = bbox
+        self.coast, self.road, self.named = [], [], []
+
+    def inside(self, lat, lon):
+        b = self.bbox
+        return b["south"] <= lat <= b["north"] and b["west"] <= lon <= b["east"]
+
+    def node(self, n):
+        t = n.tags
+        if "name" in t and (t.get("natural") == "cape" or t.get("man_made") == "lighthouse" or "place" in t):
+            if n.location.valid() and self.inside(n.location.lat, n.location.lon):
+                kind = 0 if t.get("natural") == "cape" else 1 if t.get("man_made") == "lighthouse" else 2
+                self.named.append((kind, n.location.lat, n.location.lon, t["name"]))
+
+    def way(self, w):
+        t = dict(w.tags)
+        try:
+            pts = [(nd.lat, nd.lon) for nd in w.nodes]
+        except osmium.InvalidLocationError:
+            return
+        if t.get("natural") == "coastline":
+            self.coast.append((w.nodes[0].ref, w.nodes[-1].ref, pts))
+        elif "highway" in t and classify(t)[0] == "public" and not is_unpaved(t):
+            self.road += [p for p in pts if self.inside(*p)]
+
+
+def find_extremes(cfg, pbf, work):
+    """The region's extreme points on the mainland coast, as waypoints: for each of eight directions, the
+    paved public road point within 1 km of the sea that lies furthest that way. Points near the start or
+    end of the region, or near each other, are merged."""
+    wins = windows(cfg)
+    area = {"south": min(w["bbox"]["south"] for w in wins), "north": max(w["bbox"]["north"] for w in wins),
+            "west": min(w["bbox"]["west"] for w in wins), "east": max(w["bbox"]["east"] for w in wins)}
+    f = os.path.join(work, "_extremes.pbf")
+    subprocess.run(["osmium", "tags-filter", pbf, "w/natural=coastline", "w/highway", "n/natural=cape",
+                    "n/man_made=lighthouse", "n/place", "-o", f, "--overwrite"], check=True)
+    h = Extremes(area)
+    h.apply_file(f, locations=True)
+    os.remove(f)
+    # the mainland coast: coastline chains that do not close on themselves (closed rings are islands)
+    ends = {}
+    for k, (s, e, _) in enumerate(h.coast):
+        ends.setdefault(s, []).append(k)
+        ends.setdefault(e, []).append(k)
+    parent = list(range(len(h.coast)))
+
+    def root(k):
+        while parent[k] != k:
+            parent[k] = parent[parent[k]]
+            k = parent[k]
+        return k
+    for ks in ends.values():
+        for k in ks[1:]:
+            parent[root(k)] = root(ks[0])
+    open_comp = {root(ks[0]) for n, ks in ends.items() if len(ks) == 1}
+    lat0 = math.radians((area["south"] + area["north"]) / 2)
+    kx, ky = 111320 * math.cos(lat0), 110540
+
+    def xy(pts):
+        a = np.array(pts, dtype=float).reshape(-1, 2)
+        return np.c_[a[:, 1] * kx, a[:, 0] * ky]
+    coast = []
+    for k, (_, _, pts) in enumerate(h.coast):
+        if root(k) not in open_comp:
+            continue
+        c = xy(pts)
+        for p, q in zip(c, c[1:]):  # densify to about 50 m
+            n = max(1, int(np.hypot(*(q - p)) // 50))
+            coast += [p + (q - p) * t / n for t in range(n)]
+    coast = np.array(coast)
+    road = xy(h.road)
+    near = cKDTree(coast).query(road, distance_upper_bound=1000)[0] < 1000
+    road, road_ll = road[near], np.array(h.road)[near]
+    print(f"extreme points: {len(h.coast)} coastline ways, {near.sum()} road points within 1 km of the sea", flush=True)
+    a, z = cfg["anchors"][0], cfg["anchors"][-1]
+    found = []
+    for name, (dx, dy) in DIRECTIONS.items():
+        i = int(np.argmax(road @ np.array([dx, dy]) / math.hypot(dx, dy)))
+        pt = {"lat": round(float(road_ll[i][0]), 6), "lon": round(float(road_ll[i][1]), 6)}
+        if min(km(pt, a), km(pt, z)) < 10:
+            continue
+        same = next((x for x in found if km(x, pt) < 3), None)
+        if same:
+            same["dirs"].append(name)
+        else:
+            found.append(dict(pt, dirs=[name]))
+    country = cfg.get("country_name", cfg["name"].split(":")[0])
+    for x in found:
+        named = sorted((kind, km(x, {"lat": la, "lon": lo}), nm) for kind, la, lo, nm in h.named)
+        named = [(kind, d, nm) for kind, d, nm in named if d < (2 if kind < 2 else 3)]
+        dirs = x.pop("dirs")
+        label = " and ".join(d + "most" for d in dirs)
+        x["note"] = f"{label[0].upper() + label[1:]} point of mainland {country} you can ride to"
+        x["name"] = min(named)[2] if named else f"{label[0].upper() + label[1:]} point"
+        x["extreme"] = dirs[0]
+        print(f"  {x['name']}: {x['note']} ({x['lat']}, {x['lon']})", flush=True)
+    return found
 
 
 class Collect(osmium.SimpleHandler):
@@ -72,7 +164,9 @@ def main():
     cfg_path, pbf, out_dir = sys.argv[1:4]
     cfg = json.load(open(cfg_path))
     os.makedirs(out_dir, exist_ok=True)
-    wins = list(windows(cfg))
+    extremes = find_extremes(cfg, pbf, out_dir) if cfg.get("extreme_points", True) else []
+    json.dump(extremes, open(os.path.join(out_dir, "extremes.json"), "w"), ensure_ascii=False, indent=1)
+    wins = [(w["id"], w["start"], w["end"], w["bbox"], w["via"]) for w in windows(cfg, extremes)]
     cut_dir = os.path.join(out_dir, "_cut")
     os.makedirs(cut_dir, exist_ok=True)
     # a few windows per pass over the country file: each extract keeps its own node-id set in memory
@@ -81,12 +175,12 @@ def main():
     for k in range(0, len(wins), batch):
         group = wins[k:k + batch]
         ext = {"directory": cut_dir, "extracts": [
-            {"output": f"{wid}.pbf", "bbox": [b["west"], b["south"], b["east"], b["north"]]} for wid, _, _, b in group]}
+            {"output": f"{wid}.pbf", "bbox": [b["west"], b["south"], b["east"], b["north"]]} for wid, _, _, b, _ in group]}
         json.dump(ext, open(os.path.join(cut_dir, "extracts.json"), "w"))
         subprocess.run(["osmium", "extract", "-c", os.path.join(cut_dir, "extracts.json"), "-s", "complete_ways",
                         pbf, "--overwrite"], check=True)
         print(f"cut windows {', '.join(g[0] for g in group)} ({time.time() - t0:.0f} s)", flush=True)
-    for wid, p, q, b in wins:
+    for wid, p, q, b, via in wins:
         wdir = os.path.join(out_dir, wid)
         os.makedirs(wdir, exist_ok=True)
         cut, filt = os.path.join(cut_dir, f"{wid}.pbf"), os.path.join(wdir, "filtered.pbf")
@@ -96,11 +190,12 @@ def main():
         h.apply_file(filt, locations=True)
         with gzip.open(os.path.join(wdir, "osm.json.gz"), "wt") as f:
             json.dump({"elements": h.el}, f, separators=(",", ":"))
-        json.dump({"id": wid, "start": p, "end": q, "bbox": b}, open(os.path.join(wdir, "window.json"), "w"))
+        json.dump({"id": wid, "start": p, "end": q, "via": via, "bbox": b}, open(os.path.join(wdir, "window.json"), "w"))
         os.remove(cut)
         os.remove(filt)
         n_ways = sum(1 for e in h.el if e["type"] == "way" and "geometry" in e)
-        print(f"window {wid} {p['name']} -> {q['name']}: {n_ways} ways", flush=True)
+        print(f"window {wid} {p['name']} -> {q['name']}" + (f" via {', '.join(v['name'] for v in via)}" if via else "")
+              + f": {n_ways} ways", flush=True)
     os.remove(os.path.join(cut_dir, "extracts.json"))
     os.rmdir(cut_dir)
 

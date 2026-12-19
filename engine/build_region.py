@@ -9,6 +9,9 @@ import sys
 
 from shapely.geometry import LineString
 
+sys.path.insert(0, os.path.dirname(__file__))
+from region_windows import windows  # noqa: E402
+
 HERE = os.path.dirname(__file__)
 ROUTE_VARIANTS = ["standard", "coastal_paved_land", "coastal_paved_ferry", "coastal_gravel_land", "coastal_gravel_ferry"]
 ALL_VARIANTS = ROUTE_VARIANTS + ["exploration"]
@@ -39,10 +42,15 @@ def write_gpx(path, name, coords):
         f.write("  </trkseg></trk>\n</gpx>\n")
 
 
+def src_name(src, wcfg):
+    return wcfg["start"]["name"]
+
+
 def window_config(cfg, work_dir, wid):
     w = json.load(open(os.path.join(work_dir, wid, "window.json")))
     return {"id": f"{cfg['id']}-{wid}", "name": f"{w['start']['name']} to {w['end']['name']}",
-            "bbox": w["bbox"], "start": w["start"], "end": w["end"], "projected_crs": cfg["projected_crs"]}
+            "bbox": w["bbox"], "start": w["start"], "end": w["end"], "via": w.get("via", []),
+            "projected_crs": cfg["projected_crs"]}
 
 
 def compute_window(cfg, work_dir, wid):
@@ -86,7 +94,7 @@ def join(cfg_path, work_dir, out_dir):
     lines = {v: {"coords": [], "km": [], "h": [], "ferry_ends": [], "unpaved_km": [], "stops": []} for v in ROUTE_VARIANTS}
     feats, base, agg, inland, failed = [], [], {v: None for v in ALL_VARIANTS}, [], []
     shore_feats = []
-    expected = {f"{i:02d}" for i in range(len(cfg["anchors"]) - 1)}
+    expected = {w["id"] for w in windows(cfg)}
     failed = sorted(expected - {d[0] for d in done})
     for wid, wcfg, wout in done:
         wl = json.load(open(os.path.join(wout, "lines.json")))
@@ -99,10 +107,26 @@ def join(cfg_path, work_dir, out_dir):
             off_f = L["ferry_ends"][-1] if L["ferry_ends"] else 0
             off_u = L["unpaved_km"][-1] if L["unpaved_km"] else 0
             skip = 1 if L["coords"] else 0
+            # where two windows meet at an anchor on a spur, the first rides in and the second rides back out on
+            # the same road: cut that out-and-back so the route turns where the roads part
+            n = 0
+            while (L["coords"] and n + 1 < min(len(L["coords"]), len(src["coords"]))
+                   and L["coords"][-2 - n] == src["coords"][n + 1]):
+                n += 1
+            if n:
+                cut = len(L["coords"]) - n
+                trimmed_km = L["km"][-1] - L["km"][cut - 1]
+                for k in ("coords", "km", "h", "ferry_ends", "unpaved_km"):
+                    del L[k][cut:]
+                L["stops"] = [st for st in L["stops"] if st["idx"] < cut]
+                print(f"window {wid}: removed {2 * trimmed_km:.1f} km out and back at {src_name(src, wcfg)}", flush=True)
+                off_km, off_h = L["km"][-1] - src["km"][n], L["h"][-1] - src["h"][n]
+                off_f, off_u = L["ferry_ends"][-1] - src["ferry_ends"][n], L["unpaved_km"][-1] - src.get("unpaved_km", src["km"])[n]
+                skip = n + 1
             base_idx = len(L["coords"]) - skip
             names = {st["name"] for st in L["stops"]}
             for st in src["stops"]:
-                if st["name"] in names:
+                if st["name"] in names or st["idx"] < skip - 1:
                     continue
                 st = dict(st, idx=st["idx"] + base_idx, window=wid)
                 L["stops"].append(st)
