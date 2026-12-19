@@ -1,73 +1,73 @@
 {
  "standard": {
   "variant": "standard",
-  "length_km": 1441.2,
-  "riding_time_h": 19.39,
-  "average_speed_kmh": 74.3,
+  "length_km": 1390.4,
+  "riding_time_h": 18.83,
+  "average_speed_kmh": 73.8,
   "shoreline_coverage": {
-   "within_500m": 0.168,
-   "within_1km": 0.31,
-   "shore_points": 18046
+   "within_500m": 0.173,
+   "within_1km": 0.318,
+   "shore_points": 17469
   },
   "km_unpaved": 7.5,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 1441.5
+   "public": 1390.7
   },
-  "stops": 855
+  "stops": 850
  },
  "coastal_paved_land": {
   "variant": "coastal_paved_land",
-  "length_km": 1818.2,
-  "riding_time_h": 39.26,
-  "average_speed_kmh": 46.3,
+  "length_km": 1764.4,
+  "riding_time_h": 38.02,
+  "average_speed_kmh": 46.4,
   "shoreline_coverage": {
-   "within_500m": 0.384,
-   "within_1km": 0.65,
-   "shore_points": 18046
+   "within_500m": 0.387,
+   "within_1km": 0.653,
+   "shore_points": 17469
   },
   "km_unpaved": 0.0,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 1817.9
+   "public": 1764.2
   },
-  "stops": 1047
+  "stops": 1025
  },
  "coastal_paved_ferry": {
   "variant": "coastal_paved_ferry",
-  "length_km": 1818.2,
-  "riding_time_h": 39.26,
-  "average_speed_kmh": 46.3,
+  "length_km": 1764.4,
+  "riding_time_h": 38.02,
+  "average_speed_kmh": 46.4,
   "shoreline_coverage": {
-   "within_500m": 0.384,
-   "within_1km": 0.65,
-   "shore_points": 18046
+   "within_500m": 0.387,
+   "within_1km": 0.653,
+   "shore_points": 17469
   },
   "km_unpaved": 0.0,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 1817.9
+   "public": 1764.2
   },
   "same_as": "coastal_paved_land",
-  "stops": 1047
+  "stops": 1025
  },
  "coastal_gravel_land": {
   "variant": "coastal_gravel_land",
-  "length_km": 1833.5,
-  "riding_time_h": 41.63,
-  "average_speed_kmh": 44.0,
+  "length_km": 1778.9,
+  "riding_time_h": 40.36,
+  "average_speed_kmh": 44.1,
   "shoreline_coverage": {
-   "within_500m": 0.4,
-   "within_1km": 0.666,
-   "shore_points": 18046
+   "within_500m": 0.403,
+   "within_1km": 0.67,
+   "shore_points": 17469
   },
-  "km_unpaved": 38.8,
+  "km_unpaved": 37.8,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 1817.7,
+   "public": 1763.2,
    "confirmed": 15.5
   },
-  "stops": 1048,
+  "stops": 1026,
   "inland_stretches": [
    {
     "km": 28.7,
@@ -218,14 +218,6 @@
    },
    {
     "km": 8.5,
-    "max_distance_m": 2188,
-    "roads": [
-     "Malpica to A Coruña",
-     "AC-418"
-    ]
-   },
-   {
-    "km": 8.5,
     "max_distance_m": 3457,
     "roads": [
      "Foz to Ribadeo",
@@ -276,43 +268,54 @@
      "GI-3210",
      "Itsaspe auzoa"
     ]
+   },
+   {
+    "km": 7.6,
+    "max_distance_m": 2712,
+    "roads": [
+     "Gijón to Villaviciosa",
+     "Camín de Rovigo",
+     "Camín del Molín",
+     "La Caleyona",
+     "VV-1"
+    ]
    }
   ]
  },
  "coastal_gravel_ferry": {
   "variant": "coastal_gravel_ferry",
-  "length_km": 1833.5,
-  "riding_time_h": 41.63,
-  "average_speed_kmh": 44.0,
+  "length_km": 1778.9,
+  "riding_time_h": 40.36,
+  "average_speed_kmh": 44.1,
   "shoreline_coverage": {
-   "within_500m": 0.4,
-   "within_1km": 0.666,
-   "shore_points": 18046
+   "within_500m": 0.403,
+   "within_1km": 0.67,
+   "shore_points": 17469
   },
-  "km_unpaved": 38.8,
+  "km_unpaved": 37.8,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 1817.7,
+   "public": 1763.2,
    "confirmed": 15.5
   },
   "same_as": "coastal_gravel_land",
-  "stops": 1048
+  "stops": 1026
  },
  "exploration": {
   "variant": "exploration",
-  "length_km": 1922.0,
-  "riding_time_h": 71.81,
-  "average_speed_kmh": 26.8,
+  "length_km": 1865.2,
+  "riding_time_h": 68.91,
+  "average_speed_kmh": 27.1,
   "shoreline_coverage": {
    "within_500m": 0.496,
-   "within_1km": 0.747,
-   "shore_points": 18046
+   "within_1km": 0.748,
+   "shore_points": 17469
   },
-  "km_unpaved": 329.4,
+  "km_unpaved": 311.9,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 1602.0,
-   "unverified": 292.7,
+   "public": 1562.6,
+   "unverified": 275.3,
    "confirmed": 27.2
   }
  },
@@ -321,8 +324,10 @@
  },
  "windows": {
   "total": 47,
-  "computed": 47,
-  "failed": []
+  "computed": 46,
+  "failed": [
+   "16"
+  ]
  },
  "benchmark": {
   "id": "spain-north",
