@@ -1,0 +1,61 @@
+== window 00: Vila Real de Santo António to Tavira
+  [   0.0 s] loaded 36743 ways
+  note: incomplete coastline in this area, using raw coastline as shoreline
+  [   6.2 s] shoreline
+  ferry Olhão - Armona: not for motor vehicles
+  ferry Quatro Águas - Ilha de Tavira: not for motor vehicles
+  ferry Silnido: not for motor vehicles
+  ferry Vila Real de Santo António (Portugal) – Ayamonte (España): motor vehicles, 24 boarding points
+  ferry Golden Club Cabanas - Praia do Golden Club (privado): not for motor vehicles
+  ferry Cabanas - Praia de Cabanas: not for motor vehicles
+  ferry Olhão - Farol: not for motor vehicles
+  ferry Silnido: not for motor vehicles
+  ferry Fuseta - Praia da Fuseta-Mar: not for motor vehicles
+  ferry 465274996: not for motor vehicles
+  ferry Culatra - Farol: not for motor vehicles
+  ferry Olhão - Culatra: not for motor vehicles
+  ferry Faro - Praia de Faro: not for motor vehicles
+  ferry Faro - Ilha Deserta: not for motor vehicles
+  ferry Faro - Farol: not for motor vehicles
+  ferry Farol - Ilha Deserta: not for motor vehicles
+  ferry 619582961: not for motor vehicles
+  ferry Vila Galé Albacora - Ilha de Tavira: not for motor vehicles
+  [  17.9 s] graph 352619 nodes, 700236 edges
+  [  21.3 s] 64 possible stops
+  [  22.5 s] route standard
+standard                 23.2 km   0.3 h  coverage 500m 0%  1km 6%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  23.5 s] route coastal_paved_land
+coastal_paved_land       29.7 km   0.6 h  coverage 500m 18%  1km 55%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  24.5 s] route coastal_paved_ferry
+coastal_paved_ferry      29.7 km   0.6 h  coverage 500m 18%  1km 55%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  25.4 s] route coastal_gravel_land
+coastal_gravel_land      29.7 km   0.6 h  coverage 500m 18%  1km 55%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  26.4 s] route coastal_gravel_ferry
+coastal_gravel_ferry     29.7 km   0.6 h  coverage 500m 18%  1km 55%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  27.3 s] route exploration
+exploration              32.6 km   1.1 h  coverage 500m 34%  1km 79%  unpaved 4.7 km  ferries 0  unverified 4.6 km
+ok: window 00
+	Command being timed: "python engine/build_region.py window regions/portugal/config.json work/portugal 00"
+	User time (seconds): 28.70
+	System time (seconds): 0.83
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:29.45
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1314292
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 346898
+	Voluntary context switches: 110
+	Involuntary context switches: 391
+	Swaps: 0
+	File system inputs: 952
+	File system outputs: 2256
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
