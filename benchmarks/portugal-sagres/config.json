@@ -1,0 +1,15 @@
+{
+  "id": "portugal-sagres",
+  "name": "Lagos to Carrapateira via Sagres and Cabo de São Vicente",
+  "country": "PT",
+  "purpose": "Waypoints inside a window: ride out to the extreme point, avoid riding the same road twice where another road exists",
+  "gzip": true,
+  "bbox": {"south": 36.7086, "west": -9.19, "north": 37.493, "east": -8.373},
+  "start": {"name": "Lagos", "lat": 37.1028, "lon": -8.673},
+  "via": [
+    {"name": "Sagres", "lat": 37.0086, "lon": -8.9403},
+    {"name": "Cabo de São Vicente", "lat": 37.0228, "lon": -8.9966, "extreme": "south-western"}
+  ],
+  "end": {"name": "Carrapateira", "lat": 37.193, "lon": -8.89},
+  "projected_crs": "EPSG:32629"
+}
