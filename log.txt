@@ -1,0 +1,48 @@
+== window 14: Cascais to Ericeira
+  [   0.0 s] loaded 88519 ways
+  [  25.5 s] shoreline
+  ferry Trafaria – Porto Brandão: motor vehicles, 13 boarding points
+  ferry Trafaria – Pedrouços/Algés: not for motor vehicles
+  ferry Belém – Pedrouços/Algés: not for motor vehicles
+  ferry Porto Brandão – Pedrouços/Algés: not for motor vehicles
+  ferry Trafaria – Belém: not for motor vehicles
+  [  45.0 s] graph 407046 nodes, 755185 edges
+  [  53.9 s] 111 possible stops
+  [  55.1 s] waypoint Cabo da Roca (0 m from the road)
+  [  60.5 s] route standard
+standard                 54.9 km   0.8 h  coverage 500m 10%  1km 19%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  64.1 s] route coastal_paved_land
+coastal_paved_land       57.4 km   1.1 h  coverage 500m 48%  1km 64%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  67.6 s] route coastal_paved_ferry
+coastal_paved_ferry      57.4 km   1.1 h  coverage 500m 48%  1km 64%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  71.4 s] route coastal_gravel_land
+coastal_gravel_land      58.5 km   1.2 h  coverage 500m 49%  1km 66%  unpaved 3.0 km  ferries 0  unverified 0.0 km
+  [  75.3 s] route coastal_gravel_ferry
+coastal_gravel_ferry     58.5 km   1.2 h  coverage 500m 49%  1km 66%  unpaved 3.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  79.0 s] route exploration
+exploration              56.8 km   2.6 h  coverage 500m 64%  1km 92%  unpaved 19.8 km  ferries 0  unverified 15.2 km
+ok: window 14
+	Command being timed: "python engine/build_region.py window regions/portugal/config.json work/portugal 14"
+	User time (seconds): 80.27
+	System time (seconds): 1.76
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:21.99
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2493868
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 1125385
+	Voluntary context switches: 641
+	Involuntary context switches: 1125
+	Swaps: 0
+	File system inputs: 952
+	File system outputs: 4264
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
