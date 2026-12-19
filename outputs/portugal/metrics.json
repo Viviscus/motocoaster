@@ -1,72 +1,72 @@
 {
  "standard": {
   "variant": "standard",
-  "length_km": 1132.9,
-  "riding_time_h": 14.36,
-  "average_speed_kmh": 78.9,
+  "length_km": 1175.6,
+  "riding_time_h": 14.93,
+  "average_speed_kmh": 78.7,
   "shoreline_coverage": {
-   "within_500m": 0.063,
-   "within_1km": 0.136,
-   "shore_points": 10865
+   "within_500m": 0.062,
+   "within_1km": 0.135,
+   "shore_points": 10809
   },
   "km_unpaved": 2.2,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 1132.9
+   "public": 1175.6
   },
-  "stops": 288
+  "stops": 306
  },
  "coastal_paved_land": {
   "variant": "coastal_paved_land",
-  "length_km": 1260.8,
-  "riding_time_h": 24.88,
-  "average_speed_kmh": 50.7,
+  "length_km": 1305.0,
+  "riding_time_h": 25.83,
+  "average_speed_kmh": 50.5,
   "shoreline_coverage": {
-   "within_500m": 0.301,
-   "within_1km": 0.501,
-   "shore_points": 10865
+   "within_500m": 0.296,
+   "within_1km": 0.493,
+   "shore_points": 10809
   },
   "km_unpaved": 0.2,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 1260.7
+   "public": 1305.0
   },
-  "stops": 308
+  "stops": 324
  },
  "coastal_paved_ferry": {
   "variant": "coastal_paved_ferry",
-  "length_km": 1169.6,
-  "riding_time_h": 25.37,
-  "average_speed_kmh": 46.1,
+  "length_km": 1203.3,
+  "riding_time_h": 26.77,
+  "average_speed_kmh": 44.9,
   "shoreline_coverage": {
-   "within_500m": 0.308,
-   "within_1km": 0.517,
-   "shore_points": 10865
+   "within_500m": 0.303,
+   "within_1km": 0.509,
+   "shore_points": 10809
   },
   "km_unpaved": 0.2,
-  "ferry_crossings": 3,
+  "ferry_crossings": 4,
   "km_by_access_status": {
-   "public": 1169.5
+   "public": 1203.2
   },
-  "stops": 270
+  "stops": 284
  },
  "coastal_gravel_land": {
   "variant": "coastal_gravel_land",
-  "length_km": 1275.6,
-  "riding_time_h": 28.91,
-  "average_speed_kmh": 44.1,
+  "length_km": 1319.8,
+  "riding_time_h": 29.85,
+  "average_speed_kmh": 44.2,
   "shoreline_coverage": {
-   "within_500m": 0.327,
-   "within_1km": 0.531,
-   "shore_points": 10865
+   "within_500m": 0.321,
+   "within_1km": 0.523,
+   "shore_points": 10809
   },
   "km_unpaved": 101.5,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 1259.6,
+   "public": 1303.8,
    "confirmed": 15.8
   },
-  "stops": 304,
+  "stops": 320,
   "inland_stretches": [
    {
     "km": 58.8,
@@ -135,6 +135,17 @@
     ]
    },
    {
+    "km": 27.6,
+    "max_distance_m": 11991,
+    "roads": [
+     "Caminha to A Guarda",
+     "Avenida Manuel Xavier",
+     "Avenida Pablo Piedra",
+     "Avenida de Ordóñez",
+     "Avenida de Tominho"
+    ]
+   },
+   {
     "km": 22.7,
     "max_distance_m": 3801,
     "roads": [
@@ -199,6 +210,17 @@
     ]
    },
    {
+    "km": 13.7,
+    "max_distance_m": 7161,
+    "roads": [
+     "Ayamonte to Vila Real de Santo António",
+     "A 22",
+     "A-49",
+     "Avenida Doutor José Afonso Gomes",
+     "Avenida Doutor Álvaro Cunhal"
+    ]
+   },
+   {
     "km": 13.3,
     "max_distance_m": 2953,
     "roads": [
@@ -241,6 +263,17 @@
     ]
    },
    {
+    "km": 10.8,
+    "max_distance_m": 2998,
+    "roads": [
+     "Vila Real de Santo António to Tavira",
+     "E.N. 1242",
+     "EN 125",
+     "Estrada da Ribera do Junco",
+     "Largo Nossa Senhora do Livramento"
+    ]
+   },
+   {
     "km": 10.4,
     "max_distance_m": 2897,
     "roads": [
@@ -250,107 +283,76 @@
      "EN 379-1",
      "Rua do Boeiro"
     ]
-   },
-   {
-    "km": 10.0,
-    "max_distance_m": 2021,
-    "roads": [
-     "Vila Real de Santo António to Tavira",
-     "EN 125",
-     "Estrada da Ribera do Junco",
-     "Largo Nossa Senhora do Livramento",
-     "Largo do Trem"
-    ]
-   },
-   {
-    "km": 10.0,
-    "max_distance_m": 3683,
-    "roads": [
-     "Faro to Albufeira",
-     "Avenida Engenheiro João Meireles",
-     "Avenida Tivoli",
-     "Caminho da Fonte do Ulme",
-     "EM 526"
-    ]
-   },
-   {
-    "km": 9.0,
-    "max_distance_m": 1984,
-    "roads": [
-     "Cascais to Ericeira",
-     "Caminho do Rio Touro",
-     "EN 247",
-     "EN 247-4",
-     "Rua Ocidental"
-    ]
    }
   ]
  },
  "coastal_gravel_ferry": {
   "variant": "coastal_gravel_ferry",
-  "length_km": 1185.9,
-  "riding_time_h": 28.71,
-  "average_speed_kmh": 41.3,
+  "length_km": 1219.6,
+  "riding_time_h": 30.1,
+  "average_speed_kmh": 40.5,
   "shoreline_coverage": {
-   "within_500m": 0.334,
-   "within_1km": 0.547,
-   "shore_points": 10865
+   "within_500m": 0.329,
+   "within_1km": 0.539,
+   "shore_points": 10809
   },
   "km_unpaved": 91.9,
-  "ferry_crossings": 3,
+  "ferry_crossings": 4,
   "km_by_access_status": {
-   "public": 1177.5,
+   "public": 1211.3,
    "confirmed": 8.3
   },
-  "stops": 269
+  "stops": 283
  },
  "exploration": {
   "variant": "exploration",
-  "length_km": 1349.1,
-  "riding_time_h": 67.04,
-  "average_speed_kmh": 20.1,
+  "length_km": 1400.1,
+  "riding_time_h": 69.1,
+  "average_speed_kmh": 20.3,
   "shoreline_coverage": {
-   "within_500m": 0.484,
-   "within_1km": 0.735,
-   "shore_points": 10865
+   "within_500m": 0.475,
+   "within_1km": 0.722,
+   "shore_points": 10809
   },
-  "km_unpaved": 479.3,
+  "km_unpaved": 490.3,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 942.8,
-   "unverified": 382.6,
-   "confirmed": 23.8
+   "public": 982.9,
+   "unverified": 393.1,
+   "confirmed": 24.3
   }
  },
  "settings": {
   "shore_sample_spacing_m": 100
  },
  "windows": {
-  "total": 23,
-  "computed": 23,
+  "total": 25,
+  "computed": 25,
   "failed": []
  },
  "benchmark": {
   "id": "portugal",
-  "name": "Portugal: Vila Real de Santo António to Caminha",
+  "name": "Portugal: Ayamonte to A Guarda",
   "start": {
-   "name": "Vila Real de Santo António",
-   "lat": 37.1946,
-   "lon": -7.4167,
-   "area": "Algarve"
+   "name": "Ayamonte",
+   "lat": 37.213,
+   "lon": -7.408,
+   "area": "Algarve",
+   "margin_deg": 0.2
   },
   "end": {
-   "name": "Caminha",
-   "lat": 41.8745,
-   "lon": -8.8381,
-   "area": "Green Coast"
+   "name": "A Guarda",
+   "lat": 41.9015,
+   "lon": -8.8746,
+   "area": "Green Coast",
+   "margin_deg": 0.2
   },
   "projected_crs": "EPSG:32629",
   "bbox": {
    "south": 36.6086,
-   "north": 42.274499999999996,
+   "north": 42.3015,
    "west": -10.0215,
-   "east": -6.8167
+   "east": -6.808000000000001
   }
  }
 }

@@ -1,23 +1,25 @@
 {
  "id": "portugal",
- "name": "Portugal: Vila Real de Santo António to Caminha",
+ "name": "Portugal: Ayamonte to A Guarda",
  "start": {
-  "name": "Vila Real de Santo António",
-  "lat": 37.1946,
-  "lon": -7.4167,
-  "area": "Algarve"
+  "name": "Ayamonte",
+  "lat": 37.213,
+  "lon": -7.408,
+  "area": "Algarve",
+  "margin_deg": 0.2
  },
  "end": {
-  "name": "Caminha",
-  "lat": 41.8745,
-  "lon": -8.8381,
-  "area": "Green Coast"
+  "name": "A Guarda",
+  "lat": 41.9015,
+  "lon": -8.8746,
+  "area": "Green Coast",
+  "margin_deg": 0.2
  },
  "projected_crs": "EPSG:32629",
  "bbox": {
   "south": 36.6086,
-  "north": 42.274499999999996,
+  "north": 42.3015,
   "west": -10.0215,
-  "east": -6.8167
+  "east": -6.808000000000001
  }
 }
