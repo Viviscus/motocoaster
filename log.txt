@@ -1,0 +1,45 @@
+== window 05: Lagos to Carrapateira
+  [   0.0 s] loaded 41671 ways
+  [  41.3 s] shoreline
+  ferry Pedestrian boat crossing: not for motor vehicles
+  [  50.5 s] graph 312850 nodes, 616239 edges
+  [  52.9 s] 43 possible stops
+  [  53.3 s] waypoint Sagres (74 m from the road)
+  [  53.6 s] waypoint Cabo de São Vicente (90 m from the road)
+  [  54.6 s] route standard
+standard                 67.7 km   1.1 h  coverage 500m 12%  1km 18%  unpaved 2.0 km  ferries 0  unverified 0.0 km
+  [  55.6 s] route coastal_paved_land
+coastal_paved_land       75.5 km   1.5 h  coverage 500m 23%  1km 39%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  56.5 s] route coastal_paved_ferry
+coastal_paved_ferry      75.5 km   1.5 h  coverage 500m 23%  1km 39%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  57.5 s] route coastal_gravel_land
+coastal_gravel_land      74.9 km   1.7 h  coverage 500m 25%  1km 45%  unpaved 7.2 km  ferries 0  unverified 0.0 km
+  [  58.5 s] route coastal_gravel_ferry
+coastal_gravel_ferry     74.9 km   1.7 h  coverage 500m 25%  1km 45%  unpaved 7.2 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  60.4 s] route exploration
+exploration              95.1 km   6.1 h  coverage 500m 46%  1km 82%  unpaved 51.7 km  ferries 0  unverified 37.0 km
+ok: window 05
+	Command being timed: "python engine/build_region.py window regions/portugal/config.json work/portugal 05"
+	User time (seconds): 61.74
+	System time (seconds): 0.55
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:02.18
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1178796
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 319429
+	Voluntary context switches: 29
+	Involuntary context switches: 1356
+	Swaps: 0
+	File system inputs: 952
+	File system outputs: 3608
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
