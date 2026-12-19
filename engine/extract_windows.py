@@ -1,6 +1,6 @@
 """Cut a country PBF into one small JSON file per window between consecutive anchors.
 
-Usage: python engine/extract_windows.py regions/portugal/config.json country.osm.pbf work/portugal
+Usage: python engine/extract_windows.py regions/portugal/config.json <folder with the .osm.pbf files> work/portugal
 Output: work/portugal/<NN>/osm.json.gz in the same format as fetch_osm.py (Overpass JSON).
 Needs osmium-tool (CLI) and the osmium Python package.
 """
@@ -105,7 +105,10 @@ def find_extremes(cfg, pbf, work):
     print(f"extreme points: {len(h.coast)} coastline ways, {near.sum()} road points within 1 km of the sea", flush=True)
     a, z = cfg["anchors"][0], cfg["anchors"][-1]
     found = []
+    allowed = cfg.get("extreme_directions", list(DIRECTIONS))  # a country split into several coasts: only its own extremes
     for name, (dx, dy) in DIRECTIONS.items():
+        if name not in allowed:
+            continue
         i = int(np.argmax(road @ np.array([dx, dy]) / math.hypot(dx, dy)))
         pt = {"lat": round(float(road_ll[i][0]), 6), "lon": round(float(road_ll[i][1]), 6)}
         if min(km(pt, a), km(pt, z)) < 10:
@@ -160,10 +163,39 @@ class Collect(osmium.SimpleHandler):
             self.el.append({"type": "way", "id": w.id, "center": c, "tags": t})
 
 
+def region_pbf(cfg, pbf_dir, out_dir):
+    """Cut the region (all windows, with some room) out of the country file and any neighbouring country files,
+    and merge them: windows across a border then have both countries' roads and coastline."""
+    from shapely.geometry import box, mapping
+    from shapely.ops import unary_union
+    files = [os.path.join(pbf_dir, os.path.basename(u)) for u in [cfg["pbf_url"]] + cfg.get("extra_pbf_urls", [])]
+    area = unary_union([box(w["bbox"]["west"] - .1, w["bbox"]["south"] - .1, w["bbox"]["east"] + .1, w["bbox"]["north"] + .1)
+                        for w in windows(cfg)])
+    poly = os.path.join(out_dir, "_region.geojson")
+    json.dump({"type": "Feature", "properties": {}, "geometry": mapping(area)}, open(poly, "w"))
+    cuts = []
+    for k, f in enumerate(files):
+        cut = os.path.join(out_dir, f"_region{k}.pbf")
+        subprocess.run(["osmium", "extract", "-p", poly, "-s", "complete_ways", f, "-o", cut, "--overwrite"], check=True)
+        cuts.append(cut)
+        print(f"cut the region out of {os.path.basename(f)}", flush=True)
+    out = os.path.join(out_dir, "_region.pbf")
+    if len(cuts) == 1:
+        os.replace(cuts[0], out)
+    else:
+        subprocess.run(["osmium", "merge", *cuts, "-o", out, "--overwrite"], check=True)
+        for c in cuts:
+            os.remove(c)
+        print("merged the country files", flush=True)
+    os.remove(poly)
+    return out
+
+
 def main():
-    cfg_path, pbf, out_dir = sys.argv[1:4]
+    cfg_path, pbf_dir, out_dir = sys.argv[1:4]
     cfg = json.load(open(cfg_path))
     os.makedirs(out_dir, exist_ok=True)
+    pbf = region_pbf(cfg, pbf_dir, out_dir)
     extremes = find_extremes(cfg, pbf, out_dir) if cfg.get("extreme_points", True) else []
     json.dump(extremes, open(os.path.join(out_dir, "extremes.json"), "w"), ensure_ascii=False, indent=1)
     wins = [(w["id"], w["start"], w["end"], w["bbox"], w["via"]) for w in windows(cfg, extremes)]
@@ -198,6 +230,7 @@ def main():
               + f": {n_ways} ways", flush=True)
     os.remove(os.path.join(cut_dir, "extracts.json"))
     os.rmdir(cut_dir)
+    os.remove(pbf)
 
 
 if __name__ == "__main__":

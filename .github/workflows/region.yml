@@ -2,6 +2,10 @@ name: Build region
 
 on:
   workflow_dispatch:
+    inputs:
+      region:
+        description: "Region to build (folder name under regions/)"
+        default: portugal
   push:
     branches: [main]
     paths:
@@ -16,11 +20,10 @@ permissions:
   contents: write
 
 concurrency:
-  group: region
+  group: region-${{ inputs.region || 'push' }}
   cancel-in-progress: true
 
 env:
-  REGION: portugal
   GH_TOKEN: ${{ github.token }}
 
 jobs:
@@ -29,8 +32,23 @@ jobs:
     timeout-minutes: 60
     outputs:
       wids: ${{ steps.list.outputs.wids }}
+      region: ${{ steps.which.outputs.region }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Which region
+        id: which
+        run: |
+          r="${{ inputs.region }}"
+          if [ -z "$r" ]; then
+            # a push: the region whose folder changed, else Portugal (engine changes)
+            r=$(git diff --name-only ${{ github.event.before }} ${{ github.sha }} 2>/dev/null | sed -n 's#^regions/\([^/]*\)/.*#\1#p' | head -1)
+            r=${r:-portugal}
+          fi
+          echo "region=$r" >> "$GITHUB_OUTPUT"
+          echo "REGION=$r" >> "$GITHUB_ENV"
+          echo "Building region: $r"
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -44,21 +62,23 @@ jobs:
       - uses: actions/cache@v4
         with:
           path: /tmp/pbf
-          key: pbf-${{ env.REGION }}-${{ steps.day.outputs.d }}
-          restore-keys: pbf-${{ env.REGION }}-
+          key: pbf-${{ steps.which.outputs.region }}-${{ steps.day.outputs.d }}
+          restore-keys: pbf-${{ steps.which.outputs.region }}-
       - name: Download map data
         run: |
           mkdir -p /tmp/pbf
-          url=$(python -c "import json;print(json.load(open('regions/$REGION/config.json'))['pbf_url'])")
-          if [ ! -s /tmp/pbf/country.osm.pbf ]; then
-            bash .github/scripts/run_with_progress.sh progress/prepare /tmp/download.log \
-              curl -SL --retry 5 --connect-timeout 30 --max-time 1500 -o /tmp/pbf/country.osm.pbf "$url"
-          fi
-          ls -lh /tmp/pbf/country.osm.pbf
-          ln -sf /tmp/pbf/country.osm.pbf /tmp/country.osm.pbf
+          # the region's country file, plus any neighbouring country files (for the windows across a border)
+          for url in $(python -c "import json;c=json.load(open('regions/$REGION/config.json'));print(' '.join([c['pbf_url']]+c.get('extra_pbf_urls',[])))"); do
+            f=/tmp/pbf/$(basename "$url")
+            if [ ! -s "$f" ]; then
+              bash .github/scripts/run_with_progress.sh progress/$REGION-prepare /tmp/download.log \
+                curl -SL --retry 5 --connect-timeout 30 --max-time 2400 -o "$f" "$url"
+            fi
+            ls -lh "$f"
+          done
       - name: Cut windows
         run: |
-          bash .github/scripts/run_with_progress.sh progress/prepare /tmp/prepare.log python engine/extract_windows.py regions/$REGION/config.json /tmp/country.osm.pbf work/$REGION
+          bash .github/scripts/run_with_progress.sh progress/$REGION-prepare /tmp/prepare.log python engine/extract_windows.py regions/$REGION/config.json /tmp/pbf work/$REGION
       - id: list
         run: echo "wids=$(python -c "import json,sys;sys.path.insert(0,'engine');from region_windows import windows;print(json.dumps([w['id'] for w in windows(json.load(open('regions/$REGION/config.json')))]))")" >> "$GITHUB_OUTPUT"
       - uses: actions/upload-artifact@v4
@@ -70,6 +90,8 @@ jobs:
   window:
     needs: prepare
     runs-on: ubuntu-latest
+    env:
+      REGION: ${{ needs.prepare.outputs.region }}
     timeout-minutes: 120
     strategy:
       fail-fast: false
@@ -89,7 +111,7 @@ jobs:
       - name: Compute window ${{ matrix.wid }}
         run: |
           mkdir -p work/$REGION/${{ matrix.wid }}/out
-          bash .github/scripts/run_with_progress.sh progress/w-${{ matrix.wid }} work/$REGION/${{ matrix.wid }}/out/log.txt /usr/bin/time -v python engine/build_region.py window regions/$REGION/config.json work/$REGION ${{ matrix.wid }}
+          bash .github/scripts/run_with_progress.sh progress/${{ env.REGION }}-w-${{ matrix.wid }} work/$REGION/${{ matrix.wid }}/out/log.txt /usr/bin/time -v python engine/build_region.py window regions/$REGION/config.json work/$REGION ${{ matrix.wid }}
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -98,9 +120,11 @@ jobs:
           retention-days: 7
 
   join:
-    needs: window
-    if: always()
+    needs: [prepare, window]
+    if: always() && needs.prepare.result == 'success'
     runs-on: ubuntu-latest
+    env:
+      REGION: ${{ needs.prepare.outputs.region }}
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4

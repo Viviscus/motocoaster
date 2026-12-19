@@ -1,0 +1,348 @@
+{
+ "id": "spain-north",
+ "name": "Spain north coast: Caminha to Hondarribia",
+ "country": "ES",
+ "pbf_url": "https://download.geofabrik.de/europe/spain-latest.osm.pbf",
+ "extra_pbf_urls": [
+  "https://download.geofabrik.de/europe/portugal-latest.osm.pbf"
+ ],
+ "projected_crs": "EPSG:25830",
+ "default_margin_deg": 0.2,
+ "clip": {
+  "south": 41.8
+ },
+ "country_name": "Spain",
+ "extreme_directions": [
+  "western",
+  "north-western",
+  "northern",
+  "north-eastern"
+ ],
+ "day_ride_hours": 5,
+ "notes": "Spain's coast is split in two by Portugal: this is the north coast, from the end of the Portugal route at Caminha (the first window crosses the Minho with both countries' map data) to the French border at Hondarribia. Only the extremes that belong to this coast are marked (west, north-west, north, north-east). Anchors marked via are waypoints on peninsulas. Each anchor's area names the stretch of coast from it to the next.",
+ "anchors": [
+  {
+   "name": "Caminha",
+   "lat": 41.8745,
+   "lon": -8.8381,
+   "area": "Rías Baixas"
+  },
+  {
+   "name": "A Guarda",
+   "lat": 41.9015,
+   "lon": -8.8746,
+   "area": "Rías Baixas"
+  },
+  {
+   "name": "Baiona",
+   "lat": 42.1189,
+   "lon": -8.8436,
+   "area": "Rías Baixas"
+  },
+  {
+   "name": "Vigo",
+   "lat": 42.2406,
+   "lon": -8.7207,
+   "area": "Rías Baixas",
+   "margin_deg": 0.15
+  },
+  {
+   "name": "Cangas",
+   "lat": 42.264,
+   "lon": -8.7836,
+   "area": "Rías Baixas"
+  },
+  {
+   "name": "Bueu",
+   "lat": 42.3245,
+   "lon": -8.7859,
+   "area": "Rías Baixas"
+  },
+  {
+   "name": "Pontevedra",
+   "lat": 42.431,
+   "lon": -8.6446,
+   "area": "Rías Baixas"
+  },
+  {
+   "name": "Sanxenxo",
+   "lat": 42.3999,
+   "lon": -8.8069,
+   "area": "Rías Baixas"
+  },
+  {
+   "name": "O Grove",
+   "lat": 42.495,
+   "lon": -8.865,
+   "area": "Rías Baixas",
+   "via": true
+  },
+  {
+   "name": "Vilagarcía de Arousa",
+   "lat": 42.596,
+   "lon": -8.766,
+   "area": "Rías Baixas"
+  },
+  {
+   "name": "Rianxo",
+   "lat": 42.65,
+   "lon": -8.818,
+   "area": "Rías Baixas"
+  },
+  {
+   "name": "Ribeira",
+   "lat": 42.555,
+   "lon": -8.993,
+   "area": "Rías Baixas"
+  },
+  {
+   "name": "Porto do Son",
+   "lat": 42.724,
+   "lon": -9.005,
+   "area": "Rías Baixas"
+  },
+  {
+   "name": "Noia",
+   "lat": 42.785,
+   "lon": -8.888,
+   "area": "Rías Baixas"
+  },
+  {
+   "name": "Muros",
+   "lat": 42.776,
+   "lon": -9.06,
+   "area": "Costa da Morte"
+  },
+  {
+   "name": "Cee",
+   "lat": 42.954,
+   "lon": -9.188,
+   "area": "Costa da Morte"
+  },
+  {
+   "name": "Fisterra",
+   "lat": 42.905,
+   "lon": -9.264,
+   "area": "Costa da Morte",
+   "via": true
+  },
+  {
+   "name": "Muxía",
+   "lat": 43.104,
+   "lon": -9.217,
+   "area": "Costa da Morte",
+   "via": true
+  },
+  {
+   "name": "Camariñas",
+   "lat": 43.13,
+   "lon": -9.182,
+   "area": "Costa da Morte",
+   "via": true
+  },
+  {
+   "name": "Laxe",
+   "lat": 43.221,
+   "lon": -8.999,
+   "area": "Costa da Morte"
+  },
+  {
+   "name": "Malpica",
+   "lat": 43.323,
+   "lon": -8.81,
+   "area": "Costa da Morte"
+  },
+  {
+   "name": "A Coruña",
+   "lat": 43.3623,
+   "lon": -8.4115,
+   "area": "Rías Altas",
+   "margin_deg": 0.15
+  },
+  {
+   "name": "Betanzos",
+   "lat": 43.28,
+   "lon": -8.211,
+   "area": "Rías Altas"
+  },
+  {
+   "name": "Pontedeume",
+   "lat": 43.407,
+   "lon": -8.172,
+   "area": "Rías Altas"
+  },
+  {
+   "name": "Ferrol",
+   "lat": 43.484,
+   "lon": -8.233,
+   "area": "Rías Altas"
+  },
+  {
+   "name": "Cedeira",
+   "lat": 43.66,
+   "lon": -8.054,
+   "area": "Rías Altas"
+  },
+  {
+   "name": "Cariño",
+   "lat": 43.74,
+   "lon": -7.868,
+   "area": "Rías Altas"
+  },
+  {
+   "name": "O Vicedo",
+   "lat": 43.733,
+   "lon": -7.673,
+   "area": "Rías Altas"
+  },
+  {
+   "name": "Viveiro",
+   "lat": 43.662,
+   "lon": -7.594,
+   "area": "Rías Altas"
+  },
+  {
+   "name": "Burela",
+   "lat": 43.66,
+   "lon": -7.36,
+   "area": "Rías Altas"
+  },
+  {
+   "name": "Foz",
+   "lat": 43.569,
+   "lon": -7.255,
+   "area": "Rías Altas"
+  },
+  {
+   "name": "Ribadeo",
+   "lat": 43.537,
+   "lon": -7.041,
+   "area": "Asturias"
+  },
+  {
+   "name": "Luarca",
+   "lat": 43.543,
+   "lon": -6.536,
+   "area": "Asturias"
+  },
+  {
+   "name": "Cudillero",
+   "lat": 43.563,
+   "lon": -6.146,
+   "area": "Asturias"
+  },
+  {
+   "name": "Avilés",
+   "lat": 43.556,
+   "lon": -5.924,
+   "area": "Asturias",
+   "margin_deg": 0.15
+  },
+  {
+   "name": "Gijón",
+   "lat": 43.545,
+   "lon": -5.663,
+   "area": "Asturias",
+   "margin_deg": 0.15
+  },
+  {
+   "name": "Villaviciosa",
+   "lat": 43.482,
+   "lon": -5.436,
+   "area": "Asturias"
+  },
+  {
+   "name": "Ribadesella",
+   "lat": 43.462,
+   "lon": -5.059,
+   "area": "Asturias"
+  },
+  {
+   "name": "Llanes",
+   "lat": 43.42,
+   "lon": -4.755,
+   "area": "Asturias"
+  },
+  {
+   "name": "San Vicente de la Barquera",
+   "lat": 43.385,
+   "lon": -4.399,
+   "area": "Cantabria"
+  },
+  {
+   "name": "Comillas",
+   "lat": 43.386,
+   "lon": -4.291,
+   "area": "Cantabria"
+  },
+  {
+   "name": "Suances",
+   "lat": 43.433,
+   "lon": -4.043,
+   "area": "Cantabria"
+  },
+  {
+   "name": "Santander",
+   "lat": 43.4623,
+   "lon": -3.81,
+   "area": "Cantabria",
+   "margin_deg": 0.15
+  },
+  {
+   "name": "Santoña",
+   "lat": 43.443,
+   "lon": -3.458,
+   "area": "Cantabria"
+  },
+  {
+   "name": "Laredo",
+   "lat": 43.409,
+   "lon": -3.417,
+   "area": "Cantabria"
+  },
+  {
+   "name": "Castro Urdiales",
+   "lat": 43.382,
+   "lon": -3.215,
+   "area": "Basque Coast"
+  },
+  {
+   "name": "Getxo",
+   "lat": 43.344,
+   "lon": -3.008,
+   "area": "Basque Coast",
+   "margin_deg": 0.12
+  },
+  {
+   "name": "Bermeo",
+   "lat": 43.421,
+   "lon": -2.723,
+   "area": "Basque Coast"
+  },
+  {
+   "name": "Lekeitio",
+   "lat": 43.364,
+   "lon": -2.505,
+   "area": "Basque Coast"
+  },
+  {
+   "name": "Zumaia",
+   "lat": 43.296,
+   "lon": -2.256,
+   "area": "Basque Coast"
+  },
+  {
+   "name": "Donostia / San Sebastián",
+   "lat": 43.3183,
+   "lon": -1.9812,
+   "area": "Basque Coast",
+   "margin_deg": 0.15
+  },
+  {
+   "name": "Hondarribia",
+   "lat": 43.368,
+   "lon": -1.793,
+   "area": "Basque Coast"
+  }
+ ]
+}
