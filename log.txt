@@ -1,0 +1,59 @@
+== window 09: Sines to Comporta
+  [   0.0 s] loaded 119778 ways
+  7 km² of water behind road bridges does not count as sea
+  [ 280.5 s] shoreline
+  ferry Cacilhas – Cais do Sodré: not for motor vehicles
+  ferry Seixal – Cais do Sodré: not for motor vehicles
+  ferry Trafaria – Porto Brandão: motor vehicles, 13 boarding points
+  ferry Barreiro – Terreiro do Paço: not for motor vehicles
+  ferry Setúbal (Cais 3) – Tróia (Ponta do Adoxe): not for motor vehicles
+  ferry Setúbal (Doca do Comércio) – Tróia (Cais Sul): motor vehicles, 24 boarding points
+  ferry Montijo – Cais do Sodré: not for motor vehicles
+  ferry 384837669: not for motor vehicles
+  ferry Porto Brandão – Belém: motor vehicles, 24 boarding points
+  ferry 765942796: not for motor vehicles
+  ferry 1382006821: not for motor vehicles
+  ferry Seixal – Barreiro: not for motor vehicles
+  ferry Cais do Sodré – Barreiro: not for motor vehicles
+  ferry Belém – Pedrouços/Algés: not for motor vehicles
+  ferry Porto Brandão – Pedrouços/Algés: not for motor vehicles
+  ferry Trafaria – Belém: not for motor vehicles
+  [ 302.2 s] graph 601097 nodes, 1153209 edges
+  [ 310.5 s] 111 possible stops
+  [ 313.1 s] route standard
+standard                 57.2 km   0.8 h  coverage 500m 0%  1km 1%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [ 315.2 s] route coastal_paved_land
+coastal_paved_land       61.4 km   1.0 h  coverage 500m 9%  1km 14%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [ 317.8 s] route coastal_paved_ferry
+coastal_paved_ferry      61.4 km   1.0 h  coverage 500m 9%  1km 14%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [ 320.7 s] route coastal_gravel_land
+coastal_gravel_land      64.2 km   1.1 h  coverage 500m 9%  1km 14%  unpaved 3.3 km  ferries 0  unverified 0.0 km
+  [ 323.6 s] route coastal_gravel_ferry
+coastal_gravel_ferry     64.2 km   1.1 h  coverage 500m 9%  1km 14%  unpaved 3.3 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [ 326.3 s] route exploration
+exploration              83.7 km   6.2 h  coverage 500m 30%  1km 68%  unpaved 52.1 km  ferries 0  unverified 48.6 km
+ok: window 09
+	Command being timed: "python engine/build_region.py window regions/portugal/config.json work/portugal 09"
+	User time (seconds): 328.88
+	System time (seconds): 1.31
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 5:30.17
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2750432
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 805170
+	Voluntary context switches: 307
+	Involuntary context switches: 3747
+	Swaps: 0
+	File system inputs: 952
+	File system outputs: 2680
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
