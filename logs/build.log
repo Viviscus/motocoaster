@@ -957,3 +957,87 @@ coastal_gravel_ferry     74.9 km   1.7 h  coverage 500m 25%  1km 45%  unpaved 7.
   [  71.9 s] route exploration
 exploration              95.1 km   6.1 h  coverage 500m 46%  1km 82%  unpaved 51.7 km  ferries 0  unverified 37.0 km
 wrote outputs/portugal-sagres/map.html (4066 KB)
+  [   0.0 s] loaded 4909 ways
+  [   5.7 s] shoreline
+  [   6.9 s] graph 41843 nodes, 85001 edges
+  [   7.2 s] 10 possible stops
+  [   7.4 s] route standard
+standard                 38.6 km   0.6 h  coverage 500m 2%  1km 6%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   7.5 s] route coastal_paved_land
+coastal_paved_land       37.7 km   0.8 h  coverage 500m 22%  1km 43%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   7.6 s] route coastal_paved_ferry
+coastal_paved_ferry      37.7 km   0.8 h  coverage 500m 22%  1km 43%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [   7.8 s] route coastal_gravel_land
+coastal_gravel_land      39.2 km   1.1 h  coverage 500m 34%  1km 60%  unpaved 7.2 km  ferries 0  unverified 0.0 km
+  [   7.9 s] route coastal_gravel_ferry
+coastal_gravel_ferry     39.2 km   1.1 h  coverage 500m 34%  1km 60%  unpaved 7.2 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [   8.1 s] route exploration
+exploration              40.5 km   2.2 h  coverage 500m 58%  1km 84%  unpaved 17.0 km  ferries 0  unverified 11.1 km
+wrote outputs/portugal-01/map.html (775 KB)
+  [   0.0 s] loaded 24624 ways
+  [  23.8 s] shoreline
+  ferry Setúbal (Cais 3) – Tróia (Ponta do Adoxe): not for motor vehicles
+  ferry Setúbal (Doca do Comércio) – Tróia (Cais Sul): motor vehicles, 24 boarding points
+  [  28.3 s] graph 147750 nodes, 284655 edges
+  [  29.9 s] 29 possible stops
+  [  30.8 s] route standard
+standard                 88.2 km   1.0 h  coverage 500m 2%  1km 6%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  31.6 s] route coastal_paved_land
+coastal_paved_land       86.3 km   1.4 h  coverage 500m 4%  1km 12%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  32.1 s] route coastal_paved_ferry
+coastal_paved_ferry      19.7 km   1.2 h  coverage 500m 10%  1km 23%  unpaved 0.0 km  ferries 1  unverified 0.0 km
+  [  32.8 s] route coastal_gravel_land
+coastal_gravel_land      86.3 km   1.4 h  coverage 500m 4%  1km 12%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  33.3 s] route coastal_gravel_ferry
+coastal_gravel_ferry     20.2 km   1.3 h  coverage 500m 10%  1km 23%  unpaved 1.1 km  ferries 1  unverified 0.0 km
+  [  35.5 s] route exploration
+exploration             107.5 km   6.8 h  coverage 500m 24%  1km 32%  unpaved 53.4 km  ferries 0  unverified 52.9 km
+wrote outputs/portugal-02/map.html (2292 KB)
+  [   0.0 s] loaded 72623 ways
+  [  52.2 s] shoreline
+  ferry Olhão - Armona: not for motor vehicles
+  ferry Silnido: not for motor vehicles
+  ferry Olhão - Farol: not for motor vehicles
+  ferry Silnido: not for motor vehicles
+  ferry Fuseta - Praia da Fuseta-Mar: not for motor vehicles
+  ferry Culatra - Farol: not for motor vehicles
+  ferry Olhão - Culatra: not for motor vehicles
+  ferry Faro - Praia de Faro: not for motor vehicles
+  ferry Faro - Ilha Deserta: not for motor vehicles
+  ferry Faro - Farol: not for motor vehicles
+  ferry Farol - Ilha Deserta: not for motor vehicles
+  [  72.4 s] graph 583734 nodes, 1139607 edges
+  [  77.8 s] 76 possible stops
+  [  81.1 s] route standard
+standard                 41.0 km   0.5 h  coverage 500m 4%  1km 8%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  85.1 s] route coastal_paved_land
+coastal_paved_land       44.7 km   0.9 h  coverage 500m 19%  1km 37%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  89.2 s] route coastal_paved_ferry
+coastal_paved_ferry      44.7 km   0.9 h  coverage 500m 19%  1km 37%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  92.6 s] route coastal_gravel_land
+coastal_gravel_land      44.9 km   1.0 h  coverage 500m 20%  1km 37%  unpaved 0.3 km  ferries 0  unverified 0.0 km
+  [  96.2 s] route coastal_gravel_ferry
+coastal_gravel_ferry     44.9 km   1.0 h  coverage 500m 20%  1km 37%  unpaved 0.3 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  99.9 s] route exploration
+exploration              46.0 km   1.3 h  coverage 500m 22%  1km 49%  unpaved 2.8 km  ferries 0  unverified 3.1 km
+wrote outputs/portugal-faro/map.html (6176 KB)
+  [   0.0 s] loaded 41823 ways
+  [  63.2 s] shoreline
+  ferry Pedestrian boat crossing: not for motor vehicles
+  [  75.3 s] graph 313175 nodes, 616887 edges
+  [  78.0 s] 42 possible stops
+  [  78.6 s] waypoint Sagres (74 m from the road)
+  [  79.0 s] waypoint Cabo de São Vicente (119 m from the road)
+  [  80.2 s] route standard
+standard                 67.7 km   1.1 h  coverage 500m 12%  1km 18%  unpaved 2.0 km  ferries 0  unverified 0.0 km
+  [  81.6 s] route coastal_paved_land
+coastal_paved_land       75.5 km   1.5 h  coverage 500m 23%  1km 39%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  82.9 s] route coastal_paved_ferry
+coastal_paved_ferry      75.5 km   1.5 h  coverage 500m 23%  1km 39%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  84.2 s] route coastal_gravel_land
+coastal_gravel_land      74.9 km   1.7 h  coverage 500m 25%  1km 45%  unpaved 7.2 km  ferries 0  unverified 0.0 km
+  [  85.6 s] route coastal_gravel_ferry
+coastal_gravel_ferry     74.9 km   1.7 h  coverage 500m 25%  1km 45%  unpaved 7.2 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  87.8 s] route exploration
+exploration              95.1 km   6.1 h  coverage 500m 46%  1km 82%  unpaved 51.7 km  ferries 0  unverified 37.0 km
+wrote outputs/portugal-sagres/map.html (4066 KB)
