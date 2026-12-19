@@ -1,0 +1,484 @@
+{
+ "id": "spain-south",
+ "name": "Spain south and Mediterranean coast: Vila Real de Santo António to Portbou",
+ "country": "ES",
+ "pbf_url": "https://download.geofabrik.de/europe/spain-latest.osm.pbf",
+ "extra_pbf_urls": [
+  "https://download.geofabrik.de/europe/portugal-latest.osm.pbf"
+ ],
+ "projected_crs": "EPSG:25830",
+ "default_margin_deg": 0.2,
+ "clip": {
+  "west": -7.6
+ },
+ "country_name": "Spain",
+ "extreme_directions": [
+  "southern",
+  "south-eastern",
+  "eastern",
+  "north-eastern"
+ ],
+ "day_ride_hours": 5,
+ "notes": "Spain's south and Mediterranean coast, from the start of the Portugal route at Vila Real de Santo António (the first window crosses the Guadiana with both countries' map data) to the French border at Portbou. No road crosses the Guadalquivir between Seville and the sea, so the windows around Doñana are wide enough to reach the bridges in Seville. Only this coast's own extremes are marked (south: Tarifa, south-east, east: Cap de Creus, north-east). Anchors marked via are waypoints on peninsulas. Each anchor's area names the stretch of coast from it to the next.",
+ "anchors": [
+  {
+   "name": "Vila Real de Santo António",
+   "lat": 37.1946,
+   "lon": -7.4167,
+   "area": "Costa de la Luz"
+  },
+  {
+   "name": "Ayamonte",
+   "lat": 37.213,
+   "lon": -7.408,
+   "area": "Costa de la Luz"
+  },
+  {
+   "name": "Isla Cristina",
+   "lat": 37.199,
+   "lon": -7.32,
+   "area": "Costa de la Luz"
+  },
+  {
+   "name": "Huelva",
+   "lat": 37.261,
+   "lon": -6.947,
+   "area": "Costa de la Luz",
+   "margin_deg": 0.15
+  },
+  {
+   "name": "Mazagón",
+   "lat": 37.136,
+   "lon": -6.832,
+   "area": "Costa de la Luz"
+  },
+  {
+   "name": "Matalascañas",
+   "lat": 36.992,
+   "lon": -6.55,
+   "area": "Costa de la Luz",
+   "margin_deg": 0.55
+  },
+  {
+   "name": "Sanlúcar de Barrameda",
+   "lat": 36.778,
+   "lon": -6.353,
+   "area": "Costa de la Luz",
+   "margin_deg": 0.55
+  },
+  {
+   "name": "Chipiona",
+   "lat": 36.737,
+   "lon": -6.437,
+   "area": "Costa de la Luz"
+  },
+  {
+   "name": "Rota",
+   "lat": 36.617,
+   "lon": -6.359,
+   "area": "Costa de la Luz"
+  },
+  {
+   "name": "El Puerto de Santa María",
+   "lat": 36.594,
+   "lon": -6.233,
+   "area": "Costa de la Luz"
+  },
+  {
+   "name": "Cádiz",
+   "lat": 36.53,
+   "lon": -6.292,
+   "area": "Costa de la Luz",
+   "via": true,
+   "margin_deg": 0.12
+  },
+  {
+   "name": "Chiclana de la Frontera",
+   "lat": 36.419,
+   "lon": -6.149,
+   "area": "Costa de la Luz"
+  },
+  {
+   "name": "Conil de la Frontera",
+   "lat": 36.277,
+   "lon": -6.089,
+   "area": "Costa de la Luz"
+  },
+  {
+   "name": "Barbate",
+   "lat": 36.192,
+   "lon": -5.922,
+   "area": "Costa de la Luz"
+  },
+  {
+   "name": "Zahara de los Atunes",
+   "lat": 36.136,
+   "lon": -5.846,
+   "area": "Costa de la Luz"
+  },
+  {
+   "name": "Tarifa",
+   "lat": 36.014,
+   "lon": -5.604,
+   "area": "Costa de la Luz"
+  },
+  {
+   "name": "Algeciras",
+   "lat": 36.131,
+   "lon": -5.454,
+   "area": "Costa del Sol",
+   "margin_deg": 0.12
+  },
+  {
+   "name": "Sotogrande",
+   "lat": 36.288,
+   "lon": -5.281,
+   "area": "Costa del Sol"
+  },
+  {
+   "name": "Estepona",
+   "lat": 36.425,
+   "lon": -5.147,
+   "area": "Costa del Sol"
+  },
+  {
+   "name": "Marbella",
+   "lat": 36.51,
+   "lon": -4.882,
+   "area": "Costa del Sol",
+   "margin_deg": 0.12
+  },
+  {
+   "name": "Fuengirola",
+   "lat": 36.539,
+   "lon": -4.625,
+   "area": "Costa del Sol",
+   "margin_deg": 0.12
+  },
+  {
+   "name": "Málaga",
+   "lat": 36.72,
+   "lon": -4.42,
+   "area": "Costa del Sol",
+   "margin_deg": 0.12
+  },
+  {
+   "name": "Nerja",
+   "lat": 36.758,
+   "lon": -3.876,
+   "area": "Costa del Sol"
+  },
+  {
+   "name": "Almuñécar",
+   "lat": 36.733,
+   "lon": -3.69,
+   "area": "Costa Tropical"
+  },
+  {
+   "name": "Motril",
+   "lat": 36.745,
+   "lon": -3.517,
+   "area": "Costa Tropical"
+  },
+  {
+   "name": "Adra",
+   "lat": 36.748,
+   "lon": -3.02,
+   "area": "Costa de Almería"
+  },
+  {
+   "name": "Almería",
+   "lat": 36.834,
+   "lon": -2.464,
+   "area": "Costa de Almería",
+   "margin_deg": 0.15
+  },
+  {
+   "name": "San José",
+   "lat": 36.766,
+   "lon": -2.108,
+   "area": "Costa de Almería"
+  },
+  {
+   "name": "Carboneras",
+   "lat": 36.997,
+   "lon": -1.896,
+   "area": "Costa de Almería"
+  },
+  {
+   "name": "Mojácar",
+   "lat": 37.14,
+   "lon": -1.851,
+   "area": "Costa de Almería"
+  },
+  {
+   "name": "Águilas",
+   "lat": 37.406,
+   "lon": -1.583,
+   "area": "Costa Cálida"
+  },
+  {
+   "name": "Mazarrón",
+   "lat": 37.56,
+   "lon": -1.26,
+   "area": "Costa Cálida"
+  },
+  {
+   "name": "Cartagena",
+   "lat": 37.6,
+   "lon": -0.986,
+   "area": "Costa Cálida",
+   "margin_deg": 0.15
+  },
+  {
+   "name": "Cabo de Palos",
+   "lat": 37.634,
+   "lon": -0.691,
+   "area": "Costa Cálida"
+  },
+  {
+   "name": "San Javier",
+   "lat": 37.806,
+   "lon": -0.837,
+   "area": "Costa Cálida"
+  },
+  {
+   "name": "Torrevieja",
+   "lat": 37.978,
+   "lon": -0.683,
+   "area": "Costa Blanca"
+  },
+  {
+   "name": "Santa Pola",
+   "lat": 38.192,
+   "lon": -0.556,
+   "area": "Costa Blanca"
+  },
+  {
+   "name": "Alicante",
+   "lat": 38.345,
+   "lon": -0.481,
+   "area": "Costa Blanca",
+   "margin_deg": 0.12
+  },
+  {
+   "name": "Villajoyosa",
+   "lat": 38.507,
+   "lon": -0.233,
+   "area": "Costa Blanca"
+  },
+  {
+   "name": "Benidorm",
+   "lat": 38.541,
+   "lon": -0.13,
+   "area": "Costa Blanca",
+   "margin_deg": 0.12
+  },
+  {
+   "name": "Calp",
+   "lat": 38.645,
+   "lon": 0.045,
+   "area": "Costa Blanca"
+  },
+  {
+   "name": "Xàbia",
+   "lat": 38.789,
+   "lon": 0.166,
+   "area": "Costa Blanca"
+  },
+  {
+   "name": "Dénia",
+   "lat": 38.841,
+   "lon": 0.106,
+   "area": "Costa Blanca"
+  },
+  {
+   "name": "Gandia",
+   "lat": 38.997,
+   "lon": -0.166,
+   "area": "Valencia Coast"
+  },
+  {
+   "name": "Cullera",
+   "lat": 39.164,
+   "lon": -0.253,
+   "area": "Valencia Coast"
+  },
+  {
+   "name": "Valencia",
+   "lat": 39.47,
+   "lon": -0.376,
+   "area": "Valencia Coast",
+   "margin_deg": 0.12
+  },
+  {
+   "name": "Sagunt",
+   "lat": 39.68,
+   "lon": -0.278,
+   "area": "Valencia Coast"
+  },
+  {
+   "name": "Castelló de la Plana",
+   "lat": 39.986,
+   "lon": -0.051,
+   "area": "Costa del Azahar",
+   "margin_deg": 0.15
+  },
+  {
+   "name": "Orpesa",
+   "lat": 40.092,
+   "lon": 0.144,
+   "area": "Costa del Azahar"
+  },
+  {
+   "name": "Peníscola",
+   "lat": 40.359,
+   "lon": 0.406,
+   "area": "Costa del Azahar"
+  },
+  {
+   "name": "Vinaròs",
+   "lat": 40.47,
+   "lon": 0.475,
+   "area": "Costa del Azahar"
+  },
+  {
+   "name": "Sant Carles de la Ràpita",
+   "lat": 40.618,
+   "lon": 0.593,
+   "area": "Costa Daurada"
+  },
+  {
+   "name": "Deltebre",
+   "lat": 40.72,
+   "lon": 0.711,
+   "area": "Costa Daurada"
+  },
+  {
+   "name": "L'Ametlla de Mar",
+   "lat": 40.883,
+   "lon": 0.802,
+   "area": "Costa Daurada"
+  },
+  {
+   "name": "Cambrils",
+   "lat": 41.067,
+   "lon": 1.059,
+   "area": "Costa Daurada"
+  },
+  {
+   "name": "Tarragona",
+   "lat": 41.119,
+   "lon": 1.245,
+   "area": "Costa Daurada",
+   "margin_deg": 0.15
+  },
+  {
+   "name": "Torredembarra",
+   "lat": 41.146,
+   "lon": 1.398,
+   "area": "Costa Daurada"
+  },
+  {
+   "name": "Sitges",
+   "lat": 41.237,
+   "lon": 1.805,
+   "area": "Costa Daurada"
+  },
+  {
+   "name": "Castelldefels",
+   "lat": 41.28,
+   "lon": 1.977,
+   "area": "Barcelona Coast",
+   "margin_deg": 0.12
+  },
+  {
+   "name": "Barcelona",
+   "lat": 41.38,
+   "lon": 2.19,
+   "area": "Barcelona Coast",
+   "margin_deg": 0.1
+  },
+  {
+   "name": "Badalona",
+   "lat": 41.45,
+   "lon": 2.247,
+   "area": "Barcelona Coast",
+   "margin_deg": 0.1
+  },
+  {
+   "name": "Mataró",
+   "lat": 41.538,
+   "lon": 2.445,
+   "area": "Barcelona Coast",
+   "margin_deg": 0.12
+  },
+  {
+   "name": "Blanes",
+   "lat": 41.674,
+   "lon": 2.793,
+   "area": "Costa Brava"
+  },
+  {
+   "name": "Lloret de Mar",
+   "lat": 41.7,
+   "lon": 2.845,
+   "area": "Costa Brava"
+  },
+  {
+   "name": "Tossa de Mar",
+   "lat": 41.72,
+   "lon": 2.932,
+   "area": "Costa Brava"
+  },
+  {
+   "name": "Sant Feliu de Guíxols",
+   "lat": 41.781,
+   "lon": 3.03,
+   "area": "Costa Brava"
+  },
+  {
+   "name": "Palamós",
+   "lat": 41.846,
+   "lon": 3.129,
+   "area": "Costa Brava"
+  },
+  {
+   "name": "L'Escala",
+   "lat": 42.125,
+   "lon": 3.132,
+   "area": "Costa Brava"
+  },
+  {
+   "name": "Roses",
+   "lat": 42.262,
+   "lon": 3.176,
+   "area": "Costa Brava"
+  },
+  {
+   "name": "Cadaqués",
+   "lat": 42.289,
+   "lon": 3.278,
+   "area": "Costa Brava",
+   "via": true
+  },
+  {
+   "name": "El Port de la Selva",
+   "lat": 42.337,
+   "lon": 3.204,
+   "area": "Costa Brava"
+  },
+  {
+   "name": "Llançà",
+   "lat": 42.364,
+   "lon": 3.153,
+   "area": "Costa Brava"
+  },
+  {
+   "name": "Portbou",
+   "lat": 42.426,
+   "lon": 3.159,
+   "area": "Costa Brava"
+  }
+ ]
+}
