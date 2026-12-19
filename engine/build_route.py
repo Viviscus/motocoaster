@@ -147,7 +147,10 @@ class Proj:
         return self.inv.transform(x, y)
 
 
-def build_shoreline(coast_ways, bbox_poly, proj):
+def build_shoreline(coast_ways, bbox_poly, proj, bridge_ways=()):
+    """The shoreline the route keeps close to. Water behind a road bridge (the inner part of a ria or an
+    estuary) does not count as sea: where a road crosses an inlet, the route takes the bridge instead of
+    riding around the whole inlet."""
     lines = []
     for w in coast_ways:
         pts = [proj.xy(g["lon"], g["lat"]) for g in w["geometry"]]
@@ -186,6 +189,24 @@ def build_shoreline(coast_ways, bbox_poly, proj):
         return Polygon(), Polygon(), raw_shore
     w = SETTINGS["estuary_width_m"] / 2
     opened = sea.buffer(-w).buffer(w)
+    if bridge_ways:
+        cuts = [LineString([proj.xy(g["lon"], g["lat"]) for g in b["geometry"]]) for b in bridge_ways
+                if len(b.get("geometry", [])) >= 2]
+        cuts = [c for c in cuts if c.intersection(opened).length > 50]
+        if cuts:
+            before = opened.geoms if hasattr(opened, "geoms") else [opened]
+            cut = opened.difference(unary_union(cuts).buffer(3))
+            pieces = list(cut.geoms) if hasattr(cut, "geoms") else [cut]
+            # of each body of water, keep the part on the sea side of every bridge (the largest)
+            kept = []
+            for part in before:
+                inside = [q for q in pieces if q.representative_point().within(part.buffer(1))]
+                if inside:
+                    kept.append(max(inside, key=lambda q: q.area).buffer(3).intersection(part))
+            dropped = opened.area - sum(k.area for k in kept)
+            if dropped > 1e6:
+                print(f"  {dropped / 1e6:.0f} km² of water behind road bridges does not count as sea", flush=True)
+            opened = unary_union(kept)
     parts = opened.geoms if hasattr(opened, "geoms") else [opened]
     # drop islands (holes) and small enclosed water bodies
     gen_sea = unary_union([Polygon(p.exterior) for p in parts if p.area > 1e6])
@@ -667,7 +688,9 @@ def main():
     t0 = time.time()
     tick = lambda label: print(f"  [{time.time() - t0:6.1f} s] {label}", flush=True)
     tick(f"loaded {len(ways)} ways")
-    sea, gen_sea, shore_full = build_shoreline(coast_ways, bbox_poly, proj)
+    bridge_ways = [w for w in ways if w.get("tags", {}).get("bridge", "no") != "no" and "highway" in w["tags"]
+                   and classify(w["tags"])[0] in ("public", "confirmed")]
+    sea, gen_sea, shore_full = build_shoreline(coast_ways, bbox_poly, proj, bridge_ways)
     tick("shoreline")
     start_xy = proj.xy(config["start"]["lon"], config["start"]["lat"])
     end_xy = proj.xy(config["end"]["lon"], config["end"]["lat"])
