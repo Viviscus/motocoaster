@@ -1,0 +1,369 @@
+{
+ "standard": {
+  "variant": "standard",
+  "length_km": 1898.6,
+  "riding_time_h": 22.85,
+  "average_speed_kmh": 83.1,
+  "shoreline_coverage": {
+   "within_500m": 0.119,
+   "within_1km": 0.24,
+   "shore_points": 17016
+  },
+  "km_unpaved": 0.0,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 1898.2
+  },
+  "stops": 267
+ },
+ "coastal_paved_land": {
+  "variant": "coastal_paved_land",
+  "length_km": 2088.6,
+  "riding_time_h": 45.03,
+  "average_speed_kmh": 46.4,
+  "shoreline_coverage": {
+   "within_500m": 0.534,
+   "within_1km": 0.673,
+   "shore_points": 17016
+  },
+  "km_unpaved": 0.0,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 2086.6,
+   "confirmed": 1.9
+  },
+  "stops": 284
+ },
+ "coastal_paved_ferry": {
+  "variant": "coastal_paved_ferry",
+  "length_km": 2070.2,
+  "riding_time_h": 46.42,
+  "average_speed_kmh": 44.6,
+  "shoreline_coverage": {
+   "within_500m": 0.534,
+   "within_1km": 0.674,
+   "shore_points": 17016
+  },
+  "km_unpaved": 0.0,
+  "ferry_crossings": 3,
+  "km_by_access_status": {
+   "public": 2068.2,
+   "confirmed": 1.9
+  },
+  "stops": 274
+ },
+ "coastal_gravel_land": {
+  "variant": "coastal_gravel_land",
+  "length_km": 2086.2,
+  "riding_time_h": 45.99,
+  "average_speed_kmh": 45.4,
+  "shoreline_coverage": {
+   "within_500m": 0.538,
+   "within_1km": 0.675,
+   "shore_points": 17016
+  },
+  "km_unpaved": 19.9,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 2081.2,
+   "confirmed": 5.0
+  },
+  "stops": 283,
+  "inland_stretches": [
+   {
+    "km": 174.5,
+    "max_distance_m": 64118,
+    "roads": [
+     "Matalascañas to Sanlúcar de Barrameda",
+     "A-471",
+     "A-474",
+     "A-481",
+     "A-483"
+    ]
+   },
+   {
+    "km": 34.3,
+    "max_distance_m": 10741,
+    "roads": [
+     "Cabo de Palos to San Javier",
+     "Avenida Bartolomé Paños Pérez",
+     "Avenida José Sazatornil",
+     "Avenida Muñoz Zambudio",
+     "Avenida de Los Narejos"
+    ]
+   },
+   {
+    "km": 31.2,
+    "max_distance_m": 7800,
+    "roads": [
+     "Orpesa to Peníscola",
+     "Assegador de la Creu",
+     "CV-1332",
+     "CV-141",
+     "CV-1422"
+    ]
+   },
+   {
+    "km": 27.5,
+    "max_distance_m": 10140,
+    "roads": [
+     "Zahara de los Atunes to Tarifa",
+     "A-2227",
+     "N-340"
+    ]
+   },
+   {
+    "km": 24.9,
+    "max_distance_m": 6920,
+    "roads": [
+     "San José to Carboneras",
+     "AL-3106",
+     "AL-4200",
+     "AL-5106"
+    ]
+   },
+   {
+    "km": 24.5,
+    "max_distance_m": 8911,
+    "roads": [
+     "Isla Cristina to Huelva",
+     "A-5052",
+     "A-5053",
+     "A-5056",
+     "Avenida Playas de Cartaya"
+    ]
+   },
+   {
+    "km": 22.7,
+    "max_distance_m": 7989,
+    "roads": [
+     "Almería to San José",
+     "AL-3108",
+     "AL-3115",
+     "AL-3201",
+     "Camino de los Espejos"
+    ]
+   },
+   {
+    "km": 22.6,
+    "max_distance_m": 8998,
+    "roads": [
+     "Huelva to Mazagón",
+     "Avenida Doctor Rubio",
+     "Avenida de Alemania",
+     "Avenida de Francisco Montenegro",
+     "Avenida de la Ría"
+    ]
+   },
+   {
+    "km": 21.4,
+    "max_distance_m": 4329,
+    "roads": [
+     "Mazarrón to Cartagena",
+     "Avenida Pío XII",
+     "Avenida del Portús",
+     "Calle Ciclamen",
+     "Calle Mayor"
+    ]
+   },
+   {
+    "km": 19.7,
+    "max_distance_m": 5931,
+    "roads": [
+     "Sagunt to Castelló de la Plana",
+     "Avinguda de Chatellerault",
+     "Avinguda de Vila-real",
+     "Avinguda de l'Alcora",
+     "CV-18"
+    ]
+   },
+   {
+    "km": 19.5,
+    "max_distance_m": 9058,
+    "roads": [
+     "Isla Cristina to Huelva",
+     "A-492",
+     "A-497",
+     "A-5051",
+     "A-5077"
+    ]
+   },
+   {
+    "km": 18.5,
+    "max_distance_m": 3893,
+    "roads": [
+     "Águilas to Mazarrón",
+     "Camino de las Umbrias",
+     "RM-D14",
+     "RM-D20",
+     "RM-D21"
+    ]
+   },
+   {
+    "km": 15.8,
+    "max_distance_m": 7762,
+    "roads": [
+     "El Puerto de Santa María to Chiclana de la Frontera",
+     "A-48",
+     "Alameda Solano",
+     "Avenida Duque de Arcos",
+     "Avenida Pery Junquera"
+    ]
+   },
+   {
+    "km": 15.4,
+    "max_distance_m": 5833,
+    "roads": [
+     "Ayamonte to Isla Cristina",
+     "A-5054",
+     "A-5150",
+     "Antigua Nacional",
+     "Avenida de Andalucía"
+    ]
+   },
+   {
+    "km": 14.1,
+    "max_distance_m": 4427,
+    "roads": [
+     "Águilas to Mazarrón",
+     "Avenida Antonio Segado del Olmo",
+     "RM-332",
+     "RM-D6"
+    ]
+   },
+   {
+    "km": 14.1,
+    "max_distance_m": 3399,
+    "roads": [
+     "Castelldefels to Barcelona",
+     "A A-1",
+     "Avinguda de Pepa Colomer",
+     "B-203",
+     "B-250"
+    ]
+   },
+   {
+    "km": 13.7,
+    "max_distance_m": 3144,
+    "roads": [
+     "Cartagena to Cabo de Palos",
+     "RM-12",
+     "RM-314"
+    ]
+   },
+   {
+    "km": 13.2,
+    "max_distance_m": 7147,
+    "roads": [
+     "Vila Real de Santo António to Ayamonte",
+     "A 22",
+     "A-49",
+     "Antigua Nacional",
+     "Avenida Doutor Álvaro Cunhal"
+    ]
+   },
+   {
+    "km": 13.2,
+    "max_distance_m": 3172,
+    "roads": [
+     "Algeciras to Sotogrande",
+     "A-383",
+     "Antigua N-340",
+     "Avenida del Burgo",
+     "Calle Enrique el Navegante"
+    ]
+   },
+   {
+    "km": 12.7,
+    "max_distance_m": 1713,
+    "roads": [
+     "Mazagón to Matalascañas",
+     "A-494"
+    ]
+   }
+  ]
+ },
+ "coastal_gravel_ferry": {
+  "variant": "coastal_gravel_ferry",
+  "length_km": 2067.2,
+  "riding_time_h": 47.43,
+  "average_speed_kmh": 43.6,
+  "shoreline_coverage": {
+   "within_500m": 0.538,
+   "within_1km": 0.675,
+   "shore_points": 17016
+  },
+  "km_unpaved": 20.9,
+  "ferry_crossings": 3,
+  "km_by_access_status": {
+   "public": 2062.1,
+   "confirmed": 5.0
+  },
+  "stops": 273
+ },
+ "exploration": {
+  "variant": "exploration",
+  "length_km": 2108.6,
+  "riding_time_h": 81.8,
+  "average_speed_kmh": 25.8,
+  "shoreline_coverage": {
+   "within_500m": 0.61,
+   "within_1km": 0.744,
+   "shore_points": 17016
+  },
+  "km_unpaved": 393.9,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 1733.6,
+   "unverified": 346.6,
+   "confirmed": 28.5
+  }
+ },
+ "settings": {
+  "shore_sample_spacing_m": 100
+ },
+ "windows": {
+  "total": 70,
+  "computed": 56,
+  "failed": [
+   "14",
+   "50",
+   "51",
+   "52",
+   "60",
+   "61",
+   "62",
+   "63",
+   "64",
+   "65",
+   "66",
+   "67",
+   "68",
+   "69"
+  ]
+ },
+ "benchmark": {
+  "id": "spain-south",
+  "name": "Spain south and Mediterranean coast: Vila Real de Santo António to Portbou",
+  "start": {
+   "name": "Vila Real de Santo António",
+   "lat": 37.1946,
+   "lon": -7.4167,
+   "area": "Costa de la Luz",
+   "margin_deg": 0.2
+  },
+  "end": {
+   "name": "Portbou",
+   "lat": 42.426,
+   "lon": 3.159,
+   "area": "Costa Brava"
+  },
+  "projected_crs": "EPSG:25830",
+  "bbox": {
+   "south": 35.614000000000004,
+   "north": 42.826,
+   "west": -8.0167,
+   "east": 3.878
+  }
+ }
+}

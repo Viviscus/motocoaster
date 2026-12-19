@@ -1,0 +1,24 @@
+{
+ "id": "spain-south",
+ "name": "Spain south and Mediterranean coast: Vila Real de Santo António to Portbou",
+ "start": {
+  "name": "Vila Real de Santo António",
+  "lat": 37.1946,
+  "lon": -7.4167,
+  "area": "Costa de la Luz",
+  "margin_deg": 0.2
+ },
+ "end": {
+  "name": "Portbou",
+  "lat": 42.426,
+  "lon": 3.159,
+  "area": "Costa Brava"
+ },
+ "projected_crs": "EPSG:25830",
+ "bbox": {
+  "south": 35.614000000000004,
+  "north": 42.826,
+  "west": -8.0167,
+  "east": 3.878
+ }
+}

@@ -18,6 +18,15 @@
   "island": false
  },
  {
+  "id": "spain-south",
+  "name": "Spain south and Mediterranean coast",
+  "file": "spain-south.json",
+  "km": 2082,
+  "stops": 283,
+  "updated": "2026-12-19",
+  "island": false
+ },
+ {
   "id": "ibiza",
   "name": "Ibiza",
   "file": "ibiza.json",
