@@ -1,19 +1,19 @@
 sequence,osm_way,osm_link,name,ref,highway,surface,unpaved,smoothness,access_status,access_reason,meters,from_lat,from_lon,to_lat,to_lon,mean_distance_to_shore_m
 1,1237275137,https://www.openstreetmap.org/way/1237275137,,,service,,False,,public,public road,139,38.521353,-8.893223,38.521703,-8.892125,165
-2,524928642,https://www.openstreetmap.org/way/524928642,Rua Cláudio Lagranje,,residential,asphalt,False,,public,public road,59,38.521703,-8.892125,38.521175,-8.892173,125
-3,1190856194,https://www.openstreetmap.org/way/1190856194,Avenida Jaime Rebelo,,tertiary,asphalt,False,,public,public road,17,38.521175,-8.892173,38.521207,-8.891980,96
-4,108114795,https://www.openstreetmap.org/way/108114795,Avenida Jaime Rebelo,,tertiary,sett,False,,public,public road,167,38.521207,-8.891980,38.521530,-8.890113,100
-5,1212107358,https://www.openstreetmap.org/way/1212107358,Avenida Jaime Rebelo,,tertiary,sett,False,,public,public road,35,38.521530,-8.890113,38.521488,-8.889712,104
-6,1190856193,https://www.openstreetmap.org/way/1190856193,Avenida Jaime Rebelo,,tertiary,asphalt,False,,public,public road,20,38.521488,-8.889712,38.521463,-8.889482,99
-7,495719046,https://www.openstreetmap.org/way/495719046,Avenida Jaime Rebelo,,primary,asphalt,False,,public,public road,103,38.521463,-8.889482,38.521347,-8.888306,91
-8,1191836462,https://www.openstreetmap.org/way/1191836462,,,service,asphalt,False,,public,public road,111,38.521347,-8.888306,38.521790,-8.887248,104
+2,524928642,https://www.openstreetmap.org/way/524928642,Rua Cláudio Lagranje,,residential,asphalt,False,,public,public road,61,38.521703,-8.892125,38.521162,-8.892197,124
+3,1190856194,https://www.openstreetmap.org/way/1190856194,Avenida Jaime Rebelo,,residential,asphalt,False,,public,public road,19,38.521162,-8.892197,38.521199,-8.891986,95
+4,108114795,https://www.openstreetmap.org/way/108114795,Avenida Jaime Rebelo,,residential,sett,False,,public,public road,162,38.521199,-8.891986,38.521517,-8.890170,98
+5,1212107358,https://www.openstreetmap.org/way/1212107358,Avenida Jaime Rebelo,,residential,sett,False,,public,public road,41,38.521517,-8.890170,38.521482,-8.889708,104
+6,1190856193,https://www.openstreetmap.org/way/1190856193,Avenida Jaime Rebelo,,residential,asphalt,False,,public,public road,20,38.521482,-8.889708,38.521458,-8.889483,98
+7,495719046,https://www.openstreetmap.org/way/495719046,Avenida Jaime Rebelo,,residential,asphalt,False,,public,public road,103,38.521458,-8.889483,38.521350,-8.888307,91
+8,1191836462,https://www.openstreetmap.org/way/1191836462,,,service,asphalt,False,,public,public road,112,38.521350,-8.888307,38.521790,-8.887248,104
 9,1358238553,https://www.openstreetmap.org/way/1358238553,,,service,asphalt,False,,public,public road,4,38.521790,-8.887248,38.521809,-8.887210,142
 10,1358238552,https://www.openstreetmap.org/way/1358238552,,,service,asphalt,False,,public,public road,4,38.521809,-8.887210,38.521829,-8.887171,145
 11,104984120,https://www.openstreetmap.org/way/104984120,,,service,asphalt,False,,public,public road,125,38.521829,-8.887171,38.521713,-8.885778,152
 12,156520107,https://www.openstreetmap.org/way/156520107,Ferry terminal,,ferry_link,,False,,public,boarding a ferry,6791,38.521713,-8.885778,38.466955,-8.862865,644
 13,156520083,https://www.openstreetmap.org/way/156520083,,,service,asphalt,False,,public,public road,207,38.466955,-8.862865,38.465644,-8.864478,124
-14,340661110,https://www.openstreetmap.org/way/340661110,,,service,sett,False,,public,public road,262,38.465644,-8.864478,38.464333,-8.866630,309
-15,1028610587,https://www.openstreetmap.org/way/1028610587,,,service,asphalt,False,,public,public road,95,38.464333,-8.866630,38.463890,-8.867477,457
+14,340661110,https://www.openstreetmap.org/way/340661110,,,service,sett,False,,public,public road,261,38.465644,-8.864478,38.464330,-8.866616,309
+15,1028610587,https://www.openstreetmap.org/way/1028610587,,,service,asphalt,False,,public,public road,96,38.464330,-8.866616,38.463890,-8.867477,457
 16,327483446,https://www.openstreetmap.org/way/327483446,,,secondary,asphalt,False,,public,public road,174,38.463890,-8.867477,38.463626,-8.867268,509
 17,327483447,https://www.openstreetmap.org/way/327483447,,ER 253-1,secondary,asphalt,False,,public,public road,122,38.463626,-8.867268,38.463374,-8.865921,442
 18,327483451,https://www.openstreetmap.org/way/327483451,,ER 253-1,secondary,asphalt,False,,public,public road,224,38.463374,-8.865921,38.462572,-8.863560,330
@@ -24,9 +24,15 @@ sequence,osm_way,osm_link,name,ref,highway,surface,unpaved,smoothness,access_sta
 23,1358893120,https://www.openstreetmap.org/way/1358893120,,ER 253-1,secondary,asphalt,False,,public,public road,68,38.453416,-8.852892,38.453034,-8.852293,382
 24,1358894258,https://www.openstreetmap.org/way/1358894258,,ER 253-1,secondary,asphalt,False,,public,public road,666,38.453034,-8.852293,38.448756,-8.846999,517
 25,1358894264,https://www.openstreetmap.org/way/1358894264,,ER 253-1,secondary,asphalt,False,,public,public road,94,38.448756,-8.846999,38.448076,-8.846411,604
-26,1358894265,https://www.openstreetmap.org/way/1358894265,,ER 253-1,secondary,asphalt,False,,public,public road,67,38.448076,-8.846411,38.447683,-8.845832,628
-27,1358894260,https://www.openstreetmap.org/way/1358894260,,ER 253-1,secondary,asphalt,False,,public,public road,75,38.447683,-8.845832,38.447446,-8.845051,640
-28,1358895698,https://www.openstreetmap.org/way/1358895698,,ER 253-1,secondary,asphalt,False,,public,public road,998,38.447446,-8.845051,38.441590,-8.836378,701
-29,1358895700,https://www.openstreetmap.org/way/1358895700,,ER 253-1,secondary,asphalt,False,,public,public road,68,38.441590,-8.836378,38.441311,-8.835991,526
-30,327057140,https://www.openstreetmap.org/way/327057140,,ER 253-1,secondary,asphalt,False,,public,public road,7225,38.441311,-8.835991,38.384363,-8.798302,223
-31,64441385,https://www.openstreetmap.org/way/64441385,,,service,sett,False,,public,public road,325,38.384363,-8.798302,38.382482,-8.800360,495
+26,1358894265,https://www.openstreetmap.org/way/1358894265,,ER 253-1,secondary,asphalt,False,,public,public road,37,38.448076,-8.846411,38.447861,-8.846092,624
+27,1358894267,https://www.openstreetmap.org/way/1358894267,,,service,,False,,public,public road,111,38.447861,-8.846092,38.447238,-8.847006,668
+28,1462858061,https://www.openstreetmap.org/way/1462858061,,,service,,False,,public,public road,56,38.447238,-8.847006,38.446834,-8.847371,632
+29,1462858051,https://www.openstreetmap.org/way/1462858051,,,service,,False,,public,public road,152,38.446834,-8.847371,38.445793,-8.848474,530
+30,1462858059,https://www.openstreetmap.org/way/1462858059,,,service,,False,,public,public road,229,38.445793,-8.848474,38.444536,-8.846492,463
+31,1462858058,https://www.openstreetmap.org/way/1462858058,,,service,sand,True,,public,public road,337,38.444536,-8.846492,38.442927,-8.843671,477
+32,1462858056,https://www.openstreetmap.org/way/1462858056,,,service,sand,True,,public,public road,236,38.442927,-8.843671,38.442794,-8.841468,495
+33,1462858055,https://www.openstreetmap.org/way/1462858055,,,service,sand,True,,public,public road,496,38.442794,-8.841468,38.441307,-8.836381,626
+34,1491953309,https://www.openstreetmap.org/way/1491953309,,,service,,False,,public,public road,7,38.441307,-8.836381,38.441327,-8.836308,533
+35,1358895700,https://www.openstreetmap.org/way/1358895700,,ER 253-1,secondary,asphalt,False,,public,public road,32,38.441327,-8.836308,38.441311,-8.835991,517
+36,327057140,https://www.openstreetmap.org/way/327057140,,ER 253-1,secondary,asphalt,False,,public,public road,7225,38.441311,-8.835991,38.384363,-8.798302,223
+37,64441385,https://www.openstreetmap.org/way/64441385,,,service,sett,False,,public,public road,326,38.384363,-8.798302,38.382482,-8.800360,495

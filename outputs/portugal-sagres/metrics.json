@@ -1,0 +1,540 @@
+{
+  "standard": {
+    "variant": "standard",
+    "length_km": 67.7,
+    "riding_time_h": 1.12,
+    "average_speed_kmh": 60.3,
+    "shoreline_coverage": {
+      "within_500m": 0.115,
+      "within_1km": 0.183,
+      "median_gap_m": 2006,
+      "shore_points": 736
+    },
+    "route_near_sea": {
+      "share_within_100m": 0.0,
+      "share_within_500m": 0.144,
+      "share_within_1km": 0.186,
+      "mean_distance_m": 2176
+    },
+    "km_by_road_class": {
+      "primary": 31.44,
+      "secondary": 22.79,
+      "unclassified": 9.73,
+      "tertiary": 1.69,
+      "residential": 1.6,
+      "service": 0.42
+    },
+    "km_by_access_status": {
+      "public": 67.66
+    },
+    "ferry_crossings": 0,
+    "km_ferry": 0.0,
+    "km_unpaved": 1.97,
+    "km_surface_unknown": 4.68,
+    "inland_stretches": [
+      {
+        "km": 31.2,
+        "max_distance_m": 4538,
+        "roads": [
+          "Avenida dos Descobrimentos",
+          "EN 125",
+          "EN 268",
+          "Pra\u00e7a Dom Jo\u00e3o II"
+        ]
+      },
+      {
+        "km": 23.9,
+        "max_distance_m": 3920,
+        "roads": [
+          "ER 268"
+        ]
+      }
+    ],
+    "osm_ways": 231,
+    "snap_distance_m": {
+      "start": 43,
+      "end": 23
+    },
+    "spec": {
+      "name": "standard",
+      "mode": "standard",
+      "surface": "gravel",
+      "ferry": false,
+      "allowed": [
+        "confirmed",
+        "public"
+      ]
+    },
+    "stops": 14
+  },
+  "coastal_paved_land": {
+    "variant": "coastal_paved_land",
+    "length_km": 75.5,
+    "riding_time_h": 1.48,
+    "average_speed_kmh": 50.8,
+    "shoreline_coverage": {
+      "within_500m": 0.234,
+      "within_1km": 0.386,
+      "median_gap_m": 1512,
+      "shore_points": 736
+    },
+    "route_near_sea": {
+      "share_within_100m": 0.007,
+      "share_within_500m": 0.296,
+      "share_within_1km": 0.423,
+      "mean_distance_m": 1662
+    },
+    "km_by_road_class": {
+      "secondary": 25.22,
+      "tertiary": 14.85,
+      "unclassified": 13.3,
+      "residential": 11.21,
+      "primary": 10.59,
+      "service": 0.33
+    },
+    "km_by_access_status": {
+      "public": 75.49
+    },
+    "ferry_crossings": 0,
+    "km_ferry": 0.0,
+    "km_unpaved": 0.0,
+    "km_surface_unknown": 8.08,
+    "inland_stretches": [
+      {
+        "km": 4.7,
+        "max_distance_m": 2544,
+        "roads": [
+          "Avenida das Comunidades Portuguesas",
+          "EM 1262",
+          "EN 125",
+          "Estrada da Praia da Luz",
+          "Rua Hospital S\u00e3o Jo\u00e3o de Deus"
+        ]
+      },
+      {
+        "km": 16.3,
+        "max_distance_m": 4538,
+        "roads": [
+          "EN 125",
+          "EN 268",
+          "Largo 1\u00b0 de Maio",
+          "Rua da Bica",
+          "Rua do Pinhal",
+          "Rua do Po\u00e7o"
+        ]
+      },
+      {
+        "km": 22.5,
+        "max_distance_m": 3810,
+        "roads": [
+          "Bairro Social S\u00edtio das Eiras",
+          "EN 268",
+          "ER 268",
+          "Rua de Santa F\u00e9",
+          "Rua do Po\u00e7o"
+        ]
+      }
+    ],
+    "osm_ways": 256,
+    "snap_distance_m": {
+      "start": 43,
+      "end": 23
+    },
+    "spec": {
+      "name": "coastal_paved_land",
+      "mode": "coastal",
+      "surface": "paved",
+      "ferry": false,
+      "allowed": [
+        "confirmed",
+        "public"
+      ]
+    },
+    "stops": 12
+  },
+  "coastal_paved_ferry": {
+    "variant": "coastal_paved_ferry",
+    "length_km": 75.5,
+    "riding_time_h": 1.48,
+    "average_speed_kmh": 50.8,
+    "shoreline_coverage": {
+      "within_500m": 0.234,
+      "within_1km": 0.386,
+      "median_gap_m": 1512,
+      "shore_points": 736
+    },
+    "route_near_sea": {
+      "share_within_100m": 0.007,
+      "share_within_500m": 0.296,
+      "share_within_1km": 0.423,
+      "mean_distance_m": 1662
+    },
+    "km_by_road_class": {
+      "secondary": 25.22,
+      "tertiary": 14.85,
+      "unclassified": 13.3,
+      "residential": 11.21,
+      "primary": 10.59,
+      "service": 0.33
+    },
+    "km_by_access_status": {
+      "public": 75.49
+    },
+    "ferry_crossings": 0,
+    "km_ferry": 0.0,
+    "km_unpaved": 0.0,
+    "km_surface_unknown": 8.08,
+    "inland_stretches": [
+      {
+        "km": 4.7,
+        "max_distance_m": 2544,
+        "roads": [
+          "Avenida das Comunidades Portuguesas",
+          "EM 1262",
+          "EN 125",
+          "Estrada da Praia da Luz",
+          "Rua Hospital S\u00e3o Jo\u00e3o de Deus"
+        ]
+      },
+      {
+        "km": 16.3,
+        "max_distance_m": 4538,
+        "roads": [
+          "EN 125",
+          "EN 268",
+          "Largo 1\u00b0 de Maio",
+          "Rua da Bica",
+          "Rua do Pinhal",
+          "Rua do Po\u00e7o"
+        ]
+      },
+      {
+        "km": 22.5,
+        "max_distance_m": 3810,
+        "roads": [
+          "Bairro Social S\u00edtio das Eiras",
+          "EN 268",
+          "ER 268",
+          "Rua de Santa F\u00e9",
+          "Rua do Po\u00e7o"
+        ]
+      }
+    ],
+    "osm_ways": 256,
+    "snap_distance_m": {
+      "start": 43,
+      "end": 23
+    },
+    "spec": {
+      "name": "coastal_paved_ferry",
+      "mode": "coastal",
+      "surface": "paved",
+      "ferry": true,
+      "allowed": [
+        "confirmed",
+        "public"
+      ]
+    },
+    "same_as": "coastal_paved_land"
+  },
+  "coastal_gravel_land": {
+    "variant": "coastal_gravel_land",
+    "length_km": 74.9,
+    "riding_time_h": 1.69,
+    "average_speed_kmh": 44.3,
+    "shoreline_coverage": {
+      "within_500m": 0.254,
+      "within_1km": 0.448,
+      "median_gap_m": 1261,
+      "shore_points": 736
+    },
+    "route_near_sea": {
+      "share_within_100m": 0.005,
+      "share_within_500m": 0.266,
+      "share_within_1km": 0.444,
+      "mean_distance_m": 1589
+    },
+    "km_by_road_class": {
+      "secondary": 21.87,
+      "tertiary": 15.69,
+      "unclassified": 14.16,
+      "residential": 11.15,
+      "primary": 9.43,
+      "service": 2.55
+    },
+    "km_by_access_status": {
+      "public": 74.85
+    },
+    "ferry_crossings": 0,
+    "km_ferry": 0.0,
+    "km_unpaved": 7.15,
+    "km_surface_unknown": 8.58,
+    "inland_stretches": [
+      {
+        "km": 2.9,
+        "max_distance_m": 1685,
+        "roads": [
+          "Avenida Atl\u00e2ntico",
+          "Estrada da Praia da Luz"
+        ]
+      },
+      {
+        "km": 16.0,
+        "max_distance_m": 4538,
+        "roads": [
+          "EN 125",
+          "EN 268",
+          "Largo 1\u00b0 de Maio",
+          "Rua do Po\u00e7o"
+        ]
+      },
+      {
+        "km": 22.7,
+        "max_distance_m": 3801,
+        "roads": [
+          "Bairro Social S\u00edtio das Eiras",
+          "ER 268",
+          "Rua de Santa F\u00e9"
+        ]
+      }
+    ],
+    "osm_ways": 270,
+    "snap_distance_m": {
+      "start": 43,
+      "end": 23
+    },
+    "spec": {
+      "name": "coastal_gravel_land",
+      "mode": "coastal",
+      "surface": "gravel",
+      "ferry": false,
+      "allowed": [
+        "confirmed",
+        "public"
+      ]
+    },
+    "stops": 12
+  },
+  "coastal_gravel_ferry": {
+    "variant": "coastal_gravel_ferry",
+    "length_km": 74.9,
+    "riding_time_h": 1.69,
+    "average_speed_kmh": 44.3,
+    "shoreline_coverage": {
+      "within_500m": 0.254,
+      "within_1km": 0.448,
+      "median_gap_m": 1261,
+      "shore_points": 736
+    },
+    "route_near_sea": {
+      "share_within_100m": 0.005,
+      "share_within_500m": 0.266,
+      "share_within_1km": 0.444,
+      "mean_distance_m": 1589
+    },
+    "km_by_road_class": {
+      "secondary": 21.87,
+      "tertiary": 15.69,
+      "unclassified": 14.16,
+      "residential": 11.15,
+      "primary": 9.43,
+      "service": 2.55
+    },
+    "km_by_access_status": {
+      "public": 74.85
+    },
+    "ferry_crossings": 0,
+    "km_ferry": 0.0,
+    "km_unpaved": 7.15,
+    "km_surface_unknown": 8.58,
+    "inland_stretches": [
+      {
+        "km": 2.9,
+        "max_distance_m": 1685,
+        "roads": [
+          "Avenida Atl\u00e2ntico",
+          "Estrada da Praia da Luz"
+        ]
+      },
+      {
+        "km": 16.0,
+        "max_distance_m": 4538,
+        "roads": [
+          "EN 125",
+          "EN 268",
+          "Largo 1\u00b0 de Maio",
+          "Rua do Po\u00e7o"
+        ]
+      },
+      {
+        "km": 22.7,
+        "max_distance_m": 3801,
+        "roads": [
+          "Bairro Social S\u00edtio das Eiras",
+          "ER 268",
+          "Rua de Santa F\u00e9"
+        ]
+      }
+    ],
+    "osm_ways": 270,
+    "snap_distance_m": {
+      "start": 43,
+      "end": 23
+    },
+    "spec": {
+      "name": "coastal_gravel_ferry",
+      "mode": "coastal",
+      "surface": "gravel",
+      "ferry": true,
+      "allowed": [
+        "confirmed",
+        "public"
+      ]
+    },
+    "same_as": "coastal_gravel_land"
+  },
+  "exploration": {
+    "variant": "exploration",
+    "length_km": 95.1,
+    "riding_time_h": 6.1,
+    "average_speed_kmh": 15.6,
+    "shoreline_coverage": {
+      "within_500m": 0.463,
+      "within_1km": 0.817,
+      "median_gap_m": 549,
+      "shore_points": 736
+    },
+    "route_near_sea": {
+      "share_within_100m": 0.008,
+      "share_within_500m": 0.354,
+      "share_within_1km": 0.678,
+      "mean_distance_m": 882
+    },
+    "km_by_road_class": {
+      "track": 37.78,
+      "tertiary": 15.15,
+      "unclassified": 14.97,
+      "service": 9.66,
+      "residential": 9.15,
+      "secondary": 7.84,
+      "primary": 0.6
+    },
+    "km_by_access_status": {
+      "public": 57.37,
+      "unverified": 37.04,
+      "confirmed": 0.74
+    },
+    "ferry_crossings": 0,
+    "km_ferry": 0.0,
+    "km_unpaved": 51.71,
+    "km_surface_unknown": 9.05,
+    "inland_stretches": [
+      {
+        "km": 2.3,
+        "max_distance_m": 1787,
+        "roads": [
+          "Avenida Atl\u00e2ntico",
+          "Estrada da Praia da Luz"
+        ]
+      },
+      {
+        "km": 1.7,
+        "max_distance_m": 1455,
+        "roads": [
+          "Largo 1\u00b0 de Maio",
+          "Quintal das Cruzes",
+          "Rua do Rossio"
+        ]
+      },
+      {
+        "km": 0.5,
+        "max_distance_m": 1038,
+        "roads": []
+      },
+      {
+        "km": 2.6,
+        "max_distance_m": 1981,
+        "roads": []
+      },
+      {
+        "km": 6.1,
+        "max_distance_m": 3074,
+        "roads": [
+          "EN 268"
+        ]
+      },
+      {
+        "km": 3.6,
+        "max_distance_m": 2354,
+        "roads": []
+      },
+      {
+        "km": 6.3,
+        "max_distance_m": 2552,
+        "roads": []
+      },
+      {
+        "km": 2.6,
+        "max_distance_m": 2070,
+        "roads": []
+      },
+      {
+        "km": 3.4,
+        "max_distance_m": 2345,
+        "roads": []
+      },
+      {
+        "km": 1.4,
+        "max_distance_m": 1612,
+        "roads": [
+          "ER 268"
+        ]
+      }
+    ],
+    "osm_ways": 323,
+    "snap_distance_m": {
+      "start": 43,
+      "end": 23
+    },
+    "spec": {
+      "name": "exploration",
+      "mode": "coastal",
+      "surface": "gravel",
+      "ferry": false,
+      "allowed": [
+        "confirmed",
+        "public",
+        "unverified"
+      ]
+    }
+  },
+  "settings": {
+    "estuary_width_m": 400,
+    "coast_scale_m": 150,
+    "coast_penalty_cap_m": 60000,
+    "shore_sample_spacing_m": 100,
+    "reuse_penalty": 30,
+    "via_snap_max_m": 2000,
+    "paved_only_unpaved_penalty": 1000,
+    "ferry_fixed_cost": 30000,
+    "ferry_cost_per_m": 3.0,
+    "ferry_wait_h": 0.5,
+    "ferry_link_max_m": 1000,
+    "ferry_terminal_radius_m": 150
+  },
+  "benchmark": {
+    "id": "portugal-sagres",
+    "name": "Lagos to Carrapateira via Sagres and Cabo de S\u00e3o Vicente",
+    "start": {
+      "name": "Lagos",
+      "lat": 37.1028,
+      "lon": -8.673
+    },
+    "end": {
+      "name": "Carrapateira",
+      "lat": 37.193,
+      "lon": -8.89
+    },
+    "reference": null
+  }
+}

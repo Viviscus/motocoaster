@@ -3,7 +3,7 @@
     "variant": "standard",
     "length_km": 88.2,
     "riding_time_h": 1.03,
-    "average_speed_kmh": 85.9,
+    "average_speed_kmh": 85.8,
     "shoreline_coverage": {
       "within_500m": 0.017,
       "within_1km": 0.055,
@@ -11,27 +11,26 @@
       "shore_points": 1339
     },
     "route_near_sea": {
-      "share_within_100m": 0.003,
+      "share_within_100m": 0.0,
       "share_within_500m": 0.025,
-      "share_within_1km": 0.086,
-      "mean_distance_m": 5280
+      "share_within_1km": 0.087,
+      "mean_distance_m": 5279
     },
     "km_by_road_class": {
       "motorway": 49.68,
       "secondary": 27.89,
       "trunk": 6.57,
-      "primary": 3.21,
-      "service": 0.46,
-      "tertiary": 0.28,
-      "residential": 0.06
+      "primary": 3.47,
+      "service": 0.47,
+      "residential": 0.13
     },
     "km_by_access_status": {
-      "public": 88.15
+      "public": 88.2
     },
     "ferry_crossings": 0,
     "km_ferry": 0.0,
     "km_unpaved": 0.0,
-    "km_surface_unknown": 25.7,
+    "km_surface_unknown": 25.74,
     "inland_stretches": [
       {
         "km": 65.0,
@@ -64,7 +63,7 @@
         ]
       }
     ],
-    "osm_ways": 152,
+    "osm_ways": 150,
     "snap_distance_m": {
       "start": 20,
       "end": 626
@@ -85,7 +84,7 @@
     "variant": "coastal_paved_land",
     "length_km": 86.3,
     "riding_time_h": 1.41,
-    "average_speed_kmh": 61.3,
+    "average_speed_kmh": 61.1,
     "shoreline_coverage": {
       "within_500m": 0.04,
       "within_1km": 0.119,
@@ -101,10 +100,10 @@
     "km_by_road_class": {
       "trunk": 30.44,
       "secondary": 22.12,
-      "primary": 13.44,
-      "residential": 9.88,
-      "tertiary": 7.48,
-      "unclassified": 2.14,
+      "primary": 13.19,
+      "residential": 9.81,
+      "tertiary": 7.24,
+      "unclassified": 2.72,
       "service": 0.75
     },
     "km_by_access_status": {
@@ -185,7 +184,7 @@
         ]
       }
     ],
-    "osm_ways": 209,
+    "osm_ways": 206,
     "snap_distance_m": {
       "start": 20,
       "end": 626
@@ -205,8 +204,8 @@
   "coastal_paved_ferry": {
     "variant": "coastal_paved_ferry",
     "length_km": 19.7,
-    "riding_time_h": 1.2,
-    "average_speed_kmh": 16.4,
+    "riding_time_h": 1.21,
+    "average_speed_kmh": 16.3,
     "shoreline_coverage": {
       "within_500m": 0.096,
       "within_1km": 0.227,
@@ -214,7 +213,7 @@
       "shore_points": 1339
     },
     "route_near_sea": {
-      "share_within_100m": 0.104,
+      "share_within_100m": 0.105,
       "share_within_500m": 0.799,
       "share_within_1km": 1.0,
       "mean_distance_m": 295
@@ -223,13 +222,11 @@
       "secondary": 11.2,
       "ferry": 6.68,
       "service": 1.27,
-      "tertiary": 0.24,
-      "ferry_link": 0.11,
-      "primary": 0.1,
-      "residential": 0.06
+      "residential": 0.41,
+      "ferry_link": 0.11
     },
     "km_by_access_status": {
-      "public": 19.66
+      "public": 19.67
     },
     "ferry_crossings": 1,
     "km_ferry": 6.68,
@@ -257,7 +254,7 @@
     "variant": "coastal_gravel_land",
     "length_km": 86.3,
     "riding_time_h": 1.41,
-    "average_speed_kmh": 61.3,
+    "average_speed_kmh": 61.1,
     "shoreline_coverage": {
       "within_500m": 0.04,
       "within_1km": 0.119,
@@ -273,10 +270,10 @@
     "km_by_road_class": {
       "trunk": 30.44,
       "secondary": 22.12,
-      "primary": 13.44,
-      "residential": 9.88,
-      "tertiary": 7.48,
-      "unclassified": 2.14,
+      "primary": 13.19,
+      "residential": 9.81,
+      "tertiary": 7.24,
+      "unclassified": 2.72,
       "service": 0.75
     },
     "km_by_access_status": {
@@ -357,7 +354,7 @@
         ]
       }
     ],
-    "osm_ways": 209,
+    "osm_ways": 206,
     "snap_distance_m": {
       "start": 20,
       "end": 626
@@ -376,39 +373,37 @@
   },
   "coastal_gravel_ferry": {
     "variant": "coastal_gravel_ferry",
-    "length_km": 19.7,
-    "riding_time_h": 1.2,
-    "average_speed_kmh": 16.4,
+    "length_km": 20.2,
+    "riding_time_h": 1.31,
+    "average_speed_kmh": 15.4,
     "shoreline_coverage": {
-      "within_500m": 0.096,
-      "within_1km": 0.227,
+      "within_500m": 0.103,
+      "within_1km": 0.226,
       "median_gap_m": 6605,
       "shore_points": 1339
     },
     "route_near_sea": {
-      "share_within_100m": 0.104,
-      "share_within_500m": 0.799,
+      "share_within_100m": 0.101,
+      "share_within_500m": 0.822,
       "share_within_1km": 1.0,
-      "mean_distance_m": 295
+      "mean_distance_m": 292
     },
     "km_by_road_class": {
-      "secondary": 11.2,
+      "secondary": 10.06,
       "ferry": 6.68,
-      "service": 1.27,
-      "tertiary": 0.24,
-      "ferry_link": 0.11,
-      "primary": 0.1,
-      "residential": 0.06
+      "service": 2.9,
+      "residential": 0.41,
+      "ferry_link": 0.11
     },
     "km_by_access_status": {
-      "public": 19.66
+      "public": 20.15
     },
     "ferry_crossings": 1,
     "km_ferry": 6.68,
-    "km_unpaved": 0.0,
-    "km_surface_unknown": 6.93,
+    "km_unpaved": 1.07,
+    "km_surface_unknown": 7.48,
     "inland_stretches": [],
-    "osm_ways": 31,
+    "osm_ways": 37,
     "snap_distance_m": {
       "start": 20,
       "end": 626
@@ -445,12 +440,12 @@
     "km_by_road_class": {
       "track": 52.85,
       "trunk": 15.78,
-      "primary": 13.29,
+      "primary": 13.04,
       "secondary": 8.74,
-      "residential": 7.41,
-      "tertiary": 7.19,
+      "residential": 7.34,
+      "tertiary": 6.95,
       "service": 1.66,
-      "unclassified": 0.57
+      "unclassified": 1.14
     },
     "km_by_access_status": {
       "public": 54.61,
@@ -519,7 +514,7 @@
         ]
       }
     ],
-    "osm_ways": 267,
+    "osm_ways": 265,
     "snap_distance_m": {
       "start": 20,
       "end": 626
