@@ -532,6 +532,8 @@
     "coast_scale_m": 150,
     "coast_penalty_cap_m": 60000,
     "shore_sample_spacing_m": 100,
+    "reuse_penalty": 30,
+    "via_snap_max_m": 2000,
     "paved_only_unpaved_penalty": 1000,
     "ferry_fixed_cost": 30000,
     "ferry_cost_per_m": 3.0,
