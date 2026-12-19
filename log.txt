@@ -1,0 +1,45 @@
+== window 20: Porto (Foz do Douro) to Vila do Conde
+  [   0.0 s] loaded 225925 ways
+  [   4.5 s] shoreline
+  ferry Melres - Lomba: not for motor vehicles
+  ferry Cais do Ouro – Afurada: not for motor vehicles
+  ferry Cais da Estiva - Cais do Choupelo: not for motor vehicles
+  [  28.1 s] graph 943640 nodes, 1804112 edges
+  [  53.9 s] 467 possible stops
+  [  58.3 s] route standard
+standard                 28.1 km   0.3 h  coverage 500m 13%  1km 21%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  61.6 s] route coastal_paved_land
+coastal_paved_land       31.0 km   0.7 h  coverage 500m 69%  1km 87%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  65.1 s] route coastal_paved_ferry
+coastal_paved_ferry      31.0 km   0.7 h  coverage 500m 69%  1km 87%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  68.3 s] route coastal_gravel_land
+coastal_gravel_land      31.1 km   0.7 h  coverage 500m 69%  1km 87%  unpaved 0.3 km  ferries 0  unverified 0.0 km
+  [  71.8 s] route coastal_gravel_ferry
+coastal_gravel_ferry     31.1 km   0.7 h  coverage 500m 69%  1km 87%  unpaved 0.3 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  75.2 s] route exploration
+exploration              31.1 km   0.7 h  coverage 500m 69%  1km 87%  unpaved 0.3 km  ferries 0  unverified 0.0 km
+ok: window 20
+	Command being timed: "python engine/build_region.py window regions/portugal/config.json work/portugal 20"
+	User time (seconds): 79.03
+	System time (seconds): 2.07
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:21.63
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 4938500
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 1290641
+	Voluntary context switches: 468
+	Involuntary context switches: 1423
+	Swaps: 0
+	File system inputs: 952
+	File system outputs: 3496
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
