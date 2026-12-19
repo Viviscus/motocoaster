@@ -1,0 +1,23 @@
+{
+ "id": "spain-north",
+ "name": "Spain north coast: Caminha to Hondarribia",
+ "start": {
+  "name": "Caminha",
+  "lat": 41.8745,
+  "lon": -8.8381,
+  "area": "Rías Baixas"
+ },
+ "end": {
+  "name": "Hondarribia",
+  "lat": 43.368,
+  "lon": -1.793,
+  "area": "Basque Coast"
+ },
+ "projected_crs": "EPSG:25830",
+ "bbox": {
+  "south": 41.4745,
+  "north": 44.14,
+  "west": -9.863999999999999,
+  "east": -1.193
+ }
+}

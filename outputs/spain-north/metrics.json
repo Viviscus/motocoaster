@@ -1,0 +1,350 @@
+{
+ "standard": {
+  "variant": "standard",
+  "length_km": 1441.2,
+  "riding_time_h": 19.39,
+  "average_speed_kmh": 74.3,
+  "shoreline_coverage": {
+   "within_500m": 0.168,
+   "within_1km": 0.31,
+   "shore_points": 18046
+  },
+  "km_unpaved": 7.5,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 1441.5
+  },
+  "stops": 855
+ },
+ "coastal_paved_land": {
+  "variant": "coastal_paved_land",
+  "length_km": 1818.2,
+  "riding_time_h": 39.26,
+  "average_speed_kmh": 46.3,
+  "shoreline_coverage": {
+   "within_500m": 0.384,
+   "within_1km": 0.65,
+   "shore_points": 18046
+  },
+  "km_unpaved": 0.0,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 1817.9
+  },
+  "stops": 1047
+ },
+ "coastal_paved_ferry": {
+  "variant": "coastal_paved_ferry",
+  "length_km": 1818.2,
+  "riding_time_h": 39.26,
+  "average_speed_kmh": 46.3,
+  "shoreline_coverage": {
+   "within_500m": 0.384,
+   "within_1km": 0.65,
+   "shore_points": 18046
+  },
+  "km_unpaved": 0.0,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 1817.9
+  },
+  "same_as": "coastal_paved_land",
+  "stops": 1047
+ },
+ "coastal_gravel_land": {
+  "variant": "coastal_gravel_land",
+  "length_km": 1833.5,
+  "riding_time_h": 41.63,
+  "average_speed_kmh": 44.0,
+  "shoreline_coverage": {
+   "within_500m": 0.4,
+   "within_1km": 0.666,
+   "shore_points": 18046
+  },
+  "km_unpaved": 38.8,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 1817.7,
+   "confirmed": 15.5
+  },
+  "stops": 1048,
+  "inland_stretches": [
+   {
+    "km": 28.7,
+    "max_distance_m": 6841,
+    "roads": [
+     "Suances to Santander",
+     "A-67",
+     "Barrio El Cabezón",
+     "Barrio El Callejo",
+     "Barrio El Pino"
+    ]
+   },
+   {
+    "km": 27.6,
+    "max_distance_m": 12025,
+    "roads": [
+     "Caminha to A Guarda",
+     "Avenida Manuel Xavier",
+     "Avenida Pablo Piedra",
+     "Avenida de Ordóñez",
+     "Avenida de Tominho"
+    ]
+   },
+   {
+    "km": 21.0,
+    "max_distance_m": 5824,
+    "roads": [
+     "Cariño to O Vicedo",
+     "AC-862",
+     "DP-6118",
+     "DP-6121",
+     "DP-6122"
+    ]
+   },
+   {
+    "km": 18.1,
+    "max_distance_m": 8708,
+    "roads": [
+     "Bermeo to Lekeitio",
+     "BI-2238",
+     "BI-3215",
+     "BI-3223",
+     "Gernika - Lekeitio errepidea"
+    ]
+   },
+   {
+    "km": 15.4,
+    "max_distance_m": 3284,
+    "roads": [
+     "Laxe to Malpica",
+     "AC-424",
+     "AC-429",
+     "DP-1406",
+     "DP-6801"
+    ]
+   },
+   {
+    "km": 12.4,
+    "max_distance_m": 3787,
+    "roads": [
+     "Cee to Laxe",
+     "Estrada ao Faro de Touriñán"
+    ]
+   },
+   {
+    "km": 12.3,
+    "max_distance_m": 3854,
+    "roads": [
+     "Santander to Santoña",
+     "Avenida de Cuberris",
+     "Barrio El Convento",
+     "Barrio Sarranejo",
+     "Barrio de El Convento"
+    ]
+   },
+   {
+    "km": 12.0,
+    "max_distance_m": 3991,
+    "roads": [
+     "Santoña to Laredo",
+     "Barrio Rueda",
+     "CA-241",
+     "Calle Camino del Río",
+     "Calle Duque de Santoña"
+    ]
+   },
+   {
+    "km": 11.6,
+    "max_distance_m": 4169,
+    "roads": [
+     "Cee to Laxe",
+     "AC-433",
+     "DP-1601",
+     "DP-1602"
+    ]
+   },
+   {
+    "km": 11.6,
+    "max_distance_m": 2420,
+    "roads": [
+     "Laredo to Castro Urdiales",
+     "A-8",
+     "CA-501",
+     "N-634"
+    ]
+   },
+   {
+    "km": 11.2,
+    "max_distance_m": 2504,
+    "roads": [
+     "Donostia / San Sebastián to Hondarribia",
+     "Akartegi auzoa",
+     "GI-3440",
+     "Gornutz-Montaña auzoa"
+    ]
+   },
+   {
+    "km": 11.0,
+    "max_distance_m": 3665,
+    "roads": [
+     "Gijón to Villaviciosa",
+     "AS-256",
+     "VV-3",
+     "VV-4"
+    ]
+   },
+   {
+    "km": 9.7,
+    "max_distance_m": 7290,
+    "roads": [
+     "Villaviciosa to Ribadesella",
+     "AS-380",
+     "Avenida del Deporte",
+     "Calle Les Caleyes",
+     "Calle Nicolás Rivero"
+    ]
+   },
+   {
+    "km": 9.1,
+    "max_distance_m": 2943,
+    "roads": [
+     "Ferrol to Cedeira",
+     "Camiño da Calliqueira",
+     "Camiño da Cruz de Pernas",
+     "Camiño da Pedreira",
+     "Camiño da Pedreira de Abaixo"
+    ]
+   },
+   {
+    "km": 8.5,
+    "max_distance_m": 2188,
+    "roads": [
+     "Malpica to A Coruña",
+     "AC-418"
+    ]
+   },
+   {
+    "km": 8.5,
+    "max_distance_m": 3457,
+    "roads": [
+     "Foz to Ribadeo",
+     "Avenida de Asturias",
+     "Estrada Xeral Mañente",
+     "Estrada de Vilar á N-634",
+     "LU-P-0601"
+    ]
+   },
+   {
+    "km": 8.0,
+    "max_distance_m": 3123,
+    "roads": [
+     "Cudillero to Avilés",
+     "AS-318",
+     "CT-1"
+    ]
+   },
+   {
+    "km": 7.9,
+    "max_distance_m": 1972,
+    "roads": [
+     "Luarca to Cudillero",
+     "CU-6",
+     "CU-8",
+     "Camino de la pedregosa",
+     "Camín de Las Pedregosas"
+    ]
+   },
+   {
+    "km": 7.8,
+    "max_distance_m": 3718,
+    "roads": [
+     "Cee to Laxe",
+     "AC-432",
+     "Camiño do Campo Turco",
+     "DP-1603",
+     "Estrada de Leis"
+    ]
+   },
+   {
+    "km": 7.8,
+    "max_distance_m": 2444,
+    "roads": [
+     "Lekeitio to Zumaia",
+     "Egia auzoa",
+     "Elorriaga auzoa",
+     "GI-3210",
+     "Itsaspe auzoa"
+    ]
+   }
+  ]
+ },
+ "coastal_gravel_ferry": {
+  "variant": "coastal_gravel_ferry",
+  "length_km": 1833.5,
+  "riding_time_h": 41.63,
+  "average_speed_kmh": 44.0,
+  "shoreline_coverage": {
+   "within_500m": 0.4,
+   "within_1km": 0.666,
+   "shore_points": 18046
+  },
+  "km_unpaved": 38.8,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 1817.7,
+   "confirmed": 15.5
+  },
+  "same_as": "coastal_gravel_land",
+  "stops": 1048
+ },
+ "exploration": {
+  "variant": "exploration",
+  "length_km": 1922.0,
+  "riding_time_h": 71.81,
+  "average_speed_kmh": 26.8,
+  "shoreline_coverage": {
+   "within_500m": 0.496,
+   "within_1km": 0.747,
+   "shore_points": 18046
+  },
+  "km_unpaved": 329.4,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 1602.0,
+   "unverified": 292.7,
+   "confirmed": 27.2
+  }
+ },
+ "settings": {
+  "shore_sample_spacing_m": 100
+ },
+ "windows": {
+  "total": 47,
+  "computed": 47,
+  "failed": []
+ },
+ "benchmark": {
+  "id": "spain-north",
+  "name": "Spain north coast: Caminha to Hondarribia",
+  "start": {
+   "name": "Caminha",
+   "lat": 41.8745,
+   "lon": -8.8381,
+   "area": "Rías Baixas"
+  },
+  "end": {
+   "name": "Hondarribia",
+   "lat": 43.368,
+   "lon": -1.793,
+   "area": "Basque Coast"
+  },
+  "projected_crs": "EPSG:25830",
+  "bbox": {
+   "south": 41.4745,
+   "north": 44.14,
+   "west": -9.863999999999999,
+   "east": -1.193
+  }
+ }
+}
