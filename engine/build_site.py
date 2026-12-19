@@ -30,8 +30,9 @@ def main():
             "h": [round(x, 3) for x in L["h"]],
             "ferry": L["ferry_ends"],
             "unpaved": [round(x, 2) for x in L.get("unpaved_km", [0] * len(L["km"]))],
-            "stops": [{"name": s["name"], "place": s["place"], "i": s["idx"], "conn_m": s["conn_m"],
-                       "conn": [[round(c[0], 5), round(c[1], 5)] for c in s["conn"]]} for s in L["stops"]],
+            "stops": [dict({"name": s["name"], "place": s["place"], "i": s["idx"], "conn_m": s["conn_m"],
+                            "conn": [[round(c[0], 5), round(c[1], 5)] for c in s["conn"]]},
+                           **({"note": s["note"]} if s.get("note") else {})) for s in L["stops"]],
         }
     os.makedirs(site_data, exist_ok=True)
     path = os.path.join(site_data, f"{cfg['id']}.json")

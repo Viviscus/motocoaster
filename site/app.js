@@ -47,14 +47,16 @@ function drawStops() {
   const v = version();
   v.stops.forEach((s, k) => {
     const small = s.place === 'hamlet' || s.place === 'village';
-    const icon = L.divIcon({className: '', html: `<div class="stop${small ? ' small' : ''}"></div>`, iconSize: small ? [9, 9] : [12, 12]});
+    const icon = s.place === 'extreme'
+      ? L.divIcon({className: '', html: '<div class="stop extreme"></div>', iconSize: [16, 16]})
+      : L.divIcon({className: '', html: `<div class="stop${small ? ' small' : ''}"></div>`, iconSize: small ? [9, 9] : [12, 12]});
     const m = L.marker(ll(s.conn[0]), {icon, title: s.name, keyboard: false});
     m.bindTooltip(s.name, {direction: 'top', offset: [0, -6]});
     m.bindPopup(() => {
       const box = document.createElement('div');
       const b = document.createElement('b'); b.textContent = s.name; box.append(b);
       const t = document.createElement('span');
-      t.textContent = s.conn_m > 150 ? `${(s.conn_m / 1000).toFixed(1)} km by road from the coastal route` : 'On the coastal route';
+      t.textContent = s.note ? s.note : s.conn_m > 150 ? `${(s.conn_m / 1000).toFixed(1)} km by road from the coastal route` : 'On the coastal route';
       box.append(t);
       const bx = document.createElement('div'); bx.className = 'popbtns';
       for (const [label, which] of [['Start here', 'a'], ['End here', 'z']]) {
@@ -154,8 +156,9 @@ function fillSelects(keepNames) {
   const st = version().stops;
   const opts = st.map((s, k) => `<option value="${k}"></option>`).join('');
   el.from.innerHTML = opts; el.to.innerHTML = opts;
-  [...el.from.options].forEach((o, k) => { o.textContent = st[k].name; });
-  [...el.to.options].forEach((o, k) => { o.textContent = st[k].name; });
+  const label = s => s.note ? `${s.name} (${s.note.split(' point')[0].toLowerCase()} point)` : s.name;
+  [...el.from.options].forEach((o, k) => { o.textContent = label(st[k]); });
+  [...el.to.options].forEach((o, k) => { o.textContent = label(st[k]); });
   const find = n => st.findIndex(s => s.name === n);
   const ia = keepNames ? find(keepNames[0]) : -1, iz = keepNames ? find(keepNames[1]) : -1;
   state.a = ia >= 0 ? ia : 0;

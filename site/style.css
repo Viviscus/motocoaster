@@ -74,6 +74,7 @@ button.ghost:hover { border-color: var(--ink); }
 
 /* ---------- map marks */
 .stop { width: 12px; height: 12px; border-radius: 50%; background: var(--paper); border: 2.5px solid var(--ink); }
+.stop.extreme { width: 16px; height: 16px; border-radius: 3px; background: var(--marking); border: 2.5px solid var(--ink); transform: rotate(45deg); }
 .stop.small { width: 9px; height: 9px; border-width: 2px; }
 .endpin { width: 30px; height: 30px; border-radius: 50%; background: var(--ink); color: var(--marking); font: 800 15px/30px Overpass, sans-serif; text-align: center; border: 2px solid var(--paper); box-shadow: 0 2px 6px rgb(15 47 69 / .35); }
 .endpin.b { background: var(--marking); color: var(--ink); }
