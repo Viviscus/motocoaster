@@ -96,6 +96,13 @@ def main():
             region["versions"][v] = {"same_as": m["same_as"]}
             continue
         L = lines[v]
+        for st in L["stops"]:
+            if st["place"] == "extreme":  # map names are sometimes lower case ("sa Galera grossa")
+                st["name"] = st["name"][:1].upper() + st["name"][1:]
+        if region_cfg.get("island") and L["stops"] and L["stops"][-1]["idx"] < len(L["coords"]) - 1:
+            # a round trip ends where it started: that town is a stop at both ends
+            first = L["stops"][0]
+            L["stops"].append(dict(first, name=f"{first['name']} (finish)", idx=len(L["coords"]) - 1))
         region["versions"][v] = {
             "coords": [[round(c[0], 5), round(c[1], 5)] for c in L["coords"]],
             "km": [round(x, 2) for x in L["km"]],
