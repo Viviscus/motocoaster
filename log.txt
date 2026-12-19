@@ -1,0 +1,47 @@
+== window 18: Costa Nova to Espinho
+  [   0.0 s] loaded 213435 ways
+  [   5.5 s] shoreline
+  ferry Forte da Barra - São Jacinto: motor vehicles, 24 boarding points
+  ferry Melres - Lomba: not for motor vehicles
+  ferry 1274658439: not for motor vehicles
+  ferry Cais do Ouro – Afurada: not for motor vehicles
+  ferry Cais da Estiva - Cais do Choupelo: not for motor vehicles
+  [  43.9 s] graph 1044988 nodes, 2009378 edges
+  [  73.0 s] 450 possible stops
+  [  81.5 s] route standard
+standard                 64.6 km   0.6 h  coverage 500m 6%  1km 10%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  90.2 s] route coastal_paved_land
+coastal_paved_land       77.6 km   1.8 h  coverage 500m 18%  1km 36%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  95.1 s] route coastal_paved_ferry
+coastal_paved_ferry      59.2 km   1.9 h  coverage 500m 21%  1km 44%  unpaved 0.0 km  ferries 1  unverified 0.0 km
+  [ 103.5 s] route coastal_gravel_land
+coastal_gravel_land      77.2 km   2.6 h  coverage 500m 19%  1km 36%  unpaved 11.4 km  ferries 0  unverified 0.0 km
+  [ 108.4 s] route coastal_gravel_ferry
+coastal_gravel_ferry     60.5 km   2.0 h  coverage 500m 22%  1km 44%  unpaved 1.7 km  ferries 1  unverified 0.0 km
+  [ 120.3 s] route exploration
+exploration              79.8 km   4.7 h  coverage 500m 42%  1km 56%  unpaved 31.1 km  ferries 0  unverified 22.1 km
+ok: window 18
+	Command being timed: "python engine/build_region.py window regions/portugal/config.json work/portugal 18"
+	User time (seconds): 120.74
+	System time (seconds): 4.94
+	Percent of CPU this job got: 98%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:08.18
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 6872396
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 114
+	Minor (reclaiming a frame) page faults: 2337763
+	Voluntary context switches: 1519
+	Involuntary context switches: 2706
+	Swaps: 0
+	File system inputs: 10352
+	File system outputs: 5424
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
