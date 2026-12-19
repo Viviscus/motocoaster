@@ -721,6 +721,8 @@ def main():
             if variant != "exploration":
                 lines[variant] = route_line(G, path, proj)
                 stops = find_stops(G, path, reach, proj)
+                extreme_names = {w["name"] for n, w in via_nodes if w.get("extreme")}
+                stops = [st for st in stops if st["name"] not in extreme_names]
                 for n, w in via_nodes:
                     if w.get("extreme") and n in path:
                         stops.append(dict(name=w["name"], place="extreme", note=w.get("note", ""), idx=path.index(n),
