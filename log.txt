@@ -1,0 +1,55 @@
+== window 13: Lisbon (Belém) to Cascais
+  [   0.0 s] loaded 162135 ways
+  95 km² of water behind road bridges does not count as sea
+  [  56.1 s] shoreline
+  ferry Cacilhas – Cais do Sodré: not for motor vehicles
+  ferry Seixal – Cais do Sodré: not for motor vehicles
+  ferry Trafaria – Porto Brandão: motor vehicles, 24 boarding points
+  ferry Barreiro – Terreiro do Paço: not for motor vehicles
+  ferry Montijo – Cais do Sodré: not for motor vehicles
+  ferry Porto Brandão – Belém: motor vehicles, 24 boarding points
+  ferry Seixal – Barreiro: not for motor vehicles
+  ferry Cais do Sodré – Barreiro: not for motor vehicles
+  ferry Trafaria – Pedrouços/Algés: not for motor vehicles
+  ferry Belém – Pedrouços/Algés: not for motor vehicles
+  ferry Porto Brandão – Pedrouços/Algés: not for motor vehicles
+  ferry Trafaria – Belém: not for motor vehicles
+  [  69.8 s] graph 464339 nodes, 802313 edges
+  [  82.6 s] 116 possible stops
+  [  86.3 s] route standard
+standard                 24.1 km   0.3 h  coverage 500m 35%  1km 40%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  88.5 s] route coastal_paved_land
+coastal_paved_land       22.5 km   0.3 h  coverage 500m 100%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  90.7 s] route coastal_paved_ferry
+coastal_paved_ferry      22.5 km   0.3 h  coverage 500m 100%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  92.9 s] route coastal_gravel_land
+coastal_gravel_land      22.5 km   0.3 h  coverage 500m 100%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  95.1 s] route coastal_gravel_ferry
+coastal_gravel_ferry     22.5 km   0.3 h  coverage 500m 100%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  97.3 s] route exploration
+exploration              22.5 km   0.3 h  coverage 500m 100%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 13
+	Command being timed: "python engine/build_region.py window regions/portugal/config.json work/portugal 13"
+	User time (seconds): 99.76
+	System time (seconds): 1.65
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:41.60
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 3002440
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 863103
+	Voluntary context switches: 274
+	Involuntary context switches: 1905
+	Swaps: 0
+	File system inputs: 952
+	File system outputs: 2520
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
