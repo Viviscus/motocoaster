@@ -1,0 +1,23 @@
+{
+ "id": "ibiza",
+ "name": "Ibiza: round trip from Eivissa",
+ "start": {
+  "name": "Eivissa",
+  "lat": 38.909,
+  "lon": 1.433,
+  "area": "Ibiza"
+ },
+ "end": {
+  "name": "Eivissa",
+  "lat": 38.909,
+  "lon": 1.433,
+  "area": "Ibiza"
+ },
+ "projected_crs": "EPSG:25831",
+ "bbox": {
+  "south": 38.479,
+  "north": 39.51,
+  "west": 0.6940000000000001,
+  "east": 2.194
+ }
+}

@@ -18,6 +18,15 @@
   "island": false
  },
  {
+  "id": "ibiza",
+  "name": "Ibiza",
+  "file": "ibiza.json",
+  "km": 183,
+  "stops": 35,
+  "updated": "2026-12-19",
+  "island": true
+ },
+ {
   "id": "mallorca",
   "name": "Mallorca",
   "file": "mallorca.json",

@@ -1,0 +1,258 @@
+{
+ "standard": {
+  "variant": "standard",
+  "length_km": 161.8,
+  "riding_time_h": 2.78,
+  "average_speed_kmh": 58.2,
+  "shoreline_coverage": {
+   "within_500m": 0.113,
+   "within_1km": 0.234,
+   "shore_points": 1697
+  },
+  "km_unpaved": 4.6,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 161.8
+  },
+  "stops": 30
+ },
+ "coastal_paved_land": {
+  "variant": "coastal_paved_land",
+  "length_km": 167.7,
+  "riding_time_h": 3.52,
+  "average_speed_kmh": 47.6,
+  "shoreline_coverage": {
+   "within_500m": 0.212,
+   "within_1km": 0.382,
+   "shore_points": 1697
+  },
+  "km_unpaved": 4.4,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 167.6
+  },
+  "stops": 35
+ },
+ "coastal_paved_ferry": {
+  "variant": "coastal_paved_ferry",
+  "length_km": 167.7,
+  "riding_time_h": 3.52,
+  "average_speed_kmh": 47.6,
+  "shoreline_coverage": {
+   "within_500m": 0.212,
+   "within_1km": 0.382,
+   "shore_points": 1697
+  },
+  "km_unpaved": 4.4,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 167.6
+  },
+  "same_as": "coastal_paved_land",
+  "stops": 35
+ },
+ "coastal_gravel_land": {
+  "variant": "coastal_gravel_land",
+  "length_km": 183.4,
+  "riding_time_h": 5.33,
+  "average_speed_kmh": 34.4,
+  "shoreline_coverage": {
+   "within_500m": 0.251,
+   "within_1km": 0.434,
+   "shore_points": 1697
+  },
+  "km_unpaved": 23.1,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 173.1,
+   "confirmed": 10.2
+  },
+  "stops": 35,
+  "inland_stretches": [
+   {
+    "km": 11.8,
+    "max_distance_m": 2621,
+    "roads": [
+     "Port de Sant Miquel to Sant Antoni de Portmany",
+     "Camí de Dalt",
+     "Camí de Rubió",
+     "Camí de San Gelabert",
+     "Camí de sa Talaia"
+    ]
+   },
+   {
+    "km": 10.7,
+    "max_distance_m": 3497,
+    "roads": [
+     "Cala de Sant Vicent to Portinatx",
+     "Carretera Vella de Portinatx",
+     "EI-321"
+    ]
+   },
+   {
+    "km": 9.4,
+    "max_distance_m": 3465,
+    "roads": [
+     "Portinatx to Port de Sant Miquel",
+     "Carretera de Benirras",
+     "EI-300",
+     "EI-341"
+    ]
+   },
+   {
+    "km": 6.5,
+    "max_distance_m": 2517,
+    "roads": [
+     "Port de Sant Miquel to Sant Antoni de Portmany",
+     "Camí de San Gelabert",
+     "Carrer de Can Germà",
+     "Carrer de sa Serena",
+     "EI-651"
+    ]
+   },
+   {
+    "km": 6.3,
+    "max_distance_m": 2844,
+    "roads": [
+     "Eivissa to Santa Eulària des Riu",
+     "Avinguda del Golf",
+     "Avinguda del Mar",
+     "Carrer de Can Ros",
+     "Carrer de Paris"
+    ]
+   },
+   {
+    "km": 6.1,
+    "max_distance_m": 2305,
+    "roads": [
+     "Sant Josep de sa Talaia to Sant Jordi de ses Salines",
+     "A Cala Carbó",
+     "A Ctra. Port Roig",
+     "Camí de Cala Jondal",
+     "Camí de Cubells"
+    ]
+   },
+   {
+    "km": 5.4,
+    "max_distance_m": 5073,
+    "roads": [
+     "Sant Josep de sa Talaia to Sant Jordi de ses Salines",
+     "Camí de Cap des Salt",
+     "Camí de ses Creus",
+     "Carrer de Can Bernat Toni",
+     "Carrer de Can Pou"
+    ]
+   },
+   {
+    "km": 5.3,
+    "max_distance_m": 5073,
+    "roads": [
+     "Sant Antoni de Portmany to Sant Josep de sa Talaia",
+     "Camí de Cap des Salt",
+     "Camí de ses Creus",
+     "Carrer de Can Bernat Toni",
+     "Carrer de Can Pou"
+    ]
+   },
+   {
+    "km": 4.4,
+    "max_distance_m": 2216,
+    "roads": [
+     "Santa Eulària des Riu to Cala de Sant Vicent",
+     "Camí de sa Marina d'ets Figueral",
+     "Carretera A Punta Prima",
+     "Carretera Sant Carles Cala Boix",
+     "Carreteres A Ximaina"
+    ]
+   },
+   {
+    "km": 3.6,
+    "max_distance_m": 2491,
+    "roads": [
+     "Sant Josep de sa Talaia to Sant Jordi de ses Salines",
+     "Carretera de Can Font",
+     "Carretera de sa Caleta",
+     "EI-800"
+    ]
+   },
+   {
+    "km": 3.3,
+    "max_distance_m": 1632,
+    "roads": [
+     "Sant Josep de sa Talaia to Sant Jordi de ses Salines",
+     "Camí de Cala d'Hort",
+     "Carretera Cala Carbó",
+     "Carretera Cala d´Hort i Es Cubells"
+    ]
+   }
+  ]
+ },
+ "coastal_gravel_ferry": {
+  "variant": "coastal_gravel_ferry",
+  "length_km": 183.4,
+  "riding_time_h": 5.33,
+  "average_speed_kmh": 34.4,
+  "shoreline_coverage": {
+   "within_500m": 0.251,
+   "within_1km": 0.434,
+   "shore_points": 1697
+  },
+  "km_unpaved": 23.1,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 173.1,
+   "confirmed": 10.2
+  },
+  "same_as": "coastal_gravel_land",
+  "stops": 35
+ },
+ "exploration": {
+  "variant": "exploration",
+  "length_km": 187.7,
+  "riding_time_h": 8.08,
+  "average_speed_kmh": 23.2,
+  "shoreline_coverage": {
+   "within_500m": 0.297,
+   "within_1km": 0.51,
+   "shore_points": 1697
+  },
+  "km_unpaved": 47.9,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 149.9,
+   "confirmed": 9.8,
+   "unverified": 28.0
+  }
+ },
+ "settings": {
+  "shore_sample_spacing_m": 100
+ },
+ "windows": {
+  "total": 8,
+  "computed": 8,
+  "failed": []
+ },
+ "benchmark": {
+  "id": "ibiza",
+  "name": "Ibiza: round trip from Eivissa",
+  "start": {
+   "name": "Eivissa",
+   "lat": 38.909,
+   "lon": 1.433,
+   "area": "Ibiza"
+  },
+  "end": {
+   "name": "Eivissa",
+   "lat": 38.909,
+   "lon": 1.433,
+   "area": "Ibiza"
+  },
+  "projected_crs": "EPSG:25831",
+  "bbox": {
+   "south": 38.479,
+   "north": 39.51,
+   "west": 0.6940000000000001,
+   "east": 2.194
+  }
+ }
+}
