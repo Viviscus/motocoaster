@@ -9,154 +9,182 @@
   {
    "name": "Vila Real de Santo António",
    "lat": 37.1946,
-   "lon": -7.4167
+   "lon": -7.4167,
+   "area": "Algarve"
   },
   {
    "name": "Tavira",
    "lat": 37.1264,
-   "lon": -7.6486
+   "lon": -7.6486,
+   "area": "Algarve"
   },
   {
    "name": "Faro",
    "lat": 37.0163,
-   "lon": -7.9351
+   "lon": -7.9351,
+   "area": "Algarve"
   },
   {
    "name": "Albufeira",
    "lat": 37.0889,
-   "lon": -8.2503
+   "lon": -8.2503,
+   "area": "Algarve"
   },
   {
    "name": "Portimão",
    "lat": 37.1366,
-   "lon": -8.5377
+   "lon": -8.5377,
+   "area": "Algarve"
   },
   {
    "name": "Lagos",
    "lat": 37.1028,
-   "lon": -8.673
+   "lon": -8.673,
+   "area": "Algarve"
   },
   {
    "name": "Sagres",
    "lat": 37.0086,
    "lon": -8.9403,
-   "via": true
+   "via": true,
+   "area": "Algarve"
   },
   {
    "name": "Carrapateira",
    "lat": 37.193,
-   "lon": -8.89
+   "lon": -8.89,
+   "area": "Costa Vicentina"
   },
   {
    "name": "Odeceixe",
    "lat": 37.4318,
-   "lon": -8.77
+   "lon": -8.77,
+   "area": "Costa Vicentina"
   },
   {
    "name": "Vila Nova de Milfontes",
    "lat": 37.7247,
-   "lon": -8.7833
+   "lon": -8.7833,
+   "area": "Costa Vicentina"
   },
   {
    "name": "Sines",
    "lat": 37.9561,
-   "lon": -8.8697
+   "lon": -8.8697,
+   "area": "Alentejo Coast"
   },
   {
    "name": "Comporta",
    "lat": 38.38,
    "lon": -8.786,
-   "margin_deg": 0.35
+   "margin_deg": 0.35,
+   "area": "Alentejo Coast"
   },
   {
    "name": "Setúbal",
    "lat": 38.5244,
    "lon": -8.8882,
-   "margin_deg": 0.2
+   "margin_deg": 0.2,
+   "area": "Arrábida"
   },
   {
    "name": "Sesimbra",
    "lat": 38.4445,
    "lon": -9.1015,
-   "margin_deg": 0.15
+   "margin_deg": 0.15,
+   "area": "Arrábida"
   },
   {
    "name": "Costa da Caparica",
    "lat": 38.6446,
    "lon": -9.2356,
    "margin_deg": 0.12,
-   "via": true
+   "via": true,
+   "area": "Lisbon Coast"
   },
   {
    "name": "Lisbon (Belém)",
    "lat": 38.697,
    "lon": -9.206,
-   "margin_deg": 0.12
+   "margin_deg": 0.12,
+   "area": "Lisbon Coast"
   },
   {
    "name": "Cascais",
    "lat": 38.6979,
    "lon": -9.4215,
-   "margin_deg": 0.15
+   "margin_deg": 0.15,
+   "area": "Lisbon Coast"
   },
   {
    "name": "Ericeira",
    "lat": 38.9625,
    "lon": -9.4153,
-   "margin_deg": 0.2
+   "margin_deg": 0.2,
+   "area": "Lisbon Coast"
   },
   {
    "name": "Peniche",
    "lat": 39.3558,
    "lon": -9.3811,
-   "via": true
+   "via": true,
+   "area": "Silver Coast"
   },
   {
    "name": "Nazaré",
    "lat": 39.6012,
-   "lon": -9.07
+   "lon": -9.07,
+   "area": "Silver Coast"
   },
   {
    "name": "Figueira da Foz",
    "lat": 40.1508,
-   "lon": -8.8618
+   "lon": -8.8618,
+   "area": "Silver Coast"
   },
   {
    "name": "Costa Nova",
    "lat": 40.611,
-   "lon": -8.749
+   "lon": -8.749,
+   "area": "Silver Coast"
   },
   {
    "name": "Espinho",
    "lat": 41.0072,
    "lon": -8.6411,
-   "margin_deg": 0.15
+   "margin_deg": 0.15,
+   "area": "Green Coast"
   },
   {
    "name": "Porto (Foz do Douro)",
    "lat": 41.1496,
    "lon": -8.677,
-   "margin_deg": 0.12
+   "margin_deg": 0.12,
+   "area": "Green Coast"
   },
   {
    "name": "Vila do Conde",
    "lat": 41.353,
-   "lon": -8.745
+   "lon": -8.745,
+   "area": "Green Coast"
   },
   {
    "name": "Viana do Castelo",
    "lat": 41.6932,
-   "lon": -8.8329
+   "lon": -8.8329,
+   "area": "Green Coast"
   },
   {
    "name": "Caminha",
    "lat": 41.8745,
-   "lon": -8.8381
+   "lon": -8.8381,
+   "area": "Green Coast"
   }
  ],
- "notes": "A window runs from each anchor to the next, except anchors marked via, which are waypoints inside the window around them (towns on a peninsula: the route comes in on one road and leaves on another). The coast's extreme points (westernmost, southernmost and so on) are found from the map data and added as waypoints. A window's margin is the largest margin_deg of its anchors (default otherwise). Windows are clipped to 'clip' so they do not reach into Spain, where the Portugal map file has no coastline.",
+ "notes": "A window runs from each anchor to the next, except anchors marked via, which are waypoints inside the window around them (towns on a peninsula: the route comes in on one road and leaves on another). The coast's extreme points (westernmost, southernmost and so on) are found from the map data and added as waypoints. A window's margin is the largest margin_deg of its anchors (default otherwise). Windows are clipped to 'clip' so they do not reach into Spain, where the Portugal map file has no coastline. Each anchor's area names the stretch of coast from it to the next anchor; day rides are titled by these areas. day_ride_hours is the riding time a suggested day ride aims for.",
  "clip": {
   "north": 41.885
  },
- "country_name": "Portugal"
+ "country_name": "Portugal",
+ "day_ride_hours": 5
 }

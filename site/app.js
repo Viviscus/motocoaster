@@ -4,7 +4,7 @@ const $ = id => document.getElementById(id);
 const el = {
   region: $('region'), from: $('from'), to: $('to'), swap: $('swap'), gpx: $('gpx'), copy: $('copy'),
   title: $('ride-title'), km: $('st-km'), h: $('st-h'), gravel: $('st-gravel'), ferry: $('st-ferry'), note: $('ride-note'),
-  err: $('maperror'),
+  err: $('maperror'), days: $('days'), whole: $('whole'), own: $('own'), kicker: $('ride-kicker'),
 };
 const LABEL = {paved: 'paved', gravel: 'gravel allowed', land: 'no ferries', ferry: 'with ferries'};
 const fmtKm = x => (x < 10 ? x.toFixed(1) : Math.round(x).toLocaleString('en')) + ' km';
@@ -12,6 +12,8 @@ const fmtH = h => { const m = Math.max(1, Math.round(h * 60)); return m < 60 ? `
 const escXml = s => String(s).replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&apos;'}[c]));
 
 const state = {regions: [], region: null, data: null, surface: 'gravel', ferry: 'land', a: null, z: null};
+const days = () => version().days || [];
+const dayIndex = () => days().findIndex(d => d.a === state.a && d.z === state.z);
 const cache = {};
 
 // ------------------------------------------------------------ map
@@ -95,7 +97,7 @@ function plan() {
   rideLayer.clearLayers(); pinLayer.clearLayers();
   const r = slice();
   if (!r) {
-    el.title.textContent = 'Pick two different towns';
+    el.title.textContent = 'Pick two different towns'; el.kicker.textContent = ''; markDay();
     for (const k of ['km', 'h', 'gravel', 'ferry']) el[k].textContent = '–';
     el.note.textContent = ''; el.gpx.disabled = true;
     return;
@@ -107,7 +109,11 @@ function plan() {
     const icon = L.divIcon({className: '', html: `<div class="endpin ${cls}">${letter}</div>`, iconSize: [30, 30], iconAnchor: [15, 15]});
     pinLayer.addLayer(L.marker(ll(s.conn[0]), {icon, title: s.name, keyboard: false, zIndexOffset: 1000}));
   }
-  el.title.textContent = `${r.a.name} to ${r.z.name}`;
+  const k = dayIndex();
+  el.kicker.textContent = k >= 0 ? `Day ${k + 1} of ${days().length}` : '';
+  el.title.textContent = k >= 0 ? days()[k].title : `${r.a.name} to ${r.z.name}`;
+  if (k >= 0) el.kicker.textContent += `: ${r.a.name} to ${r.z.name}`;
+  markDay();
   el.km.textContent = fmtKm(r.km);
   el.h.textContent = fmtH(r.h);
   el.gravel.textContent = r.gravel == null ? 'n/a' : (r.gravel < 0.05 ? 'none' : fmtKm(r.gravel));
@@ -121,7 +127,9 @@ function plan() {
 
 function downloadGpx() {
   const r = slice(); if (!r) return;
-  const name = `Motocoaster ${r.a.name} to ${r.z.name} (${LABEL[state.surface]}, ${LABEL[state.ferry]})`;
+  const k = dayIndex(), region = state.regions.find(x => x.id === state.region).name;
+  const name = (k >= 0 ? `Motocoaster ${region} day ${k + 1} ${days()[k].title}, ${r.a.name} to ${r.z.name}` : `Motocoaster ${r.a.name} to ${r.z.name}`)
+    + ` (${LABEL[state.surface]}, ${LABEL[state.ferry]})`;
   const pt = ([lon, lat]) => `lat="${lat.toFixed(5)}" lon="${lon.toFixed(5)}"`;
   const trk = r.coords.map(c => `      <trkpt ${pt(c)}/>`).join('\n');
   const gpx = `<?xml version="1.0" encoding="UTF-8"?>
@@ -148,6 +156,30 @@ function flash(btn, text) {
   setTimeout(() => { btn.textContent = old; }, 1600);
 }
 
+// ------------------------------------------------------------ day rides
+function fillDays() {
+  const v = version(), st = v.stops;
+  el.days.replaceChildren();
+  days().forEach((d, k) => {
+    const a = st[d.a], z = st[d.z];
+    const li = document.createElement('li');
+    const b = document.createElement('button'); b.type = 'button'; b.className = 'daybtn';
+    const num = document.createElement('span'); num.className = 'num'; num.textContent = k + 1;
+    const t = document.createElement('span'); t.className = 't'; t.textContent = d.title;
+    const r = document.createElement('span'); r.className = 'r'; r.textContent = `${a.name} to ${z.name}`;
+    const m = document.createElement('span'); m.className = 'm';
+    m.textContent = `${fmtKm(v.km[z.i] - v.km[a.i])}, ${fmtH(v.h[z.i] - v.h[a.i])}` + (d.via.length ? `, via ${d.via.join(' and ')}` : '');
+    b.append(num, t, r, m);
+    b.addEventListener('click', () => { state.a = d.a; state.z = d.z; syncSelects(); plan(); });
+    li.append(b); el.days.append(li);
+  });
+  el.days.closest('.days').hidden = !days().length;
+}
+function markDay() {
+  const k = dayIndex();
+  [...el.days.querySelectorAll('.daybtn')].forEach((b, j) => b.setAttribute('aria-pressed', String(j === k)));
+}
+
 // ------------------------------------------------------------ controls and link
 function syncSelects() {
   el.from.value = String(state.a); el.to.value = String(state.z);
@@ -161,8 +193,9 @@ function fillSelects(keepNames) {
   [...el.to.options].forEach((o, k) => { o.textContent = label(st[k]); });
   const find = n => st.findIndex(s => s.name === n);
   const ia = keepNames ? find(keepNames[0]) : -1, iz = keepNames ? find(keepNames[1]) : -1;
-  state.a = ia >= 0 ? ia : 0;
-  state.z = iz >= 0 ? iz : Math.min(st.length - 1, defaultEnd(st));
+  const d0 = days()[0];
+  state.a = ia >= 0 ? ia : d0 ? d0.a : 0;
+  state.z = iz >= 0 ? iz : d0 ? d0.z : Math.min(st.length - 1, defaultEnd(st));
   syncSelects();
 }
 function defaultEnd(st) {  // a first ride of about 150 km
@@ -195,23 +228,32 @@ async function loadRegion(id, opts = {}) {
     cache[id] = await res.json();
   }
   state.data = cache[id];
-  drawRoute(); drawStops();
+  drawRoute(); drawStops(); fillDays();
   fillSelects(opts.names);
+  if (opts.names && dayIndex() < 0) el.own.open = true;  // a shared link to a ride of one's own
   plan();
 }
 
-function onVersionChange() {
-  const names = currentNames();
-  drawRoute(); drawStops(); fillSelects(names); plan();
+function onVersionChange(set) {
+  const k = dayIndex(), names = currentNames();  // read before switching: a and z point into the old version's stops
+  set();
+  drawRoute(); drawStops(); fillDays(); fillSelects(names);
+  const d = days()[Math.min(k, days().length - 1)];
+  if (k >= 0 && d) { state.a = d.a; state.z = d.z; syncSelects(); }  // stay on the same day number
+  plan();
 }
 
 el.region.addEventListener('change', () => loadRegion(el.region.value).catch(showError));
-for (const r of document.querySelectorAll('input[name=surface]')) r.addEventListener('change', e => { state.surface = e.target.value; onVersionChange(); });
-for (const r of document.querySelectorAll('input[name=ferry]')) r.addEventListener('change', e => { state.ferry = e.target.value; onVersionChange(); });
+for (const r of document.querySelectorAll('input[name=surface]')) r.addEventListener('change', e => onVersionChange(() => { state.surface = e.target.value; }));
+for (const r of document.querySelectorAll('input[name=ferry]')) r.addEventListener('change', e => onVersionChange(() => { state.ferry = e.target.value; }));
 el.from.addEventListener('change', () => { state.a = +el.from.value; plan(); });
 el.to.addEventListener('change', () => { state.z = +el.to.value; plan(); });
 el.swap.addEventListener('click', () => { [state.a, state.z] = [state.z, state.a]; syncSelects(); plan(); });
 el.gpx.addEventListener('click', downloadGpx);
+el.whole.addEventListener('click', () => {
+  const d = days(); if (!d.length) return;
+  state.a = d[0].a; state.z = d[d.length - 1].z; syncSelects(); plan();
+});
 el.copy.addEventListener('click', async () => {
   try { await navigator.clipboard.writeText(location.href); flash(el.copy, 'Link copied'); }
   catch { flash(el.copy, 'Copy the address bar'); }

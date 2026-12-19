@@ -53,6 +53,25 @@ select option { color: var(--ink); background: var(--paper); }
 .swap svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 .swap:hover { background: var(--ink-2); }
 
+/* ---------- day rides: a stage list like a roadbook index */
+.days h2 { font-size: 13px; font-weight: 600; color: var(--muted); margin: 0 0 6px; }
+.daylist { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; }
+.daybtn { width: 100%; display: grid; grid-template-columns: 34px minmax(0, 1fr); gap: 0 10px; align-items: start; text-align: left;
+  font: inherit; color: var(--mist); background: var(--ink-2); border: 0; border-left: 4px solid transparent; border-radius: var(--radius-s); padding: 9px 10px 8px 8px; cursor: pointer; }
+.daybtn:hover { background: #245677; }
+.daybtn[aria-pressed="true"] { border-left-color: var(--marking); background: #245677; }
+.daybtn .num { grid-row: span 3; font-weight: 800; font-size: 22px; line-height: 1; color: var(--marking); text-align: center; padding-top: 2px; font-variant-numeric: tabular-nums; }
+.daybtn .t { font-weight: 800; font-size: 16px; line-height: 1.2; color: var(--paper); }
+.daybtn .r { font-size: 14px; line-height: 1.3; }
+.daybtn .m { font-size: 13px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.linkbtn { font: 600 14px Overpass, system-ui, sans-serif; color: var(--marking); background: none; border: 0; padding: 8px 0 0; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
+.own summary { font-weight: 800; font-size: 16px; color: var(--paper); cursor: pointer; padding: 4px 0; }
+.own summary::marker { color: var(--marking); }
+.own[open] summary { margin-bottom: 10px; }
+.own .hint { color: var(--muted); }
+.kicker { margin: 0 0 2px; font-size: 13px; font-weight: 600; color: #5b7486; }
+.kicker:empty { display: none; }
+
 /* ---------- the ride: a roadbook card on paper */
 .ride { background: var(--paper); color: var(--ink); border-radius: var(--radius-l); padding: 18px 18px 16px; margin-top: 2px; }
 .ride h1 { font-size: 25px; font-weight: 800; line-height: 1.12; margin: 0 0 14px; text-wrap: balance; letter-spacing: -.01em; }
@@ -92,6 +111,12 @@ button.ghost:hover { border-color: var(--ink); }
 .cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 12px 40px; }
 .cols p { margin: 0; max-width: 62ch; }
 .legal { font-size: 14px; color: #5b7486; margin: 28px 0 0; max-width: 90ch; }
+
+/* ---------- large screens: the ride card stays in view at the foot of the planner */
+@media (min-width: 821px) {
+  .panel { padding-bottom: 0; }
+  .ride { position: sticky; bottom: 0; margin-top: auto; border-radius: var(--radius-l) var(--radius-l) 0 0; box-shadow: 0 -10px 24px rgb(15 47 69 / .55); }
+}
 
 /* ---------- small screens: map on top, planner below */
 .mobilebar { display: none; }

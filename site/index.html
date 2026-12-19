@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Motocoaster: motorcycle routes that hug the coast</title>
-<meta name="description" content="Plan motorcycle rides along the coast on the smallest public roads closest to the sea. Pick a start and end town and download the GPX.">
+<meta name="description" content="Plan motorcycle rides along the coast on the smallest public roads closest to the sea. Pick a day ride or your own start and end, and download the GPX.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="logo.svg">
 <meta property="og:image" content="https://motocoaster.com/logo.svg">
@@ -52,21 +52,32 @@
       </div>
     </fieldset>
 
-    <div class="ends">
-      <div class="field">
-        <label for="from">Start in</label>
-        <select id="from"></select>
+    <section class="days" aria-labelledby="days-h">
+      <h2 id="days-h">Day rides</h2>
+      <ol class="daylist" id="days"></ol>
+      <button type="button" class="linkbtn" id="whole">Ride the whole coast</button>
+    </section>
+
+    <details class="own" id="own">
+      <summary>Plan your own ride</summary>
+      <div class="ends">
+        <div class="field">
+          <label for="from">Start in</label>
+          <select id="from"></select>
+        </div>
+        <button type="button" class="swap" id="swap" aria-label="Swap start and end" title="Swap start and end">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v14m0 0-3-3m3 3 3-3M17 20V6m0 0-3 3m3-3 3 3"/></svg>
+        </button>
+        <div class="field">
+          <label for="to">End in</label>
+          <select id="to"></select>
+        </div>
       </div>
-      <button type="button" class="swap" id="swap" aria-label="Swap start and end" title="Swap start and end">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v14m0 0-3-3m3 3 3-3M17 20V6m0 0-3 3m3-3 3 3"/></svg>
-      </button>
-      <div class="field">
-        <label for="to">End in</label>
-        <select id="to"></select>
-      </div>
-    </div>
+      <p class="hint">You can also click any town on the map to start or end your ride there.</p>
+    </details>
 
     <section class="ride" aria-live="polite">
+      <p class="kicker" id="ride-kicker"></p>
       <h1 id="ride-title">Loading the coast…</h1>
       <dl class="stats">
         <div><dt>Distance</dt><dd id="st-km">–</dd></div>
@@ -79,7 +90,6 @@
         <button type="button" class="primary" id="gpx" disabled>Download GPX</button>
         <button type="button" class="ghost" id="copy">Copy link</button>
       </div>
-      <p class="hint">Tip: click any town on the map to start or end your ride there.</p>
     </section>
   </aside>
 

@@ -122,7 +122,7 @@ jobs:
           for f in work/$REGION/*/out/log.txt; do echo "##### $f" >> logs/region-$REGION.log; grep -v "^\s*$" "$f" | tail -60 >> logs/region-$REGION.log; done
           python engine/build_region.py join regions/$REGION/config.json work/$REGION outputs/$REGION 2>&1 | tee -a logs/region-$REGION.log
           python engine/make_map.py outputs/$REGION/page_config.json outputs/$REGION 2>&1 | tee -a logs/region-$REGION.log
-          python engine/build_site.py outputs/$REGION site/data 2>&1 | tee -a logs/region-$REGION.log
+          python engine/build_site.py outputs/$REGION site/data regions/$REGION/config.json 2>&1 | tee -a logs/region-$REGION.log
       - name: Commit results and log
         if: always()
         run: |
