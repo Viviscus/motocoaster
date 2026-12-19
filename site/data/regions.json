@@ -16,5 +16,14 @@
   "stops": 1048,
   "updated": "2026-12-19",
   "island": false
+ },
+ {
+  "id": "mallorca",
+  "name": "Mallorca",
+  "file": "mallorca.json",
+  "km": 488,
+  "stops": 88,
+  "updated": "2026-12-19",
+  "island": true
  }
 ]

@@ -1,0 +1,343 @@
+{
+ "standard": {
+  "variant": "standard",
+  "length_km": 447.3,
+  "riding_time_h": 7.05,
+  "average_speed_kmh": 63.4,
+  "shoreline_coverage": {
+   "within_500m": 0.119,
+   "within_1km": 0.242,
+   "shore_points": 4470
+  },
+  "km_unpaved": 0.0,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 447.4
+  },
+  "stops": 81
+ },
+ "coastal_paved_land": {
+  "variant": "coastal_paved_land",
+  "length_km": 487.9,
+  "riding_time_h": 10.48,
+  "average_speed_kmh": 46.6,
+  "shoreline_coverage": {
+   "within_500m": 0.251,
+   "within_1km": 0.403,
+   "shore_points": 4470
+  },
+  "km_unpaved": 0.0,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 487.9
+  },
+  "stops": 88
+ },
+ "coastal_paved_ferry": {
+  "variant": "coastal_paved_ferry",
+  "length_km": 487.9,
+  "riding_time_h": 10.48,
+  "average_speed_kmh": 46.6,
+  "shoreline_coverage": {
+   "within_500m": 0.251,
+   "within_1km": 0.403,
+   "shore_points": 4470
+  },
+  "km_unpaved": 0.0,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 487.9
+  },
+  "same_as": "coastal_paved_land",
+  "stops": 88
+ },
+ "coastal_gravel_land": {
+  "variant": "coastal_gravel_land",
+  "length_km": 488.7,
+  "riding_time_h": 10.69,
+  "average_speed_kmh": 45.7,
+  "shoreline_coverage": {
+   "within_500m": 0.254,
+   "within_1km": 0.404,
+   "shore_points": 4470
+  },
+  "km_unpaved": 3.1,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 488.7
+  },
+  "stops": 88,
+  "inland_stretches": [
+   {
+    "km": 53.0,
+    "max_distance_m": 6818,
+    "roads": [
+     "Sóller to Pollença",
+     "Avinguda d'Astúries",
+     "Camí de Cas Jurat",
+     "Carrer Andreu Coll",
+     "Carrer de Cristòfol Colom"
+    ]
+   },
+   {
+    "km": 20.8,
+    "max_distance_m": 7399,
+    "roads": [
+     "Can Picafort to Artà",
+     "Carrer Santa Margalida",
+     "Carrer d'en Pitxol",
+     "Carrer de Rafel Blanes",
+     "Carrer del Figueral"
+    ]
+   },
+   {
+    "km": 20.4,
+    "max_distance_m": 4151,
+    "roads": [
+     "Cala d'Or to Colònia de Sant Jordi",
+     "Camí de Son Garrot",
+     "Camí de Son Marimon",
+     "Camí de sa Torre",
+     "Carrer de Cas Majoral"
+    ]
+   },
+   {
+    "km": 14.8,
+    "max_distance_m": 5491,
+    "roads": [
+     "Cala d'Or to Colònia de Sant Jordi",
+     "Carrer Ortega i Gasset",
+     "Carrer de na Bergues",
+     "Ma-6100",
+     "Ma-6110"
+    ]
+   },
+   {
+    "km": 13.1,
+    "max_distance_m": 2558,
+    "roads": [
+     "Estellencs to Deià",
+     "Ma-10",
+     "carrer Antonio Rabini"
+    ]
+   },
+   {
+    "km": 12.9,
+    "max_distance_m": 3782,
+    "roads": [
+     "Cala Rajada to Porto Cristo",
+     "Camí de Son Talent",
+     "Carrer Llum",
+     "Carrer de les Dones de la Llata",
+     "Carrer del Doctor Gómez Ulla"
+    ]
+   },
+   {
+    "km": 12.7,
+    "max_distance_m": 4352,
+    "roads": [
+     "Port d'Andratx to Estellencs",
+     "Ma-10",
+     "Ma-1030",
+     "camí de sa Coma Freda",
+     "carrer de Barcelona"
+    ]
+   },
+   {
+    "km": 10.7,
+    "max_distance_m": 3946,
+    "roads": [
+     "Colònia de Sant Jordi to S'Arenal",
+     "Ma-6014",
+     "Ma-6040",
+     "camí de Sa Barralina",
+     "camí de sa Barrala"
+    ]
+   },
+   {
+    "km": 9.9,
+    "max_distance_m": 7617,
+    "roads": [
+     "Artà to Cala Rajada",
+     "Carrer Major",
+     "Carrer Sud",
+     "Carrer de Pedra Plana",
+     "Carrer de Rafel Blanes"
+    ]
+   },
+   {
+    "km": 9.6,
+    "max_distance_m": 4004,
+    "roads": [
+     "Colònia de Sant Jordi to S'Arenal",
+     "Camí de Vallgornera",
+     "Ma-6014",
+     "Ma-6015",
+     "camí de Vallgornera"
+    ]
+   },
+   {
+    "km": 9.4,
+    "max_distance_m": 3697,
+    "roads": [
+     "Porto Cristo to Portocolom",
+     "Carrer de Cristòfol Colom",
+     "Ma-4010",
+     "Ma-4012",
+     "Ma-4014"
+    ]
+   },
+   {
+    "km": 8.6,
+    "max_distance_m": 3046,
+    "roads": [
+     "Porto Cristo to Portocolom",
+     "Ma-4014",
+     "avinguda dels Geranis",
+     "carretera de Cales de Mallorca"
+    ]
+   },
+   {
+    "km": 6.1,
+    "max_distance_m": 3184,
+    "roads": [
+     "Portocolom to Cala d'Or",
+     "Avinguda de Sa Punta Grossa",
+     "Carrer de La Trapa",
+     "Carrer de sa Bardissa",
+     "Carrer del Sol Naixent"
+    ]
+   },
+   {
+    "km": 5.9,
+    "max_distance_m": 3251,
+    "roads": [
+     "Port d'Andratx to Estellencs",
+     "Ma-1022",
+     "Ma-1030",
+     "Ma-1050"
+    ]
+   },
+   {
+    "km": 5.9,
+    "max_distance_m": 3418,
+    "roads": [
+     "Colònia de Sant Jordi to S'Arenal",
+     "Ma-6014",
+     "carretera de Cala Pi"
+    ]
+   },
+   {
+    "km": 5.7,
+    "max_distance_m": 4615,
+    "roads": [
+     "Pollença to Port de Pollença",
+     "Avinguda de l'Argentina",
+     "Camí de Llenaire",
+     "Carrer d'Adan Diehl",
+     "Carrer d'en Philip Newman"
+    ]
+   },
+   {
+    "km": 5.6,
+    "max_distance_m": 3805,
+    "roads": [
+     "Deià to Sóller",
+     "Carrer de Bauçà",
+     "Carrer de Cetre",
+     "Carrer de la Rectoria",
+     "Gran Via"
+    ]
+   },
+   {
+    "km": 3.8,
+    "max_distance_m": 2494,
+    "roads": [
+     "Palma to Port d'Andratx",
+     "camí de sa Porrassa",
+     "carrer Albatros",
+     "carrer Falcó",
+     "carrer Mussol"
+    ]
+   },
+   {
+    "km": 3.1,
+    "max_distance_m": 1706,
+    "roads": [
+     "Colònia de Sant Jordi to S'Arenal",
+     "Ma-6014",
+     "carrer de l'Imperial"
+    ]
+   }
+  ]
+ },
+ "coastal_gravel_ferry": {
+  "variant": "coastal_gravel_ferry",
+  "length_km": 488.7,
+  "riding_time_h": 10.69,
+  "average_speed_kmh": 45.7,
+  "shoreline_coverage": {
+   "within_500m": 0.254,
+   "within_1km": 0.404,
+   "shore_points": 4470
+  },
+  "km_unpaved": 3.1,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 488.7
+  },
+  "same_as": "coastal_gravel_land",
+  "stops": 88
+ },
+ "exploration": {
+  "variant": "exploration",
+  "length_km": 513.0,
+  "riding_time_h": 17.22,
+  "average_speed_kmh": 29.8,
+  "shoreline_coverage": {
+   "within_500m": 0.273,
+   "within_1km": 0.431,
+   "shore_points": 4470
+  },
+  "km_unpaved": 67.8,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 448.3,
+   "unverified": 61.2,
+   "confirmed": 3.5
+  }
+ },
+ "settings": {
+  "shore_sample_spacing_m": 100
+ },
+ "windows": {
+  "total": 16,
+  "computed": 16,
+  "failed": []
+ },
+ "benchmark": {
+  "id": "mallorca",
+  "name": "Mallorca: round trip from Palma",
+  "start": {
+   "name": "Palma",
+   "lat": 39.5696,
+   "lon": 2.6502,
+   "area": "Serra de Tramuntana",
+   "margin_deg": 0.15
+  },
+  "end": {
+   "name": "Palma",
+   "lat": 39.5696,
+   "lon": 2.6502,
+   "area": "South Coast",
+   "margin_deg": 0.15
+  },
+  "projected_crs": "EPSG:25831",
+  "bbox": {
+   "south": 38.917,
+   "north": 40.306,
+   "west": 1.787,
+   "east": 4.063
+  }
+ }
+}

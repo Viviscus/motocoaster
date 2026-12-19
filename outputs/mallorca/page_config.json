@@ -1,0 +1,25 @@
+{
+ "id": "mallorca",
+ "name": "Mallorca: round trip from Palma",
+ "start": {
+  "name": "Palma",
+  "lat": 39.5696,
+  "lon": 2.6502,
+  "area": "Serra de Tramuntana",
+  "margin_deg": 0.15
+ },
+ "end": {
+  "name": "Palma",
+  "lat": 39.5696,
+  "lon": 2.6502,
+  "area": "South Coast",
+  "margin_deg": 0.15
+ },
+ "projected_crs": "EPSG:25831",
+ "bbox": {
+  "south": 38.917,
+  "north": 40.306,
+  "west": 1.787,
+  "east": 4.063
+ }
+}
