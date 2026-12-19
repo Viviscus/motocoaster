@@ -1,0 +1,44 @@
+== window 03: Albufeira to Portimão
+  [   0.0 s] loaded 68815 ways
+  [  24.3 s] shoreline
+  ferry Pedestrian boat crossing: not for motor vehicles
+  ferry Faro - Praia de Faro: not for motor vehicles
+  [  38.1 s] graph 532981 nodes, 1038201 edges
+  [  42.3 s] 64 possible stops
+  [  44.3 s] route standard
+standard                 37.1 km   0.4 h  coverage 500m 1%  1km 3%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  45.9 s] route coastal_paved_land
+coastal_paved_land       46.9 km   1.1 h  coverage 500m 42%  1km 82%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  47.5 s] route coastal_paved_ferry
+coastal_paved_ferry      46.9 km   1.1 h  coverage 500m 42%  1km 82%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  49.9 s] route coastal_gravel_land
+coastal_gravel_land      48.5 km   1.2 h  coverage 500m 50%  1km 82%  unpaved 0.7 km  ferries 0  unverified 0.0 km
+  [  51.5 s] route coastal_gravel_ferry
+coastal_gravel_ferry     48.5 km   1.2 h  coverage 500m 50%  1km 82%  unpaved 0.7 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  53.1 s] route exploration
+exploration              46.5 km   1.8 h  coverage 500m 52%  1km 92%  unpaved 7.3 km  ferries 0  unverified 5.2 km
+ok: window 03
+	Command being timed: "python engine/build_region.py window regions/portugal/config.json work/portugal 03"
+	User time (seconds): 54.48
+	System time (seconds): 1.25
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:55.75
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2018616
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 729070
+	Voluntary context switches: 163
+	Involuntary context switches: 905
+	Swaps: 0
+	File system inputs: 944
+	File system outputs: 3432
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
