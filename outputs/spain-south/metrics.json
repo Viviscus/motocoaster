@@ -1,74 +1,74 @@
 {
  "standard": {
   "variant": "standard",
-  "length_km": 2198.8,
-  "riding_time_h": 27.51,
-  "average_speed_kmh": 79.9,
+  "length_km": 2237.0,
+  "riding_time_h": 28.08,
+  "average_speed_kmh": 79.7,
   "shoreline_coverage": {
-   "within_500m": 0.136,
-   "within_1km": 0.27,
-   "shore_points": 21245
+   "within_500m": 0.133,
+   "within_1km": 0.265,
+   "shore_points": 21755
   },
   "km_unpaved": 0.0,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 2198.5
+   "public": 2236.8
   },
-  "stops": 316
+  "stops": 329
  },
  "coastal_paved_land": {
   "variant": "coastal_paved_land",
-  "length_km": 2414.6,
-  "riding_time_h": 52.81,
-  "average_speed_kmh": 45.7,
+  "length_km": 2479.0,
+  "riding_time_h": 54.32,
+  "average_speed_kmh": 45.6,
   "shoreline_coverage": {
-   "within_500m": 0.508,
-   "within_1km": 0.656,
-   "shore_points": 21245
+   "within_500m": 0.505,
+   "within_1km": 0.652,
+   "shore_points": 21755
   },
   "km_unpaved": 0.0,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 2412.4,
+   "public": 2476.8,
    "confirmed": 2.2
   },
-  "stops": 337
+  "stops": 352
  },
  "coastal_paved_ferry": {
   "variant": "coastal_paved_ferry",
-  "length_km": 2396.2,
-  "riding_time_h": 54.2,
+  "length_km": 2460.6,
+  "riding_time_h": 55.71,
   "average_speed_kmh": 44.2,
   "shoreline_coverage": {
-   "within_500m": 0.508,
-   "within_1km": 0.656,
-   "shore_points": 21245
+   "within_500m": 0.505,
+   "within_1km": 0.653,
+   "shore_points": 21755
   },
   "km_unpaved": 0.0,
   "ferry_crossings": 3,
   "km_by_access_status": {
-   "public": 2393.9,
+   "public": 2458.3,
    "confirmed": 2.2
   },
-  "stops": 327
+  "stops": 342
  },
  "coastal_gravel_land": {
   "variant": "coastal_gravel_land",
-  "length_km": 2426.0,
-  "riding_time_h": 54.73,
+  "length_km": 2491.2,
+  "riding_time_h": 56.28,
   "average_speed_kmh": 44.3,
   "shoreline_coverage": {
-   "within_500m": 0.515,
-   "within_1km": 0.661,
-   "shore_points": 21245
+   "within_500m": 0.512,
+   "within_1km": 0.658,
+   "shore_points": 21755
   },
-  "km_unpaved": 43.3,
+  "km_unpaved": 43.8,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 2419.9,
+   "public": 2485.2,
    "confirmed": 6.1
   },
-  "stops": 335,
+  "stops": 350,
   "inland_stretches": [
    {
     "km": 174.5,
@@ -164,6 +164,17 @@
      "Avenida del Portús",
      "Calle Ciclamen",
      "Calle Mayor"
+    ]
+   },
+   {
+    "km": 21.2,
+    "max_distance_m": 7457,
+    "roads": [
+     "Palamós to L'Escala",
+     "C-31",
+     "Camí Vell d'Ullà",
+     "Camí a Sobrestany",
+     "Camí de Mas Corral"
     ]
    },
    {
@@ -270,51 +281,42 @@
      "Carretera de les Arenes",
      "GI-614"
     ]
-   },
-   {
-    "km": 13.7,
-    "max_distance_m": 3144,
-    "roads": [
-     "Cartagena to Cabo de Palos",
-     "RM-12",
-     "RM-314"
-    ]
    }
   ]
  },
  "coastal_gravel_ferry": {
   "variant": "coastal_gravel_ferry",
-  "length_km": 2407.0,
-  "riding_time_h": 56.17,
-  "average_speed_kmh": 42.9,
+  "length_km": 2472.2,
+  "riding_time_h": 57.72,
+  "average_speed_kmh": 42.8,
   "shoreline_coverage": {
-   "within_500m": 0.515,
-   "within_1km": 0.662,
-   "shore_points": 21245
+   "within_500m": 0.512,
+   "within_1km": 0.658,
+   "shore_points": 21755
   },
-  "km_unpaved": 44.4,
+  "km_unpaved": 44.8,
   "ferry_crossings": 3,
   "km_by_access_status": {
-   "public": 2400.9,
+   "public": 2466.1,
    "confirmed": 6.1
   },
-  "stops": 325
+  "stops": 340
  },
  "exploration": {
   "variant": "exploration",
-  "length_km": 2455.8,
-  "riding_time_h": 96.81,
-  "average_speed_kmh": 25.4,
+  "length_km": 2518.1,
+  "riding_time_h": 100.53,
+  "average_speed_kmh": 25.0,
   "shoreline_coverage": {
-   "within_500m": 0.588,
-   "within_1km": 0.724,
-   "shore_points": 21245
+   "within_500m": 0.584,
+   "within_1km": 0.721,
+   "shore_points": 21755
   },
-  "km_unpaved": 476.8,
+  "km_unpaved": 501.3,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 2011.5,
-   "unverified": 413.3,
+   "public": 2049.6,
+   "unverified": 437.5,
    "confirmed": 31.1
   }
  },
@@ -323,10 +325,8 @@
  },
  "windows": {
   "total": 70,
-  "computed": 69,
-  "failed": [
-   "65"
-  ]
+  "computed": 70,
+  "failed": []
  },
  "benchmark": {
   "id": "spain-south",
