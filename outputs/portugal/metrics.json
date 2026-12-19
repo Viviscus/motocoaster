@@ -2,81 +2,81 @@
  "standard": {
   "variant": "standard",
   "length_km": 1132.9,
-  "riding_time_h": 14.33,
-  "average_speed_kmh": 79.1,
+  "riding_time_h": 14.36,
+  "average_speed_kmh": 78.9,
   "shoreline_coverage": {
    "within_500m": 0.063,
    "within_1km": 0.136,
-   "shore_points": 10862
+   "shore_points": 10865
   },
   "km_unpaved": 2.2,
   "ferry_crossings": 0,
   "km_by_access_status": {
    "public": 1132.9
   },
-  "stops": 287
+  "stops": 288
  },
  "coastal_paved_land": {
   "variant": "coastal_paved_land",
-  "length_km": 1260.7,
-  "riding_time_h": 24.87,
+  "length_km": 1260.8,
+  "riding_time_h": 24.88,
   "average_speed_kmh": 50.7,
   "shoreline_coverage": {
    "within_500m": 0.301,
    "within_1km": 0.501,
-   "shore_points": 10862
+   "shore_points": 10865
   },
   "km_unpaved": 0.2,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 1260.6
+   "public": 1260.7
   },
-  "stops": 307
+  "stops": 308
  },
  "coastal_paved_ferry": {
   "variant": "coastal_paved_ferry",
-  "length_km": 1169.4,
-  "riding_time_h": 25.36,
+  "length_km": 1169.6,
+  "riding_time_h": 25.37,
   "average_speed_kmh": 46.1,
   "shoreline_coverage": {
    "within_500m": 0.308,
    "within_1km": 0.517,
-   "shore_points": 10862
+   "shore_points": 10865
   },
   "km_unpaved": 0.2,
   "ferry_crossings": 3,
   "km_by_access_status": {
-   "public": 1169.4
+   "public": 1169.5
   },
-  "stops": 269
+  "stops": 270
  },
  "coastal_gravel_land": {
   "variant": "coastal_gravel_land",
-  "length_km": 1275.4,
-  "riding_time_h": 28.9,
+  "length_km": 1275.6,
+  "riding_time_h": 28.91,
   "average_speed_kmh": 44.1,
   "shoreline_coverage": {
    "within_500m": 0.327,
    "within_1km": 0.531,
-   "shore_points": 10862
+   "shore_points": 10865
   },
   "km_unpaved": 101.5,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 1259.5,
+   "public": 1259.6,
    "confirmed": 15.8
   },
-  "stops": 303,
+  "stops": 304,
   "inland_stretches": [
    {
-    "km": 59.2,
+    "km": 58.8,
     "max_distance_m": 4868,
     "roads": [
      "Sines to Comporta",
-     "Avenida 18 de Dezembro",
      "CM 1086",
      "EM 261-5",
-     "EN 261-1"
+     "ER 253-1",
+     "ER 261"
     ]
    },
    {
@@ -288,36 +288,36 @@
  },
  "coastal_gravel_ferry": {
   "variant": "coastal_gravel_ferry",
-  "length_km": 1185.7,
-  "riding_time_h": 28.7,
+  "length_km": 1185.9,
+  "riding_time_h": 28.71,
   "average_speed_kmh": 41.3,
   "shoreline_coverage": {
    "within_500m": 0.334,
    "within_1km": 0.547,
-   "shore_points": 10862
+   "shore_points": 10865
   },
   "km_unpaved": 91.9,
   "ferry_crossings": 3,
   "km_by_access_status": {
-   "public": 1177.4,
+   "public": 1177.5,
    "confirmed": 8.3
   },
-  "stops": 268
+  "stops": 269
  },
  "exploration": {
   "variant": "exploration",
-  "length_km": 1348.7,
-  "riding_time_h": 67.03,
+  "length_km": 1349.1,
+  "riding_time_h": 67.04,
   "average_speed_kmh": 20.1,
   "shoreline_coverage": {
    "within_500m": 0.484,
    "within_1km": 0.735,
-   "shore_points": 10862
+   "shore_points": 10865
   },
   "km_unpaved": 479.3,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 942.4,
+   "public": 942.8,
    "unverified": 382.6,
    "confirmed": 23.8
   }
