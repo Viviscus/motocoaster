@@ -1,0 +1,57 @@
+== window 15: Ericeira to Nazaré
+  [   0.0 s] loaded 281916 ways
+  237 km² of water behind road bridges does not count as sea
+  [ 396.2 s] shoreline
+  ferry Cacilhas – Cais do Sodré: not for motor vehicles
+  ferry Seixal – Cais do Sodré: not for motor vehicles
+  ferry Trafaria – Porto Brandão: motor vehicles, 24 boarding points
+  ferry Barreiro – Terreiro do Paço: not for motor vehicles
+  ferry Peniche - Berlengas: not for motor vehicles
+  ferry Montijo – Cais do Sodré: not for motor vehicles
+  ferry Porto Brandão – Belém: motor vehicles, 24 boarding points
+  ferry 647487728: not for motor vehicles
+  ferry Cais do Sodré – Barreiro: not for motor vehicles
+  ferry Trafaria – Pedrouços/Algés: not for motor vehicles
+  ferry Belém – Pedrouços/Algés: not for motor vehicles
+  ferry Porto Brandão – Pedrouços/Algés: not for motor vehicles
+  ferry Trafaria – Belém: not for motor vehicles
+  [ 479.0 s] graph 1497288 nodes, 2857611 edges
+  [ 510.5 s] 389 possible stops
+  [ 514.7 s] waypoint Peniche (12 m from the road)
+  [ 577.2 s] route standard
+standard                121.8 km   1.6 h  coverage 500m 13%  1km 28%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [ 594.5 s] route coastal_paved_land
+coastal_paved_land      145.3 km   3.0 h  coverage 500m 44%  1km 81%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [ 609.5 s] route coastal_paved_ferry
+coastal_paved_ferry     145.3 km   3.0 h  coverage 500m 44%  1km 81%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [ 623.8 s] route coastal_gravel_land
+coastal_gravel_land     144.6 km   3.6 h  coverage 500m 52%  1km 90%  unpaved 22.8 km  ferries 0  unverified 0.0 km
+  [ 636.5 s] route coastal_gravel_ferry
+coastal_gravel_ferry    144.6 km   3.6 h  coverage 500m 52%  1km 90%  unpaved 22.8 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [ 829.3 s] route exploration
+exploration             144.3 km   6.2 h  coverage 500m 62%  1km 94%  unpaved 47.6 km  ferries 0  unverified 27.4 km
+ok: window 15
+	Command being timed: "python engine/build_region.py window regions/portugal/config.json work/portugal 15"
+	User time (seconds): 620.90
+	System time (seconds): 28.92
+	Percent of CPU this job got: 76%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 14:13.65
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 7365688
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 1080367
+	Minor (reclaiming a frame) page faults: 5084175
+	Voluntary context switches: 1111623
+	Involuntary context switches: 16103
+	Swaps: 0
+	File system inputs: 19959888
+	File system outputs: 9176
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
