@@ -1,73 +1,84 @@
 {
  "standard": {
   "variant": "standard",
-  "length_km": 683.4,
-  "riding_time_h": 8.81,
-  "average_speed_kmh": 77.6,
+  "length_km": 1132.9,
+  "riding_time_h": 14.33,
+  "average_speed_kmh": 79.1,
   "shoreline_coverage": {
-   "within_500m": 0.064,
-   "within_1km": 0.122,
-   "shore_points": 5969
+   "within_500m": 0.059,
+   "within_1km": 0.132,
+   "shore_points": 10793
   },
   "km_unpaved": 2.2,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 683.4
+   "public": 1132.9
   },
-  "stops": 174
+  "stops": 287
  },
  "coastal_paved_land": {
   "variant": "coastal_paved_land",
-  "length_km": 744.2,
-  "riding_time_h": 14.78,
-  "average_speed_kmh": 50.4,
+  "length_km": 1271.3,
+  "riding_time_h": 25.04,
+  "average_speed_kmh": 50.8,
   "shoreline_coverage": {
-   "within_500m": 0.311,
-   "within_1km": 0.515,
-   "shore_points": 5969
+   "within_500m": 0.297,
+   "within_1km": 0.496,
+   "shore_points": 10793
   },
   "km_unpaved": 0.2,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 744.2
+   "public": 1271.2
   },
-  "stops": 185
+  "stops": 308
  },
  "coastal_paved_ferry": {
   "variant": "coastal_paved_ferry",
-  "length_km": 725.8,
-  "riding_time_h": 14.88,
-  "average_speed_kmh": 48.8,
+  "length_km": 1182.9,
+  "riding_time_h": 26.25,
+  "average_speed_kmh": 45.1,
   "shoreline_coverage": {
-   "within_500m": 0.313,
-   "within_1km": 0.521,
-   "shore_points": 5969
+   "within_500m": 0.308,
+   "within_1km": 0.515,
+   "shore_points": 10793
   },
   "km_unpaved": 0.2,
-  "ferry_crossings": 1,
+  "ferry_crossings": 4,
   "km_by_access_status": {
-   "public": 725.8
+   "public": 1182.9
   },
-  "stops": 163
+  "stops": 277
  },
  "coastal_gravel_land": {
   "variant": "coastal_gravel_land",
-  "length_km": 762.4,
-  "riding_time_h": 17.82,
-  "average_speed_kmh": 42.8,
+  "length_km": 1285.8,
+  "riding_time_h": 29.12,
+  "average_speed_kmh": 44.2,
   "shoreline_coverage": {
-   "within_500m": 0.336,
-   "within_1km": 0.541,
-   "shore_points": 5969
+   "within_500m": 0.323,
+   "within_1km": 0.525,
+   "shore_points": 10793
   },
-  "km_unpaved": 61.6,
+  "km_unpaved": 101.6,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 749.3,
-   "confirmed": 13.2
+   "public": 1269.9,
+   "confirmed": 15.8
   },
-  "stops": 182,
+  "stops": 304,
   "inland_stretches": [
+   {
+    "km": 59.2,
+    "max_distance_m": 4868,
+    "roads": [
+     "Sines to Comporta",
+     "Avenida 18 de Dezembro",
+     "CM 1086",
+     "EM 261-5",
+     "EN 261-1"
+    ]
+   },
    {
     "km": 51.5,
     "max_distance_m": 13243,
@@ -77,6 +88,17 @@
      "Avenida Visconde de Salreu",
      "Cais das Pirâmides",
      "Cais de São Roque"
+    ]
+   },
+   {
+    "km": 45.9,
+    "max_distance_m": 10219,
+    "roads": [
+     "Comporta to Setúbal",
+     "Avenida da Liberdade",
+     "EN 10",
+     "EN 10;EN 5",
+     "EN 5"
     ]
    },
    {
@@ -102,14 +124,24 @@
     ]
    },
    {
+    "km": 23.9,
+    "max_distance_m": 7963,
+    "roads": [
+     "Sesimbra to Lisbon (Belém)",
+     "Avenida 1 de Dezembro de 1640",
+     "CM 1043",
+     "EM 561",
+     "EM 561-1"
+    ]
+   },
+   {
     "km": 22.7,
-    "max_distance_m": 3974,
+    "max_distance_m": 3801,
     "roads": [
      "Lagos to Carrapateira",
      "Bairro Social Sítio das Eiras",
-     "EN 268",
      "ER 268",
-     "Praça da República"
+     "Rua de Santa Fé"
     ]
    },
    {
@@ -120,6 +152,17 @@
      "EN 109",
      "Estrada Atlântica",
      "Rua do Osso da Baleia"
+    ]
+   },
+   {
+    "km": 17.8,
+    "max_distance_m": 6743,
+    "roads": [
+     "Ericeira to Nazaré",
+     "CM 1360",
+     "CM 1360-1",
+     "CM 1408-1",
+     "CM 1409"
     ]
    },
    {
@@ -134,7 +177,18 @@
     ]
    },
    {
-    "km": 16.4,
+    "km": 16.0,
+    "max_distance_m": 4538,
+    "roads": [
+     "Lagos to Carrapateira",
+     "EN 125",
+     "EN 268",
+     "Largo 1° de Maio",
+     "Rua do Poço"
+    ]
+   },
+   {
+    "km": 15.5,
     "max_distance_m": 6626,
     "roads": [
      "Faro to Albufeira",
@@ -142,16 +196,6 @@
      "Avenida André Jordan - Rotunda 1",
      "Avenida da Gondra",
      "Avenida do Mar"
-    ]
-   },
-   {
-    "km": 16.3,
-    "max_distance_m": 4538,
-    "roads": [
-     "Lagos to Carrapateira",
-     "EN 125",
-     "EN 268",
-     "Largo 1° de Maio"
     ]
    },
    {
@@ -187,6 +231,17 @@
    },
    {
     "km": 11.7,
+    "max_distance_m": 3080,
+    "roads": [
+     "Sesimbra to Lisbon (Belém)",
+     "Alameda 25 de Abril",
+     "Avenida 6 de Novembro de 1836",
+     "Avenida Quinta da Atalaia",
+     "Avenida Silva Gomes"
+    ]
+   },
+   {
+    "km": 11.7,
     "max_distance_m": 3952,
     "roads": [
      "Cascais to Ericeira",
@@ -194,6 +249,17 @@
      "Avenida Moinhos do Arneiro",
      "EN 375",
      "Estrada de São João"
+    ]
+   },
+   {
+    "km": 10.4,
+    "max_distance_m": 2897,
+    "roads": [
+     "Setúbal to Sesimbra",
+     "EM 525",
+     "EM 585",
+     "EN 379-1",
+     "Rua do Boeiro"
     ]
    },
    {
@@ -217,105 +283,43 @@
      "Caminho da Fonte do Ulme",
      "EM 526"
     ]
-   },
-   {
-    "km": 9.0,
-    "max_distance_m": 1984,
-    "roads": [
-     "Cascais to Ericeira",
-     "Caminho do Rio Touro",
-     "EN 247",
-     "EN 247-4",
-     "Rua da Cruz"
-    ]
-   },
-   {
-    "km": 7.2,
-    "max_distance_m": 1612,
-    "roads": [
-     "Nazaré to Figueira da Foz",
-     "Estrada Atlântica"
-    ]
-   },
-   {
-    "km": 6.8,
-    "max_distance_m": 2508,
-    "roads": [
-     "Odeceixe to Vila Nova de Milfontes",
-     "CM 1122",
-     "CM 1122-1",
-     "CM 1124"
-    ]
-   },
-   {
-    "km": 6.8,
-    "max_distance_m": 2741,
-    "roads": [
-     "Cascais to Ericeira",
-     "Avenida Doutor Brandão de Vasconcelos",
-     "Caminho das Atalaias",
-     "EN 247",
-     "EN 247-4"
-    ]
-   },
-   {
-    "km": 6.7,
-    "max_distance_m": 3228,
-    "roads": [
-     "Tavira to Faro",
-     "EM 518",
-     "EN 125",
-     "Estrada das Salinas",
-     "Estrada do Moinho da Palmeira"
-    ]
-   },
-   {
-    "km": 6.3,
-    "max_distance_m": 2719,
-    "roads": [
-     "Espinho to Porto (Foz do Douro)",
-     "A 1",
-     "Avenida Afonso de Albuquerque",
-     "IC 23",
-     "Rua Abílio de Azevedo"
-    ]
    }
   ]
  },
  "coastal_gravel_ferry": {
   "variant": "coastal_gravel_ferry",
-  "length_km": 745.7,
-  "riding_time_h": 17.22,
-  "average_speed_kmh": 43.3,
+  "length_km": 1199.1,
+  "riding_time_h": 29.62,
+  "average_speed_kmh": 40.5,
   "shoreline_coverage": {
-   "within_500m": 0.339,
-   "within_1km": 0.547,
-   "shore_points": 5969
+   "within_500m": 0.334,
+   "within_1km": 0.545,
+   "shore_points": 10793
   },
-  "km_unpaved": 52.0,
-  "ferry_crossings": 1,
+  "km_unpaved": 92.2,
+  "ferry_crossings": 4,
   "km_by_access_status": {
-   "public": 740.2,
-   "confirmed": 5.7
+   "public": 1190.8,
+   "confirmed": 8.3
   },
-  "stops": 163
+  "stops": 276
  },
  "exploration": {
   "variant": "exploration",
-  "length_km": 782.3,
-  "riding_time_h": 38.3,
-  "average_speed_kmh": 20.4,
+  "length_km": 1348.1,
+  "riding_time_h": 67.01,
+  "average_speed_kmh": 20.1,
   "shoreline_coverage": {
-   "within_500m": 0.501,
-   "within_1km": 0.769,
-   "shore_points": 5969
+   "within_500m": 0.483,
+   "within_1km": 0.735,
+   "shore_points": 10793
   },
-  "km_unpaved": 265.5,
+  "km_unpaved": 479.3,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 557.4,
-   "unverified": 210.1,
-   "confirmed": 14.8
+   "public": 941.8,
+   "unverified": 382.6,
+   "confirmed": 23.8
   }
  },
  "settings": {
@@ -323,17 +327,8 @@
  },
  "windows": {
   "total": 23,
-  "computed": 15,
-  "failed": [
-   "09",
-   "10",
-   "11",
-   "12",
-   "15",
-   "20",
-   "21",
-   "22"
-  ]
+  "computed": 23,
+  "failed": []
  },
  "benchmark": {
   "id": "portugal",
