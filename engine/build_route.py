@@ -348,6 +348,30 @@ def edge_cost(spec, used=None):
     return cost
 
 
+def route_via(G, spec, stops):
+    """Route through `stops` in order. Each leg avoids roads already ridden on another leg where it can.
+    Legs are routed first to last and last to first, and the cheaper result is kept: otherwise an early leg
+    can take the one road a later leg needs (out to a cape on the coast road, back on the coast road too)."""
+    legs = list(zip(stops, stops[1:]))
+    best = None
+    for order in (range(len(legs)), reversed(range(len(legs)))):
+        used, found, total = set(), {}, 0.0
+        for k in order:
+            w = edge_cost(spec, used)
+            leg = nx.shortest_path(G, *legs[k], weight=w)
+            total += sum(w(p, q, G[p][q]) for p, q in zip(leg, leg[1:]))
+            used |= {(p, q) for p, q in zip(leg, leg[1:])} | {(q, p) for p, q in zip(leg, leg[1:])}
+            found[k] = leg
+        if best is None or total < best[0]:
+            best = (total, found)
+        if len(legs) == 1:
+            break
+    path = [stops[0]]
+    for k in range(len(legs)):
+        path += best[1][k][1:]
+    return path
+
+
 def main_network(G, min_nodes=200):
     """Nodes you can both reach and leave, in road networks big enough to snap to
     (avoids isolated fragments and one-way dead ends)."""
@@ -681,11 +705,7 @@ def main():
         variant = spec["name"]
         a, da = nearest_node(G, start_xy, spec["allowed"] - {"unverified"}, snap_nodes)
         z, dz = nearest_node(G, end_xy, spec["allowed"] - {"unverified"}, snap_nodes)
-        path, used = [a], set()
-        for nxt in [n for n, _ in via_nodes] + [z]:
-            leg = nx.shortest_path(G, path[-1], nxt, weight=edge_cost(spec, used))
-            used |= {(p, q) for p, q in zip(leg, leg[1:])} | {(q, p) for p, q in zip(leg, leg[1:])}
-            path += leg[1:]
+        path = route_via(G, spec, [a] + [n for n, _ in via_nodes] + [z])
         tick(f"route {variant}")
         groups = group_by_way(path_edges(G, path), G, path, proj)
         m = metrics(G, path, groups, shore_pts, variant)
