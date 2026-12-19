@@ -6,15 +6,7 @@ on:
       region:
         description: "Region to build (folder name under regions/)"
         default: portugal
-  push:
-    branches: [main]
-    paths:
-      - "regions/**"
-      - "engine/extract_windows.py"
-      - "engine/build_region.py"
-      - "engine/region_windows.py"
-      - ".github/workflows/region.yml"
-      - ".github/scripts/**"
+  # started by hand only, one region at a time (no builds on push: they filled the shared build queue)
 
 permissions:
   contents: write

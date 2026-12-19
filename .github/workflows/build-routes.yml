@@ -2,16 +2,7 @@ name: Build routes
 
 on:
   workflow_dispatch:
-  workflow_run:
-    workflows: ["Fetch OSM data"]
-    types: [completed]
-  push:
-    branches: [main]
-    paths:
-      - "engine/build_route.py"
-      - "engine/make_map.py"
-      - "engine/map_template.html"
-      - ".github/workflows/build-routes.yml"
+  # started by hand only
 
 permissions:
   contents: write

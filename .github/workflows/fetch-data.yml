@@ -2,12 +2,7 @@ name: Fetch OSM data
 
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - "benchmarks/*/config.json"
-      - "engine/fetch_osm.py"
-      - ".github/workflows/fetch-data.yml"
+  # started by hand only
 
 permissions:
   contents: write
