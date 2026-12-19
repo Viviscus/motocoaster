@@ -147,7 +147,7 @@ class Proj:
         return self.inv.transform(x, y)
 
 
-def build_shoreline(coast_ways, bbox_poly, proj, bridge_ways=()):
+def build_shoreline(coast_ways, bbox_poly, proj, bridge_ways=(), island_point=None):
     """The shoreline the route keeps close to. Water behind a road bridge (the inner part of a ria or an
     estuary) does not count as sea: where a road crosses an inlet, the route takes the bridge instead of
     riding around the whole inlet."""
@@ -208,8 +208,11 @@ def build_shoreline(coast_ways, bbox_poly, proj, bridge_ways=()):
                 print(f"  {dropped / 1e6:.0f} km² of water behind road bridges does not count as sea", flush=True)
             opened = unary_union(kept)
     parts = opened.geoms if hasattr(opened, "geoms") else [opened]
-    # drop islands (holes) and small enclosed water bodies
-    gen_sea = unary_union([Polygon(p.exterior) for p in parts if p.area > 1e6])
+    # drop islands (holes) and small enclosed water bodies; on an island region, keep the island being ridden around
+    def keep(p):
+        holes = [r for r in p.interiors if island_point is not None and Polygon(r).buffer(2000).contains(island_point)]
+        return Polygon(p.exterior, holes)
+    gen_sea = unary_union([keep(p) for p in parts if p.area > 1e6])
     edge_zone = bbox_poly.exterior.buffer(w + 5)
     shore = gen_sea.boundary.difference(edge_zone)
     shore = linemerge(shore) if not isinstance(shore, LineString) else shore
@@ -690,7 +693,8 @@ def main():
     tick(f"loaded {len(ways)} ways")
     bridge_ways = [w for w in ways if w.get("tags", {}).get("bridge", "no") != "no" and "highway" in w["tags"]
                    and classify(w["tags"])[0] in ("public", "confirmed")]
-    sea, gen_sea, shore_full = build_shoreline(coast_ways, bbox_poly, proj, bridge_ways)
+    island_point = Point(proj.xy(config["start"]["lon"], config["start"]["lat"])) if config.get("island") else None
+    sea, gen_sea, shore_full = build_shoreline(coast_ways, bbox_poly, proj, bridge_ways, island_point)
     tick("shoreline")
     start_xy = proj.xy(config["start"]["lon"], config["start"]["lat"])
     end_xy = proj.xy(config["end"]["lon"], config["end"]["lat"])

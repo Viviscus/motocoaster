@@ -3,16 +3,18 @@
   "id": "portugal",
   "name": "Portugal",
   "file": "portugal.json",
-  "km": 1276,
+  "km": 1274,
   "stops": 304,
-  "updated": "2026-12-19"
+  "updated": "2026-12-19",
+  "island": false
  },
  {
   "id": "spain-north",
   "name": "Spain north coast",
   "file": "spain-north.json",
-  "km": 1834,
+  "km": 1824,
   "stops": 1048,
-  "updated": "2026-12-19"
+  "updated": "2026-12-19",
+  "island": false
  }
 ]

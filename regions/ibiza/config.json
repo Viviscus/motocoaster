@@ -1,0 +1,69 @@
+{
+ "id": "ibiza",
+ "name": "Ibiza: round trip from Eivissa",
+ "country": "ES",
+ "island": true,
+ "pbf_url": "https://download.geofabrik.de/europe/spain-latest.osm.pbf",
+ "projected_crs": "EPSG:25831",
+ "default_margin_deg": 0.2,
+ "country_name": "Spain",
+ "extreme_scope": "Ibiza",
+ "day_ride_hours": 5,
+ "notes": "A round trip around Ibiza, starting and ending in the same town. island: true keeps the island's own coast as the shoreline (other islands are dropped). Extremes are those of Ibiza.",
+ "anchors": [
+  {
+   "name": "Eivissa",
+   "lat": 38.909,
+   "lon": 1.433,
+   "area": "Ibiza"
+  },
+  {
+   "name": "Santa Eulària des Riu",
+   "lat": 38.984,
+   "lon": 1.534,
+   "area": "Ibiza"
+  },
+  {
+   "name": "Cala de Sant Vicent",
+   "lat": 39.075,
+   "lon": 1.594,
+   "area": "Ibiza"
+  },
+  {
+   "name": "Portinatx",
+   "lat": 39.11,
+   "lon": 1.517,
+   "area": "Ibiza"
+  },
+  {
+   "name": "Port de Sant Miquel",
+   "lat": 39.084,
+   "lon": 1.442,
+   "area": "Ibiza"
+  },
+  {
+   "name": "Sant Antoni de Portmany",
+   "lat": 38.981,
+   "lon": 1.303,
+   "area": "Ibiza"
+  },
+  {
+   "name": "Sant Josep de sa Talaia",
+   "lat": 38.921,
+   "lon": 1.294,
+   "area": "Ibiza"
+  },
+  {
+   "name": "Sant Jordi de ses Salines",
+   "lat": 38.879,
+   "lon": 1.406,
+   "area": "Ibiza"
+  },
+  {
+   "name": "Eivissa",
+   "lat": 38.909,
+   "lon": 1.433,
+   "area": "Ibiza"
+  }
+ ]
+}

@@ -270,8 +270,20 @@ function showError(e) {
     const res = await fetch('data/regions.json');
     if (!res.ok) throw new Error(`Could not load the list of coasts (HTTP ${res.status}).`);
     state.regions = await res.json();
-    el.region.innerHTML = state.regions.map(r => `<option value="${r.id}"></option>`).join('');
-    [...el.region.options].forEach((o, k) => { o.textContent = `${state.regions[k].name} (${state.regions[k].km.toLocaleString('en')} km)`; });
+    // mainland coasts, then islands (round trips) in their own group
+    el.region.replaceChildren();
+    const groups = {false: null, true: null};
+    for (const r of state.regions) {
+      let parent = el.region;
+      if (state.regions.some(x => x.island)) {
+        const key = !!r.island;
+        if (!groups[key]) { groups[key] = document.createElement('optgroup'); groups[key].label = key ? 'Islands (round trips)' : 'Coasts'; el.region.append(groups[key]); }
+        parent = groups[key];
+      }
+      const o = document.createElement('option');
+      o.value = r.id; o.textContent = `${r.name} (${r.km.toLocaleString('en')} km)`;
+      parent.append(o);
+    }
     const h = readHash();
     const start = h && state.regions.some(r => r.id === h.region) ? h : null;
     if (start) {

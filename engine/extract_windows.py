@@ -84,6 +84,11 @@ def find_extremes(cfg, pbf, work):
         for k in ks[1:]:
             parent[root(k)] = root(ks[0])
     open_comp = {root(ks[0]) for n, ks in ends.items() if len(ks) == 1}
+    if cfg.get("island"):
+        # an island region: its coast is the closed ring nearest the first anchor
+        a0 = cfg["anchors"][0]
+        near = min(range(len(h.coast)), key=lambda k: min(km(a0, {"lat": la, "lon": lo}) for la, lo in h.coast[k][2][::10] or h.coast[k][2][:1]))
+        open_comp = {root(near)}
     lat0 = math.radians((area["south"] + area["north"]) / 2)
     kx, ky = 111320 * math.cos(lat0), 110540
 
@@ -127,7 +132,8 @@ def find_extremes(cfg, pbf, work):
         named = [(kind, d, nm) for kind, d, nm in named if d < (2 if kind < 2 else 3)]
         dirs = x.pop("dirs")
         label = " and ".join(d + "most" for d in dirs)
-        x["note"] = f"{label[0].upper() + label[1:]} point of mainland {country} you can ride to"
+        scope = cfg.get("extreme_scope", f"mainland {country}")
+        x["note"] = f"{label[0].upper() + label[1:]} point of {scope} you can ride to"
         x["name"] = named[0][2] if named else f"{label[0].upper() + label[1:]} point"
         x["extreme"] = dirs[0]
         print(f"  {x['name']}: {x['note']} ({x['lat']}, {x['lon']})", flush=True)

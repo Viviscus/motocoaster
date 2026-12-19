@@ -8,9 +8,6 @@
  ],
  "projected_crs": "EPSG:25830",
  "default_margin_deg": 0.2,
- "clip": {
-  "west": -7.6
- },
  "country_name": "Spain",
  "extreme_directions": [
   "southern",
@@ -25,13 +22,15 @@
    "name": "Vila Real de Santo António",
    "lat": 37.1946,
    "lon": -7.4167,
-   "area": "Costa de la Luz"
+   "area": "Costa de la Luz",
+   "margin_deg": 0.2
   },
   {
    "name": "Ayamonte",
    "lat": 37.213,
    "lon": -7.408,
-   "area": "Costa de la Luz"
+   "area": "Costa de la Luz",
+   "margin_deg": 0.2
   },
   {
    "name": "Isla Cristina",

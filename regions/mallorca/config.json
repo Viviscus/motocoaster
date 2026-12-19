@@ -1,0 +1,119 @@
+{
+ "id": "mallorca",
+ "name": "Mallorca: round trip from Palma",
+ "country": "ES",
+ "island": true,
+ "pbf_url": "https://download.geofabrik.de/europe/spain-latest.osm.pbf",
+ "projected_crs": "EPSG:25831",
+ "default_margin_deg": 0.2,
+ "country_name": "Spain",
+ "extreme_scope": "Mallorca",
+ "day_ride_hours": 5,
+ "notes": "A round trip around Mallorca, starting and ending in the same town. island: true keeps the island's own coast as the shoreline (other islands are dropped). Extremes are those of Mallorca.",
+ "anchors": [
+  {
+   "name": "Palma",
+   "lat": 39.5696,
+   "lon": 2.6502,
+   "area": "Serra de Tramuntana",
+   "margin_deg": 0.15
+  },
+  {
+   "name": "Port d'Andratx",
+   "lat": 39.544,
+   "lon": 2.387,
+   "area": "Serra de Tramuntana"
+  },
+  {
+   "name": "Estellencs",
+   "lat": 39.653,
+   "lon": 2.481,
+   "area": "Serra de Tramuntana"
+  },
+  {
+   "name": "Deià",
+   "lat": 39.748,
+   "lon": 2.649,
+   "area": "Serra de Tramuntana"
+  },
+  {
+   "name": "Sóller",
+   "lat": 39.766,
+   "lon": 2.715,
+   "area": "Serra de Tramuntana"
+  },
+  {
+   "name": "Pollença",
+   "lat": 39.877,
+   "lon": 3.016,
+   "area": "Bays of Pollença and Alcúdia"
+  },
+  {
+   "name": "Port de Pollença",
+   "lat": 39.906,
+   "lon": 3.082,
+   "area": "Bays of Pollença and Alcúdia"
+  },
+  {
+   "name": "Alcúdia",
+   "lat": 39.853,
+   "lon": 3.121,
+   "area": "Bays of Pollença and Alcúdia"
+  },
+  {
+   "name": "Can Picafort",
+   "lat": 39.765,
+   "lon": 3.155,
+   "area": "Bays of Pollença and Alcúdia"
+  },
+  {
+   "name": "Artà",
+   "lat": 39.694,
+   "lon": 3.35,
+   "area": "East Coast"
+  },
+  {
+   "name": "Cala Rajada",
+   "lat": 39.711,
+   "lon": 3.463,
+   "area": "East Coast"
+  },
+  {
+   "name": "Porto Cristo",
+   "lat": 39.54,
+   "lon": 3.336,
+   "area": "East Coast"
+  },
+  {
+   "name": "Portocolom",
+   "lat": 39.418,
+   "lon": 3.262,
+   "area": "East Coast"
+  },
+  {
+   "name": "Cala d'Or",
+   "lat": 39.373,
+   "lon": 3.229,
+   "area": "South Coast"
+  },
+  {
+   "name": "Colònia de Sant Jordi",
+   "lat": 39.317,
+   "lon": 2.994,
+   "area": "South Coast"
+  },
+  {
+   "name": "S'Arenal",
+   "lat": 39.5,
+   "lon": 2.748,
+   "area": "South Coast"
+  },
+  {
+   "name": "Palma",
+   "lat": 39.5696,
+   "lon": 2.6502,
+   "area": "South Coast",
+   "margin_deg": 0.15
+  }
+ ]
+}

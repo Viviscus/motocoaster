@@ -8,9 +8,6 @@
  ],
  "projected_crs": "EPSG:25830",
  "default_margin_deg": 0.2,
- "clip": {
-  "south": 41.8
- },
  "country_name": "Spain",
  "extreme_directions": [
   "western",
@@ -25,13 +22,15 @@
    "name": "Caminha",
    "lat": 41.8745,
    "lon": -8.8381,
-   "area": "Rías Baixas"
+   "area": "Rías Baixas",
+   "margin_deg": 0.2
   },
   {
    "name": "A Guarda",
    "lat": 41.9015,
    "lon": -8.8746,
-   "area": "Rías Baixas"
+   "area": "Rías Baixas",
+   "margin_deg": 0.2
   },
   {
    "name": "Baiona",

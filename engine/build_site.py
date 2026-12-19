@@ -1,7 +1,7 @@
 """Export a region's routes as website data.
 
 Usage: python engine/build_site.py outputs/portugal site/data
-Writes site/data/<region>.json and updates site/data/regions.json.
+Writes site/data/<region>.json; engine/site_index.py then rebuilds site/data/regions.json.
 """
 import datetime
 import json
@@ -88,6 +88,7 @@ def main():
     metrics = json.load(open(os.path.join(out_dir, "metrics.json")))
     cfg = json.load(open(os.path.join(out_dir, "page_config.json")))
     region = {"id": cfg["id"], "name": cfg["name"].split(":")[0], "title": cfg["name"], "bbox": cfg["bbox"],
+              "island": region_cfg.get("island", False),
               "updated": datetime.date.today().isoformat(), "versions": {}}
     for v in VERSIONS:
         m = metrics[v]
@@ -111,13 +112,6 @@ def main():
     os.makedirs(site_data, exist_ok=True)
     path = os.path.join(site_data, f"{cfg['id']}.json")
     json.dump(region, open(path, "w"), separators=(",", ":"), ensure_ascii=False)
-    idx_path = os.path.join(site_data, "regions.json")
-    idx = json.load(open(idx_path)) if os.path.exists(idx_path) else []
-    idx = [r for r in idx if r["id"] != cfg["id"]]
-    gl = metrics["coastal_gravel_land"]
-    idx.append({"id": cfg["id"], "name": region["name"], "file": f"{cfg['id']}.json",
-                "km": round(gl["length_km"]), "stops": gl.get("stops"), "updated": region["updated"]})
-    json.dump(sorted(idx, key=lambda r: r["name"]), open(idx_path, "w"), indent=1, ensure_ascii=False)
     print(f"wrote {path} ({os.path.getsize(path) // 1024} KB)")
 
 

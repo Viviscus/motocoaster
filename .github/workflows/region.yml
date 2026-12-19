@@ -144,7 +144,15 @@ jobs:
         run: |
           git config user.name "motocoaster-bot"
           git config user.email "actions@users.noreply.github.com"
+          python engine/site_index.py site/data
           git add outputs/$REGION logs site/data || true
           git commit -m "Update $REGION region [skip ci]" || echo "nothing to commit"
-          git pull --rebase -X theirs origin main || true
-          git push
+          # several regions may finish at the same time: take the others' files, then rebuild the list of coasts
+          for i in 1 2 3 4 5; do
+            git pull --rebase -X theirs origin main || { git checkout --theirs site/data/regions.json 2>/dev/null; git add -A; GIT_EDITOR=true git rebase --continue; }
+            python engine/site_index.py site/data
+            git add site/data/regions.json
+            git commit -m "Update list of coasts [skip ci]" || true
+            git push && break
+            sleep $((i * 10))
+          done

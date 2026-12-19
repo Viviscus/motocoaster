@@ -1,16 +1,24 @@
 {
  "id": "portugal",
- "name": "Portugal: Vila Real de Santo António to Caminha",
+ "name": "Portugal: Ayamonte to A Guarda",
  "country": "PT",
  "pbf_url": "https://download.geofabrik.de/europe/portugal-latest.osm.pbf",
  "projected_crs": "EPSG:32629",
  "default_margin_deg": 0.3,
  "anchors": [
   {
+   "name": "Ayamonte",
+   "lat": 37.213,
+   "lon": -7.408,
+   "area": "Algarve",
+   "margin_deg": 0.2
+  },
+  {
    "name": "Vila Real de Santo António",
    "lat": 37.1946,
    "lon": -7.4167,
-   "area": "Algarve"
+   "area": "Algarve",
+   "margin_deg": 0.2
   },
   {
    "name": "Tavira",
@@ -178,13 +186,26 @@
    "name": "Caminha",
    "lat": 41.8745,
    "lon": -8.8381,
-   "area": "Green Coast"
+   "area": "Green Coast",
+   "margin_deg": 0.2
+  },
+  {
+   "name": "A Guarda",
+   "lat": 41.9015,
+   "lon": -8.8746,
+   "area": "Green Coast",
+   "margin_deg": 0.2
   }
  ],
- "notes": "A window runs from each anchor to the next, except anchors marked via, which are waypoints inside the window around them (towns on a peninsula: the route comes in on one road and leaves on another). The coast's extreme points (westernmost, southernmost and so on) are found from the map data and added as waypoints. A window's margin is the largest margin_deg of its anchors (default otherwise). Windows are clipped to 'clip' so they do not reach into Spain, where the Portugal map file has no coastline. Each anchor's area names the stretch of coast from it to the next anchor; day rides are titled by these areas. day_ride_hours is the riding time a suggested day ride aims for.",
- "clip": {
-  "north": 41.885
- },
+ "notes": "A window runs from each anchor to the next, except anchors marked via, which are waypoints inside the window around them (towns on a peninsula: the route comes in on one road and leaves on another). The coast's extreme points (westernmost, southernmost and so on) are found from the map data and added as waypoints. A window's margin is the largest margin_deg of its anchors (default otherwise). The route starts and ends in the first Spanish town across the border rivers (Ayamonte, A Guarda), with Spain's map data merged in, so it joins the Spanish coasts on the same road. The border windows use the same anchors and margins (0.2) as in the Spanish regions. Only the extremes inside Portugal are marked (west, south-west, south); north and east lie at the borders. Each anchor's area names the stretch of coast from it to the next anchor; day rides are titled by these areas. day_ride_hours is the riding time a suggested day ride aims for.",
  "country_name": "Portugal",
- "day_ride_hours": 5
+ "day_ride_hours": 5,
+ "extra_pbf_urls": [
+  "https://download.geofabrik.de/europe/spain-latest.osm.pbf"
+ ],
+ "extreme_directions": [
+  "western",
+  "south-western",
+  "southern"
+ ]
 }
