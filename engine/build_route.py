@@ -923,8 +923,10 @@ def main():
     sea, gen_sea, shore_full = build_shoreline(coast_ways, bbox_poly, proj, bridge_ways, island_point)
     raw_shore = sea.boundary.difference(bbox_poly.exterior.buffer(SETTINGS["estuary_width_m"] + 5)) if not sea.is_empty else None
     tick("shoreline")
-    start_xy = proj.xy(config["start"]["lon"], config["start"]["lat"])
-    end_xy = proj.xy(config["end"]["lon"], config["end"]["lat"])
+    # a window starts and ends where the route passes its anchor towns ("road"), else at the town itself
+    at = lambda p: p.get("road", p)
+    start_xy = proj.xy(at(config["start"])["lon"], at(config["start"])["lat"])
+    end_xy = proj.xy(at(config["end"])["lon"], at(config["end"])["lat"])
     s0, s1 = sorted([shore_full.project(Point(start_xy)), shore_full.project(Point(end_xy))])
     shore = substring(shore_full, s0, s1) if s1 - s0 > 1000 else shore_full
     spacing = SETTINGS["shore_sample_spacing_m"]

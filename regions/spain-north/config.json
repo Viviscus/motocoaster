@@ -61,13 +61,21 @@
    "name": "Pontevedra",
    "lat": 42.431,
    "lon": -8.6446,
-   "area": "Rías Baixas"
+   "area": "Rías Baixas",
+   "road": {
+    "lat": 42.42618,
+    "lon": -8.65051
+   }
   },
   {
    "name": "Sanxenxo",
    "lat": 42.3999,
    "lon": -8.8069,
-   "area": "Rías Baixas"
+   "area": "Rías Baixas",
+   "road": {
+    "lat": 42.40147,
+    "lon": -8.80718
+   }
   },
   {
    "name": "O Grove",
@@ -92,7 +100,11 @@
    "name": "Ribeira",
    "lat": 42.555,
    "lon": -8.993,
-   "area": "Rías Baixas"
+   "area": "Rías Baixas",
+   "road": {
+    "lat": 42.55898,
+    "lon": -8.99226
+   }
   },
   {
    "name": "Porto do Son",
@@ -104,7 +116,11 @@
    "name": "Noia",
    "lat": 42.785,
    "lon": -8.888,
-   "area": "Rías Baixas"
+   "area": "Rías Baixas",
+   "road": {
+    "lat": 42.81161,
+    "lon": -8.88485
+   }
   },
   {
    "name": "Muros",
@@ -156,7 +172,11 @@
    "lat": 43.3623,
    "lon": -8.4115,
    "area": "Rías Altas",
-   "margin_deg": 0.15
+   "margin_deg": 0.15,
+   "road": {
+    "lat": 43.36774,
+    "lon": -8.40845
+   }
   },
   {
    "name": "Betanzos",
@@ -174,7 +194,11 @@
    "name": "Ferrol",
    "lat": 43.484,
    "lon": -8.233,
-   "area": "Rías Altas"
+   "area": "Rías Altas",
+   "road": {
+    "lat": 43.48373,
+    "lon": -8.23164
+   }
   },
   {
    "name": "Cedeira",
@@ -198,7 +222,11 @@
    "name": "Viveiro",
    "lat": 43.662,
    "lon": -7.594,
-   "area": "Rías Altas"
+   "area": "Rías Altas",
+   "road": {
+    "lat": 43.66315,
+    "lon": -7.59584
+   }
   },
   {
    "name": "Burela",
@@ -216,13 +244,21 @@
    "name": "Ribadeo",
    "lat": 43.537,
    "lon": -7.041,
-   "area": "Asturias"
+   "area": "Asturias",
+   "road": {
+    "lat": 43.54311,
+    "lon": -7.04099
+   }
   },
   {
    "name": "Luarca",
    "lat": 43.543,
    "lon": -6.536,
-   "area": "Asturias"
+   "area": "Asturias",
+   "road": {
+    "lat": 43.54278,
+    "lon": -6.5379
+   }
   },
   {
    "name": "Cudillero",
@@ -248,7 +284,11 @@
    "name": "Villaviciosa",
    "lat": 43.482,
    "lon": -5.436,
-   "area": "Asturias"
+   "area": "Asturias",
+   "road": {
+    "lat": 43.48212,
+    "lon": -5.43617
+   }
   },
   {
    "name": "Ribadesella",
@@ -260,7 +300,11 @@
    "name": "Llanes",
    "lat": 43.42,
    "lon": -4.755,
-   "area": "Asturias"
+   "area": "Asturias",
+   "road": {
+    "lat": 43.42031,
+    "lon": -4.75703
+   }
   },
   {
    "name": "San Vicente de la Barquera",
@@ -285,13 +329,21 @@
    "lat": 43.4623,
    "lon": -3.81,
    "area": "Cantabria",
-   "margin_deg": 0.15
+   "margin_deg": 0.15,
+   "road": {
+    "lat": 43.46143,
+    "lon": -3.80899
+   }
   },
   {
    "name": "Santoña",
    "lat": 43.443,
    "lon": -3.458,
-   "area": "Cantabria"
+   "area": "Cantabria",
+   "road": {
+    "lat": 43.44447,
+    "lon": -3.45759
+   }
   },
   {
    "name": "Laredo",
@@ -310,7 +362,11 @@
    "lat": 43.344,
    "lon": -3.008,
    "area": "Basque Coast",
-   "margin_deg": 0.12
+   "margin_deg": 0.12,
+   "road": {
+    "lat": 43.34272,
+    "lon": -3.00892
+   }
   },
   {
    "name": "Bermeo",

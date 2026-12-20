@@ -30,7 +30,11 @@
    "lat": 37.213,
    "lon": -7.408,
    "area": "Costa de la Luz",
-   "margin_deg": 0.2
+   "margin_deg": 0.2,
+   "road": {
+    "lat": 37.21463,
+    "lon": -7.40381
+   }
   },
   {
    "name": "Isla Cristina",
@@ -43,7 +47,11 @@
    "lat": 37.261,
    "lon": -6.947,
    "area": "Costa de la Luz",
-   "margin_deg": 0.15
+   "margin_deg": 0.15,
+   "road": {
+    "lat": 37.26201,
+    "lon": -6.95156
+   }
   },
   {
    "name": "Mazagón",
@@ -56,14 +64,22 @@
    "lat": 36.992,
    "lon": -6.55,
    "area": "Costa de la Luz",
-   "margin_deg": 0.55
+   "margin_deg": 0.55,
+   "road": {
+    "lat": 37.0147,
+    "lon": -6.56314
+   }
   },
   {
    "name": "Sanlúcar de Barrameda",
    "lat": 36.778,
    "lon": -6.353,
    "area": "Costa de la Luz",
-   "margin_deg": 0.55
+   "margin_deg": 0.55,
+   "road": {
+    "lat": 36.78423,
+    "lon": -6.35759
+   }
   },
   {
    "name": "Chipiona",
@@ -75,7 +91,11 @@
    "name": "Rota",
    "lat": 36.617,
    "lon": -6.359,
-   "area": "Costa de la Luz"
+   "area": "Costa de la Luz",
+   "road": {
+    "lat": 36.66177,
+    "lon": -6.3976
+   }
   },
   {
    "name": "El Puerto de Santa María",
@@ -95,7 +115,11 @@
    "name": "Chiclana de la Frontera",
    "lat": 36.419,
    "lon": -6.149,
-   "area": "Costa de la Luz"
+   "area": "Costa de la Luz",
+   "road": {
+    "lat": 36.41624,
+    "lon": -6.14538
+   }
   },
   {
    "name": "Conil de la Frontera",
@@ -113,20 +137,32 @@
    "name": "Zahara de los Atunes",
    "lat": 36.136,
    "lon": -5.846,
-   "area": "Costa de la Luz"
+   "area": "Costa de la Luz",
+   "road": {
+    "lat": 36.13814,
+    "lon": -5.8465
+   }
   },
   {
    "name": "Tarifa",
    "lat": 36.014,
    "lon": -5.604,
-   "area": "Costa de la Luz"
+   "area": "Costa de la Luz",
+   "road": {
+    "lat": 36.01128,
+    "lon": -5.60447
+   }
   },
   {
    "name": "Algeciras",
    "lat": 36.131,
    "lon": -5.454,
    "area": "Costa del Sol",
-   "margin_deg": 0.12
+   "margin_deg": 0.12,
+   "road": {
+    "lat": 36.12977,
+    "lon": -5.44473
+   }
   },
   {
    "name": "Sotogrande",
@@ -138,14 +174,22 @@
    "name": "Estepona",
    "lat": 36.425,
    "lon": -5.147,
-   "area": "Costa del Sol"
+   "area": "Costa del Sol",
+   "road": {
+    "lat": 36.42419,
+    "lon": -5.14963
+   }
   },
   {
    "name": "Marbella",
    "lat": 36.51,
    "lon": -4.882,
    "area": "Costa del Sol",
-   "margin_deg": 0.12
+   "margin_deg": 0.12,
+   "road": {
+    "lat": 36.50887,
+    "lon": -4.87963
+   }
   },
   {
    "name": "Fuengirola",
@@ -165,7 +209,11 @@
    "name": "Nerja",
    "lat": 36.758,
    "lon": -3.876,
-   "area": "Costa del Sol"
+   "area": "Costa del Sol",
+   "road": {
+    "lat": 36.75641,
+    "lon": -3.87287
+   }
   },
   {
    "name": "Almuñécar",
@@ -177,26 +225,42 @@
    "name": "Motril",
    "lat": 36.745,
    "lon": -3.517,
-   "area": "Costa Tropical"
+   "area": "Costa Tropical",
+   "road": {
+    "lat": 36.72409,
+    "lon": -3.51531
+   }
   },
   {
    "name": "Adra",
    "lat": 36.748,
    "lon": -3.02,
-   "area": "Costa de Almería"
+   "area": "Costa de Almería",
+   "road": {
+    "lat": 36.74752,
+    "lon": -3.02132
+   }
   },
   {
    "name": "Almería",
    "lat": 36.834,
    "lon": -2.464,
    "area": "Costa de Almería",
-   "margin_deg": 0.15
+   "margin_deg": 0.15,
+   "road": {
+    "lat": 36.83417,
+    "lon": -2.46367
+   }
   },
   {
    "name": "San José",
    "lat": 36.766,
    "lon": -2.108,
-   "area": "Costa de Almería"
+   "area": "Costa de Almería",
+   "road": {
+    "lat": 36.7899,
+    "lon": -2.11033
+   }
   },
   {
    "name": "Carboneras",
@@ -208,7 +272,11 @@
    "name": "Mojácar",
    "lat": 37.14,
    "lon": -1.851,
-   "area": "Costa de Almería"
+   "area": "Costa de Almería",
+   "road": {
+    "lat": 37.13483,
+    "lon": -1.82983
+   }
   },
   {
    "name": "Águilas",
@@ -227,13 +295,21 @@
    "lat": 37.6,
    "lon": -0.986,
    "area": "Costa Cálida",
-   "margin_deg": 0.15
+   "margin_deg": 0.15,
+   "road": {
+    "lat": 37.59932,
+    "lon": -0.97678
+   }
   },
   {
    "name": "Cabo de Palos",
    "lat": 37.634,
    "lon": -0.691,
-   "area": "Costa Cálida"
+   "area": "Costa Cálida",
+   "road": {
+    "lat": 37.62217,
+    "lon": -0.77056
+   }
   },
   {
    "name": "San Javier",
@@ -245,7 +321,11 @@
    "name": "Torrevieja",
    "lat": 37.978,
    "lon": -0.683,
-   "area": "Costa Blanca"
+   "area": "Costa Blanca",
+   "road": {
+    "lat": 37.97568,
+    "lon": -0.68094
+   }
   },
   {
    "name": "Santa Pola",
@@ -258,20 +338,32 @@
    "lat": 38.345,
    "lon": -0.481,
    "area": "Costa Blanca",
-   "margin_deg": 0.12
+   "margin_deg": 0.12,
+   "road": {
+    "lat": 38.34451,
+    "lon": -0.47942
+   }
   },
   {
    "name": "Villajoyosa",
    "lat": 38.507,
    "lon": -0.233,
-   "area": "Costa Blanca"
+   "area": "Costa Blanca",
+   "road": {
+    "lat": 38.50576,
+    "lon": -0.23298
+   }
   },
   {
    "name": "Benidorm",
    "lat": 38.541,
    "lon": -0.13,
    "area": "Costa Blanca",
-   "margin_deg": 0.12
+   "margin_deg": 0.12,
+   "road": {
+    "lat": 38.537,
+    "lon": -0.12915
+   }
   },
   {
    "name": "Calp",
@@ -283,45 +375,73 @@
    "name": "Xàbia",
    "lat": 38.789,
    "lon": 0.166,
-   "area": "Costa Blanca"
+   "area": "Costa Blanca",
+   "road": {
+    "lat": 38.78862,
+    "lon": 0.17278
+   }
   },
   {
    "name": "Dénia",
    "lat": 38.841,
    "lon": 0.106,
-   "area": "Costa Blanca"
+   "area": "Costa Blanca",
+   "road": {
+    "lat": 38.84646,
+    "lon": 0.10772
+   }
   },
   {
    "name": "Gandia",
    "lat": 38.997,
    "lon": -0.166,
-   "area": "Valencia Coast"
+   "area": "Valencia Coast",
+   "road": {
+    "lat": 38.99532,
+    "lon": -0.16711
+   }
   },
   {
    "name": "Cullera",
    "lat": 39.164,
    "lon": -0.253,
-   "area": "Valencia Coast"
+   "area": "Valencia Coast",
+   "road": {
+    "lat": 39.1613,
+    "lon": -0.24872
+   }
   },
   {
    "name": "Valencia",
    "lat": 39.47,
    "lon": -0.376,
    "area": "Valencia Coast",
-   "margin_deg": 0.12
+   "margin_deg": 0.12,
+   "road": {
+    "lat": 39.47111,
+    "lon": -0.3248
+   }
   },
   {
    "name": "Sagunt",
    "lat": 39.68,
    "lon": -0.278,
-   "area": "Valencia Coast"
+   "area": "Valencia Coast",
+   "road": {
+    "lat": 39.66871,
+    "lon": -0.22381
+   }
   },
   {
    "name": "Castelló de la Plana",
    "lat": 39.986,
    "lon": -0.051,
    "area": "Costa del Azahar",
-   "margin_deg": 0.15
+   "margin_deg": 0.15,
+   "road": {
+    "lat": 39.98477,
+    "lon": -0.04365
+   }
   },
   {
    "name": "Orpesa",
@@ -333,13 +453,21 @@
    "name": "Peníscola",
    "lat": 40.359,
    "lon": 0.406,
-   "area": "Costa del Azahar"
+   "area": "Costa del Azahar",
+   "road": {
+    "lat": 40.36145,
+    "lon": 0.40156
+   }
   },
   {
    "name": "Vinaròs",
    "lat": 40.47,
    "lon": 0.475,
-   "area": "Costa del Azahar"
+   "area": "Costa del Azahar",
+   "road": {
+    "lat": 40.47055,
+    "lon": 0.4737
+   }
   },
   {
    "name": "Sant Carles de la Ràpita",
@@ -370,26 +498,42 @@
    "lat": 41.119,
    "lon": 1.245,
    "area": "Costa Daurada",
-   "margin_deg": 0.15
+   "margin_deg": 0.15,
+   "road": {
+    "lat": 41.11838,
+    "lon": 1.24567
+   }
   },
   {
    "name": "Torredembarra",
    "lat": 41.146,
    "lon": 1.398,
-   "area": "Costa Daurada"
+   "area": "Costa Daurada",
+   "road": {
+    "lat": 41.14436,
+    "lon": 1.40771
+   }
   },
   {
    "name": "Sitges",
    "lat": 41.237,
    "lon": 1.805,
-   "area": "Costa Daurada"
+   "area": "Costa Daurada",
+   "road": {
+    "lat": 41.23757,
+    "lon": 1.8048
+   }
   },
   {
    "name": "Castelldefels",
    "lat": 41.28,
    "lon": 1.977,
    "area": "Barcelona Coast",
-   "margin_deg": 0.12
+   "margin_deg": 0.12,
+   "road": {
+    "lat": 41.27008,
+    "lon": 1.96683
+   }
   },
   {
    "name": "Barcelona",
@@ -410,7 +554,11 @@
    "lat": 41.538,
    "lon": 2.445,
    "area": "Barcelona Coast",
-   "margin_deg": 0.12
+   "margin_deg": 0.12,
+   "road": {
+    "lat": 41.53518,
+    "lon": 2.44783
+   }
   },
   {
    "name": "Blanes",
@@ -422,13 +570,21 @@
    "name": "Lloret de Mar",
    "lat": 41.7,
    "lon": 2.845,
-   "area": "Costa Brava"
+   "area": "Costa Brava",
+   "road": {
+    "lat": 41.69719,
+    "lon": 2.84482
+   }
   },
   {
    "name": "Tossa de Mar",
    "lat": 41.72,
    "lon": 2.932,
-   "area": "Costa Brava"
+   "area": "Costa Brava",
+   "road": {
+    "lat": 41.72225,
+    "lon": 2.93027
+   }
   },
   {
    "name": "Sant Feliu de Guíxols",
@@ -446,7 +602,11 @@
    "name": "L'Escala",
    "lat": 42.125,
    "lon": 3.132,
-   "area": "Costa Brava"
+   "area": "Costa Brava",
+   "road": {
+    "lat": 42.12551,
+    "lon": 3.13264
+   }
   },
   {
    "name": "Roses",

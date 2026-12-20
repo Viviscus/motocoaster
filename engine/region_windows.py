@@ -53,5 +53,6 @@ def windows(cfg, extremes=()):
         _, w, pos = best
         w["via"].insert(pos - 1, dict(e))
     for w in out:
-        w["bbox"] = _bbox([w["start"], w["end"]] + w["via"], w.pop("margin"), cfg.get("clip", {}))
+        roads = [x["road"] for x in (w["start"], w["end"]) if x.get("road")]
+        w["bbox"] = _bbox([w["start"], w["end"]] + roads + w["via"], w.pop("margin"), cfg.get("clip", {}))
     return out

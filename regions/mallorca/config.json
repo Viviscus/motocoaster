@@ -70,13 +70,21 @@
    "name": "Artà",
    "lat": 39.694,
    "lon": 3.35,
-   "area": "East Coast"
+   "area": "East Coast",
+   "road": {
+    "lat": 39.69471,
+    "lon": 3.35078
+   }
   },
   {
    "name": "Cala Rajada",
    "lat": 39.711,
    "lon": 3.463,
-   "area": "East Coast"
+   "area": "East Coast",
+   "road": {
+    "lat": 39.7087,
+    "lon": 3.45658
+   }
   },
   {
    "name": "Porto Cristo",
@@ -106,7 +114,11 @@
    "name": "S'Arenal",
    "lat": 39.5,
    "lon": 2.748,
-   "area": "South Coast"
+   "area": "South Coast",
+   "road": {
+    "lat": 39.49889,
+    "lon": 2.75091
+   }
   },
   {
    "name": "Palma",

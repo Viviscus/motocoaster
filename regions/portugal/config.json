@@ -18,13 +18,21 @@
    "lat": 37.1946,
    "lon": -7.4167,
    "area": "Algarve",
-   "margin_deg": 0.2
+   "margin_deg": 0.2,
+   "road": {
+    "lat": 37.19361,
+    "lon": -7.42502
+   }
   },
   {
    "name": "Tavira",
    "lat": 37.1264,
    "lon": -7.6486,
-   "area": "Algarve"
+   "area": "Algarve",
+   "road": {
+    "lat": 37.12903,
+    "lon": -7.64272
+   }
   },
   {
    "name": "Faro",
@@ -48,7 +56,11 @@
    "name": "Lagos",
    "lat": 37.1028,
    "lon": -8.673,
-   "area": "Algarve"
+   "area": "Algarve",
+   "road": {
+    "lat": 37.10472,
+    "lon": -8.67475
+   }
   },
   {
    "name": "Sagres",
@@ -79,7 +91,11 @@
    "name": "Sines",
    "lat": 37.9561,
    "lon": -8.8697,
-   "area": "Alentejo Coast"
+   "area": "Alentejo Coast",
+   "road": {
+    "lat": 37.95405,
+    "lon": -8.87194
+   }
   },
   {
    "name": "Comporta",
@@ -122,7 +138,11 @@
    "lat": 38.6979,
    "lon": -9.4215,
    "margin_deg": 0.15,
-   "area": "Lisbon Coast"
+   "area": "Lisbon Coast",
+   "road": {
+    "lat": 38.69901,
+    "lon": -9.42073
+   }
   },
   {
    "name": "Ericeira",
@@ -142,7 +162,11 @@
    "name": "Nazaré",
    "lat": 39.6012,
    "lon": -9.07,
-   "area": "Silver Coast"
+   "area": "Silver Coast",
+   "road": {
+    "lat": 39.60173,
+    "lon": -9.07117
+   }
   },
   {
    "name": "Figueira da Foz",
@@ -187,7 +211,11 @@
    "lat": 41.8745,
    "lon": -8.8381,
    "area": "Green Coast",
-   "margin_deg": 0.2
+   "margin_deg": 0.2,
+   "road": {
+    "lat": 41.87818,
+    "lon": -8.83671
+   }
   },
   {
    "name": "A Guarda",
