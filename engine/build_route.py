@@ -534,7 +534,7 @@ def dewiggle(G, spec, path, protected):
                                          and e["cls"] not in {"ferry", "ferry_link"} and not (spec["surface"] == "paved" and e["unpaved"]) else None)
             except nx.NetworkXNoPath:
                 short = None
-            if short:
+            if short and len(short) > 1:
                 L_short = sum(G[p][q]["length"] for p, q in zip(short, short[1:]))
                 d_short = min(G[p][q]["coast_d"] for p, q in zip(short, short[1:]))
                 d_det = min(G[path[j]][path[j + 1]]["coast_d"] for j in range(i, k))
