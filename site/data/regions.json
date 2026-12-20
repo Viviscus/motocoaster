@@ -12,8 +12,8 @@
   "id": "spain-north",
   "name": "Spain north coast",
   "file": "spain-north.json",
-  "km": 1850,
-  "stops": 1065,
+  "km": 1830,
+  "stops": 1057,
   "updated": "2026-12-20",
   "island": false
  },
