@@ -30,15 +30,18 @@ from shapely.ops import linemerge, polygonize, substring, unary_union
 SETTINGS = {
     "estuary_width_m": 400,         # inlets narrower than this are bridged by the generalized shoreline
     "coast_scale_m": 150,           # distance at which the coast penalty doubles
+    "coast_flat_m": 400,            # everything this close to the sea counts as equally close (no chasing single streets)
     "coast_penalty_cap_m": 60000,          # effectively no cap: further from the sea is always worse
     "shore_sample_spacing_m": 100,
-    "pull_coast_m": 500,            # second pass: roads this close to the sea count as "by the sea"
-    "pull_gap_m": 1000,             # ... and are worth a look where the route passes further away than this
+    "pull_coast_m": 400,            # second pass: overland roads (not town streets) this close to the sea count as "by the sea"
+    "pull_inlet_max_m": 1500,       # ... unless the road is this far from the open coast (inside an inlet)
+    "pull_gap_m": 1500,             # ... and are worth a look where the route passes further away than this
     "pull_rejoin_m": 6000,          # the detour leaves and rejoins the route this far before and after
     "pull_max_extra_m": 15000,      # longest detour taken in
     "pull_min_share": 0.4,          # at least this share of the extra distance must be new road by the sea
     "pull_candidates": 30,          # places tried per round
     "pull_max_per_window": 8,
+    "dewiggle_m": 2000,             # clean-up: a detour off a road and back onto it within this distance is ridden straight
     "reuse_penalty": 30,            # riding a road a second time (out and back to a waypoint) costs this much more
     "via_snap_max_m": 2000,         # a waypoint further than this from a paved public road is skipped
     "paved_only_unpaved_penalty": 1000,  # paved version: unpaved only if there is no paved way through
@@ -73,7 +76,8 @@ SPEED_KMH = {
 CLASS_FACTOR = {
     # closeness to the sea comes first; road size only decides between roads at a similar distance
     "motorway": 3.0, "trunk": 1.6, "primary": 1.3, "secondary": 1.2, "tertiary": 1.1,
-    "unclassified": 1.0, "residential": 1.0, "living_street": 1.2, "service": 1.0,
+    # streets inside towns and estates cost more, so the route takes the through road (seafront or main road)
+    "unclassified": 1.0, "residential": 2.5, "living_street": 3.0, "service": 2.5,
     "track": 1.0, "road": 1.0, "ferry_link": 1.0,
 }
 RESTRICTIVE = {"no", "private", "agricultural", "forestry", "delivery", "permit",
@@ -371,7 +375,7 @@ def edge_cost(spec, used=None):
         speed = SPEED_KMH.get(e["cls"], 30) * (0.6 if e["unpaved"] else 1.0)
         if spec["mode"] == "standard":
             return e["length"] / speed
-        d = min(e["coast_d"], s["coast_penalty_cap_m"])
+        d = max(0.0, min(e["coast_d"], s["coast_penalty_cap_m"]) - s["coast_flat_m"])
         c = e["length"] * CLASS_FACTOR.get(e["cls"], 1.0) * (1 + (d / s["coast_scale_m"]) ** 2)
         if spec["surface"] == "paved" and e["unpaved"]:
             c *= s["paved_only_unpaved_penalty"]
@@ -403,17 +407,26 @@ def route_via(G, spec, stops):
     return path
 
 
-def pull_to_coast(G, spec, path, protected, proj, own_shore):
+def pull_to_coast(G, spec, path, protected, proj, own_shore, raw_shore=None):
     """Second pass along a finished route: find public roads right by the sea that the route passes far
     from (a headland, a seaside estate) and take them in where that is worth it: the detour must be mostly
     new road by the sea, and it must come back on another road, not the same one (no out-and-back)."""
     s = SETTINGS
     allowed = spec["allowed"]
-    ok_edge = lambda e: e["status"] in allowed and e["cls"] not in {"ferry", "ferry_link"} and not (
+    town = {"residential", "living_street", "service"}
+    ok_edge = lambda e: e["status"] in allowed and e["cls"] not in {"ferry", "ferry_link"} | town and not (
         spec["surface"] == "paved" and e["unpaved"])
+    # "by the sea" is measured to the real waterline here (coves and small bays included), as long as the
+    # road is not deep inside an inlet behind a bridge
+    if raw_shore is not None and not raw_shore.is_empty and "coast_raw" not in next(iter(G.edges(data=True)))[2]:
+        es = [e for _, _, e in G.edges(data=True)]
+        raw = nearest_distance(shapely.points(np.array([e["mid"] for e in es])), raw_shore)
+        for e, d in zip(es, raw):
+            e["coast_raw"] = float(d) if e["coast_d"] <= s["pull_inlet_max_m"] else 1e9
+    by_sea = lambda e: e.get("coast_raw", e["coast_d"]) <= s["pull_coast_m"]
     near_sea = {}
     for u, v, e in G.edges(data=True):
-        if ok_edge(e) and e["coast_d"] <= s["pull_coast_m"]:
+        if ok_edge(e) and by_sea(e):
             for n in (u, v):
                 near_sea[n] = min(near_sea.get(n, 1e9), e["coast_d"])
     if not near_sea:
@@ -471,7 +484,7 @@ def pull_to_coast(G, spec, path, protected, proj, own_shore):
                     for p, q in zip(seg, seg[1:]):
                         e = G[p][q]
                         L += e["length"]
-                        if e["coast_d"] <= s["pull_coast_m"]:
+                        if by_sea(e) and e["cls"] not in town:
                             C += e["length"]
                         if (q, p) in seen or (p, q) in seen:
                             R += e["length"]
@@ -495,6 +508,46 @@ def pull_to_coast(G, spec, path, protected, proj, own_shore):
         print(f"  {spec['name']}: took in a stretch by the sea near {proj.lonlat(*G.nodes[new[len(new) // 2]]['xy'])[::-1]}"
               f" (+{extra / 1000:.1f} km, {gain / 1000:.1f} km more by the sea)", flush=True)
     return path, added
+
+
+def dewiggle(G, spec, path, protected):
+    """Clean-up: where the route leaves a road and comes back to the same road within about 2 km, without
+    getting noticeably closer to the sea on the way, ride the road instead."""
+    s = SETTINGS
+    road = lambda p, q: (lambda t: t.get("ref") or t.get("name") or G[p][q]["way"])(G[p][q]["tags"])
+    xy = np.array([G.nodes[n]["xy"] for n in path])
+    km = np.r_[0, np.cumsum(np.hypot(*np.diff(xy, axis=0).T))]
+    out, i, cut = [path[0]], 0, 0
+    while i < len(path) - 1:
+        r = road(path[i], path[i + 1])
+        k, left = i + 1, False
+        while k < len(path) - 1 and km[k] - km[i] <= s["dewiggle_m"]:
+            same = road(path[k], path[k + 1]) == r
+            if not same:
+                left = True
+            elif left:
+                break
+            k += 1
+        if left and k < len(path) - 1 and km[k] - km[i] <= s["dewiggle_m"] and not any(n in protected for n in path[i + 1:k]):
+            try:
+                short = nx.shortest_path(G, path[i], path[k], weight=lambda u, v, e: e["length"] if e["status"] in spec["allowed"]
+                                         and e["cls"] not in {"ferry", "ferry_link"} and not (spec["surface"] == "paved" and e["unpaved"]) else None)
+            except nx.NetworkXNoPath:
+                short = None
+            if short:
+                L_short = sum(G[p][q]["length"] for p, q in zip(short, short[1:]))
+                d_short = min(G[p][q]["coast_d"] for p, q in zip(short, short[1:]))
+                d_det = min(G[path[j]][path[j + 1]]["coast_d"] for j in range(i, k))
+                if L_short <= 0.8 * (km[k] - km[i]) and d_det >= d_short - 150:
+                    out += short[1:]
+                    cut += 1
+                    i = k
+                    continue
+        out.append(path[i + 1])
+        i += 1
+    if cut:
+        print(f"  {spec['name']}: smoothed {cut} short detours off the road", flush=True)
+    return out
 
 
 def main_network(G, min_nodes=200):
@@ -796,6 +849,7 @@ def main():
                    and classify(w["tags"])[0] in ("public", "confirmed")]
     island_point = Point(proj.xy(config["start"]["lon"], config["start"]["lat"])) if config.get("island") else None
     sea, gen_sea, shore_full = build_shoreline(coast_ways, bbox_poly, proj, bridge_ways, island_point)
+    raw_shore = sea.boundary.difference(bbox_poly.exterior.buffer(SETTINGS["estuary_width_m"] + 5)) if not sea.is_empty else None
     tick("shoreline")
     start_xy = proj.xy(config["start"]["lon"], config["start"]["lat"])
     end_xy = proj.xy(config["end"]["lon"], config["end"]["lat"])
@@ -835,7 +889,8 @@ def main():
         z, dz = nearest_node(G, end_xy, spec["allowed"] - {"unverified"}, snap_nodes)
         path = route_via(G, spec, [a] + [n for n, _ in via_nodes] + [z])
         if spec["mode"] == "coastal" and variant != "exploration":
-            path, _ = pull_to_coast(G, spec, path, {a, z} | {n for n, _ in via_nodes}, proj, shore)
+            path, _ = pull_to_coast(G, spec, path, {a, z} | {n for n, _ in via_nodes}, proj, shore, raw_shore)
+            path = dewiggle(G, spec, path, {a, z} | {n for n, _ in via_nodes})
         tick(f"route {variant}")
         groups = group_by_way(path_edges(G, path), G, path, proj)
         m = metrics(G, path, groups, shore_pts, variant)
