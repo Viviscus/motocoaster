@@ -14,61 +14,71 @@
   "km_by_access_status": {
    "public": 163.2
   },
-  "stops": 29
+  "stops": 31
  },
  "coastal_paved_land": {
   "variant": "coastal_paved_land",
-  "length_km": 172.1,
-  "riding_time_h": 3.34,
-  "average_speed_kmh": 51.5,
+  "length_km": 171.0,
+  "riding_time_h": 3.26,
+  "average_speed_kmh": 52.5,
   "shoreline_coverage": {
-   "within_500m": 0.225,
-   "within_1km": 0.458,
+   "within_500m": 0.22,
+   "within_1km": 0.447,
    "shore_points": 1697
   },
   "km_unpaved": 4.6,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 172.2
+   "public": 171.1
   },
   "stops": 34
  },
  "coastal_paved_ferry": {
   "variant": "coastal_paved_ferry",
-  "length_km": 172.1,
-  "riding_time_h": 3.34,
-  "average_speed_kmh": 51.5,
+  "length_km": 171.0,
+  "riding_time_h": 3.26,
+  "average_speed_kmh": 52.5,
   "shoreline_coverage": {
-   "within_500m": 0.225,
-   "within_1km": 0.458,
+   "within_500m": 0.22,
+   "within_1km": 0.447,
    "shore_points": 1697
   },
   "km_unpaved": 4.6,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 172.2
+   "public": 171.1
   },
   "same_as": "coastal_paved_land",
   "stops": 34
  },
  "coastal_gravel_land": {
   "variant": "coastal_gravel_land",
-  "length_km": 179.2,
-  "riding_time_h": 4.63,
-  "average_speed_kmh": 38.7,
+  "length_km": 177.7,
+  "riding_time_h": 4.43,
+  "average_speed_kmh": 40.1,
   "shoreline_coverage": {
-   "within_500m": 0.272,
-   "within_1km": 0.563,
+   "within_500m": 0.266,
+   "within_1km": 0.539,
    "shore_points": 1697
   },
-  "km_unpaved": 18.8,
+  "km_unpaved": 16.4,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 171.3,
+   "public": 169.8,
    "confirmed": 7.9
   },
   "stops": 33,
   "inland_stretches": [
+   {
+    "km": 11.2,
+    "max_distance_m": 2844,
+    "roads": [
+     "Eivissa to Santa Eulària des Riu",
+     "Carrer des Cap Martinet",
+     "EI-100",
+     "EI-100A"
+    ]
+   },
    {
     "km": 10.7,
     "max_distance_m": 3497,
@@ -109,17 +119,6 @@
     ]
    },
    {
-    "km": 6.2,
-    "max_distance_m": 2844,
-    "roads": [
-     "Eivissa to Santa Eulària des Riu",
-     "Avinguda del Golf",
-     "Avinguda del Mar",
-     "Carrer de Can Ros",
-     "Carrer de Paris"
-    ]
-   },
-   {
     "km": 6.1,
     "max_distance_m": 2382,
     "roads": [
@@ -156,10 +155,10 @@
     "max_distance_m": 1680,
     "roads": [
      "Sant Antoni de Portmany to Sant Jordi de ses Salines",
-     "Camí des Cap des Falcó",
      "Carrer d'Esporles",
      "Carrer de Can Salines",
-     "Carrer de Ferrerias"
+     "Carrer de Ferrerias",
+     "EI-900"
     ]
    },
    {
@@ -195,18 +194,18 @@
  },
  "coastal_gravel_ferry": {
   "variant": "coastal_gravel_ferry",
-  "length_km": 179.2,
-  "riding_time_h": 4.63,
-  "average_speed_kmh": 38.7,
+  "length_km": 177.7,
+  "riding_time_h": 4.43,
+  "average_speed_kmh": 40.1,
   "shoreline_coverage": {
-   "within_500m": 0.272,
-   "within_1km": 0.563,
+   "within_500m": 0.266,
+   "within_1km": 0.539,
    "shore_points": 1697
   },
-  "km_unpaved": 18.8,
+  "km_unpaved": 16.4,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 171.3,
+   "public": 169.8,
    "confirmed": 7.9
   },
   "same_as": "coastal_gravel_land",
