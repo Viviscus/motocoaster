@@ -14,59 +14,59 @@
   "km_by_access_status": {
    "public": 1175.6
   },
-  "stops": 306
+  "stops": 307
  },
  "coastal_paved_land": {
   "variant": "coastal_paved_land",
-  "length_km": 1305.0,
-  "riding_time_h": 25.83,
-  "average_speed_kmh": 50.5,
+  "length_km": 1391.2,
+  "riding_time_h": 28.12,
+  "average_speed_kmh": 49.5,
   "shoreline_coverage": {
-   "within_500m": 0.296,
-   "within_1km": 0.493,
-   "shore_points": 10809
-  },
-  "km_unpaved": 0.2,
-  "ferry_crossings": 0,
-  "km_by_access_status": {
-   "public": 1305.0
-  },
-  "stops": 324
- },
- "coastal_paved_ferry": {
-  "variant": "coastal_paved_ferry",
-  "length_km": 1203.3,
-  "riding_time_h": 26.77,
-  "average_speed_kmh": 44.9,
-  "shoreline_coverage": {
-   "within_500m": 0.303,
-   "within_1km": 0.509,
-   "shore_points": 10809
-  },
-  "km_unpaved": 0.2,
-  "ferry_crossings": 4,
-  "km_by_access_status": {
-   "public": 1203.2
-  },
-  "stops": 284
- },
- "coastal_gravel_land": {
-  "variant": "coastal_gravel_land",
-  "length_km": 1319.8,
-  "riding_time_h": 29.85,
-  "average_speed_kmh": 44.2,
-  "shoreline_coverage": {
-   "within_500m": 0.321,
+   "within_500m": 0.325,
    "within_1km": 0.523,
    "shore_points": 10809
   },
-  "km_unpaved": 101.5,
+  "km_unpaved": 0.3,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 1303.8,
+   "public": 1391.4
+  },
+  "stops": 328
+ },
+ "coastal_paved_ferry": {
+  "variant": "coastal_paved_ferry",
+  "length_km": 1293.5,
+  "riding_time_h": 29.09,
+  "average_speed_kmh": 44.5,
+  "shoreline_coverage": {
+   "within_500m": 0.335,
+   "within_1km": 0.542,
+   "shore_points": 10809
+  },
+  "km_unpaved": 0.3,
+  "ferry_crossings": 4,
+  "km_by_access_status": {
+   "public": 1293.6
+  },
+  "stops": 291
+ },
+ "coastal_gravel_land": {
+  "variant": "coastal_gravel_land",
+  "length_km": 1414.4,
+  "riding_time_h": 32.47,
+  "average_speed_kmh": 43.6,
+  "shoreline_coverage": {
+   "within_500m": 0.355,
+   "within_1km": 0.56,
+   "shore_points": 10809
+  },
+  "km_unpaved": 110.2,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 1398.7,
    "confirmed": 15.8
   },
-  "stops": 320,
+  "stops": 324,
   "inland_stretches": [
    {
     "km": 58.8,
@@ -113,17 +113,6 @@
     ]
    },
    {
-    "km": 33.8,
-    "max_distance_m": 8723,
-    "roads": [
-     "Sesimbra to Lisbon (Belém)",
-     "Avenida Central",
-     "Avenida Pinhal de Catelas",
-     "Avenida do Bonfim",
-     "CM 1043"
-    ]
-   },
-   {
     "km": 33.0,
     "max_distance_m": 3542,
     "roads": [
@@ -132,6 +121,17 @@
      "Estrada Florestal 1",
      "Rua António Custódio de Sousa",
      "Rua Carlos Alberto da Silva Nobreza"
+    ]
+   },
+   {
+    "km": 32.1,
+    "max_distance_m": 8723,
+    "roads": [
+     "Sesimbra to Lisbon (Belém)",
+     "Avenida Central",
+     "Avenida Egas Moniz",
+     "Avenida Pinhal de Catelas",
+     "Avenida Reserva Natural da Berlenga"
     ]
    },
    {
@@ -146,16 +146,6 @@
     ]
    },
    {
-    "km": 22.7,
-    "max_distance_m": 3801,
-    "roads": [
-     "Lagos to Carrapateira",
-     "Bairro Social Sítio das Eiras",
-     "ER 268",
-     "Rua de Santa Fé"
-    ]
-   },
-   {
     "km": 22.4,
     "max_distance_m": 4991,
     "roads": [
@@ -163,6 +153,16 @@
      "EN 109",
      "Estrada Atlântica",
      "Rua do Osso da Baleia"
+    ]
+   },
+   {
+    "km": 21.9,
+    "max_distance_m": 3801,
+    "roads": [
+     "Lagos to Carrapateira",
+     "Bairro Social Sítio das Eiras",
+     "ER 268",
+     "Rua de Santa Fé"
     ]
    },
    {
@@ -188,18 +188,7 @@
     ]
    },
    {
-    "km": 16.0,
-    "max_distance_m": 4538,
-    "roads": [
-     "Lagos to Carrapateira",
-     "EN 125",
-     "EN 268",
-     "Largo 1° de Maio",
-     "Rua do Poço"
-    ]
-   },
-   {
-    "km": 15.5,
+    "km": 15.4,
     "max_distance_m": 6626,
     "roads": [
      "Faro to Albufeira",
@@ -229,6 +218,16 @@
      "Avenida Engenheiro Duarte Pacheco",
      "CM 1347",
      "EM 515"
+    ]
+   },
+   {
+    "km": 13.2,
+    "max_distance_m": 4538,
+    "roads": [
+     "Lagos to Carrapateira",
+     "EN 125",
+     "EN 268",
+     "Rua do Poço"
     ]
    },
    {
@@ -288,21 +287,21 @@
  },
  "coastal_gravel_ferry": {
   "variant": "coastal_gravel_ferry",
-  "length_km": 1219.6,
-  "riding_time_h": 30.1,
-  "average_speed_kmh": 40.5,
+  "length_km": 1318.3,
+  "riding_time_h": 32.75,
+  "average_speed_kmh": 40.3,
   "shoreline_coverage": {
-   "within_500m": 0.329,
-   "within_1km": 0.539,
+   "within_500m": 0.364,
+   "within_1km": 0.578,
    "shore_points": 10809
   },
-  "km_unpaved": 91.9,
+  "km_unpaved": 100.6,
   "ferry_crossings": 4,
   "km_by_access_status": {
-   "public": 1211.3,
+   "public": 1310.1,
    "confirmed": 8.3
   },
-  "stops": 283
+  "stops": 290
  },
  "exploration": {
   "variant": "exploration",
