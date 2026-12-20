@@ -1,103 +1,91 @@
 {
  "standard": {
   "variant": "standard",
-  "length_km": 1441.2,
-  "riding_time_h": 19.39,
-  "average_speed_kmh": 74.3,
+  "length_km": 1432.4,
+  "riding_time_h": 19.26,
+  "average_speed_kmh": 74.4,
   "shoreline_coverage": {
-   "within_500m": 0.168,
-   "within_1km": 0.31,
-   "shore_points": 18046
+   "within_500m": 0.171,
+   "within_1km": 0.316,
+   "shore_points": 17626
   },
   "km_unpaved": 7.5,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 1441.5
+   "public": 1432.8
   },
   "stops": 855
  },
  "coastal_paved_land": {
   "variant": "coastal_paved_land",
-  "length_km": 2054.8,
-  "riding_time_h": 45.76,
-  "average_speed_kmh": 44.9,
+  "length_km": 1872.5,
+  "riding_time_h": 35.82,
+  "average_speed_kmh": 52.3,
   "shoreline_coverage": {
-   "within_500m": 0.453,
-   "within_1km": 0.734,
-   "shore_points": 18046
+   "within_500m": 0.402,
+   "within_1km": 0.704,
+   "shore_points": 17626
   },
   "km_unpaved": 0.0,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 2054.9
+   "public": 1872.3
   },
   "stops": 1061
  },
  "coastal_paved_ferry": {
   "variant": "coastal_paved_ferry",
-  "length_km": 2054.8,
-  "riding_time_h": 45.76,
-  "average_speed_kmh": 44.9,
+  "length_km": 1872.5,
+  "riding_time_h": 35.82,
+  "average_speed_kmh": 52.3,
   "shoreline_coverage": {
-   "within_500m": 0.453,
-   "within_1km": 0.734,
-   "shore_points": 18046
+   "within_500m": 0.402,
+   "within_1km": 0.704,
+   "shore_points": 17626
   },
   "km_unpaved": 0.0,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 2054.9
+   "public": 1872.3
   },
   "same_as": "coastal_paved_land",
   "stops": 1061
  },
  "coastal_gravel_land": {
   "variant": "coastal_gravel_land",
-  "length_km": 2079.6,
-  "riding_time_h": 48.79,
-  "average_speed_kmh": 42.6,
+  "length_km": 1895.8,
+  "riding_time_h": 38.5,
+  "average_speed_kmh": 49.2,
   "shoreline_coverage": {
-   "within_500m": 0.471,
-   "within_1km": 0.752,
-   "shore_points": 18046
+   "within_500m": 0.421,
+   "within_1km": 0.725,
+   "shore_points": 17626
   },
-  "km_unpaved": 47.8,
+  "km_unpaved": 38.0,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 2060.8,
-   "confirmed": 18.8
+   "public": 1879.9,
+   "confirmed": 15.8
   },
   "stops": 1061,
   "inland_stretches": [
    {
-    "km": 28.7,
-    "max_distance_m": 6841,
-    "roads": [
-     "Suances to Santander",
-     "A-67",
-     "Barrio El Cabezón",
-     "Barrio El Callejo",
-     "Barrio El Pino"
-    ]
-   },
-   {
-    "km": 27.6,
-    "max_distance_m": 12025,
+    "km": 26.8,
+    "max_distance_m": 12168,
     "roads": [
      "Caminha to A Guarda",
-     "Avenida Manuel Xavier",
-     "Avenida Pablo Piedra",
-     "Avenida de Ordóñez",
-     "Avenida de Tominho"
+     "1ª Transversal Netos",
+     "2ª Transversal Netos",
+     "2ª Transversal San Roque",
+     "Avenida Manuel Xavier"
     ]
    },
    {
-    "km": 21.0,
+    "km": 21.2,
     "max_distance_m": 5824,
     "roads": [
      "Cariño to O Vicedo",
      "AC-862",
-     "DP-6118",
      "DP-6121",
      "DP-6122"
     ]
@@ -120,38 +108,68 @@
      "Laxe to Malpica",
      "AC-424",
      "AC-429",
-     "DP-1406",
      "DP-6801"
     ]
    },
    {
-    "km": 12.2,
+    "km": 15.3,
+    "max_distance_m": 6841,
+    "roads": [
+     "Suances to Santander",
+     "CA-131",
+     "CA-132",
+     "CA-136",
+     "CA-232"
+    ]
+   },
+   {
+    "km": 12.3,
     "max_distance_m": 3787,
     "roads": [
      "Cee to Laxe",
+     "DP-2301",
      "Estrada ao Faro de Touriñán"
     ]
    },
    {
     "km": 12.1,
-    "max_distance_m": 3991,
+    "max_distance_m": 3467,
     "roads": [
-     "Santoña to Laredo",
-     "Barrio Rueda",
-     "CA-241",
-     "Calle Camino del Río",
-     "Calle Eguilior"
+     "Suances to Santander",
+     "A-67",
+     "Barrio El Pozo",
+     "CA-231",
+     "CA-232"
     ]
    },
    {
-    "km": 11.8,
+    "km": 11.7,
     "max_distance_m": 4169,
     "roads": [
      "Cee to Laxe",
      "AC-433",
      "DP-1601",
-     "Paseo Marítimo",
-     "Rúa Campo da Area"
+     "DP-1602"
+    ]
+   },
+   {
+    "km": 11.7,
+    "max_distance_m": 3960,
+    "roads": [
+     "Santoña to Laredo",
+     "CA-241",
+     "Calle Duque de Santoña",
+     "Calle La Mar",
+     "Calle de la República de Colombia"
+    ]
+   },
+   {
+    "km": 11.6,
+    "max_distance_m": 2420,
+    "roads": [
+     "Laredo to Castro Urdiales",
+     "A-8",
+     "N-634"
     ]
    },
    {
@@ -175,69 +193,72 @@
     ]
    },
    {
-    "km": 9.7,
-    "max_distance_m": 7290,
-    "roads": [
-     "Villaviciosa to Ribadesella",
-     "AS-380",
-     "Avenida del Deporte",
-     "Calle Les Caleyes",
-     "Calle Nicolás Rivero"
-    ]
-   },
-   {
-    "km": 9.6,
-    "max_distance_m": 3854,
-    "roads": [
-     "Santander to Santoña",
-     "Avenida de Cuberris",
-     "Barrio Calleja",
-     "Barrio El Convento",
-     "Barrio Gracedo"
-    ]
-   },
-   {
-    "km": 9.4,
+    "km": 10.1,
     "max_distance_m": 2943,
     "roads": [
      "Ferrol to Cedeira",
      "Camiño da Calliqueira",
-     "Camiño da Cruz de Pernas",
      "Camiño da Pedreira",
-     "Camiño da Pedreira de Abaixo"
+     "Camiño de Bardás",
+     "Camiño do Corgo"
     ]
    },
    {
-    "km": 8.5,
+    "km": 9.5,
+    "max_distance_m": 7290,
+    "roads": [
+     "Villaviciosa to Ribadesella",
+     "AS-380",
+     "Calle Nicolás Rivero",
+     "Calle del Sol",
+     "N-632"
+    ]
+   },
+   {
+    "km": 9.3,
+    "max_distance_m": 2712,
+    "roads": [
+     "Gijón to Villaviciosa",
+     "Camín de Rovigo",
+     "Camín del Molín",
+     "VV-1",
+     "VV-2"
+    ]
+   },
+   {
+    "km": 8.7,
     "max_distance_m": 2188,
     "roads": [
      "Malpica to A Coruña",
-     "AC-418"
+     "AC-418",
+     "DP-4303"
     ]
    },
    {
-    "km": 8.5,
+    "km": 8.7,
+    "max_distance_m": 3854,
+    "roads": [
+     "Santander to Santoña",
+     "Barrio Sarranejo",
+     "CA-141",
+     "CA-446",
+     "CA-448"
+    ]
+   },
+   {
+    "km": 8.2,
     "max_distance_m": 3457,
     "roads": [
      "Foz to Ribadeo",
      "Avenida de Asturias",
-     "Estrada Xeral Mañente",
      "Estrada de Vilar á N-634",
-     "LU-P-0601"
+     "LU-P-0601",
+     "LU-P-2006"
     ]
    },
    {
-    "km": 8.0,
-    "max_distance_m": 3123,
-    "roads": [
-     "Cudillero to Avilés",
-     "AS-318",
-     "CT-1"
-    ]
-   },
-   {
-    "km": 7.9,
-    "max_distance_m": 1972,
+    "km": 8.2,
+    "max_distance_m": 2018,
     "roads": [
      "Luarca to Cudillero",
      "CU-6",
@@ -247,75 +268,52 @@
     ]
    },
    {
-    "km": 7.8,
-    "max_distance_m": 3718,
+    "km": 8.1,
+    "max_distance_m": 3123,
     "roads": [
-     "Cee to Laxe",
-     "AC-432",
-     "Camiño do Campo Turco",
-     "DP-1603",
-     "Estrada de Leis"
-    ]
-   },
-   {
-    "km": 7.8,
-    "max_distance_m": 2444,
-    "roads": [
-     "Lekeitio to Zumaia",
-     "Elorriaga auzoa",
-     "GI-3210",
-     "Itsaspe auzoa",
-     "N-634"
-    ]
-   },
-   {
-    "km": 7.6,
-    "max_distance_m": 2712,
-    "roads": [
-     "Gijón to Villaviciosa",
-     "Camín de Rovigo",
-     "Camín del Molín",
-     "La Caleyona",
-     "VV-1"
+     "Cudillero to Avilés",
+     "AS-318",
+     "CT-1",
+     "N-643"
     ]
    }
   ]
  },
  "coastal_gravel_ferry": {
   "variant": "coastal_gravel_ferry",
-  "length_km": 2079.6,
-  "riding_time_h": 48.79,
-  "average_speed_kmh": 42.6,
+  "length_km": 1895.8,
+  "riding_time_h": 38.5,
+  "average_speed_kmh": 49.2,
   "shoreline_coverage": {
-   "within_500m": 0.471,
-   "within_1km": 0.752,
-   "shore_points": 18046
+   "within_500m": 0.421,
+   "within_1km": 0.725,
+   "shore_points": 17626
   },
-  "km_unpaved": 47.8,
+  "km_unpaved": 38.0,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 2060.8,
-   "confirmed": 18.8
+   "public": 1879.9,
+   "confirmed": 15.8
   },
   "same_as": "coastal_gravel_land",
   "stops": 1061
  },
  "exploration": {
   "variant": "exploration",
-  "length_km": 1922.0,
-  "riding_time_h": 71.81,
-  "average_speed_kmh": 26.8,
+  "length_km": 1886.0,
+  "riding_time_h": 65.76,
+  "average_speed_kmh": 28.7,
   "shoreline_coverage": {
-   "within_500m": 0.496,
-   "within_1km": 0.747,
-   "shore_points": 18046
+   "within_500m": 0.478,
+   "within_1km": 0.766,
+   "shore_points": 17626
   },
-  "km_unpaved": 329.4,
+  "km_unpaved": 322.3,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 1602.0,
-   "unverified": 292.7,
-   "confirmed": 27.2
+   "public": 1572.0,
+   "unverified": 289.2,
+   "confirmed": 24.7
   }
  },
  "settings": {
@@ -323,8 +321,10 @@
  },
  "windows": {
   "total": 47,
-  "computed": 47,
-  "failed": []
+  "computed": 46,
+  "failed": [
+   "04"
+  ]
  },
  "benchmark": {
   "id": "spain-north",
