@@ -18,57 +18,57 @@
  },
  "coastal_paved_land": {
   "variant": "coastal_paved_land",
-  "length_km": 2479.0,
-  "riding_time_h": 54.32,
-  "average_speed_kmh": 45.6,
+  "length_km": 2767.3,
+  "riding_time_h": 62.23,
+  "average_speed_kmh": 44.5,
   "shoreline_coverage": {
-   "within_500m": 0.505,
-   "within_1km": 0.652,
+   "within_500m": 0.558,
+   "within_1km": 0.709,
    "shore_points": 21755
   },
-  "km_unpaved": 0.0,
+  "km_unpaved": 12.8,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 2476.8,
+   "public": 2765.1,
    "confirmed": 2.2
   },
-  "stops": 352
+  "stops": 355
  },
  "coastal_paved_ferry": {
   "variant": "coastal_paved_ferry",
-  "length_km": 2460.6,
-  "riding_time_h": 55.71,
-  "average_speed_kmh": 44.2,
+  "length_km": 2761.9,
+  "riding_time_h": 64.46,
+  "average_speed_kmh": 42.8,
   "shoreline_coverage": {
-   "within_500m": 0.505,
-   "within_1km": 0.653,
+   "within_500m": 0.562,
+   "within_1km": 0.715,
    "shore_points": 21755
   },
-  "km_unpaved": 0.0,
-  "ferry_crossings": 3,
+  "km_unpaved": 12.8,
+  "ferry_crossings": 4,
   "km_by_access_status": {
-   "public": 2458.3,
+   "public": 2759.8,
    "confirmed": 2.2
   },
-  "stops": 342
+  "stops": 345
  },
  "coastal_gravel_land": {
   "variant": "coastal_gravel_land",
-  "length_km": 2491.2,
-  "riding_time_h": 56.28,
-  "average_speed_kmh": 44.3,
+  "length_km": 2794.3,
+  "riding_time_h": 64.45,
+  "average_speed_kmh": 43.4,
   "shoreline_coverage": {
-   "within_500m": 0.512,
-   "within_1km": 0.658,
+   "within_500m": 0.566,
+   "within_1km": 0.714,
    "shore_points": 21755
   },
-  "km_unpaved": 43.8,
+  "km_unpaved": 51.8,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 2485.2,
-   "confirmed": 6.1
+   "public": 2788.0,
+   "confirmed": 6.3
   },
-  "stops": 350,
+  "stops": 354,
   "inland_stretches": [
    {
     "km": 174.5,
@@ -178,17 +178,6 @@
     ]
    },
    {
-    "km": 19.7,
-    "max_distance_m": 5931,
-    "roads": [
-     "Sagunt to Castelló de la Plana",
-     "Avinguda de Chatellerault",
-     "Avinguda de Vila-real",
-     "Avinguda de l'Alcora",
-     "CV-18"
-    ]
-   },
-   {
     "km": 19.5,
     "max_distance_m": 9058,
     "roads": [
@@ -211,14 +200,14 @@
     ]
    },
    {
-    "km": 15.8,
-    "max_distance_m": 7762,
+    "km": 16.0,
+    "max_distance_m": 4817,
     "roads": [
-     "El Puerto de Santa María to Chiclana de la Frontera",
-     "A-48",
-     "Alameda Solano",
-     "Avenida Duque de Arcos",
-     "Avenida Pery Junquera"
+     "Sagunt to Castelló de la Plana",
+     "CV-18",
+     "CV-183",
+     "CV-1850",
+     "CV-1860"
     ]
    },
    {
@@ -241,6 +230,17 @@
      "Avinguda de Marinada",
      "C-260",
      "Camí Natural de la Muga"
+    ]
+   },
+   {
+    "km": 14.9,
+    "max_distance_m": 7762,
+    "roads": [
+     "El Puerto de Santa María to Chiclana de la Frontera",
+     "A-48",
+     "Alameda Solano",
+     "Avenida Puente Zuazo",
+     "Avenida de los Reyes Católicos"
     ]
    },
    {
@@ -286,21 +286,21 @@
  },
  "coastal_gravel_ferry": {
   "variant": "coastal_gravel_ferry",
-  "length_km": 2472.2,
-  "riding_time_h": 57.72,
-  "average_speed_kmh": 42.8,
+  "length_km": 2788.3,
+  "riding_time_h": 66.74,
+  "average_speed_kmh": 41.8,
   "shoreline_coverage": {
-   "within_500m": 0.512,
-   "within_1km": 0.658,
+   "within_500m": 0.569,
+   "within_1km": 0.721,
    "shore_points": 21755
   },
-  "km_unpaved": 44.8,
-  "ferry_crossings": 3,
+  "km_unpaved": 52.9,
+  "ferry_crossings": 4,
   "km_by_access_status": {
-   "public": 2466.1,
-   "confirmed": 6.1
+   "public": 2782.0,
+   "confirmed": 6.3
   },
-  "stops": 340
+  "stops": 344
  },
  "exploration": {
   "variant": "exploration",
