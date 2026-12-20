@@ -1,74 +1,74 @@
 {
  "standard": {
   "variant": "standard",
-  "length_km": 2237.0,
-  "riding_time_h": 28.08,
-  "average_speed_kmh": 79.7,
+  "length_km": 2207.1,
+  "riding_time_h": 27.08,
+  "average_speed_kmh": 81.5,
   "shoreline_coverage": {
-   "within_500m": 0.133,
-   "within_1km": 0.265,
-   "shore_points": 21755
+   "within_500m": 0.137,
+   "within_1km": 0.275,
+   "shore_points": 21758
   },
-  "km_unpaved": 0.0,
+  "km_unpaved": 0.3,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 2236.8
+   "public": 2206.7
   },
-  "stops": 337
+  "stops": 339
  },
  "coastal_paved_land": {
   "variant": "coastal_paved_land",
-  "length_km": 2406.3,
-  "riding_time_h": 45.2,
-  "average_speed_kmh": 53.2,
+  "length_km": 2332.2,
+  "riding_time_h": 43.19,
+  "average_speed_kmh": 54.0,
   "shoreline_coverage": {
-   "within_500m": 0.476,
-   "within_1km": 0.645,
-   "shore_points": 21755
+   "within_500m": 0.473,
+   "within_1km": 0.642,
+   "shore_points": 21758
   },
   "km_unpaved": 0.0,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 2406.0,
+   "public": 2331.5,
    "confirmed": 0.3
   },
-  "stops": 357
+  "stops": 354
  },
  "coastal_paved_ferry": {
   "variant": "coastal_paved_ferry",
-  "length_km": 2387.1,
-  "riding_time_h": 46.8,
-  "average_speed_kmh": 51.0,
+  "length_km": 2313.5,
+  "riding_time_h": 44.82,
+  "average_speed_kmh": 51.6,
   "shoreline_coverage": {
-   "within_500m": 0.477,
-   "within_1km": 0.646,
-   "shore_points": 21755
+   "within_500m": 0.473,
+   "within_1km": 0.643,
+   "shore_points": 21758
   },
   "km_unpaved": 0.0,
   "ferry_crossings": 3,
   "km_by_access_status": {
-   "public": 2386.8,
+   "public": 2312.8,
    "confirmed": 0.3
   },
-  "stops": 346
+  "stops": 343
  },
  "coastal_gravel_land": {
   "variant": "coastal_gravel_land",
-  "length_km": 2414.5,
-  "riding_time_h": 46.67,
-  "average_speed_kmh": 51.7,
+  "length_km": 2340.8,
+  "riding_time_h": 44.69,
+  "average_speed_kmh": 52.4,
   "shoreline_coverage": {
-   "within_500m": 0.482,
-   "within_1km": 0.651,
-   "shore_points": 21755
+   "within_500m": 0.478,
+   "within_1km": 0.648,
+   "shore_points": 21758
   },
   "km_unpaved": 37.5,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 2410.5,
+   "public": 2336.2,
    "confirmed": 4.0
   },
-  "stops": 356,
+  "stops": 353,
   "inland_stretches": [
    {
     "km": 174.8,
@@ -82,7 +82,7 @@
     ]
    },
    {
-    "km": 31.5,
+    "km": 32.4,
     "max_distance_m": 10751,
     "roads": [
      "Cabo de Palos to San Javier",
@@ -134,28 +134,6 @@
     ]
    },
    {
-    "km": 22.7,
-    "max_distance_m": 7989,
-    "roads": [
-     "Almería to San José",
-     "AL-3108",
-     "AL-3115",
-     "AL-3201",
-     "Paseo de El Toyo"
-    ]
-   },
-   {
-    "km": 22.0,
-    "max_distance_m": 8998,
-    "roads": [
-     "Huelva to Mazagón",
-     "Avenida Doctor Rubio",
-     "Avenida de Alemania",
-     "Avenida de Francisco Montenegro",
-     "Avenida de la Ría"
-    ]
-   },
-   {
     "km": 21.5,
     "max_distance_m": 4329,
     "roads": [
@@ -164,6 +142,17 @@
      "Avenida del Portús",
      "Calle Ciclamen",
      "Calle Los Sastres"
+    ]
+   },
+   {
+    "km": 21.3,
+    "max_distance_m": 8807,
+    "roads": [
+     "Huelva to Mazagón",
+     "Avenida Doctor Rubio",
+     "Avenida de Alemania",
+     "Avenida de Francisco Montenegro",
+     "Avenida de la Ría"
     ]
    },
    {
@@ -178,25 +167,36 @@
     ]
    },
    {
-    "km": 19.8,
-    "max_distance_m": 5931,
+    "km": 20.5,
+    "max_distance_m": 7989,
     "roads": [
-     "Sagunt to Castelló de la Plana",
-     "Avinguda de Borriana",
-     "Avinguda de Chatellerault",
-     "Avinguda de Pérez Galdós",
-     "Avinguda de l'Alcora"
+     "Almería to San José",
+     "AL-3108",
+     "AL-3115",
+     "AL-3201",
+     "Paseo de El Toyo"
     ]
    },
    {
-    "km": 19.6,
-    "max_distance_m": 9058,
+    "km": 19.0,
+    "max_distance_m": 8981,
     "roads": [
      "Isla Cristina to Huelva",
      "A-492",
      "A-497",
      "A-5051",
      "A-5077"
+    ]
+   },
+   {
+    "km": 18.8,
+    "max_distance_m": 5246,
+    "roads": [
+     "Sagunt to Castelló de la Plana",
+     "Avinguda de Borriana",
+     "Avinguda de Chatellerault",
+     "CV-18",
+     "CV-183"
     ]
    },
    {
@@ -211,14 +211,14 @@
     ]
    },
    {
-    "km": 16.1,
-    "max_distance_m": 7762,
+    "km": 17.1,
+    "max_distance_m": 4938,
     "roads": [
-     "El Puerto de Santa María to Chiclana de la Frontera",
-     "A-48",
-     "Alameda Solano",
-     "Avenida Puente Zuazo",
-     "Avenida Ronda del Estero"
+     "Cartagena to Cabo de Palos",
+     "Avenida Mar Menor",
+     "Avenida de la Valleja",
+     "Calle Tintoretto",
+     "Carretera al Mar de Cristal"
     ]
    },
    {
@@ -233,7 +233,18 @@
     ]
    },
    {
-    "km": 15.4,
+    "km": 15.5,
+    "max_distance_m": 7762,
+    "roads": [
+     "El Puerto de Santa María to Chiclana de la Frontera",
+     "A-48",
+     "Alameda Solano",
+     "Avenida Puente Zuazo",
+     "Avenida Ronda del Estero"
+    ]
+   },
+   {
+    "km": 15.0,
     "max_distance_m": 5833,
     "roads": [
      "Ayamonte to Isla Cristina",
@@ -271,51 +282,42 @@
      "CA10065",
      "CA11429"
     ]
-   },
-   {
-    "km": 13.8,
-    "max_distance_m": 4547,
-    "roads": [
-     "Roses to El Port de la Selva",
-     "Carretera de les Arenes",
-     "GI-614"
-    ]
    }
   ]
  },
  "coastal_gravel_ferry": {
   "variant": "coastal_gravel_ferry",
-  "length_km": 2395.6,
-  "riding_time_h": 48.29,
-  "average_speed_kmh": 49.6,
+  "length_km": 2322.5,
+  "riding_time_h": 46.34,
+  "average_speed_kmh": 50.1,
   "shoreline_coverage": {
-   "within_500m": 0.482,
-   "within_1km": 0.652,
-   "shore_points": 21755
+   "within_500m": 0.479,
+   "within_1km": 0.649,
+   "shore_points": 21758
   },
   "km_unpaved": 38.0,
   "ferry_crossings": 3,
   "km_by_access_status": {
-   "public": 2391.6,
+   "public": 2317.9,
    "confirmed": 4.0
   },
-  "stops": 345
+  "stops": 342
  },
  "exploration": {
   "variant": "exploration",
-  "length_km": 2423.1,
-  "riding_time_h": 89.06,
-  "average_speed_kmh": 27.2,
+  "length_km": 2330.2,
+  "riding_time_h": 85.95,
+  "average_speed_kmh": 27.1,
   "shoreline_coverage": {
-   "within_500m": 0.554,
-   "within_1km": 0.711,
-   "shore_points": 21755
+   "within_500m": 0.547,
+   "within_1km": 0.704,
+   "shore_points": 21758
   },
-  "km_unpaved": 474.6,
+  "km_unpaved": 466.8,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 1973.0,
-   "unverified": 422.9,
+   "public": 1888.8,
+   "unverified": 414.0,
    "confirmed": 27.2
   }
  },

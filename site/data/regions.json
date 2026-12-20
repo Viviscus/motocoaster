@@ -21,8 +21,8 @@
   "id": "spain-south",
   "name": "Spain south and Mediterranean coast",
   "file": "spain-south.json",
-  "km": 2398,
-  "stops": 356,
+  "km": 2335,
+  "stops": 353,
   "updated": "2026-12-20",
   "island": false
  },
