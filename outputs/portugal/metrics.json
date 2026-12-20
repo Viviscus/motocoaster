@@ -1,72 +1,72 @@
 {
  "standard": {
   "variant": "standard",
-  "length_km": 1175.6,
-  "riding_time_h": 14.93,
-  "average_speed_kmh": 78.7,
+  "length_km": 1171.5,
+  "riding_time_h": 14.79,
+  "average_speed_kmh": 79.2,
   "shoreline_coverage": {
-   "within_500m": 0.062,
+   "within_500m": 0.063,
    "within_1km": 0.135,
-   "shore_points": 10809
+   "shore_points": 10810
   },
   "km_unpaved": 2.2,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 1175.6
+   "public": 1171.5
   },
   "stops": 309
  },
  "coastal_paved_land": {
   "variant": "coastal_paved_land",
-  "length_km": 1292.2,
-  "riding_time_h": 22.43,
-  "average_speed_kmh": 57.6,
+  "length_km": 1285.1,
+  "riding_time_h": 22.27,
+  "average_speed_kmh": 57.7,
   "shoreline_coverage": {
-   "within_500m": 0.283,
+   "within_500m": 0.282,
    "within_1km": 0.489,
-   "shore_points": 10809
+   "shore_points": 10810
   },
   "km_unpaved": 0.2,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 1292.4
+   "public": 1285.1
   },
-  "stops": 330
+  "stops": 329
  },
  "coastal_paved_ferry": {
   "variant": "coastal_paved_ferry",
-  "length_km": 1193.1,
-  "riding_time_h": 23.84,
-  "average_speed_kmh": 50.0,
+  "length_km": 1189.4,
+  "riding_time_h": 23.74,
+  "average_speed_kmh": 50.1,
   "shoreline_coverage": {
-   "within_500m": 0.29,
-   "within_1km": 0.505,
-   "shore_points": 10809
+   "within_500m": 0.289,
+   "within_1km": 0.504,
+   "shore_points": 10810
   },
   "km_unpaved": 0.2,
   "ferry_crossings": 4,
   "km_by_access_status": {
-   "public": 1193.2
+   "public": 1189.4
   },
-  "stops": 288
+  "stops": 287
  },
  "coastal_gravel_land": {
   "variant": "coastal_gravel_land",
-  "length_km": 1312.4,
-  "riding_time_h": 26.22,
+  "length_km": 1305.2,
+  "riding_time_h": 26.05,
   "average_speed_kmh": 50.1,
   "shoreline_coverage": {
-   "within_500m": 0.307,
+   "within_500m": 0.306,
    "within_1km": 0.526,
-   "shore_points": 10809
+   "shore_points": 10810
   },
   "km_unpaved": 88.5,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 1300.2,
+   "public": 1292.8,
    "confirmed": 12.4
   },
-  "stops": 326,
+  "stops": 325,
   "inland_stretches": [
    {
     "km": 56.1,
@@ -135,14 +135,14 @@
     ]
    },
    {
-    "km": 26.8,
+    "km": 26.0,
     "max_distance_m": 12133,
     "roads": [
      "Caminha to A Guarda",
      "1ª Transversal Netos",
      "2ª Transversal Netos",
      "2ª Transversal San Roque",
-     "Avenida Manuel Xavier"
+     "Avenida Pablo Piedra"
     ]
    },
    {
@@ -208,14 +208,14 @@
     ]
    },
    {
-    "km": 14.0,
+    "km": 13.0,
     "max_distance_m": 7161,
     "roads": [
      "Ayamonte to Vila Real de Santo António",
      "A 22",
      "A-49",
      "Avenida Municipio de Playa",
-     "Avenida dos Bombeiros Portugueses"
+     "Calle Cabalga"
     ]
    },
    {
@@ -228,8 +228,8 @@
     ]
    },
    {
-    "km": 12.5,
-    "max_distance_m": 2953,
+    "km": 12.0,
+    "max_distance_m": 2711,
     "roads": [
      "Tavira to Faro",
      "Avenida Dom Manuel I",
@@ -261,17 +261,6 @@
     ]
    },
    {
-    "km": 10.8,
-    "max_distance_m": 2998,
-    "roads": [
-     "Vila Real de Santo António to Tavira",
-     "E.N. 1242",
-     "EN 125",
-     "Estrada da Ribera do Junco",
-     "Largo Nossa Senhora do Livramento"
-    ]
-   },
-   {
     "km": 10.6,
     "max_distance_m": 2897,
     "roads": [
@@ -281,41 +270,52 @@
      "EN 379-1",
      "Rua da Casa Nova"
     ]
+   },
+   {
+    "km": 10.1,
+    "max_distance_m": 2693,
+    "roads": [
+     "Vila Real de Santo António to Tavira",
+     "E.N. 1242",
+     "EN 125",
+     "Estrada da Ribera do Junco",
+     "Rotunda da Balsense"
+    ]
    }
   ]
  },
  "coastal_gravel_ferry": {
   "variant": "coastal_gravel_ferry",
-  "length_km": 1212.5,
-  "riding_time_h": 26.98,
-  "average_speed_kmh": 44.9,
+  "length_km": 1208.7,
+  "riding_time_h": 26.87,
+  "average_speed_kmh": 45.0,
   "shoreline_coverage": {
    "within_500m": 0.314,
    "within_1km": 0.541,
-   "shore_points": 10809
+   "shore_points": 10810
   },
   "km_unpaved": 81.3,
   "ferry_crossings": 4,
   "km_by_access_status": {
-   "public": 1206.2,
+   "public": 1202.3,
    "confirmed": 6.4
   },
-  "stops": 286
+  "stops": 285
  },
  "exploration": {
   "variant": "exploration",
-  "length_km": 1393.9,
-  "riding_time_h": 65.93,
+  "length_km": 1386.6,
+  "riding_time_h": 65.76,
   "average_speed_kmh": 21.1,
   "shoreline_coverage": {
-   "within_500m": 0.468,
+   "within_500m": 0.467,
    "within_1km": 0.721,
-   "shore_points": 10809
+   "shore_points": 10810
   },
   "km_unpaved": 479.1,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 979.1,
+   "public": 971.7,
    "unverified": 394.7,
    "confirmed": 20.2
   }

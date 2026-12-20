@@ -3,8 +3,8 @@
   "id": "portugal",
   "name": "Portugal",
   "file": "portugal.json",
-  "km": 1309,
-  "stops": 326,
+  "km": 1303,
+  "stops": 325,
   "updated": "2026-12-20",
   "island": false
  },
