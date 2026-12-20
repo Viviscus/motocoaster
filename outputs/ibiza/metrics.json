@@ -18,68 +18,57 @@
  },
  "coastal_paved_land": {
   "variant": "coastal_paved_land",
-  "length_km": 197.0,
-  "riding_time_h": 4.26,
-  "average_speed_kmh": 46.2,
+  "length_km": 172.1,
+  "riding_time_h": 3.34,
+  "average_speed_kmh": 51.5,
   "shoreline_coverage": {
-   "within_500m": 0.285,
-   "within_1km": 0.501,
+   "within_500m": 0.225,
+   "within_1km": 0.458,
    "shore_points": 1697
   },
   "km_unpaved": 4.6,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 196.9
+   "public": 172.2
   },
   "stops": 34
  },
  "coastal_paved_ferry": {
   "variant": "coastal_paved_ferry",
-  "length_km": 197.0,
-  "riding_time_h": 4.26,
-  "average_speed_kmh": 46.2,
+  "length_km": 172.1,
+  "riding_time_h": 3.34,
+  "average_speed_kmh": 51.5,
   "shoreline_coverage": {
-   "within_500m": 0.285,
-   "within_1km": 0.501,
+   "within_500m": 0.225,
+   "within_1km": 0.458,
    "shore_points": 1697
   },
   "km_unpaved": 4.6,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 196.9
+   "public": 172.2
   },
   "same_as": "coastal_paved_land",
   "stops": 34
  },
  "coastal_gravel_land": {
   "variant": "coastal_gravel_land",
-  "length_km": 192.9,
-  "riding_time_h": 5.45,
-  "average_speed_kmh": 35.4,
+  "length_km": 179.2,
+  "riding_time_h": 4.63,
+  "average_speed_kmh": 38.7,
   "shoreline_coverage": {
-   "within_500m": 0.317,
-   "within_1km": 0.576,
+   "within_500m": 0.272,
+   "within_1km": 0.563,
    "shore_points": 1697
   },
-  "km_unpaved": 21.8,
+  "km_unpaved": 18.8,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 184.0,
-   "confirmed": 9.0
+   "public": 171.3,
+   "confirmed": 7.9
   },
   "stops": 33,
   "inland_stretches": [
-   {
-    "km": 11.8,
-    "max_distance_m": 2621,
-    "roads": [
-     "Port de Sant Miquel to Sant Antoni de Portmany",
-     "Camí de Dalt",
-     "Camí de Rubió",
-     "Camí de San Gelabert",
-     "Camí de sa Talaia"
-    ]
-   },
    {
     "km": 10.7,
     "max_distance_m": 3497,
@@ -90,13 +79,22 @@
     ]
    },
    {
-    "km": 9.4,
+    "km": 9.3,
     "max_distance_m": 3465,
     "roads": [
      "Portinatx to Port de Sant Miquel",
      "Carretera de Benirras",
      "EI-300",
      "EI-341"
+    ]
+   },
+   {
+    "km": 7.1,
+    "max_distance_m": 2075,
+    "roads": [
+     "Port de Sant Miquel to Sant Antoni de Portmany",
+     "Camí de Rubió",
+     "Carretera de Isla Blanca"
     ]
    },
    {
@@ -111,7 +109,7 @@
     ]
    },
    {
-    "km": 6.3,
+    "km": 6.2,
     "max_distance_m": 2844,
     "roads": [
      "Eivissa to Santa Eulària des Riu",
@@ -123,13 +121,23 @@
    },
    {
     "km": 6.1,
-    "max_distance_m": 2305,
+    "max_distance_m": 2382,
+    "roads": [
+     "Port de Sant Miquel to Sant Antoni de Portmany",
+     "Camí de Dalt",
+     "Camí de San Gelabert",
+     "Camí de sa Talaia"
+    ]
+   },
+   {
+    "km": 6.0,
+    "max_distance_m": 2347,
     "roads": [
      "Sant Antoni de Portmany to Sant Jordi de ses Salines",
      "A Cala Carbó",
      "A Ctra. Port Roig",
      "Camí de Cala Jondal",
-     "Camí de Cubells"
+     "Carretera Es Cubells a Cala d´Hort i Cala Carbó"
     ]
    },
    {
@@ -148,10 +156,10 @@
     "max_distance_m": 1680,
     "roads": [
      "Sant Antoni de Portmany to Sant Jordi de ses Salines",
+     "Camí des Cap des Falcó",
      "Carrer d'Esporles",
      "Carrer de Can Salines",
-     "Carrer de Ferrerias",
-     "EI-900"
+     "Carrer de Ferrerias"
     ]
    },
    {
@@ -166,21 +174,19 @@
    },
    {
     "km": 3.3,
-    "max_distance_m": 1632,
+    "max_distance_m": 1641,
     "roads": [
      "Sant Antoni de Portmany to Sant Jordi de ses Salines",
      "Camí de Cala d'Hort",
-     "Carretera Cala Carbó",
      "Carretera Cala d´Hort i Es Cubells",
      "Carretera de Sant Josep a Cala Vedella"
     ]
    },
    {
-    "km": 3.3,
+    "km": 3.2,
     "max_distance_m": 1680,
     "roads": [
      "Sant Antoni de Portmany to Sant Jordi de ses Salines",
-     "Camí des Cap des Falcó",
      "Carretera Es Cavallet",
      "EI-900"
     ]
@@ -189,39 +195,39 @@
  },
  "coastal_gravel_ferry": {
   "variant": "coastal_gravel_ferry",
-  "length_km": 192.9,
-  "riding_time_h": 5.45,
-  "average_speed_kmh": 35.4,
+  "length_km": 179.2,
+  "riding_time_h": 4.63,
+  "average_speed_kmh": 38.7,
   "shoreline_coverage": {
-   "within_500m": 0.317,
-   "within_1km": 0.576,
+   "within_500m": 0.272,
+   "within_1km": 0.563,
    "shore_points": 1697
   },
-  "km_unpaved": 21.8,
+  "km_unpaved": 18.8,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 184.0,
-   "confirmed": 9.0
+   "public": 171.3,
+   "confirmed": 7.9
   },
   "same_as": "coastal_gravel_land",
   "stops": 33
  },
  "exploration": {
   "variant": "exploration",
-  "length_km": 180.2,
-  "riding_time_h": 7.71,
-  "average_speed_kmh": 23.4,
+  "length_km": 179.3,
+  "riding_time_h": 7.04,
+  "average_speed_kmh": 25.5,
   "shoreline_coverage": {
-   "within_500m": 0.346,
-   "within_1km": 0.628,
+   "within_500m": 0.324,
+   "within_1km": 0.64,
    "shore_points": 1697
   },
-  "km_unpaved": 46.3,
+  "km_unpaved": 43.9,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 144.0,
-   "confirmed": 8.5,
-   "unverified": 27.6
+   "public": 145.9,
+   "unverified": 25.4,
+   "confirmed": 8.0
   }
  },
  "settings": {
