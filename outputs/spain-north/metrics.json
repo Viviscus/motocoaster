@@ -14,60 +14,60 @@
   "km_by_access_status": {
    "public": 1441.5
   },
-  "stops": 855
+  "stops": 868
  },
  "coastal_paved_land": {
   "variant": "coastal_paved_land",
-  "length_km": 1898.0,
-  "riding_time_h": 36.41,
-  "average_speed_kmh": 52.1,
+  "length_km": 1852.5,
+  "riding_time_h": 35.33,
+  "average_speed_kmh": 52.4,
   "shoreline_coverage": {
-   "within_500m": 0.399,
-   "within_1km": 0.697,
+   "within_500m": 0.39,
+   "within_1km": 0.679,
    "shore_points": 18046
   },
   "km_unpaved": 0.0,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 1897.9
+   "public": 1852.4
   },
   "stops": 1064
  },
  "coastal_paved_ferry": {
   "variant": "coastal_paved_ferry",
-  "length_km": 1898.0,
-  "riding_time_h": 36.41,
-  "average_speed_kmh": 52.1,
+  "length_km": 1852.5,
+  "riding_time_h": 35.33,
+  "average_speed_kmh": 52.4,
   "shoreline_coverage": {
-   "within_500m": 0.399,
-   "within_1km": 0.697,
+   "within_500m": 0.39,
+   "within_1km": 0.679,
    "shore_points": 18046
   },
   "km_unpaved": 0.0,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 1897.9
+   "public": 1852.4
   },
   "same_as": "coastal_paved_land",
   "stops": 1064
  },
  "coastal_gravel_land": {
   "variant": "coastal_gravel_land",
-  "length_km": 1921.3,
-  "riding_time_h": 39.09,
-  "average_speed_kmh": 49.2,
+  "length_km": 1874.9,
+  "riding_time_h": 37.96,
+  "average_speed_kmh": 49.4,
   "shoreline_coverage": {
-   "within_500m": 0.418,
-   "within_1km": 0.717,
+   "within_500m": 0.409,
+   "within_1km": 0.7,
    "shore_points": 18046
   },
-  "km_unpaved": 38.0,
+  "km_unpaved": 37.2,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 1905.4,
-   "confirmed": 15.8
+   "public": 1859.1,
+   "confirmed": 15.6
   },
-  "stops": 1064,
+  "stops": 1065,
   "inland_stretches": [
    {
     "km": 26.8,
@@ -281,22 +281,22 @@
  },
  "coastal_gravel_ferry": {
   "variant": "coastal_gravel_ferry",
-  "length_km": 1921.3,
-  "riding_time_h": 39.09,
-  "average_speed_kmh": 49.2,
+  "length_km": 1874.9,
+  "riding_time_h": 37.96,
+  "average_speed_kmh": 49.4,
   "shoreline_coverage": {
-   "within_500m": 0.418,
-   "within_1km": 0.717,
+   "within_500m": 0.409,
+   "within_1km": 0.7,
    "shore_points": 18046
   },
-  "km_unpaved": 38.0,
+  "km_unpaved": 37.2,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 1905.4,
-   "confirmed": 15.8
+   "public": 1859.1,
+   "confirmed": 15.6
   },
   "same_as": "coastal_gravel_land",
-  "stops": 1064
+  "stops": 1065
  },
  "exploration": {
   "variant": "exploration",
