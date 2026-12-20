@@ -39,9 +39,14 @@ SETTINGS = {
     "pull_rejoin_m": 6000,          # the detour leaves and rejoins the route this far before and after
     "pull_max_extra_m": 15000,      # longest detour taken in
     "pull_min_share": 0.4,          # at least this share of the extra distance must be new road by the sea
+    "pull_loop_min_share": 0.6,     # ... and this share for a loop that leaves and rejoins the route at the same point
     "pull_candidates": 30,          # places tried per round
     "pull_max_per_window": 8,
     "dewiggle_m": 2000,             # clean-up: a detour off a road and back onto it within this distance is ridden straight
+    "town_detour_max_m": 10000,     # clean-up: a detour off a main road through town streets and back onto it ...
+    "town_detour_share": 0.6,       # ... that is at least this share town streets ...
+    "seafront_m": 150,              # ... and not mostly a seafront (this close to the waterline) is ridden on the main road
+    "doubled_tol_m": 40,            # two stretches of the route this close together count as the same road ridden twice
     "reuse_penalty": 30,            # riding a road a second time (out and back to a waypoint) costs this much more
     "via_snap_max_m": 2000,         # a waypoint further than this from a paved public road is skipped
     "paved_only_unpaved_penalty": 1000,  # paved version: unpaved only if there is no paved way through
@@ -407,6 +412,23 @@ def route_via(G, spec, stops):
     return path
 
 
+def doubled_length(G, seg):
+    """Length of `seg` that runs along another part of the same stretch (the same road, or the other carriageway
+    of it, ridden in and back out). Measured on the map, not by road id, so parallel one-way lanes count too."""
+    from scipy.spatial import cKDTree
+    if len(seg) < 3:
+        return 0.0
+    mids = np.array([G[p][q]["mid"] for p, q in zip(seg, seg[1:])])
+    lens = np.array([G[p][q]["length"] for p, q in zip(seg, seg[1:])])
+    cum = np.cumsum(lens) - lens / 2
+    tree = cKDTree(mids)
+    out = 0.0
+    for k, nb in enumerate(tree.query_ball_point(mids, SETTINGS["doubled_tol_m"])):
+        if any(abs(cum[j] - cum[k]) > 300 for j in nb):
+            out += lens[k]
+    return out
+
+
 def pull_to_coast(G, spec, path, protected, proj, own_shore, raw_shore=None):
     """Second pass along a finished route: find public roads right by the sea that the route passes far
     from (a headland, a seaside estate) and take them in where that is worth it: the detour must be mostly
@@ -494,10 +516,14 @@ def pull_to_coast(G, spec, path, protected, proj, own_shore, raw_shore=None):
                     return L, C, R
                 L0, C0, _ = stats(path[a:b + 1])
                 L1, C1, R1 = stats(new)
+                # in and back out on the same road (or its other carriageway) is not a detour worth taking
+                R1 = max(R1, doubled_length(G, new))
                 extra, gain = L1 - L0, C1 - C0
                 if os.environ.get("PULL_DEBUG"):
                     print("   try", [round(v, 4) for v in proj.lonlat(*G.nodes[c]["xy"])][::-1], f"extra {extra:.0f} gain {gain:.0f} reuse {R1:.0f}")
-                if extra > s["pull_max_extra_m"] or R1 > max(500, 0.2 * extra) or gain < s["pull_min_share"] * extra:
+                # a loop that comes back to the very point it left must go round a headland: mostly by the sea
+                share = s["pull_loop_min_share"] if a == b else s["pull_min_share"]
+                if extra > s["pull_max_extra_m"] or R1 > max(300, 0.15 * extra) or gain < share * extra:
                     continue
                 if best is None or gain - extra > best[0]:
                     best = (gain - extra, a, b, new, extra, gain)
@@ -549,6 +575,50 @@ def dewiggle(G, spec, path, protected):
         i += 1
     if cut:
         print(f"  {spec['name']}: smoothed {cut} short detours off the road", flush=True)
+    return out
+
+
+MAIN_ROADS = {"trunk", "primary", "secondary", "tertiary"}
+TOWN_STREETS = {"residential", "living_street", "service"}
+
+
+def through_road(G, spec, path, protected):
+    """Clean-up: where the route leaves a main road for the streets of a town or an estate and comes back to the
+    same main road, ride the main road, unless the streets are mostly a seafront. Riders explore towns themselves."""
+    s = SETTINGS
+    key = lambda e: e["tags"].get("ref") or e["tags"].get("name") or e["way"]
+    edges = [G[p][q] for p, q in zip(path, path[1:])]
+    km = np.r_[0, np.cumsum([e["length"] for e in edges])]
+    ok = lambda e: (e["status"] in spec["allowed"] and e["cls"] not in {"ferry", "ferry_link"}
+                    and not (spec["surface"] == "paved" and e["unpaved"]))
+    out, i, cut = [path[0]], 0, 0
+    while i < len(edges):
+        e = edges[i]
+        if e["cls"] in MAIN_ROADS and i + 1 < len(edges) and key(edges[i + 1]) != key(e):
+            r, k = key(e), i + 1
+            while k < len(edges) and km[k] - km[i + 1] <= s["town_detour_max_m"] and key(edges[k]) != r:
+                k += 1
+            a, b = i + 1, k  # the route leaves the main road at path[a] and is back on it at path[b]
+            if k < len(edges) and key(edges[k]) == r and not any(n in protected for n in path[a + 1:b]):
+                det = edges[a:b]
+                L = sum(d["length"] for d in det)
+                town = sum(d["length"] for d in det if d["cls"] in TOWN_STREETS)
+                front = sum(d["length"] for d in det if d.get("coast_raw", d["coast_d"]) <= s["seafront_m"])
+                if L > 0 and town >= s["town_detour_share"] * L and front < 0.5 * L:
+                    try:
+                        alt = nx.shortest_path(G, path[a], path[b], weight=lambda u, v, d: d["length"]
+                                               if ok(d) and key(d) == r else None)
+                    except nx.NetworkXNoPath:
+                        alt = None
+                    if alt and len(alt) > 1 and sum(G[p][q]["length"] for p, q in zip(alt, alt[1:])) <= L:
+                        out += [path[a]] + alt[1:]
+                        cut += 1
+                        i = b
+                        continue
+        out.append(path[i + 1])
+        i += 1
+    if cut:
+        print(f"  {spec['name']}: rode the main road instead of town streets in {cut} places", flush=True)
     return out
 
 
@@ -892,6 +962,7 @@ def main():
         path = route_via(G, spec, [a] + [n for n, _ in via_nodes] + [z])
         if spec["mode"] == "coastal" and variant != "exploration":
             path, _ = pull_to_coast(G, spec, path, {a, z} | {n for n, _ in via_nodes}, proj, shore, raw_shore)
+            path = through_road(G, spec, path, {a, z} | {n for n, _ in via_nodes})
             path = dewiggle(G, spec, path, {a, z} | {n for n, _ in via_nodes})
         tick(f"route {variant}")
         groups = group_by_way(path_edges(G, path), G, path, proj)

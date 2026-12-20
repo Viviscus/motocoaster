@@ -30,6 +30,8 @@ Open `outputs/portugal-01/map.html` in a browser.
 ## Routing rules (decided)
 
 - Dead-end roads (beach access, viewpoints) are skipped: the route never rides in and back out the same way.
+- No town-street detours: where the route would leave a main road for the streets of a town or estate and come back to the same main road, it stays on the main road, unless those streets are mostly a seafront. Riders explore towns themselves.
+- Where two stretches meet at a town off the coast road, the route turns where the roads part; the town stays a stop, reached from there.
 - Every section is published in four versions: paved only or gravel allowed, each with or without ferries. Ferries are used only if they explicitly carry motor vehicles and save a real detour.
 - Riders choose any town or village along the route as start and end (within 3 km by road of the coastal route); hamlets count too if they have somewhere to sleep and somewhere to eat within 500 m. No fixed sections.
 

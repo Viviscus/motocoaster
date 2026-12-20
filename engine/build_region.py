@@ -3,6 +3,7 @@
 Usage: python engine/build_region.py regions/portugal/config.json work/portugal outputs/portugal
 """
 import json
+import math
 import os
 import subprocess
 import sys
@@ -28,6 +29,36 @@ def simplify_keep(coords, tol, must):
             keep.add(i)
             j += 1
     return sorted(keep)
+
+
+def spur_overlap(a, b, tol_m=30, max_m=5000):
+    """Where route `a` ends by riding in on a spur and route `b` starts by riding back out on the same road (or its
+    other carriageway), return (i, j): `a` can be cut after a[i] and continued with b[j + 1:]. None if they don't overlap."""
+    from shapely.geometry import Point
+    lat0 = math.radians(a[-1][1])
+    to_m = lambda c: (c[0] * 111320 * math.cos(lat0), c[1] * 110540)
+    tail = [to_m(c) for c in a[-400:]]
+    off = len(a) - len(tail)
+    if len(tail) < 2:
+        return None
+    line = LineString(tail)
+    best, run = None, 0.0
+    for j in range(1, len(b)):
+        p, q = to_m(b[j - 1]), to_m(b[j])
+        run += math.dist(p, q)
+        if run > max_m:
+            break
+        pt = Point(q)
+        back = line.length - line.project(pt)  # how far back along `a` from its end
+        if line.distance(pt) > tol_m or back < 0.5 * run - 20:
+            break
+        best = (j, back)
+    if best is None or best[1] < 50:
+        return None
+    j, _ = best
+    q = to_m(b[j])
+    i = min(range(len(tail) - 1), key=lambda k: math.dist(tail[k], q))
+    return off + i, j
 
 
 def write_gpx(path, name, coords):
@@ -109,16 +140,23 @@ def join(cfg_path, work_dir, out_dir):
             skip = 1 if L["coords"] else 0
             # where two windows meet at an anchor on a spur, the first rides in and the second rides back out on
             # the same road: cut that out-and-back so the route turns where the roads part
-            n = 0
-            while (L["coords"] and n + 1 < min(len(L["coords"]), len(src["coords"]))
-                   and L["coords"][-2 - n] == src["coords"][n + 1]):
-                n += 1
+            n = spur_overlap(L["coords"], src["coords"]) if L["coords"] else None
             if n:
-                cut = len(L["coords"]) - n
+                c, n = n  # L ends in at L[c] ... and src rides back out to src[n] on the same road
+                cut = c + 1
                 trimmed_km = L["km"][-1] - L["km"][cut - 1]
+                # towns on the cut-off spur stay stops: reached from the turning point, off the route
+                for st in L["stops"]:
+                    if st["idx"] >= cut:
+                        back = L["coords"][cut - 1:st["idx"] + 1]
+                        st.update(conn=st["conn"] + back[::-1][1:], conn_m=round(st["conn_m"] + 1000 * (L["km"][st["idx"]] - L["km"][cut - 1])),
+                                  idx=cut - 1)
+                for st in src["stops"]:
+                    if st["idx"] < n:
+                        st.update(conn=st["conn"] + src["coords"][st["idx"]:n + 1][1:],
+                                  conn_m=round(st["conn_m"] + 1000 * (src["km"][n] - src["km"][st["idx"]])), idx=n)
                 for k in ("coords", "km", "h", "ferry_ends", "unpaved_km"):
                     del L[k][cut:]
-                L["stops"] = [st for st in L["stops"] if st["idx"] < cut]
                 print(f"window {wid}: removed {2 * trimmed_km:.1f} km out and back at {src_name(src, wcfg)}", flush=True)
                 off_km, off_h = L["km"][-1] - src["km"][n], L["h"][-1] - src["h"][n]
                 off_f, off_u = L["ferry_ends"][-1] - src["ferry_ends"][n], L["unpaved_km"][-1] - src.get("unpaved_km", src["km"])[n]
