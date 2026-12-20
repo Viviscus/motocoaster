@@ -1,55 +1,4 @@
-##### work/spain-south/00/out/log.txt
-== window 00: Vila Real de Santo António to Ayamonte
-  [   0.0 s] loaded 13412 ways
-  [   0.1 s] shoreline
-  ferry Vila Real de Santo António (Portugal) – Ayamonte (España): motor vehicles, 24 boarding points
-  ferry Golden Club Cabanas - Praia do Golden Club (privado): not for motor vehicles
-  ferry Cabanas - Praia de Cabanas: not for motor vehicles
-  ferry 619582961: not for motor vehicles
-  ferry Ferry Isla Canela - Isla Cristina: not for motor vehicles
-  [   2.1 s] graph 107953 nodes, 211705 edges
-  [   2.9 s] 32 possible stops
-  [   3.2 s] route standard
-standard                 13.3 km   0.2 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-Traceback (most recent call last):
-  File "/home/runner/work/motocoaster/motocoaster/engine/build_route.py", line 939, in <module>
-    main()
-  File "/home/runner/work/motocoaster/motocoaster/engine/build_route.py", line 892, in main
-    path, _ = pull_to_coast(G, spec, path, {a, z} | {n for n, _ in via_nodes}, proj, shore, raw_shore)
-              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/motocoaster/motocoaster/engine/build_route.py", line 445, in pull_to_coast
-    d, idx = tree.query(cxy)
-             ^^^^^^^^^^^^^^^
-  File "scipy/spatial/_ckdtree.pyx", line 820, in scipy.spatial._ckdtree.cKDTree.query
-  File "scipy/spatial/_ckdtree.pyx", line 1668, in scipy.spatial._ckdtree.num_points
-ValueError: x must consist of vectors of length 2 but has shape (0,)
-!! failed: window 00
-Command exited with non-zero status 1
-	Command being timed: "python engine/build_region.py window regions/spain-south/config.json work/spain-south 00"
-	User time (seconds): 6.76
-	System time (seconds): 0.26
-	Percent of CPU this job got: 113%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:06.19
-	Average shared text size (kbytes): 0
-	Average unshared data size (kbytes): 0
-	Average stack size (kbytes): 0
-	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 504644
-	Average resident set size (kbytes): 0
-	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 132591
-	Voluntary context switches: 97
-	Involuntary context switches: 288
-	Swaps: 0
-	File system inputs: 3120
-	File system outputs: 1136
-	Socket messages sent: 0
-	Socket messages received: 0
-	Signals delivered: 0
-	Page size (bytes): 4096
-	Exit status: 1
-exit 1
-##### work/spain-south/01/out/log.txt
+##### /tmp/ss/01/out/log.txt
 == window 01: Ayamonte to Isla Cristina
   [   0.0 s] loaded 16181 ways
   [   0.1 s] shoreline
@@ -99,7 +48,7 @@ ok: window 01
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/spain-south/02/out/log.txt
+##### /tmp/ss/02/out/log.txt
 == window 02: Isla Cristina to Huelva
   [   0.0 s] loaded 31744 ways
   [   0.0 s] shoreline
@@ -157,7 +106,7 @@ ok: window 02
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/spain-south/03/out/log.txt
+##### /tmp/ss/03/out/log.txt
 == window 03: Huelva to Mazagón
   [   0.0 s] loaded 20889 ways
   [   0.0 s] shoreline
@@ -209,7 +158,7 @@ ok: window 03
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/spain-south/04/out/log.txt
+##### /tmp/ss/04/out/log.txt
 == window 04: Mazagón to Matalascañas
   [   0.0 s] loaded 120519 ways
   35 km² of water behind road bridges does not count as sea
@@ -269,7 +218,7 @@ ok: window 04
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/spain-south/05/out/log.txt
+##### /tmp/ss/05/out/log.txt
 == window 05: Matalascañas to Sanlúcar de Barrameda
   [   0.0 s] loaded 167473 ways
   35 km² of water behind road bridges does not count as sea
@@ -330,7 +279,7 @@ ok: window 05
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/spain-south/06/out/log.txt
+##### /tmp/ss/06/out/log.txt
 == window 06: Sanlúcar de Barrameda to Chipiona
   [   0.0 s] loaded 103409 ways
   35 km² of water behind road bridges does not count as sea
@@ -385,7 +334,7 @@ ok: window 06
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/spain-south/07/out/log.txt
+##### /tmp/ss/07/out/log.txt
 == window 07: Chipiona to Rota
   [   0.0 s] loaded 28278 ways
   35 km² of water behind road bridges does not count as sea
@@ -434,7 +383,7 @@ ok: window 07
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/spain-south/08/out/log.txt
+##### /tmp/ss/08/out/log.txt
 == window 08: Rota to El Puerto de Santa María
   [   0.0 s] loaded 44742 ways
   35 km² of water behind road bridges does not count as sea
@@ -483,7 +432,7 @@ ok: window 08
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/spain-south/09/out/log.txt
+##### /tmp/ss/09/out/log.txt
 == window 09: El Puerto de Santa María to Chiclana de la Frontera
   [   0.0 s] loaded 55257 ways
   35 km² of water behind road bridges does not count as sea
@@ -541,7 +490,7 @@ ok: window 09
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/spain-south/10/out/log.txt
+##### /tmp/ss/10/out/log.txt
 == window 10: Chiclana de la Frontera to Conil de la Frontera
   [   0.0 s] loaded 35198 ways
   35 km² of water behind road bridges does not count as sea
@@ -596,7 +545,7 @@ ok: window 10
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/spain-south/11/out/log.txt
+##### /tmp/ss/11/out/log.txt
 == window 11: Conil de la Frontera to Barbate
   [   0.0 s] loaded 25337 ways
   [   0.3 s] shoreline
@@ -639,7 +588,7 @@ ok: window 11
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/spain-south/12/out/log.txt
+##### /tmp/ss/12/out/log.txt
 == window 12: Barbate to Zahara de los Atunes
   [   0.0 s] loaded 13292 ways
   [   0.1 s] shoreline
@@ -682,7 +631,7 @@ ok: window 12
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/spain-south/13/out/log.txt
+##### /tmp/ss/13/out/log.txt
 == window 13: Zahara de los Atunes to Tarifa
   [   0.0 s] loaded 24003 ways
   [   0.3 s] shoreline
@@ -738,7 +687,7 @@ ok: window 13
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/spain-south/14/out/log.txt
+##### /tmp/ss/14/out/log.txt
 == window 14: Tarifa to Algeciras
   [   0.0 s] loaded 31572 ways
   [   0.7 s] shoreline
@@ -793,7 +742,7 @@ ok: window 14
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/spain-south/15/out/log.txt
+##### /tmp/ss/15/out/log.txt
   [   0.4 s] shoreline
   ferry Algeciras - Tánger Med / طنجة المتوسط - الجزيرة الخضراء: motor vehicles, 12 boarding points
   ferry Algeciras - Ceuta: motor vehicles, 12 boarding points
@@ -854,7 +803,7 @@ ok: window 15
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/spain-south/16/out/log.txt
+##### /tmp/ss/16/out/log.txt
 == window 16: Sotogrande to Estepona
   [   0.0 s] loaded 46776 ways
   [   0.5 s] shoreline
@@ -900,7 +849,7 @@ ok: window 16
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/spain-south/17/out/log.txt
+##### /tmp/ss/17/out/log.txt
 == window 17: Estepona to Marbella
   [   0.0 s] loaded 41835 ways
   [   0.2 s] shoreline
@@ -944,7 +893,7 @@ ok: window 17
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/spain-south/18/out/log.txt
+##### /tmp/ss/18/out/log.txt
 == window 18: Marbella to Fuengirola
   [   0.0 s] loaded 30569 ways
   [   0.2 s] shoreline
@@ -989,7 +938,7 @@ ok: window 18
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/spain-south/19/out/log.txt
+##### /tmp/ss/19/out/log.txt
 == window 19: Fuengirola to Málaga
   [   0.0 s] loaded 69769 ways
   [   0.3 s] shoreline
@@ -1035,7 +984,7 @@ ok: window 19
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/spain-south/20/out/log.txt
+##### /tmp/ss/20/out/log.txt
 == window 20: Málaga to Nerja
   [   0.0 s] loaded 95385 ways
   [   0.5 s] shoreline
@@ -1081,7 +1030,7 @@ ok: window 20
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/spain-south/21/out/log.txt
+##### /tmp/ss/21/out/log.txt
 == window 21: Nerja to Almuñécar
   [   0.0 s] loaded 35633 ways
   [   0.2 s] shoreline
@@ -1132,7 +1081,7 @@ ok: window 21
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/spain-south/22/out/log.txt
+##### /tmp/ss/22/out/log.txt
 == window 22: Almuñécar to Motril
   [   0.0 s] loaded 34869 ways
   [   0.2 s] shoreline
@@ -1187,7 +1136,7 @@ ok: window 22
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/spain-south/23/out/log.txt
+##### /tmp/ss/23/out/log.txt
 == window 23: Motril to Adra
   [   0.0 s] loaded 42338 ways
   [   0.3 s] shoreline
@@ -1238,7 +1187,7 @@ ok: window 23
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/spain-south/24/out/log.txt
+##### /tmp/ss/24/out/log.txt
 == window 24: Adra to Almería
   [   0.0 s] loaded 46891 ways
   [   0.3 s] shoreline
@@ -1290,7 +1239,7 @@ ok: window 24
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/spain-south/25/out/log.txt
+##### /tmp/ss/25/out/log.txt
 == window 25: Almería to San José
   [   0.0 s] loaded 33762 ways
   [   0.7 s] shoreline
@@ -1341,7 +1290,7 @@ ok: window 25
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/spain-south/26/out/log.txt
+##### /tmp/ss/26/out/log.txt
 == window 26: San José to Carboneras
   [   0.0 s] loaded 19766 ways
   [   0.7 s] shoreline
@@ -1387,7 +1336,7 @@ ok: window 26
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/spain-south/27/out/log.txt
+##### /tmp/ss/27/out/log.txt
 == window 27: Carboneras to Mojácar
   [   0.0 s] loaded 20941 ways
   [   0.2 s] shoreline
@@ -1434,7 +1383,7 @@ ok: window 27
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/spain-south/28/out/log.txt
+##### /tmp/ss/28/out/log.txt
 == window 28: Mojácar to Águilas
   [   0.0 s] loaded 37114 ways
   [   0.4 s] shoreline
@@ -1477,7 +1426,7 @@ ok: window 28
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/spain-south/29/out/log.txt
+##### /tmp/ss/29/out/log.txt
 == window 29: Águilas to Mazarrón
   [   0.0 s] loaded 34095 ways
   [   0.5 s] shoreline
@@ -1520,7 +1469,7 @@ ok: window 29
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/spain-south/30/out/log.txt
+##### /tmp/ss/30/out/log.txt
 == window 30: Mazarrón to Cartagena
   [   0.0 s] loaded 51722 ways
   [   0.8 s] shoreline
@@ -1572,7 +1521,7 @@ ok: window 30
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/spain-south/31/out/log.txt
+##### /tmp/ss/31/out/log.txt
 == window 31: Cartagena to Cabo de Palos
   [   0.0 s] loaded 48840 ways
   [   0.8 s] shoreline
@@ -1619,7 +1568,7 @@ ok: window 31
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/spain-south/32/out/log.txt
+##### /tmp/ss/32/out/log.txt
   [   1.3 s] shoreline
   ferry Santiago de la Ribera - La Manga del Mar Menor: not for motor vehicles
   ferry Ferry Torrevieja-Isla de Tabarca: not for motor vehicles
@@ -1680,7 +1629,7 @@ ok: window 32
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/spain-south/33/out/log.txt
+##### /tmp/ss/33/out/log.txt
 == window 33: San Javier to Torrevieja
   [   0.0 s] loaded 95025 ways
   [   1.0 s] shoreline
@@ -1727,7 +1676,7 @@ ok: window 33
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/spain-south/34/out/log.txt
+##### /tmp/ss/34/out/log.txt
 == window 34: Torrevieja to Santa Pola
   [   0.0 s] loaded 100183 ways
   [   0.8 s] shoreline
@@ -1782,7 +1731,7 @@ ok: window 34
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/spain-south/35/out/log.txt
+##### /tmp/ss/35/out/log.txt
 == window 35: Santa Pola to Alicante
   [   0.0 s] loaded 74922 ways
   [   0.5 s] shoreline
@@ -1832,7 +1781,7 @@ ok: window 35
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/spain-south/36/out/log.txt
+##### /tmp/ss/36/out/log.txt
 == window 36: Alicante to Villajoyosa
   [   0.0 s] loaded 81055 ways
   [   0.8 s] shoreline
@@ -1883,7 +1832,7 @@ ok: window 36
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/spain-south/37/out/log.txt
+##### /tmp/ss/37/out/log.txt
 == window 37: Villajoyosa to Benidorm
   [   0.0 s] loaded 39419 ways
   [   0.3 s] shoreline
@@ -1927,7 +1876,7 @@ ok: window 37
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/spain-south/38/out/log.txt
+##### /tmp/ss/38/out/log.txt
 == window 38: Benidorm to Calp
   [   0.0 s] loaded 58949 ways
   [   0.6 s] shoreline
@@ -1976,7 +1925,7 @@ ok: window 38
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/spain-south/39/out/log.txt
+##### /tmp/ss/39/out/log.txt
   [   0.0 s] loaded 55455 ways
   [   0.6 s] shoreline
   ferry Dènia - Formentera: not for motor vehicles
@@ -2037,7 +1986,7 @@ ok: window 39
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/spain-south/40/out/log.txt
+##### /tmp/ss/40/out/log.txt
 == window 40: Xàbia to Dénia
   [   0.0 s] loaded 34966 ways
   [   0.5 s] shoreline
@@ -2087,7 +2036,7 @@ ok: window 40
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/spain-south/41/out/log.txt
+##### /tmp/ss/41/out/log.txt
 == window 41: Dénia to Gandia
   [   0.0 s] loaded 64786 ways
   [   0.8 s] shoreline
@@ -2138,7 +2087,7 @@ ok: window 41
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/spain-south/42/out/log.txt
+##### /tmp/ss/42/out/log.txt
 == window 42: Gandia to Cullera
   [   0.0 s] loaded 53337 ways
   [   0.3 s] shoreline
@@ -2187,7 +2136,7 @@ ok: window 42
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/spain-south/43/out/log.txt
+##### /tmp/ss/43/out/log.txt
 == window 43: Cullera to Valencia
   [   0.0 s] loaded 160639 ways
   [   0.8 s] shoreline
@@ -2245,7 +2194,7 @@ ok: window 43
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/spain-south/44/out/log.txt
+##### /tmp/ss/44/out/log.txt
 == window 44: Valencia to Sagunt
   [   0.0 s] loaded 141433 ways
   [   0.5 s] shoreline
@@ -2295,7 +2244,7 @@ ok: window 44
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/spain-south/45/out/log.txt
+##### /tmp/ss/45/out/log.txt
 == window 45: Sagunt to Castelló de la Plana
   [   0.0 s] loaded 107310 ways
   [   0.3 s] shoreline
@@ -2339,7 +2288,7 @@ ok: window 45
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/spain-south/46/out/log.txt
+##### /tmp/ss/46/out/log.txt
 == window 46: Castelló de la Plana to Orpesa
   [   0.0 s] loaded 51947 ways
   [   0.3 s] shoreline
@@ -2382,7 +2331,7 @@ ok: window 46
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/spain-south/47/out/log.txt
+##### /tmp/ss/47/out/log.txt
 == window 47: Orpesa to Peníscola
   [   0.0 s] loaded 39903 ways
   [   0.4 s] shoreline
@@ -2433,7 +2382,7 @@ ok: window 47
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/spain-south/48/out/log.txt
+##### /tmp/ss/48/out/log.txt
 == window 48: Peníscola to Vinaròs
   [   0.0 s] loaded 20240 ways
   [   0.8 s] shoreline
@@ -2476,7 +2425,7 @@ ok: window 48
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/spain-south/49/out/log.txt
+##### /tmp/ss/49/out/log.txt
 == window 49: Vinaròs to Sant Carles de la Ràpita
   [   0.0 s] loaded 31479 ways
   [   2.0 s] shoreline
@@ -2519,7 +2468,7 @@ ok: window 49
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/spain-south/50/out/log.txt
+##### /tmp/ss/50/out/log.txt
 == window 50: Sant Carles de la Ràpita to Deltebre
   [   0.0 s] loaded 29730 ways
   [   6.6 s] shoreline
@@ -2563,7 +2512,7 @@ ok: window 50
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/spain-south/51/out/log.txt
+##### /tmp/ss/51/out/log.txt
 == window 51: Deltebre to L'Ametlla de Mar
   [   0.0 s] loaded 28160 ways
   [   4.2 s] shoreline
@@ -2609,7 +2558,7 @@ ok: window 51
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/spain-south/52/out/log.txt
+##### /tmp/ss/52/out/log.txt
   ferry Tutuki Splash: not for motor vehicles
   ferry Tutuki Splash: not for motor vehicles
   ferry 120299740: not for motor vehicles
@@ -2670,7 +2619,7 @@ ok: window 52
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/spain-south/53/out/log.txt
+##### /tmp/ss/53/out/log.txt
   ferry 119611212: not for motor vehicles
   ferry 119611231: not for motor vehicles
   ferry Silver River Flume: not for motor vehicles
@@ -2731,7 +2680,7 @@ ok: window 53
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/spain-south/54/out/log.txt
+##### /tmp/ss/54/out/log.txt
   ferry 119611212: not for motor vehicles
   ferry 119611231: not for motor vehicles
   ferry Silver River Flume: not for motor vehicles
@@ -2792,7 +2741,7 @@ ok: window 54
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/spain-south/55/out/log.txt
+##### /tmp/ss/55/out/log.txt
 == window 55: Torredembarra to Sitges
   [   0.0 s] loaded 113799 ways
   [   0.7 s] shoreline
@@ -2835,7 +2784,7 @@ ok: window 55
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/spain-south/56/out/log.txt
+##### /tmp/ss/56/out/log.txt
 == window 56: Sitges to Castelldefels
   [   0.0 s] loaded 174496 ways
   [   0.8 s] shoreline
@@ -2882,7 +2831,7 @@ ok: window 56
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/spain-south/57/out/log.txt
+##### /tmp/ss/57/out/log.txt
 == window 57: Castelldefels to Barcelona
   [   0.0 s] loaded 194290 ways
   [   0.5 s] shoreline
@@ -2939,7 +2888,7 @@ ok: window 57
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/spain-south/58/out/log.txt
+##### /tmp/ss/58/out/log.txt
 == window 58: Barcelona to Badalona
   [   0.0 s] loaded 150787 ways
   [   0.5 s] shoreline
@@ -2996,7 +2945,7 @@ ok: window 58
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/spain-south/59/out/log.txt
+##### /tmp/ss/59/out/log.txt
 == window 59: Badalona to Mataró
   [   0.0 s] loaded 151342 ways
   [   0.6 s] shoreline
@@ -3053,7 +3002,7 @@ ok: window 59
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/spain-south/60/out/log.txt
+##### /tmp/ss/60/out/log.txt
 == window 60: Mataró to Blanes
   [   0.0 s] loaded 80554 ways
   [   7.9 s] shoreline
@@ -3100,7 +3049,7 @@ ok: window 60
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/spain-south/61/out/log.txt
+##### /tmp/ss/61/out/log.txt
 == window 61: Blanes to Lloret de Mar
   [   0.0 s] loaded 33736 ways
   [   7.3 s] shoreline
@@ -3147,7 +3096,7 @@ ok: window 61
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/spain-south/62/out/log.txt
+##### /tmp/ss/62/out/log.txt
 == window 62: Lloret de Mar to Tossa de Mar
   [   0.0 s] loaded 37678 ways
   [   6.6 s] shoreline
@@ -3196,7 +3145,7 @@ ok: window 62
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/spain-south/63/out/log.txt
+##### /tmp/ss/63/out/log.txt
 == window 63: Tossa de Mar to Sant Feliu de Guíxols
   [   0.0 s] loaded 47756 ways
   [  39.2 s] shoreline
@@ -3246,7 +3195,7 @@ ok: window 63
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/spain-south/64/out/log.txt
+##### /tmp/ss/64/out/log.txt
 == window 64: Sant Feliu de Guíxols to Palamós
   [   0.0 s] loaded 38053 ways
   [  28.3 s] shoreline
@@ -3296,7 +3245,7 @@ ok: window 64
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/spain-south/65/out/log.txt
+##### /tmp/ss/65/out/log.txt
 == window 65: Palamós to L'Escala
   [   0.0 s] loaded 52420 ways
   [  42.6 s] shoreline
@@ -3352,7 +3301,7 @@ ok: window 65
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/spain-south/66/out/log.txt
+##### /tmp/ss/66/out/log.txt
 == window 66: L'Escala to Roses
   [   0.0 s] loaded 40493 ways
   note: incomplete coastline in this area, using raw coastline as shoreline
@@ -3397,7 +3346,7 @@ ok: window 66
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/spain-south/67/out/log.txt
+##### /tmp/ss/67/out/log.txt
 == window 67: Roses to El Port de la Selva
   [   0.0 s] loaded 22939 ways
   note: incomplete coastline in this area, using raw coastline as shoreline
@@ -3448,7 +3397,7 @@ ok: window 67
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/spain-south/68/out/log.txt
+##### /tmp/ss/68/out/log.txt
 == window 68: El Port de la Selva to Llançà
   [   0.0 s] loaded 21214 ways
   note: incomplete coastline in this area, using raw coastline as shoreline
@@ -3493,7 +3442,7 @@ ok: window 68
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/spain-south/69/out/log.txt
+##### /tmp/ss/69/out/log.txt
 == window 69: Llançà to Portbou
   [   0.0 s] loaded 19827 ways
   note: incomplete coastline in this area, using raw coastline as shoreline
@@ -3625,12 +3574,11 @@ window 69: removed 0.0 km out and back at Llançà
 window 69: removed 0.0 km out and back at Llançà
 window 69: removed 0.0 km out and back at Llançà
 window 69: removed 0.0 km out and back at Llançà
-standard                2223.7 km   27.9 h  1km 27%  ferries 0  stops 325
-coastal_paved_land      2489.4 km   46.9 h  1km 67%  ferries 0  stops 352
-coastal_paved_ferry     2491.6 km   48.3 h  1km 67%  ferries 2  stops 344
-coastal_gravel_land     2498.8 km   48.5 h  1km 67%  ferries 0  stops 351
-coastal_gravel_ferry    2501.3 km   49.8 h  1km 68%  ferries 2  stops 343
-exploration             2409.5 km   88.9 h  1km 71%  ferries 0  stops -
-windows failed: ['00']
-wrote outputs/spain-south/map.html (13789 KB)
-wrote site/data/spain-south.json (3406 KB)
+standard                2237.0 km   28.1 h  1km 26%  ferries 0  stops 329
+coastal_paved_land      2503.0 km   47.1 h  1km 67%  ferries 0  stops 356
+coastal_paved_ferry     2495.4 km   49.0 h  1km 67%  ferries 3  stops 345
+coastal_gravel_land     2512.4 km   48.6 h  1km 67%  ferries 0  stops 355
+coastal_gravel_ferry    2505.1 km   50.5 h  1km 68%  ferries 3  stops 344
+exploration             2423.1 km   89.1 h  1km 71%  ferries 0  stops -
+windows failed: []
+wrote outputs/spain-south/map.html (13853 KB)
