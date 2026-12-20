@@ -14,59 +14,59 @@
   "km_by_access_status": {
    "public": 1175.6
   },
-  "stops": 307
+  "stops": 309
  },
  "coastal_paved_land": {
   "variant": "coastal_paved_land",
-  "length_km": 1300.8,
-  "riding_time_h": 22.77,
-  "average_speed_kmh": 57.1,
+  "length_km": 1292.2,
+  "riding_time_h": 22.43,
+  "average_speed_kmh": 57.6,
   "shoreline_coverage": {
-   "within_500m": 0.287,
-   "within_1km": 0.493,
+   "within_500m": 0.283,
+   "within_1km": 0.489,
    "shore_points": 10809
   },
   "km_unpaved": 0.2,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 1300.9
+   "public": 1292.4
   },
-  "stops": 333
+  "stops": 330
  },
  "coastal_paved_ferry": {
   "variant": "coastal_paved_ferry",
-  "length_km": 1199.9,
-  "riding_time_h": 24.1,
-  "average_speed_kmh": 49.8,
+  "length_km": 1193.1,
+  "riding_time_h": 23.84,
+  "average_speed_kmh": 50.0,
   "shoreline_coverage": {
-   "within_500m": 0.294,
-   "within_1km": 0.508,
+   "within_500m": 0.29,
+   "within_1km": 0.505,
    "shore_points": 10809
   },
   "km_unpaved": 0.2,
   "ferry_crossings": 4,
   "km_by_access_status": {
-   "public": 1200.0
+   "public": 1193.2
   },
-  "stops": 294
+  "stops": 288
  },
  "coastal_gravel_land": {
   "variant": "coastal_gravel_land",
-  "length_km": 1327.3,
-  "riding_time_h": 26.67,
-  "average_speed_kmh": 49.8,
+  "length_km": 1312.4,
+  "riding_time_h": 26.22,
+  "average_speed_kmh": 50.1,
   "shoreline_coverage": {
-   "within_500m": 0.312,
-   "within_1km": 0.531,
+   "within_500m": 0.307,
+   "within_1km": 0.526,
    "shore_points": 10809
   },
-  "km_unpaved": 89.0,
+  "km_unpaved": 88.5,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 1315.1,
+   "public": 1300.2,
    "confirmed": 12.4
   },
-  "stops": 329,
+  "stops": 326,
   "inland_stretches": [
    {
     "km": 56.1,
@@ -186,6 +186,17 @@
     ]
    },
    {
+    "km": 16.0,
+    "max_distance_m": 4538,
+    "roads": [
+     "Lagos to Carrapateira",
+     "EN 125",
+     "EN 268",
+     "Largo 1° de Maio",
+     "Rua do Poço"
+    ]
+   },
+   {
     "km": 15.5,
     "max_distance_m": 6626,
     "roads": [
@@ -205,16 +216,6 @@
      "A-49",
      "Avenida Municipio de Playa",
      "Avenida dos Bombeiros Portugueses"
-    ]
-   },
-   {
-    "km": 13.2,
-    "max_distance_m": 4538,
-    "roads": [
-     "Lagos to Carrapateira",
-     "EN 125",
-     "EN 268",
-     "Rua do Poço"
     ]
    },
    {
@@ -285,21 +286,21 @@
  },
  "coastal_gravel_ferry": {
   "variant": "coastal_gravel_ferry",
-  "length_km": 1225.6,
-  "riding_time_h": 27.35,
-  "average_speed_kmh": 44.8,
+  "length_km": 1212.5,
+  "riding_time_h": 26.98,
+  "average_speed_kmh": 44.9,
   "shoreline_coverage": {
-   "within_500m": 0.32,
-   "within_1km": 0.546,
+   "within_500m": 0.314,
+   "within_1km": 0.541,
    "shore_points": 10809
   },
-  "km_unpaved": 81.8,
+  "km_unpaved": 81.3,
   "ferry_crossings": 4,
   "km_by_access_status": {
-   "public": 1219.3,
+   "public": 1206.2,
    "confirmed": 6.4
   },
-  "stops": 292
+  "stops": 286
  },
  "exploration": {
   "variant": "exploration",
