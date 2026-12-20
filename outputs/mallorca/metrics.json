@@ -1,70 +1,70 @@
 {
  "standard": {
   "variant": "standard",
-  "length_km": 434.0,
-  "riding_time_h": 6.72,
+  "length_km": 433.6,
+  "riding_time_h": 6.71,
   "average_speed_kmh": 64.6,
   "shoreline_coverage": {
-   "within_500m": 0.112,
-   "within_1km": 0.232,
-   "shore_points": 4470
+   "within_500m": 0.109,
+   "within_1km": 0.23,
+   "shore_points": 4469
   },
   "km_unpaved": 0.0,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 434.1
+   "public": 433.7
   },
   "stops": 81
  },
  "coastal_paved_land": {
   "variant": "coastal_paved_land",
-  "length_km": 481.0,
-  "riding_time_h": 9.18,
-  "average_speed_kmh": 52.4,
+  "length_km": 478.6,
+  "riding_time_h": 9.12,
+  "average_speed_kmh": 52.5,
   "shoreline_coverage": {
-   "within_500m": 0.233,
-   "within_1km": 0.398,
-   "shore_points": 4470
+   "within_500m": 0.226,
+   "within_1km": 0.392,
+   "shore_points": 4469
   },
   "km_unpaved": 0.0,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 481.1
+   "public": 478.5
   },
   "stops": 91
  },
  "coastal_paved_ferry": {
   "variant": "coastal_paved_ferry",
-  "length_km": 481.0,
-  "riding_time_h": 9.18,
-  "average_speed_kmh": 52.4,
+  "length_km": 478.6,
+  "riding_time_h": 9.12,
+  "average_speed_kmh": 52.5,
   "shoreline_coverage": {
-   "within_500m": 0.233,
-   "within_1km": 0.398,
-   "shore_points": 4470
+   "within_500m": 0.226,
+   "within_1km": 0.392,
+   "shore_points": 4469
   },
   "km_unpaved": 0.0,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 481.1
+   "public": 478.5
   },
   "same_as": "coastal_paved_land",
   "stops": 91
  },
  "coastal_gravel_land": {
   "variant": "coastal_gravel_land",
-  "length_km": 482.2,
-  "riding_time_h": 9.42,
-  "average_speed_kmh": 51.2,
+  "length_km": 479.8,
+  "riding_time_h": 9.36,
+  "average_speed_kmh": 51.3,
   "shoreline_coverage": {
-   "within_500m": 0.233,
-   "within_1km": 0.398,
-   "shore_points": 4470
+   "within_500m": 0.226,
+   "within_1km": 0.392,
+   "shore_points": 4469
   },
   "km_unpaved": 3.0,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 480.2,
+   "public": 477.6,
    "confirmed": 2.1
   },
   "stops": 91,
@@ -81,14 +81,14 @@
     ]
    },
    {
-    "km": 20.8,
+    "km": 20.7,
     "max_distance_m": 7399,
     "roads": [
      "Can Picafort to Artà",
      "Carrer Santa Margalida",
-     "Carrer d'en Pitxol",
      "Carrer de Rafel Blanes",
-     "Carrer del Figueral"
+     "Ma-12",
+     "antic traçat de la carretera"
     ]
    },
    {
@@ -120,7 +120,7 @@
     ]
    },
    {
-    "km": 13.0,
+    "km": 12.9,
     "max_distance_m": 3782,
     "roads": [
      "Cala Rajada to Porto Cristo",
@@ -173,17 +173,6 @@
     ]
    },
    {
-    "km": 9.7,
-    "max_distance_m": 7617,
-    "roads": [
-     "Artà to Cala Rajada",
-     "Camí de na Ferrera",
-     "Carrer Major",
-     "Carrer de Pedra Plana",
-     "Carrer de Rafel Blanes"
-    ]
-   },
-   {
     "km": 9.6,
     "max_distance_m": 4004,
     "roads": [
@@ -192,6 +181,17 @@
      "Ma-6014",
      "Ma-6015",
      "camí de Vallgornera"
+    ]
+   },
+   {
+    "km": 9.5,
+    "max_distance_m": 7617,
+    "roads": [
+     "Artà to Cala Rajada",
+     "Camí de na Ferrera",
+     "Carrer Major",
+     "Carrer de Pedra Plana",
+     "Carrer de Rafel Blanes"
     ]
    },
    {
@@ -270,18 +270,18 @@
  },
  "coastal_gravel_ferry": {
   "variant": "coastal_gravel_ferry",
-  "length_km": 482.2,
-  "riding_time_h": 9.42,
-  "average_speed_kmh": 51.2,
+  "length_km": 479.8,
+  "riding_time_h": 9.36,
+  "average_speed_kmh": 51.3,
   "shoreline_coverage": {
-   "within_500m": 0.233,
-   "within_1km": 0.398,
-   "shore_points": 4470
+   "within_500m": 0.226,
+   "within_1km": 0.392,
+   "shore_points": 4469
   },
   "km_unpaved": 3.0,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 480.2,
+   "public": 477.6,
    "confirmed": 2.1
   },
   "same_as": "coastal_gravel_land",
@@ -289,18 +289,18 @@
  },
  "exploration": {
   "variant": "exploration",
-  "length_km": 499.9,
+  "length_km": 499.6,
   "riding_time_h": 15.26,
-  "average_speed_kmh": 32.8,
+  "average_speed_kmh": 32.7,
   "shoreline_coverage": {
-   "within_500m": 0.244,
-   "within_1km": 0.423,
-   "shore_points": 4470
+   "within_500m": 0.242,
+   "within_1km": 0.421,
+   "shore_points": 4469
   },
   "km_unpaved": 59.8,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 442.2,
+   "public": 441.8,
    "unverified": 54.5,
    "confirmed": 3.5
   }
