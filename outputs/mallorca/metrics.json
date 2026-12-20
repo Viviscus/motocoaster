@@ -1,72 +1,73 @@
 {
  "standard": {
   "variant": "standard",
-  "length_km": 447.3,
-  "riding_time_h": 7.05,
-  "average_speed_kmh": 63.4,
+  "length_km": 434.0,
+  "riding_time_h": 6.72,
+  "average_speed_kmh": 64.6,
   "shoreline_coverage": {
-   "within_500m": 0.119,
-   "within_1km": 0.242,
+   "within_500m": 0.112,
+   "within_1km": 0.232,
    "shore_points": 4470
   },
   "km_unpaved": 0.0,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 447.4
+   "public": 434.1
   },
-  "stops": 81
+  "stops": 79
  },
  "coastal_paved_land": {
   "variant": "coastal_paved_land",
-  "length_km": 487.9,
-  "riding_time_h": 10.48,
-  "average_speed_kmh": 46.6,
+  "length_km": 592.8,
+  "riding_time_h": 13.61,
+  "average_speed_kmh": 43.6,
   "shoreline_coverage": {
-   "within_500m": 0.251,
-   "within_1km": 0.403,
+   "within_500m": 0.327,
+   "within_1km": 0.489,
    "shore_points": 4470
   },
   "km_unpaved": 0.0,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 487.9
+   "public": 592.8
   },
-  "stops": 88
+  "stops": 91
  },
  "coastal_paved_ferry": {
   "variant": "coastal_paved_ferry",
-  "length_km": 487.9,
-  "riding_time_h": 10.48,
-  "average_speed_kmh": 46.6,
+  "length_km": 592.8,
+  "riding_time_h": 13.61,
+  "average_speed_kmh": 43.6,
   "shoreline_coverage": {
-   "within_500m": 0.251,
-   "within_1km": 0.403,
+   "within_500m": 0.327,
+   "within_1km": 0.489,
    "shore_points": 4470
   },
   "km_unpaved": 0.0,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 487.9
+   "public": 592.8
   },
   "same_as": "coastal_paved_land",
-  "stops": 88
+  "stops": 91
  },
  "coastal_gravel_land": {
   "variant": "coastal_gravel_land",
-  "length_km": 488.7,
-  "riding_time_h": 10.69,
-  "average_speed_kmh": 45.7,
+  "length_km": 604.4,
+  "riding_time_h": 14.34,
+  "average_speed_kmh": 42.1,
   "shoreline_coverage": {
-   "within_500m": 0.254,
-   "within_1km": 0.404,
+   "within_500m": 0.337,
+   "within_1km": 0.499,
    "shore_points": 4470
   },
-  "km_unpaved": 3.1,
+  "km_unpaved": 5.9,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 488.7
+   "public": 602.3,
+   "confirmed": 2.4
   },
-  "stops": 88,
+  "stops": 91,
   "inland_stretches": [
    {
     "km": 53.0,
@@ -80,25 +81,25 @@
     ]
    },
    {
-    "km": 20.8,
+    "km": 15.5,
     "max_distance_m": 7399,
     "roads": [
      "Can Picafort to Artà",
+     "Avinguda del Talaiot de sa Nineta",
      "Carrer Santa Margalida",
      "Carrer d'en Pitxol",
-     "Carrer de Rafel Blanes",
-     "Carrer del Figueral"
+     "Carrer de Rafel Blanes"
     ]
    },
    {
-    "km": 20.4,
+    "km": 15.1,
     "max_distance_m": 4151,
     "roads": [
      "Cala d'Or to Colònia de Sant Jordi",
-     "Camí de Son Garrot",
-     "Camí de Son Marimon",
-     "Camí de sa Torre",
-     "Carrer de Cas Majoral"
+     "Camí de Son Moja",
+     "Carrer Gabriel Maura I Muntaner",
+     "Carrer des Torrent des Mestre",
+     "Ma-6100"
     ]
    },
    {
@@ -122,7 +123,7 @@
     ]
    },
    {
-    "km": 12.9,
+    "km": 13.0,
     "max_distance_m": 3782,
     "roads": [
      "Cala Rajada to Porto Cristo",
@@ -130,17 +131,6 @@
      "Carrer Llum",
      "Carrer de les Dones de la Llata",
      "Carrer del Doctor Gómez Ulla"
-    ]
-   },
-   {
-    "km": 12.7,
-    "max_distance_m": 4352,
-    "roads": [
-     "Port d'Andratx to Estellencs",
-     "Ma-10",
-     "Ma-1030",
-     "camí de sa Coma Freda",
-     "carrer de Barcelona"
     ]
    },
    {
@@ -155,6 +145,17 @@
     ]
    },
    {
+    "km": 10.4,
+    "max_distance_m": 4352,
+    "roads": [
+     "Port d'Andratx to Estellencs",
+     "Ma-1",
+     "Ma-10",
+     "Ma-1030",
+     "camí d'es Vinyet"
+    ]
+   },
+   {
     "km": 9.9,
     "max_distance_m": 7617,
     "roads": [
@@ -163,6 +164,28 @@
      "Carrer Sud",
      "Carrer de Pedra Plana",
      "Carrer de Rafel Blanes"
+    ]
+   },
+   {
+    "km": 9.8,
+    "max_distance_m": 3884,
+    "roads": [
+     "Cala d'Or to Colònia de Sant Jordi",
+     "Camí de Son Marimon",
+     "Camí de sa Torre",
+     "Ma-6102",
+     "camí de Son Cosme Pons"
+    ]
+   },
+   {
+    "km": 9.6,
+    "max_distance_m": 3697,
+    "roads": [
+     "Porto Cristo to Portocolom",
+     "Carrer de Cristòfol Colom",
+     "Ma-4010",
+     "Ma-4012",
+     "Ma-4014"
     ]
    },
    {
@@ -177,17 +200,6 @@
     ]
    },
    {
-    "km": 9.4,
-    "max_distance_m": 3697,
-    "roads": [
-     "Porto Cristo to Portocolom",
-     "Carrer de Cristòfol Colom",
-     "Ma-4010",
-     "Ma-4012",
-     "Ma-4014"
-    ]
-   },
-   {
     "km": 8.6,
     "max_distance_m": 3046,
     "roads": [
@@ -195,6 +207,15 @@
      "Ma-4014",
      "avinguda dels Geranis",
      "carretera de Cales de Mallorca"
+    ]
+   },
+   {
+    "km": 7.3,
+    "max_distance_m": 2194,
+    "roads": [
+     "Can Picafort to Artà",
+     "Avinguda de Talaiot de sa Nineta",
+     "Ma-12"
     ]
    },
    {
@@ -206,16 +227,6 @@
      "Carrer de La Trapa",
      "Carrer de sa Bardissa",
      "Carrer del Sol Naixent"
-    ]
-   },
-   {
-    "km": 5.9,
-    "max_distance_m": 3251,
-    "roads": [
-     "Port d'Andratx to Estellencs",
-     "Ma-1022",
-     "Ma-1030",
-     "Ma-1050"
     ]
    },
    {
@@ -273,37 +284,38 @@
  },
  "coastal_gravel_ferry": {
   "variant": "coastal_gravel_ferry",
-  "length_km": 488.7,
-  "riding_time_h": 10.69,
-  "average_speed_kmh": 45.7,
+  "length_km": 604.4,
+  "riding_time_h": 14.34,
+  "average_speed_kmh": 42.1,
   "shoreline_coverage": {
-   "within_500m": 0.254,
-   "within_1km": 0.404,
+   "within_500m": 0.337,
+   "within_1km": 0.499,
    "shore_points": 4470
   },
-  "km_unpaved": 3.1,
+  "km_unpaved": 5.9,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 488.7
+   "public": 602.3,
+   "confirmed": 2.4
   },
   "same_as": "coastal_gravel_land",
-  "stops": 88
+  "stops": 91
  },
  "exploration": {
   "variant": "exploration",
-  "length_km": 513.0,
-  "riding_time_h": 17.22,
-  "average_speed_kmh": 29.8,
+  "length_km": 500.1,
+  "riding_time_h": 16.36,
+  "average_speed_kmh": 30.6,
   "shoreline_coverage": {
-   "within_500m": 0.273,
-   "within_1km": 0.431,
+   "within_500m": 0.265,
+   "within_1km": 0.416,
    "shore_points": 4470
   },
-  "km_unpaved": 67.8,
+  "km_unpaved": 61.5,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 448.3,
-   "unverified": 61.2,
+   "public": 441.8,
+   "unverified": 54.9,
    "confirmed": 3.5
   }
  },
