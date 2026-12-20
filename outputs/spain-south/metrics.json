@@ -14,61 +14,61 @@
   "km_by_access_status": {
    "public": 2236.8
   },
-  "stops": 329
+  "stops": 337
  },
  "coastal_paved_land": {
   "variant": "coastal_paved_land",
-  "length_km": 2503.0,
-  "riding_time_h": 47.14,
-  "average_speed_kmh": 53.1,
+  "length_km": 2406.3,
+  "riding_time_h": 45.2,
+  "average_speed_kmh": 53.2,
   "shoreline_coverage": {
-   "within_500m": 0.498,
-   "within_1km": 0.667,
+   "within_500m": 0.476,
+   "within_1km": 0.645,
    "shore_points": 21755
   },
   "km_unpaved": 0.0,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 2502.9,
+   "public": 2406.0,
    "confirmed": 0.3
   },
-  "stops": 356
+  "stops": 357
  },
  "coastal_paved_ferry": {
   "variant": "coastal_paved_ferry",
-  "length_km": 2495.4,
-  "riding_time_h": 49.0,
-  "average_speed_kmh": 50.9,
+  "length_km": 2387.1,
+  "riding_time_h": 46.8,
+  "average_speed_kmh": 51.0,
   "shoreline_coverage": {
-   "within_500m": 0.5,
-   "within_1km": 0.672,
+   "within_500m": 0.477,
+   "within_1km": 0.646,
    "shore_points": 21755
   },
   "km_unpaved": 0.0,
   "ferry_crossings": 3,
   "km_by_access_status": {
-   "public": 2495.3,
+   "public": 2386.8,
    "confirmed": 0.3
   },
-  "stops": 345
+  "stops": 346
  },
  "coastal_gravel_land": {
   "variant": "coastal_gravel_land",
-  "length_km": 2512.4,
-  "riding_time_h": 48.65,
-  "average_speed_kmh": 51.6,
+  "length_km": 2414.5,
+  "riding_time_h": 46.67,
+  "average_speed_kmh": 51.7,
   "shoreline_coverage": {
-   "within_500m": 0.504,
-   "within_1km": 0.673,
+   "within_500m": 0.482,
+   "within_1km": 0.651,
    "shore_points": 21755
   },
   "km_unpaved": 37.5,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 2508.4,
+   "public": 2410.5,
    "confirmed": 4.0
   },
-  "stops": 355,
+  "stops": 356,
   "inland_stretches": [
    {
     "km": 174.8,
@@ -82,7 +82,7 @@
     ]
    },
    {
-    "km": 31.4,
+    "km": 31.5,
     "max_distance_m": 10751,
     "roads": [
      "Cabo de Palos to San Javier",
@@ -211,6 +211,17 @@
     ]
    },
    {
+    "km": 16.1,
+    "max_distance_m": 7762,
+    "roads": [
+     "El Puerto de Santa María to Chiclana de la Frontera",
+     "A-48",
+     "Alameda Solano",
+     "Avenida Puente Zuazo",
+     "Avenida Ronda del Estero"
+    ]
+   },
+   {
     "km": 15.7,
     "max_distance_m": 4389,
     "roads": [
@@ -230,17 +241,6 @@
      "A-5150",
      "Antigua Nacional",
      "Avenida de Andalucía"
-    ]
-   },
-   {
-    "km": 15.1,
-    "max_distance_m": 7762,
-    "roads": [
-     "El Puerto de Santa María to Chiclana de la Frontera",
-     "A-48",
-     "Acuario",
-     "Alameda Solano",
-     "Avenida Puente Zuazo"
     ]
    },
    {
@@ -285,21 +285,21 @@
  },
  "coastal_gravel_ferry": {
   "variant": "coastal_gravel_ferry",
-  "length_km": 2505.1,
-  "riding_time_h": 50.53,
+  "length_km": 2395.6,
+  "riding_time_h": 48.29,
   "average_speed_kmh": 49.6,
   "shoreline_coverage": {
-   "within_500m": 0.506,
-   "within_1km": 0.678,
+   "within_500m": 0.482,
+   "within_1km": 0.652,
    "shore_points": 21755
   },
   "km_unpaved": 38.0,
   "ferry_crossings": 3,
   "km_by_access_status": {
-   "public": 2501.1,
+   "public": 2391.6,
    "confirmed": 4.0
   },
-  "stops": 344
+  "stops": 345
  },
  "exploration": {
   "variant": "exploration",
