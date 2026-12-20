@@ -39,8 +39,8 @@
   "id": "mallorca",
   "name": "Mallorca",
   "file": "mallorca.json",
-  "km": 499,
-  "stops": 89,
+  "km": 475,
+  "stops": 92,
   "updated": "2026-12-20",
   "island": true
  }
