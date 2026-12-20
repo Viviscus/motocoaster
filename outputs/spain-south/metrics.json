@@ -1,78 +1,78 @@
 {
  "standard": {
   "variant": "standard",
-  "length_km": 2237.0,
-  "riding_time_h": 28.08,
+  "length_km": 2223.7,
+  "riding_time_h": 27.9,
   "average_speed_kmh": 79.7,
   "shoreline_coverage": {
    "within_500m": 0.133,
-   "within_1km": 0.265,
-   "shore_points": 21755
+   "within_1km": 0.266,
+   "shore_points": 21711
   },
   "km_unpaved": 0.0,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 2236.8
+   "public": 2223.5
   },
-  "stops": 329
+  "stops": 325
  },
  "coastal_paved_land": {
   "variant": "coastal_paved_land",
-  "length_km": 2767.3,
-  "riding_time_h": 62.23,
-  "average_speed_kmh": 44.5,
+  "length_km": 2489.4,
+  "riding_time_h": 46.94,
+  "average_speed_kmh": 53.0,
   "shoreline_coverage": {
-   "within_500m": 0.558,
-   "within_1km": 0.709,
-   "shore_points": 21755
+   "within_500m": 0.499,
+   "within_1km": 0.668,
+   "shore_points": 21711
   },
-  "km_unpaved": 12.8,
+  "km_unpaved": 0.0,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 2765.1,
-   "confirmed": 2.2
+   "public": 2489.4,
+   "confirmed": 0.3
   },
-  "stops": 355
+  "stops": 352
  },
  "coastal_paved_ferry": {
   "variant": "coastal_paved_ferry",
-  "length_km": 2761.9,
-  "riding_time_h": 64.46,
-  "average_speed_kmh": 42.8,
+  "length_km": 2491.6,
+  "riding_time_h": 48.31,
+  "average_speed_kmh": 51.6,
   "shoreline_coverage": {
-   "within_500m": 0.562,
-   "within_1km": 0.715,
-   "shore_points": 21755
+   "within_500m": 0.501,
+   "within_1km": 0.673,
+   "shore_points": 21711
   },
-  "km_unpaved": 12.8,
-  "ferry_crossings": 4,
+  "km_unpaved": 0.0,
+  "ferry_crossings": 2,
   "km_by_access_status": {
-   "public": 2759.8,
-   "confirmed": 2.2
+   "public": 2491.5,
+   "confirmed": 0.3
   },
-  "stops": 345
+  "stops": 344
  },
  "coastal_gravel_land": {
   "variant": "coastal_gravel_land",
-  "length_km": 2794.3,
-  "riding_time_h": 64.45,
-  "average_speed_kmh": 43.4,
+  "length_km": 2498.8,
+  "riding_time_h": 48.45,
+  "average_speed_kmh": 51.6,
   "shoreline_coverage": {
-   "within_500m": 0.566,
-   "within_1km": 0.714,
-   "shore_points": 21755
+   "within_500m": 0.505,
+   "within_1km": 0.674,
+   "shore_points": 21711
   },
-  "km_unpaved": 51.8,
+  "km_unpaved": 37.5,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 2788.0,
-   "confirmed": 6.3
+   "public": 2494.8,
+   "confirmed": 4.0
   },
-  "stops": 354,
+  "stops": 351,
   "inland_stretches": [
    {
-    "km": 174.5,
-    "max_distance_m": 64118,
+    "km": 174.8,
+    "max_distance_m": 64255,
     "roads": [
      "Matalascañas to Sanlúcar de Barrameda",
      "A-471",
@@ -82,18 +82,18 @@
     ]
    },
    {
-    "km": 34.3,
-    "max_distance_m": 10741,
+    "km": 31.4,
+    "max_distance_m": 10751,
     "roads": [
      "Cabo de Palos to San Javier",
-     "Avenida Bartolomé Paños Pérez",
+     "Acceso Aeropuerto San Javier",
      "Avenida José Sazatornil",
-     "Avenida Muñoz Zambudio",
-     "Avenida de Los Narejos"
+     "Avenida de La Unión",
+     "Avenida de la Libertad"
     ]
    },
    {
-    "km": 31.2,
+    "km": 29.8,
     "max_distance_m": 7800,
     "roads": [
      "Orpesa to Peníscola",
@@ -104,12 +104,23 @@
     ]
    },
    {
-    "km": 27.5,
+    "km": 28.1,
     "max_distance_m": 10140,
     "roads": [
      "Zahara de los Atunes to Tarifa",
      "A-2227",
      "N-340"
+    ]
+   },
+   {
+    "km": 25.1,
+    "max_distance_m": 8922,
+    "roads": [
+     "Isla Cristina to Huelva",
+     "A-5052",
+     "A-5053",
+     "A-5055",
+     "Avenida de Andalucía"
     ]
    },
    {
@@ -123,17 +134,6 @@
     ]
    },
    {
-    "km": 24.5,
-    "max_distance_m": 8911,
-    "roads": [
-     "Isla Cristina to Huelva",
-     "A-5052",
-     "A-5053",
-     "A-5056",
-     "Avenida Playas de Cartaya"
-    ]
-   },
-   {
     "km": 22.7,
     "max_distance_m": 7989,
     "roads": [
@@ -141,11 +141,11 @@
      "AL-3108",
      "AL-3115",
      "AL-3201",
-     "Camino de los Espejos"
+     "Paseo de El Toyo"
     ]
    },
    {
-    "km": 22.6,
+    "km": 22.0,
     "max_distance_m": 8998,
     "roads": [
      "Huelva to Mazagón",
@@ -156,29 +156,40 @@
     ]
    },
    {
-    "km": 21.4,
+    "km": 21.5,
     "max_distance_m": 4329,
     "roads": [
      "Mazarrón to Cartagena",
      "Avenida Pío XII",
      "Avenida del Portús",
      "Calle Ciclamen",
-     "Calle Mayor"
+     "Calle Los Sastres"
     ]
    },
    {
     "km": 21.2,
-    "max_distance_m": 7457,
+    "max_distance_m": 7519,
     "roads": [
      "Palamós to L'Escala",
      "C-31",
      "Camí Vell d'Ullà",
-     "Camí a Sobrestany",
-     "Camí de Mas Corral"
+     "Camí de Mas Corral",
+     "Camí del Vernegar"
     ]
    },
    {
-    "km": 19.5,
+    "km": 19.8,
+    "max_distance_m": 5931,
+    "roads": [
+     "Sagunt to Castelló de la Plana",
+     "Avinguda de Borriana",
+     "Avinguda de Chatellerault",
+     "Avinguda de Pérez Galdós",
+     "Avinguda de l'Alcora"
+    ]
+   },
+   {
+    "km": 19.6,
     "max_distance_m": 9058,
     "roads": [
      "Isla Cristina to Huelva",
@@ -200,14 +211,14 @@
     ]
    },
    {
-    "km": 16.0,
-    "max_distance_m": 4817,
+    "km": 15.7,
+    "max_distance_m": 4389,
     "roads": [
-     "Sagunt to Castelló de la Plana",
-     "CV-18",
-     "CV-183",
-     "CV-1850",
-     "CV-1860"
+     "L'Escala to Roses",
+     "Avinguda Empuries",
+     "Avinguda de Marinada",
+     "C-260",
+     "Camí Natural de la Muga"
     ]
    },
    {
@@ -222,25 +233,25 @@
     ]
    },
    {
-    "km": 15.4,
-    "max_distance_m": 4389,
-    "roads": [
-     "L'Escala to Roses",
-     "Avinguda Empuries",
-     "Avinguda de Marinada",
-     "C-260",
-     "Camí Natural de la Muga"
-    ]
-   },
-   {
-    "km": 14.9,
+    "km": 15.1,
     "max_distance_m": 7762,
     "roads": [
      "El Puerto de Santa María to Chiclana de la Frontera",
      "A-48",
+     "Acuario",
      "Alameda Solano",
-     "Avenida Puente Zuazo",
-     "Avenida de los Reyes Católicos"
+     "Avenida Puente Zuazo"
+    ]
+   },
+   {
+    "km": 14.8,
+    "max_distance_m": 3483,
+    "roads": [
+     "Castelldefels to Barcelona",
+     "A A-1",
+     "Avinguda de Pepa Colomer",
+     "B-250",
+     "B-250b"
     ]
    },
    {
@@ -248,20 +259,8 @@
     "max_distance_m": 4427,
     "roads": [
      "Águilas to Mazarrón",
-     "Avenida Antonio Segado del Olmo",
      "RM-332",
      "RM-D6"
-    ]
-   },
-   {
-    "km": 14.1,
-    "max_distance_m": 3399,
-    "roads": [
-     "Castelldefels to Barcelona",
-     "A A-1",
-     "Avinguda de Pepa Colomer",
-     "B-203",
-     "B-250"
     ]
    },
    {
@@ -286,38 +285,38 @@
  },
  "coastal_gravel_ferry": {
   "variant": "coastal_gravel_ferry",
-  "length_km": 2788.3,
-  "riding_time_h": 66.74,
-  "average_speed_kmh": 41.8,
+  "length_km": 2501.3,
+  "riding_time_h": 49.84,
+  "average_speed_kmh": 50.2,
   "shoreline_coverage": {
-   "within_500m": 0.569,
-   "within_1km": 0.721,
-   "shore_points": 21755
+   "within_500m": 0.507,
+   "within_1km": 0.679,
+   "shore_points": 21711
   },
-  "km_unpaved": 52.9,
-  "ferry_crossings": 4,
+  "km_unpaved": 38.0,
+  "ferry_crossings": 2,
   "km_by_access_status": {
-   "public": 2782.0,
-   "confirmed": 6.3
+   "public": 2497.3,
+   "confirmed": 4.0
   },
-  "stops": 344
+  "stops": 343
  },
  "exploration": {
   "variant": "exploration",
-  "length_km": 2518.1,
-  "riding_time_h": 100.53,
-  "average_speed_kmh": 25.0,
+  "length_km": 2409.5,
+  "riding_time_h": 88.86,
+  "average_speed_kmh": 27.1,
   "shoreline_coverage": {
-   "within_500m": 0.584,
-   "within_1km": 0.721,
-   "shore_points": 21755
+   "within_500m": 0.555,
+   "within_1km": 0.712,
+   "shore_points": 21711
   },
-  "km_unpaved": 501.3,
+  "km_unpaved": 474.6,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 2049.6,
-   "unverified": 437.5,
-   "confirmed": 31.1
+   "public": 1959.4,
+   "unverified": 422.9,
+   "confirmed": 27.2
   }
  },
  "settings": {
@@ -325,8 +324,10 @@
  },
  "windows": {
   "total": 70,
-  "computed": 70,
-  "failed": []
+  "computed": 69,
+  "failed": [
+   "00"
+  ]
  },
  "benchmark": {
   "id": "spain-south",
