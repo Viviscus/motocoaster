@@ -30,9 +30,9 @@
   "id": "ibiza",
   "name": "Ibiza",
   "file": "ibiza.json",
-  "km": 183,
-  "stops": 36,
-  "updated": "2026-12-19",
+  "km": 192,
+  "stops": 34,
+  "updated": "2026-12-20",
   "island": true
  },
  {

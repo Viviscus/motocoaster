@@ -1,73 +1,73 @@
 {
  "standard": {
   "variant": "standard",
-  "length_km": 161.8,
-  "riding_time_h": 2.78,
-  "average_speed_kmh": 58.2,
+  "length_km": 163.2,
+  "riding_time_h": 2.82,
+  "average_speed_kmh": 57.9,
   "shoreline_coverage": {
-   "within_500m": 0.113,
-   "within_1km": 0.234,
+   "within_500m": 0.116,
+   "within_1km": 0.276,
+   "shore_points": 1697
+  },
+  "km_unpaved": 5.2,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 163.2
+  },
+  "stops": 29
+ },
+ "coastal_paved_land": {
+  "variant": "coastal_paved_land",
+  "length_km": 197.0,
+  "riding_time_h": 4.26,
+  "average_speed_kmh": 46.2,
+  "shoreline_coverage": {
+   "within_500m": 0.285,
+   "within_1km": 0.501,
    "shore_points": 1697
   },
   "km_unpaved": 4.6,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 161.8
+   "public": 196.9
   },
-  "stops": 30
- },
- "coastal_paved_land": {
-  "variant": "coastal_paved_land",
-  "length_km": 167.7,
-  "riding_time_h": 3.52,
-  "average_speed_kmh": 47.6,
-  "shoreline_coverage": {
-   "within_500m": 0.212,
-   "within_1km": 0.382,
-   "shore_points": 1697
-  },
-  "km_unpaved": 4.4,
-  "ferry_crossings": 0,
-  "km_by_access_status": {
-   "public": 167.6
-  },
-  "stops": 35
+  "stops": 34
  },
  "coastal_paved_ferry": {
   "variant": "coastal_paved_ferry",
-  "length_km": 167.7,
-  "riding_time_h": 3.52,
-  "average_speed_kmh": 47.6,
+  "length_km": 197.0,
+  "riding_time_h": 4.26,
+  "average_speed_kmh": 46.2,
   "shoreline_coverage": {
-   "within_500m": 0.212,
-   "within_1km": 0.382,
+   "within_500m": 0.285,
+   "within_1km": 0.501,
    "shore_points": 1697
   },
-  "km_unpaved": 4.4,
+  "km_unpaved": 4.6,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 167.6
+   "public": 196.9
   },
   "same_as": "coastal_paved_land",
-  "stops": 35
+  "stops": 34
  },
  "coastal_gravel_land": {
   "variant": "coastal_gravel_land",
-  "length_km": 183.4,
-  "riding_time_h": 5.33,
-  "average_speed_kmh": 34.4,
+  "length_km": 192.9,
+  "riding_time_h": 5.45,
+  "average_speed_kmh": 35.4,
   "shoreline_coverage": {
-   "within_500m": 0.251,
-   "within_1km": 0.434,
+   "within_500m": 0.317,
+   "within_1km": 0.576,
    "shore_points": 1697
   },
-  "km_unpaved": 23.1,
+  "km_unpaved": 21.8,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 173.1,
-   "confirmed": 10.2
+   "public": 184.0,
+   "confirmed": 9.0
   },
-  "stops": 35,
+  "stops": 33,
   "inland_stretches": [
    {
     "km": 11.8,
@@ -125,33 +125,11 @@
     "km": 6.1,
     "max_distance_m": 2305,
     "roads": [
-     "Sant Josep de sa Talaia to Sant Jordi de ses Salines",
+     "Sant Antoni de Portmany to Sant Jordi de ses Salines",
      "A Cala Carbó",
      "A Ctra. Port Roig",
      "Camí de Cala Jondal",
      "Camí de Cubells"
-    ]
-   },
-   {
-    "km": 5.4,
-    "max_distance_m": 5073,
-    "roads": [
-     "Sant Josep de sa Talaia to Sant Jordi de ses Salines",
-     "Camí de Cap des Salt",
-     "Camí de ses Creus",
-     "Carrer de Can Bernat Toni",
-     "Carrer de Can Pou"
-    ]
-   },
-   {
-    "km": 5.3,
-    "max_distance_m": 5073,
-    "roads": [
-     "Sant Antoni de Portmany to Sant Josep de sa Talaia",
-     "Camí de Cap des Salt",
-     "Camí de ses Creus",
-     "Carrer de Can Bernat Toni",
-     "Carrer de Can Pou"
     ]
    },
    {
@@ -166,10 +144,21 @@
     ]
    },
    {
-    "km": 3.6,
+    "km": 4.1,
+    "max_distance_m": 1680,
+    "roads": [
+     "Sant Antoni de Portmany to Sant Jordi de ses Salines",
+     "Carrer d'Esporles",
+     "Carrer de Can Salines",
+     "Carrer de Ferrerias",
+     "EI-900"
+    ]
+   },
+   {
+    "km": 3.5,
     "max_distance_m": 2491,
     "roads": [
-     "Sant Josep de sa Talaia to Sant Jordi de ses Salines",
+     "Sant Antoni de Portmany to Sant Jordi de ses Salines",
      "Carretera de Can Font",
      "Carretera de sa Caleta",
      "EI-800"
@@ -179,57 +168,68 @@
     "km": 3.3,
     "max_distance_m": 1632,
     "roads": [
-     "Sant Josep de sa Talaia to Sant Jordi de ses Salines",
+     "Sant Antoni de Portmany to Sant Jordi de ses Salines",
      "Camí de Cala d'Hort",
      "Carretera Cala Carbó",
-     "Carretera Cala d´Hort i Es Cubells"
+     "Carretera Cala d´Hort i Es Cubells",
+     "Carretera de Sant Josep a Cala Vedella"
+    ]
+   },
+   {
+    "km": 3.3,
+    "max_distance_m": 1680,
+    "roads": [
+     "Sant Antoni de Portmany to Sant Jordi de ses Salines",
+     "Camí des Cap des Falcó",
+     "Carretera Es Cavallet",
+     "EI-900"
     ]
    }
   ]
  },
  "coastal_gravel_ferry": {
   "variant": "coastal_gravel_ferry",
-  "length_km": 183.4,
-  "riding_time_h": 5.33,
-  "average_speed_kmh": 34.4,
+  "length_km": 192.9,
+  "riding_time_h": 5.45,
+  "average_speed_kmh": 35.4,
   "shoreline_coverage": {
-   "within_500m": 0.251,
-   "within_1km": 0.434,
+   "within_500m": 0.317,
+   "within_1km": 0.576,
    "shore_points": 1697
   },
-  "km_unpaved": 23.1,
+  "km_unpaved": 21.8,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 173.1,
-   "confirmed": 10.2
+   "public": 184.0,
+   "confirmed": 9.0
   },
   "same_as": "coastal_gravel_land",
-  "stops": 35
+  "stops": 33
  },
  "exploration": {
   "variant": "exploration",
-  "length_km": 187.7,
-  "riding_time_h": 8.08,
-  "average_speed_kmh": 23.2,
+  "length_km": 180.2,
+  "riding_time_h": 7.71,
+  "average_speed_kmh": 23.4,
   "shoreline_coverage": {
-   "within_500m": 0.297,
-   "within_1km": 0.51,
+   "within_500m": 0.346,
+   "within_1km": 0.628,
    "shore_points": 1697
   },
-  "km_unpaved": 47.9,
+  "km_unpaved": 46.3,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 149.9,
-   "confirmed": 9.8,
-   "unverified": 28.0
+   "public": 144.0,
+   "confirmed": 8.5,
+   "unverified": 27.6
   }
  },
  "settings": {
   "shore_sample_spacing_m": 100
  },
  "windows": {
-  "total": 8,
-  "computed": 8,
+  "total": 7,
+  "computed": 7,
   "failed": []
  },
  "benchmark": {
@@ -251,7 +251,7 @@
   "bbox": {
    "south": 38.479,
    "north": 39.51,
-   "west": 0.6940000000000001,
+   "west": 0.703,
    "east": 2.194
   }
  }
