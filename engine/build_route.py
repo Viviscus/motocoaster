@@ -441,6 +441,8 @@ def pull_to_coast(G, spec, path, protected, proj, own_shore, raw_shore=None):
         xy = np.array([G.nodes[n]["xy"] for n in path])
         tree = cKDTree(xy)
         cand = [n for n in near_sea if n not in protected]
+        if not cand:
+            break
         cxy = np.array([G.nodes[n]["xy"] for n in cand])
         d, idx = tree.query(cxy)
         far = [(-d[k], cand[k], int(idx[k]))
