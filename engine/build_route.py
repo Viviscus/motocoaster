@@ -32,6 +32,13 @@ SETTINGS = {
     "coast_scale_m": 150,           # distance at which the coast penalty doubles
     "coast_penalty_cap_m": 60000,          # effectively no cap: further from the sea is always worse
     "shore_sample_spacing_m": 100,
+    "pull_coast_m": 500,            # second pass: roads this close to the sea count as "by the sea"
+    "pull_gap_m": 1000,             # ... and are worth a look where the route passes further away than this
+    "pull_rejoin_m": 6000,          # the detour leaves and rejoins the route this far before and after
+    "pull_max_extra_m": 15000,      # longest detour taken in
+    "pull_min_share": 0.4,          # at least this share of the extra distance must be new road by the sea
+    "pull_candidates": 30,          # places tried per round
+    "pull_max_per_window": 8,
     "reuse_penalty": 30,            # riding a road a second time (out and back to a waypoint) costs this much more
     "via_snap_max_m": 2000,         # a waypoint further than this from a paved public road is skipped
     "paved_only_unpaved_penalty": 1000,  # paved version: unpaved only if there is no paved way through
@@ -396,6 +403,100 @@ def route_via(G, spec, stops):
     return path
 
 
+def pull_to_coast(G, spec, path, protected, proj, own_shore):
+    """Second pass along a finished route: find public roads right by the sea that the route passes far
+    from (a headland, a seaside estate) and take them in where that is worth it: the detour must be mostly
+    new road by the sea, and it must come back on another road, not the same one (no out-and-back)."""
+    s = SETTINGS
+    allowed = spec["allowed"]
+    ok_edge = lambda e: e["status"] in allowed and e["cls"] not in {"ferry", "ferry_link"} and not (
+        spec["surface"] == "paved" and e["unpaved"])
+    near_sea = {}
+    for u, v, e in G.edges(data=True):
+        if ok_edge(e) and e["coast_d"] <= s["pull_coast_m"]:
+            for n in (u, v):
+                near_sea[n] = min(near_sea.get(n, 1e9), e["coast_d"])
+    if not near_sea:
+        return path, 0
+    # only this window's own stretch of coast (the next window covers the rest)
+    ids = list(near_sea)
+    own = nearest_distance(shapely.points(np.array([G.nodes[n]["xy"] for n in ids])), own_shore)
+    near_sea = {n: near_sea[n] for n, d in zip(ids, own) if d <= s["pull_coast_m"] + 200}
+    from scipy.spatial import cKDTree
+    added = 0
+    for _ in range(s["pull_max_per_window"]):
+        xy = np.array([G.nodes[n]["xy"] for n in path])
+        tree = cKDTree(xy)
+        cand = [n for n in near_sea if n not in protected]
+        cxy = np.array([G.nodes[n]["xy"] for n in cand])
+        d, idx = tree.query(cxy)
+        far = [(-d[k], cand[k], int(idx[k]))
+               for k in np.nonzero((d > s["pull_gap_m"]) & (d < 0.75 * s["pull_rejoin_m"]))[0]]
+        if not far:
+            break
+        far.sort()  # the stretches the route misses by the most first
+        tried, best = [], None
+        for _, c, i in far:
+            cx, cy = G.nodes[c]["xy"]
+            if any(np.hypot(cx - tx, cy - ty) < 400 for tx, ty in tried):
+                continue
+            tried.append((cx, cy))
+            if len(tried) > s["pull_candidates"]:
+                break
+            # rejoin the route a little, or a few km, before and after the closest point
+            km = np.r_[0, np.cumsum(np.hypot(*np.diff(xy, axis=0).T))]
+            for rj in (0, 2000, 4000, s["pull_rejoin_m"]):
+                if rj == 0:
+                    a = b = i  # a loop out and back to the same point of the route, on two different roads
+                else:
+                    a = int(np.searchsorted(km, km[i] - rj))
+                    b = min(len(path) - 1, int(np.searchsorted(km, km[i] + rj)))
+                    a = max(0, min(a, i - 1))
+                    if b <= i:
+                        continue
+                if any(n in protected for n in path[a + 1:b]):
+                    continue  # never cut out a waypoint
+                rest = set(zip(path[:a + 1], path[1:a + 1])) | set(zip(path[b:], path[b + 1:]))
+                used = rest | {(q, p) for p, q in rest}
+                try:
+                    leg1 = nx.shortest_path(G, path[a], c, weight=edge_cost(spec, used))
+                    used1 = used | set(zip(leg1, leg1[1:])) | set(zip(leg1[1:], leg1))
+                    leg2 = nx.shortest_path(G, c, path[b], weight=edge_cost(spec, used1))
+                except nx.NetworkXNoPath:
+                    continue
+                new = leg1 + leg2[1:]
+                def stats(seg):
+                    L = C = R = 0.0
+                    seen = set()
+                    for p, q in zip(seg, seg[1:]):
+                        e = G[p][q]
+                        L += e["length"]
+                        if e["coast_d"] <= s["pull_coast_m"]:
+                            C += e["length"]
+                        if (q, p) in seen or (p, q) in seen:
+                            R += e["length"]
+                        seen.add((p, q))
+                    return L, C, R
+                L0, C0, _ = stats(path[a:b + 1])
+                L1, C1, R1 = stats(new)
+                extra, gain = L1 - L0, C1 - C0
+                if os.environ.get("PULL_DEBUG"):
+                    print("   try", [round(v, 4) for v in proj.lonlat(*G.nodes[c]["xy"])][::-1], f"extra {extra:.0f} gain {gain:.0f} reuse {R1:.0f}")
+                if extra > s["pull_max_extra_m"] or R1 > max(500, 0.2 * extra) or gain < s["pull_min_share"] * extra:
+                    continue
+                if best is None or gain - extra > best[0]:
+                    best = (gain - extra, a, b, new, extra, gain)
+        if best is None:
+            break
+        _, a, b, new, extra, gain = best
+        path = path[:a] + new + path[b + 1:]
+        protected = protected | set(new[1:-1])  # a later detour must not cut this one out again
+        added += 1
+        print(f"  {spec['name']}: took in a stretch by the sea near {proj.lonlat(*G.nodes[new[len(new) // 2]]['xy'])[::-1]}"
+              f" (+{extra / 1000:.1f} km, {gain / 1000:.1f} km more by the sea)", flush=True)
+    return path, added
+
+
 def main_network(G, min_nodes=200):
     """Nodes you can both reach and leave, in road networks big enough to snap to
     (avoids isolated fragments and one-way dead ends)."""
@@ -733,6 +834,8 @@ def main():
         a, da = nearest_node(G, start_xy, spec["allowed"] - {"unverified"}, snap_nodes)
         z, dz = nearest_node(G, end_xy, spec["allowed"] - {"unverified"}, snap_nodes)
         path = route_via(G, spec, [a] + [n for n, _ in via_nodes] + [z])
+        if spec["mode"] == "coastal" and variant != "exploration":
+            path, _ = pull_to_coast(G, spec, path, {a, z} | {n for n, _ in via_nodes}, proj, shore)
         tick(f"route {variant}")
         groups = group_by_way(path_edges(G, path), G, path, proj)
         m = metrics(G, path, groups, shore_pts, variant)

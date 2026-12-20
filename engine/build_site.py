@@ -21,7 +21,7 @@ def day_rides(L, stops, anchors, hours):
     total = h[-1]
     n = max(1, round(total / hours))
     # days end in places riders know: the region's anchor towns and cities; other towns only if none fits
-    known = {a["name"] for a in anchors}
+    known = {a["name"] for a in anchors} | {a["name"] + " (finish)" for a in anchors}
     pref = [k for k, st in enumerate(stops) if st["name"] in known or st["place"] == "city"]
     towns = [k for k, st in enumerate(stops) if st["place"] in ("town", "city")]
     at = lambda k: h[stops[k]["idx"]]

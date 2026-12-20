@@ -116,9 +116,9 @@ def find_extremes(cfg, pbf, work):
             continue
         i = int(np.argmax(road @ np.array([dx, dy]) / math.hypot(dx, dy)))
         pt = {"lat": round(float(road_ll[i][0]), 6), "lon": round(float(road_ll[i][1]), 6)}
-        if min(km(pt, a), km(pt, z)) < 10:
-            continue
-        same = next((x for x in found if km(x, pt) < 3), None)
+        if not cfg.get("island") and min(km(pt, a), km(pt, z)) < 10:
+            continue  # on a coast, the ends are the borders; an island round trip has no ends
+        same = next((x for x in found if km(x, pt) < 10), None)  # two capes close together: one waypoint
         if same:
             same["dirs"].append(name)
         else:
