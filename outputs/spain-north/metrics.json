@@ -18,56 +18,56 @@
  },
  "coastal_paved_land": {
   "variant": "coastal_paved_land",
-  "length_km": 1818.2,
-  "riding_time_h": 39.26,
-  "average_speed_kmh": 46.3,
+  "length_km": 2054.8,
+  "riding_time_h": 45.76,
+  "average_speed_kmh": 44.9,
   "shoreline_coverage": {
-   "within_500m": 0.384,
-   "within_1km": 0.65,
+   "within_500m": 0.453,
+   "within_1km": 0.734,
    "shore_points": 18046
   },
   "km_unpaved": 0.0,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 1817.9
+   "public": 2054.9
   },
-  "stops": 1047
+  "stops": 1061
  },
  "coastal_paved_ferry": {
   "variant": "coastal_paved_ferry",
-  "length_km": 1818.2,
-  "riding_time_h": 39.26,
-  "average_speed_kmh": 46.3,
+  "length_km": 2054.8,
+  "riding_time_h": 45.76,
+  "average_speed_kmh": 44.9,
   "shoreline_coverage": {
-   "within_500m": 0.384,
-   "within_1km": 0.65,
+   "within_500m": 0.453,
+   "within_1km": 0.734,
    "shore_points": 18046
   },
   "km_unpaved": 0.0,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 1817.9
+   "public": 2054.9
   },
   "same_as": "coastal_paved_land",
-  "stops": 1047
+  "stops": 1061
  },
  "coastal_gravel_land": {
   "variant": "coastal_gravel_land",
-  "length_km": 1833.5,
-  "riding_time_h": 41.63,
-  "average_speed_kmh": 44.0,
+  "length_km": 2079.6,
+  "riding_time_h": 48.79,
+  "average_speed_kmh": 42.6,
   "shoreline_coverage": {
-   "within_500m": 0.4,
-   "within_1km": 0.666,
+   "within_500m": 0.471,
+   "within_1km": 0.752,
    "shore_points": 18046
   },
-  "km_unpaved": 38.8,
+  "km_unpaved": 47.8,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 1817.7,
-   "confirmed": 15.5
+   "public": 2060.8,
+   "confirmed": 18.8
   },
-  "stops": 1048,
+  "stops": 1061,
   "inland_stretches": [
    {
     "km": 28.7,
@@ -125,7 +125,7 @@
     ]
    },
    {
-    "km": 12.4,
+    "km": 12.2,
     "max_distance_m": 3787,
     "roads": [
      "Cee to Laxe",
@@ -133,45 +133,25 @@
     ]
    },
    {
-    "km": 12.3,
-    "max_distance_m": 3854,
-    "roads": [
-     "Santander to Santoña",
-     "Avenida de Cuberris",
-     "Barrio El Convento",
-     "Barrio Sarranejo",
-     "Barrio de El Convento"
-    ]
-   },
-   {
-    "km": 12.0,
+    "km": 12.1,
     "max_distance_m": 3991,
     "roads": [
      "Santoña to Laredo",
      "Barrio Rueda",
      "CA-241",
      "Calle Camino del Río",
-     "Calle Duque de Santoña"
+     "Calle Eguilior"
     ]
    },
    {
-    "km": 11.6,
+    "km": 11.8,
     "max_distance_m": 4169,
     "roads": [
      "Cee to Laxe",
      "AC-433",
      "DP-1601",
-     "DP-1602"
-    ]
-   },
-   {
-    "km": 11.6,
-    "max_distance_m": 2420,
-    "roads": [
-     "Laredo to Castro Urdiales",
-     "A-8",
-     "CA-501",
-     "N-634"
+     "Paseo Marítimo",
+     "Rúa Campo da Area"
     ]
    },
    {
@@ -206,7 +186,18 @@
     ]
    },
    {
-    "km": 9.1,
+    "km": 9.6,
+    "max_distance_m": 3854,
+    "roads": [
+     "Santander to Santoña",
+     "Avenida de Cuberris",
+     "Barrio Calleja",
+     "Barrio El Convento",
+     "Barrio Gracedo"
+    ]
+   },
+   {
+    "km": 9.4,
     "max_distance_m": 2943,
     "roads": [
      "Ferrol to Cedeira",
@@ -271,32 +262,43 @@
     "max_distance_m": 2444,
     "roads": [
      "Lekeitio to Zumaia",
-     "Egia auzoa",
      "Elorriaga auzoa",
      "GI-3210",
-     "Itsaspe auzoa"
+     "Itsaspe auzoa",
+     "N-634"
+    ]
+   },
+   {
+    "km": 7.6,
+    "max_distance_m": 2712,
+    "roads": [
+     "Gijón to Villaviciosa",
+     "Camín de Rovigo",
+     "Camín del Molín",
+     "La Caleyona",
+     "VV-1"
     ]
    }
   ]
  },
  "coastal_gravel_ferry": {
   "variant": "coastal_gravel_ferry",
-  "length_km": 1833.5,
-  "riding_time_h": 41.63,
-  "average_speed_kmh": 44.0,
+  "length_km": 2079.6,
+  "riding_time_h": 48.79,
+  "average_speed_kmh": 42.6,
   "shoreline_coverage": {
-   "within_500m": 0.4,
-   "within_1km": 0.666,
+   "within_500m": 0.471,
+   "within_1km": 0.752,
    "shore_points": 18046
   },
-  "km_unpaved": 38.8,
+  "km_unpaved": 47.8,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 1817.7,
-   "confirmed": 15.5
+   "public": 2060.8,
+   "confirmed": 18.8
   },
   "same_as": "coastal_gravel_land",
-  "stops": 1048
+  "stops": 1061
  },
  "exploration": {
   "variant": "exploration",

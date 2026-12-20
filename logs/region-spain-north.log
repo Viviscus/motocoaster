@@ -1,42 +1,46 @@
 ##### work/spain-north/00/out/log.txt
 == window 00: Caminha to A Guarda
   [   0.0 s] loaded 27341 ways
-  [   2.3 s] shoreline
+  [   0.2 s] shoreline
   ferry A Guarda - Caminha: not for motor vehicles
   ferry Viana do Castelo - Praia do Cabedelo: not for motor vehicles
-  [  11.0 s] graph 289457 nodes, 578051 edges
-  [  15.4 s] 133 possible stops
-  [  16.6 s] route standard
+  [   9.7 s] graph 289457 nodes, 578051 edges
+  [  14.4 s] 133 possible stops
+  [  15.9 s] route standard
 standard                 28.7 km   0.4 h  coverage 500m 5%  1km 22%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  19.0 s] route coastal_paved_land
-coastal_paved_land       30.7 km   0.7 h  coverage 500m 5%  1km 22%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  21.2 s] route coastal_paved_ferry
-coastal_paved_ferry      30.7 km   0.7 h  coverage 500m 5%  1km 22%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
-  [  23.9 s] route coastal_gravel_land
-coastal_gravel_land      30.7 km   0.7 h  coverage 500m 5%  1km 22%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  26.2 s] route coastal_gravel_ferry
-coastal_gravel_ferry     30.7 km   0.7 h  coverage 500m 5%  1km 22%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [  30.6 s] route exploration
+  coastal_paved_land: took in a stretch by the sea near (41.8927324, -8.879685000000002) (+7.4 km, 6.1 km more by the sea)
+  [  47.3 s] route coastal_paved_land
+coastal_paved_land       38.0 km   0.9 h  coverage 500m 78%  1km 95%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: took in a stretch by the sea near (41.8927324, -8.879685000000002) (+7.4 km, 6.1 km more by the sea)
+  [  75.8 s] route coastal_paved_ferry
+coastal_paved_ferry      38.0 km   0.9 h  coverage 500m 78%  1km 95%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: took in a stretch by the sea near (41.901287499999995, -8.8756005) (+5.0 km, 3.7 km more by the sea)
+  [ 105.9 s] route coastal_gravel_land
+coastal_gravel_land      35.7 km   0.9 h  coverage 500m 48%  1km 62%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: took in a stretch by the sea near (41.901287499999995, -8.8756005) (+5.0 km, 3.7 km more by the sea)
+  [ 135.7 s] route coastal_gravel_ferry
+coastal_gravel_ferry     35.7 km   0.9 h  coverage 500m 48%  1km 62%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [ 141.3 s] route exploration
 exploration              39.9 km   2.0 h  coverage 500m 5%  1km 22%  unpaved 12.7 km  ferries 0  unverified 12.2 km
 ok: window 00
 	Command being timed: "python engine/build_region.py window regions/spain-north/config.json work/spain-north 00"
-	User time (seconds): 31.21
-	System time (seconds): 1.55
-	Percent of CPU this job got: 101%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:32.27
+	User time (seconds): 140.80
+	System time (seconds): 3.11
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:23.36
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 2567240
+	Maximum resident set size (kbytes): 2647788
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 835212
-	Voluntary context switches: 290
-	Involuntary context switches: 342
+	Minor (reclaiming a frame) page faults: 1514753
+	Voluntary context switches: 636
+	Involuntary context switches: 1190
 	Swaps: 0
-	File system inputs: 952
-	File system outputs: 2336
+	File system inputs: 3120
+	File system outputs: 3472
 	Socket messages sent: 0
 	Socket messages received: 0
 	Signals delivered: 0
@@ -47,7 +51,7 @@ exit 0
 == window 01: A Guarda to Baiona
   [   0.0 s] loaded 64488 ways
   4 km² of water behind road bridges does not count as sea
-  [  81.3 s] shoreline
+  [   1.5 s] shoreline
   ferry Vigo - Illas Cíes: not for motor vehicles
   ferry Vigo - Cangas de Morrazo: not for motor vehicles
   ferry Vigo - Moaña: not for motor vehicles
@@ -55,39 +59,39 @@ exit 0
   ferry A Guarda - Caminha: not for motor vehicles
   ferry Cangas de Morrazo - Illas Cíes: not for motor vehicles
   ferry Santradán - San Simón: not for motor vehicles
-  [  92.6 s] graph 443930 nodes, 868992 edges
-  [ 102.5 s] 256 possible stops
-  [ 104.3 s] route standard
+  [  12.5 s] graph 443930 nodes, 868992 edges
+  [  23.1 s] 256 possible stops
+  [  25.3 s] route standard
 standard                 30.8 km   0.4 h  coverage 500m 90%  1km 99%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [ 105.5 s] route coastal_paved_land
+  [  27.7 s] route coastal_paved_land
 coastal_paved_land       30.7 km   0.6 h  coverage 500m 91%  1km 99%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [ 106.6 s] route coastal_paved_ferry
+  [  29.6 s] route coastal_paved_ferry
 coastal_paved_ferry      30.7 km   0.6 h  coverage 500m 91%  1km 99%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
-  [ 107.7 s] route coastal_gravel_land
+  [  31.5 s] route coastal_gravel_land
 coastal_gravel_land      30.7 km   0.6 h  coverage 500m 91%  1km 99%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [ 109.0 s] route coastal_gravel_ferry
+  [  33.5 s] route coastal_gravel_ferry
 coastal_gravel_ferry     30.7 km   0.6 h  coverage 500m 91%  1km 99%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [ 110.1 s] route exploration
+  [  34.9 s] route exploration
 exploration              31.6 km   1.3 h  coverage 500m 91%  1km 99%  unpaved 7.4 km  ferries 0  unverified 7.4 km
 ok: window 01
 	Command being timed: "python engine/build_region.py window regions/spain-north/config.json work/spain-north 01"
-	User time (seconds): 112.17
-	System time (seconds): 1.08
+	User time (seconds): 36.80
+	System time (seconds): 1.46
 	Percent of CPU this job got: 100%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:52.69
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:37.91
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 2824868
+	Maximum resident set size (kbytes): 2826304
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 766331
-	Voluntary context switches: 103
-	Involuntary context switches: 1036
+	Minor (reclaiming a frame) page faults: 774837
+	Voluntary context switches: 172
+	Involuntary context switches: 362
 	Swaps: 0
-	File system inputs: 952
-	File system outputs: 2552
+	File system inputs: 3120
+	File system outputs: 3408
 	Socket messages sent: 0
 	Socket messages received: 0
 	Signals delivered: 0
@@ -98,7 +102,7 @@ exit 0
 == window 02: Baiona to Vigo
   [   0.0 s] loaded 83068 ways
   18 km² of water behind road bridges does not count as sea
-  [ 251.9 s] shoreline
+  [   4.5 s] shoreline
   ferry Vigo - Illas Cíes: not for motor vehicles
   ferry Vigo - Cangas de Morrazo: not for motor vehicles
   ferry Vigo - Moaña: not for motor vehicles
@@ -108,39 +112,43 @@ exit 0
   ferry Cangas de Morrazo - Illas Cíes: not for motor vehicles
   ferry Cesantes - San Simón: not for motor vehicles
   ferry Santradán - San Simón: not for motor vehicles
-  [ 267.2 s] graph 573471 nodes, 1122636 edges
-  [ 281.9 s] 332 possible stops
-  [ 284.9 s] route standard
+  [  20.6 s] graph 573471 nodes, 1122636 edges
+  [  36.6 s] 332 possible stops
+  [  40.1 s] route standard
 standard                 22.3 km   0.3 h  coverage 500m 10%  1km 20%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [ 287.2 s] route coastal_paved_land
-coastal_paved_land       26.8 km   0.6 h  coverage 500m 72%  1km 86%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [ 289.6 s] route coastal_paved_ferry
-coastal_paved_ferry      26.8 km   0.6 h  coverage 500m 72%  1km 86%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
-  [ 291.8 s] route coastal_gravel_land
-coastal_gravel_land      26.7 km   0.6 h  coverage 500m 72%  1km 86%  unpaved 0.3 km  ferries 0  unverified 0.0 km
-  [ 294.1 s] route coastal_gravel_ferry
-coastal_gravel_ferry     26.7 km   0.6 h  coverage 500m 72%  1km 86%  unpaved 0.3 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [ 298.4 s] route exploration
+  coastal_paved_land: took in a stretch by the sea near (42.150711, -8.836107) (+2.8 km, 2.8 km more by the sea)
+  [  44.2 s] route coastal_paved_land
+coastal_paved_land       29.6 km   0.7 h  coverage 500m 79%  1km 95%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: took in a stretch by the sea near (42.150711, -8.836107) (+2.8 km, 2.8 km more by the sea)
+  [  48.1 s] route coastal_paved_ferry
+coastal_paved_ferry      29.6 km   0.7 h  coverage 500m 79%  1km 95%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: took in a stretch by the sea near (42.1505766, -8.8348098) (+2.8 km, 2.8 km more by the sea)
+  [  51.6 s] route coastal_gravel_land
+coastal_gravel_land      29.5 km   0.7 h  coverage 500m 79%  1km 95%  unpaved 0.3 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: took in a stretch by the sea near (42.1505766, -8.8348098) (+2.8 km, 2.8 km more by the sea)
+  [  57.1 s] route coastal_gravel_ferry
+coastal_gravel_ferry     29.5 km   0.7 h  coverage 500m 79%  1km 95%  unpaved 0.3 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  59.8 s] route exploration
 exploration              26.7 km   0.6 h  coverage 500m 72%  1km 86%  unpaved 0.3 km  ferries 0  unverified 0.0 km
 ok: window 02
 	Command being timed: "python engine/build_region.py window regions/spain-north/config.json work/spain-north 02"
-	User time (seconds): 300.53
-	System time (seconds): 1.97
+	User time (seconds): 62.46
+	System time (seconds): 2.17
 	Percent of CPU this job got: 100%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 5:02.28
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:04.27
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 3656680
+	Maximum resident set size (kbytes): 3657788
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 1075917
-	Voluntary context switches: 173
-	Involuntary context switches: 1937
+	Minor (reclaiming a frame) page faults: 1086201
+	Voluntary context switches: 265
+	Involuntary context switches: 683
 	Swaps: 0
-	File system inputs: 952
-	File system outputs: 3744
+	File system inputs: 3120
+	File system outputs: 4768
 	Socket messages sent: 0
 	Socket messages received: 0
 	Signals delivered: 0
@@ -151,7 +159,7 @@ exit 0
 == window 03: Vigo to Cangas
   [   0.0 s] loaded 75899 ways
   18 km² of water behind road bridges does not count as sea
-  [ 269.5 s] shoreline
+  [   2.6 s] shoreline
   ferry Vigo - Illas Cíes: not for motor vehicles
   ferry Vigo - Cangas de Morrazo: not for motor vehicles
   ferry Vigo - Moaña: not for motor vehicles
@@ -161,39 +169,39 @@ exit 0
   ferry Cangas de Morrazo - Illas Cíes: not for motor vehicles
   ferry Cesantes - San Simón: not for motor vehicles
   ferry Santradán - San Simón: not for motor vehicles
-  [ 281.9 s] graph 475383 nodes, 924257 edges
-  [ 293.3 s] 295 possible stops
-  [ 295.1 s] route standard
+  [  13.4 s] graph 475383 nodes, 924257 edges
+  [  25.4 s] 295 possible stops
+  [  27.1 s] route standard
 standard                 27.1 km   0.3 h  coverage 500m 24%  1km 63%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [ 296.5 s] route coastal_paved_land
+  [  29.2 s] route coastal_paved_land
 coastal_paved_land       26.1 km   0.5 h  coverage 500m 83%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [ 299.5 s] route coastal_paved_ferry
+  [  33.5 s] route coastal_paved_ferry
 coastal_paved_ferry      26.1 km   0.5 h  coverage 500m 83%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
-  [ 300.8 s] route coastal_gravel_land
+  [  35.3 s] route coastal_gravel_land
 coastal_gravel_land      26.2 km   0.5 h  coverage 500m 83%  1km 100%  unpaved 0.4 km  ferries 0  unverified 0.0 km
-  [ 302.3 s] route coastal_gravel_ferry
+  [  37.2 s] route coastal_gravel_ferry
 coastal_gravel_ferry     26.2 km   0.5 h  coverage 500m 83%  1km 100%  unpaved 0.4 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [ 303.7 s] route exploration
+  [  38.6 s] route exploration
 exploration              26.9 km   0.6 h  coverage 500m 85%  1km 100%  unpaved 0.4 km  ferries 0  unverified 0.4 km
 ok: window 03
 	Command being timed: "python engine/build_region.py window regions/spain-north/config.json work/spain-north 03"
-	User time (seconds): 305.92
-	System time (seconds): 1.08
-	Percent of CPU this job got: 100%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 5:06.60
+	User time (seconds): 41.27
+	System time (seconds): 1.32
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:41.92
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 3240324
+	Maximum resident set size (kbytes): 3262712
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 885491
-	Voluntary context switches: 164
-	Involuntary context switches: 1892
+	Minor (reclaiming a frame) page faults: 886486
+	Voluntary context switches: 262
+	Involuntary context switches: 648
 	Swaps: 0
-	File system inputs: 944
-	File system outputs: 2504
+	File system inputs: 3120
+	File system outputs: 3360
 	Socket messages sent: 0
 	Socket messages received: 0
 	Signals delivered: 0
@@ -201,52 +209,60 @@ ok: window 03
 	Exit status: 0
 exit 0
 ##### work/spain-north/04/out/log.txt
-== window 04: Cangas to Bueu
-  [   0.0 s] loaded 73169 ways
-  18 km² of water behind road bridges does not count as sea
-  [ 334.8 s] shoreline
-  ferry Vigo - Illas Cíes: not for motor vehicles
-  ferry Vigo - Cangas de Morrazo: not for motor vehicles
-  ferry Vigo - Moaña: not for motor vehicles
-  ferry Baiona - Illas Cíes: not for motor vehicles
   ferry Sanxenxo - Portonovo - A Illa de Ons: not for motor vehicles
   ferry Bueu - A Illa de Ons: not for motor vehicles
   ferry Cangas de Morrazo - Illas Cíes: not for motor vehicles
   ferry Cesantes - San Simón: not for motor vehicles
   ferry Santradán - San Simón: not for motor vehicles
-  [ 346.5 s] graph 422427 nodes, 815672 edges
-  [ 361.6 s] 302 possible stops
-  [ 363.5 s] route standard
+  [  13.0 s] graph 422427 nodes, 815672 edges
+  [  25.5 s] 302 possible stops
+  [  26.8 s] route standard
 standard                  8.8 km   0.1 h  coverage 500m 4%  1km 6%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [ 365.3 s] route coastal_paved_land
-coastal_paved_land       17.9 km   0.5 h  coverage 500m 25%  1km 35%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [ 367.2 s] route coastal_paved_ferry
-coastal_paved_ferry      17.9 km   0.5 h  coverage 500m 25%  1km 35%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
-  [ 369.0 s] route coastal_gravel_land
-coastal_gravel_land      17.9 km   0.5 h  coverage 500m 25%  1km 35%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [ 370.8 s] route coastal_gravel_ferry
-coastal_gravel_ferry     17.9 km   0.5 h  coverage 500m 25%  1km 35%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [ 372.7 s] route exploration
+  coastal_paved_land: took in a stretch by the sea near (42.3154354, -8.809049399999996) (+2.5 km, 1.2 km more by the sea)
+  coastal_paved_land: took in a stretch by the sea near (42.272578900000006, -8.831757599999998) (+6.4 km, 4.9 km more by the sea)
+  coastal_paved_land: took in a stretch by the sea near (42.33738809999999, -8.812207299999999) (+5.7 km, 3.3 km more by the sea)
+  coastal_paved_land: took in a stretch by the sea near (42.2593618, -8.8224723) (+5.5 km, 2.8 km more by the sea)
+  [  33.3 s] route coastal_paved_land
+coastal_paved_land       38.0 km   1.0 h  coverage 500m 40%  1km 54%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: took in a stretch by the sea near (42.3154354, -8.809049399999996) (+2.5 km, 1.2 km more by the sea)
+  coastal_paved_ferry: took in a stretch by the sea near (42.272578900000006, -8.831757599999998) (+6.4 km, 4.9 km more by the sea)
+  coastal_paved_ferry: took in a stretch by the sea near (42.33738809999999, -8.812207299999999) (+5.7 km, 3.3 km more by the sea)
+  coastal_paved_ferry: took in a stretch by the sea near (42.2593618, -8.8224723) (+5.5 km, 2.8 km more by the sea)
+  [  40.8 s] route coastal_paved_ferry
+coastal_paved_ferry      38.0 km   1.0 h  coverage 500m 40%  1km 54%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: took in a stretch by the sea near (42.3154354, -8.809049399999996) (+2.5 km, 1.2 km more by the sea)
+  coastal_gravel_land: took in a stretch by the sea near (42.272578900000006, -8.831757599999998) (+6.4 km, 4.9 km more by the sea)
+  coastal_gravel_land: took in a stretch by the sea near (42.33738809999999, -8.812207299999999) (+5.7 km, 3.3 km more by the sea)
+  coastal_gravel_land: took in a stretch by the sea near (42.2593618, -8.8224723) (+5.5 km, 2.8 km more by the sea)
+  [  46.8 s] route coastal_gravel_land
+coastal_gravel_land      38.0 km   1.0 h  coverage 500m 40%  1km 54%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: took in a stretch by the sea near (42.3154354, -8.809049399999996) (+2.5 km, 1.2 km more by the sea)
+  coastal_gravel_ferry: took in a stretch by the sea near (42.272578900000006, -8.831757599999998) (+6.4 km, 4.9 km more by the sea)
+  coastal_gravel_ferry: took in a stretch by the sea near (42.33738809999999, -8.812207299999999) (+5.7 km, 3.3 km more by the sea)
+  coastal_gravel_ferry: took in a stretch by the sea near (42.2593618, -8.8224723) (+5.5 km, 2.8 km more by the sea)
+  [  52.8 s] route coastal_gravel_ferry
+coastal_gravel_ferry     38.0 km   1.0 h  coverage 500m 40%  1km 54%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  54.2 s] route exploration
 exploration              23.1 km   0.9 h  coverage 500m 38%  1km 51%  unpaved 2.9 km  ferries 0  unverified 3.2 km
 ok: window 04
 	Command being timed: "python engine/build_region.py window regions/spain-north/config.json work/spain-north 04"
-	User time (seconds): 374.59
-	System time (seconds): 1.72
+	User time (seconds): 55.67
+	System time (seconds): 1.70
 	Percent of CPU this job got: 100%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 6:16.15
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:56.99
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 3145312
+	Maximum resident set size (kbytes): 3568648
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 904889
-	Voluntary context switches: 159
-	Involuntary context switches: 4129
+	Minor (reclaiming a frame) page faults: 1383942
+	Voluntary context switches: 280
+	Involuntary context switches: 511
 	Swaps: 0
-	File system inputs: 952
-	File system outputs: 1864
+	File system inputs: 3328
+	File system outputs: 3424
 	Socket messages sent: 0
 	Socket messages received: 0
 	Signals delivered: 0
@@ -257,7 +273,7 @@ exit 0
 == window 05: Bueu to Pontevedra
   [   0.0 s] loaded 95518 ways
   18 km² of water behind road bridges does not count as sea
-  [ 527.2 s] shoreline
+  [   4.4 s] shoreline
   ferry Vigo - Illas Cíes: not for motor vehicles
   ferry Vigo - Cangas de Morrazo: not for motor vehicles
   ferry Vigo - Moaña: not for motor vehicles
@@ -268,39 +284,39 @@ exit 0
   ferry Cesantes - San Simón: not for motor vehicles
   ferry Santradán - San Simón: not for motor vehicles
   ferry O Carril - Illa de Cortegada: not for motor vehicles
-  [ 547.4 s] graph 644444 nodes, 1264893 edges
-  [ 565.0 s] 347 possible stops
-  [ 568.2 s] route standard
+  [  20.6 s] graph 644444 nodes, 1264893 edges
+  [  37.5 s] 347 possible stops
+  [  40.1 s] route standard
 standard                 20.0 km   0.3 h  coverage 500m 72%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [ 570.7 s] route coastal_paved_land
+  [  43.0 s] route coastal_paved_land
 coastal_paved_land       20.9 km   0.5 h  coverage 500m 86%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [ 573.1 s] route coastal_paved_ferry
+  [  45.5 s] route coastal_paved_ferry
 coastal_paved_ferry      20.9 km   0.5 h  coverage 500m 86%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
-  [ 575.4 s] route coastal_gravel_land
+  [  47.9 s] route coastal_gravel_land
 coastal_gravel_land      20.9 km   0.5 h  coverage 500m 86%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [ 577.9 s] route coastal_gravel_ferry
+  [  50.5 s] route coastal_gravel_ferry
 coastal_gravel_ferry     20.9 km   0.5 h  coverage 500m 86%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [ 580.2 s] route exploration
+  [  52.4 s] route exploration
 exploration              21.7 km   0.6 h  coverage 500m 91%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.1 km
 ok: window 05
 	Command being timed: "python engine/build_region.py window regions/spain-north/config.json work/spain-north 05"
-	User time (seconds): 582.83
-	System time (seconds): 2.00
+	User time (seconds): 55.15
+	System time (seconds): 1.72
 	Percent of CPU this job got: 100%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 9:44.83
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:56.60
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 3828972
+	Maximum resident set size (kbytes): 3846636
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 1033723
-	Voluntary context switches: 100
-	Involuntary context switches: 7053
+	Minor (reclaiming a frame) page faults: 1043445
+	Voluntary context switches: 231
+	Involuntary context switches: 1408
 	Swaps: 0
-	File system inputs: 952
-	File system outputs: 2024
+	File system inputs: 3120
+	File system outputs: 2872
 	Socket messages sent: 0
 	Socket messages received: 0
 	Signals delivered: 0
@@ -311,7 +327,7 @@ exit 0
 == window 06: Pontevedra to Sanxenxo
   [   0.0 s] loaded 76538 ways
   18 km² of water behind road bridges does not count as sea
-  [ 448.2 s] shoreline
+  [   7.4 s] shoreline
   ferry Vigo - Illas Cíes: not for motor vehicles
   ferry Vigo - Cangas de Morrazo: not for motor vehicles
   ferry Vigo - Moaña: not for motor vehicles
@@ -322,39 +338,39 @@ exit 0
   ferry Cesantes - San Simón: not for motor vehicles
   ferry Santradán - San Simón: not for motor vehicles
   ferry O Carril - Illa de Cortegada: not for motor vehicles
-  [ 463.0 s] graph 507358 nodes, 994006 edges
-  [ 474.1 s] 303 possible stops
-  [ 476.3 s] route standard
+  [  24.3 s] graph 507358 nodes, 994006 edges
+  [  39.5 s] 303 possible stops
+  [  42.8 s] route standard
 standard                 20.2 km   0.4 h  coverage 500m 72%  1km 88%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [ 477.9 s] route coastal_paved_land
+  [  46.4 s] route coastal_paved_land
 coastal_paved_land       23.8 km   0.6 h  coverage 500m 92%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [ 479.5 s] route coastal_paved_ferry
+  [  49.6 s] route coastal_paved_ferry
 coastal_paved_ferry      23.8 km   0.6 h  coverage 500m 92%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
-  [ 481.0 s] route coastal_gravel_land
+  [  52.5 s] route coastal_gravel_land
 coastal_gravel_land      23.8 km   0.6 h  coverage 500m 92%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [ 482.6 s] route coastal_gravel_ferry
+  [  55.6 s] route coastal_gravel_ferry
 coastal_gravel_ferry     23.8 km   0.6 h  coverage 500m 92%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [ 484.2 s] route exploration
+  [  58.0 s] route exploration
 exploration              24.8 km   0.7 h  coverage 500m 100%  1km 100%  unpaved 1.1 km  ferries 0  unverified 1.1 km
 ok: window 06
 	Command being timed: "python engine/build_region.py window regions/spain-north/config.json work/spain-north 06"
-	User time (seconds): 486.39
-	System time (seconds): 1.20
+	User time (seconds): 60.37
+	System time (seconds): 1.96
 	Percent of CPU this job got: 100%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 8:07.21
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:02.19
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 3151460
+	Maximum resident set size (kbytes): 3153396
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 915229
-	Voluntary context switches: 95
-	Involuntary context switches: 2390
+	Minor (reclaiming a frame) page faults: 922899
+	Voluntary context switches: 346
+	Involuntary context switches: 520
 	Swaps: 0
-	File system inputs: 944
-	File system outputs: 2848
+	File system inputs: 3120
+	File system outputs: 3688
 	Socket messages sent: 0
 	Socket messages received: 0
 	Signals delivered: 0
@@ -362,54 +378,60 @@ ok: window 06
 	Exit status: 0
 exit 0
 ##### work/spain-north/07/out/log.txt
-== window 07: Sanxenxo to Vilagarcía de Arousa
-  [   0.0 s] loaded 86332 ways
-  20 km² of water behind road bridges does not count as sea
-  [ 613.4 s] shoreline
-  ferry Vigo - Illas Cíes: not for motor vehicles
-  ferry Vigo - Cangas de Morrazo: not for motor vehicles
-  ferry Vigo - Moaña: not for motor vehicles
-  ferry Baiona - Illas Cíes: not for motor vehicles
-  ferry Sanxenxo - Portonovo - A Illa de Ons: not for motor vehicles
-  ferry Bueu - A Illa de Ons: not for motor vehicles
-  ferry Cangas de Morrazo - Illas Cíes: not for motor vehicles
-  ferry Cesantes - San Simón: not for motor vehicles
-  ferry Santradán - San Simón: not for motor vehicles
-  ferry O Carril - Illa de Cortegada: not for motor vehicles
-  [ 630.1 s] graph 571692 nodes, 1121005 edges
-  [ 645.9 s] 428 possible stops
-  [ 647.1 s] waypoint O Grove (4 m from the road)
-  [ 652.3 s] route standard
 standard                 48.2 km   0.7 h  coverage 500m 14%  1km 30%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [ 654.9 s] route coastal_paved_land
-coastal_paved_land       63.3 km   1.6 h  coverage 500m 57%  1km 77%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [ 657.6 s] route coastal_paved_ferry
-coastal_paved_ferry      63.3 km   1.6 h  coverage 500m 57%  1km 77%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
-  [ 660.0 s] route coastal_gravel_land
-coastal_gravel_land      64.3 km   1.7 h  coverage 500m 57%  1km 77%  unpaved 0.5 km  ferries 0  unverified 0.0 km
-  [ 662.6 s] route coastal_gravel_ferry
-coastal_gravel_ferry     64.3 km   1.7 h  coverage 500m 57%  1km 77%  unpaved 0.5 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [ 665.3 s] route exploration
+  coastal_paved_land: took in a stretch by the sea near (42.4958718, -8.8751845) (+4.0 km, 3.6 km more by the sea)
+  coastal_paved_land: took in a stretch by the sea near (42.4929141, -8.891259800000002) (+3.5 km, 3.1 km more by the sea)
+  coastal_paved_land: took in a stretch by the sea near (42.47705259999999, -8.8910232) (+9.4 km, 4.8 km more by the sea)
+  coastal_paved_land: took in a stretch by the sea near (42.464239400000004, -8.9124977) (+5.1 km, 3.6 km more by the sea)
+  coastal_paved_land: took in a stretch by the sea near (42.45466359999999, -8.925877) (+3.1 km, 3.1 km more by the sea)
+  coastal_paved_land: took in a stretch by the sea near (42.467053199999995, -8.929897999999998) (+5.2 km, 2.4 km more by the sea)
+  [  48.2 s] route coastal_paved_land
+coastal_paved_land       93.6 km   2.3 h  coverage 500m 70%  1km 95%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: took in a stretch by the sea near (42.4958718, -8.8751845) (+4.0 km, 3.6 km more by the sea)
+  coastal_paved_ferry: took in a stretch by the sea near (42.4929141, -8.891259800000002) (+3.5 km, 3.1 km more by the sea)
+  coastal_paved_ferry: took in a stretch by the sea near (42.47705259999999, -8.8910232) (+9.4 km, 4.8 km more by the sea)
+  coastal_paved_ferry: took in a stretch by the sea near (42.464239400000004, -8.9124977) (+5.1 km, 3.6 km more by the sea)
+  coastal_paved_ferry: took in a stretch by the sea near (42.45466359999999, -8.925877) (+3.1 km, 3.1 km more by the sea)
+  coastal_paved_ferry: took in a stretch by the sea near (42.467053199999995, -8.929897999999998) (+5.2 km, 2.4 km more by the sea)
+  [  54.9 s] route coastal_paved_ferry
+coastal_paved_ferry      93.6 km   2.3 h  coverage 500m 70%  1km 95%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: took in a stretch by the sea near (42.4958718, -8.8751845) (+4.0 km, 3.6 km more by the sea)
+  coastal_gravel_land: took in a stretch by the sea near (42.4929141, -8.891259800000002) (+3.5 km, 3.1 km more by the sea)
+  coastal_gravel_land: took in a stretch by the sea near (42.47705259999999, -8.8910232) (+9.4 km, 4.8 km more by the sea)
+  coastal_gravel_land: took in a stretch by the sea near (42.464239400000004, -8.9124977) (+5.1 km, 3.6 km more by the sea)
+  coastal_gravel_land: took in a stretch by the sea near (42.45466359999999, -8.925877) (+3.1 km, 3.1 km more by the sea)
+  coastal_gravel_land: took in a stretch by the sea near (42.46799000000001, -8.929872000000001) (+5.1 km, 2.4 km more by the sea)
+  [  61.8 s] route coastal_gravel_land
+coastal_gravel_land      94.5 km   2.5 h  coverage 500m 71%  1km 95%  unpaved 0.8 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: took in a stretch by the sea near (42.4958718, -8.8751845) (+4.0 km, 3.6 km more by the sea)
+  coastal_gravel_ferry: took in a stretch by the sea near (42.4929141, -8.891259800000002) (+3.5 km, 3.1 km more by the sea)
+  coastal_gravel_ferry: took in a stretch by the sea near (42.47705259999999, -8.8910232) (+9.4 km, 4.8 km more by the sea)
+  coastal_gravel_ferry: took in a stretch by the sea near (42.464239400000004, -8.9124977) (+5.1 km, 3.6 km more by the sea)
+  coastal_gravel_ferry: took in a stretch by the sea near (42.45466359999999, -8.925877) (+3.1 km, 3.1 km more by the sea)
+  coastal_gravel_ferry: took in a stretch by the sea near (42.46799000000001, -8.929872000000001) (+5.1 km, 2.4 km more by the sea)
+  [  70.7 s] route coastal_gravel_ferry
+coastal_gravel_ferry     94.5 km   2.5 h  coverage 500m 71%  1km 95%  unpaved 0.8 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  73.2 s] route exploration
 exploration              68.8 km   2.6 h  coverage 500m 67%  1km 78%  unpaved 9.2 km  ferries 0  unverified 8.8 km
 ok: window 07
 	Command being timed: "python engine/build_region.py window regions/spain-north/config.json work/spain-north 07"
-	User time (seconds): 667.72
-	System time (seconds): 1.66
+	User time (seconds): 75.87
+	System time (seconds): 1.32
 	Percent of CPU this job got: 100%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 11:09.34
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:16.76
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 3790896
+	Maximum resident set size (kbytes): 3815652
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 1022198
-	Voluntary context switches: 271
-	Involuntary context switches: 6561
+	Minor (reclaiming a frame) page faults: 1047124
+	Voluntary context switches: 186
+	Involuntary context switches: 635
 	Swaps: 0
-	File system inputs: 952
-	File system outputs: 5184
+	File system inputs: 3328
+	File system outputs: 6968
 	Socket messages sent: 0
 	Socket messages received: 0
 	Signals delivered: 0
@@ -420,42 +442,42 @@ exit 0
 == window 08: Vilagarcía de Arousa to Rianxo
   [   0.0 s] loaded 55971 ways
   1 km² of water behind road bridges does not count as sea
-  [ 137.7 s] shoreline
+  [   4.5 s] shoreline
   ferry Sanxenxo - Portonovo - A Illa de Ons: not for motor vehicles
   ferry O Carril - Illa de Cortegada: not for motor vehicles
-  [ 147.9 s] graph 463196 nodes, 919233 edges
-  [ 157.8 s] 342 possible stops
-  [ 159.5 s] route standard
+  [  16.9 s] graph 463196 nodes, 919233 edges
+  [  29.7 s] 342 possible stops
+  [  32.4 s] route standard
 standard                 24.2 km   0.3 h  coverage 500m 42%  1km 72%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [ 161.2 s] route coastal_paved_land
+  [  35.9 s] route coastal_paved_land
 coastal_paved_land       24.2 km   0.5 h  coverage 500m 58%  1km 94%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [ 162.9 s] route coastal_paved_ferry
+  [  39.1 s] route coastal_paved_ferry
 coastal_paved_ferry      24.2 km   0.5 h  coverage 500m 58%  1km 94%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
-  [ 164.5 s] route coastal_gravel_land
+  [  43.7 s] route coastal_gravel_land
 coastal_gravel_land      24.2 km   0.5 h  coverage 500m 58%  1km 94%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [ 166.2 s] route coastal_gravel_ferry
+  [  46.8 s] route coastal_gravel_ferry
 coastal_gravel_ferry     24.2 km   0.5 h  coverage 500m 58%  1km 94%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [ 168.0 s] route exploration
+  [  49.7 s] route exploration
 exploration              26.5 km   0.9 h  coverage 500m 71%  1km 95%  unpaved 4.1 km  ferries 0  unverified 4.1 km
 ok: window 08
 	Command being timed: "python engine/build_region.py window regions/spain-north/config.json work/spain-north 08"
-	User time (seconds): 169.65
-	System time (seconds): 1.46
-	Percent of CPU this job got: 100%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:50.72
+	User time (seconds): 51.52
+	System time (seconds): 2.14
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:53.00
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 2956312
+	Maximum resident set size (kbytes): 2980980
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 997451
-	Voluntary context switches: 192
-	Involuntary context switches: 2264
+	Minor (reclaiming a frame) page faults: 1029038
+	Voluntary context switches: 233
+	Involuntary context switches: 590
 	Swaps: 0
-	File system inputs: 952
-	File system outputs: 2464
+	File system inputs: 3120
+	File system outputs: 3304
 	Socket messages sent: 0
 	Socket messages received: 0
 	Signals delivered: 0
@@ -466,43 +488,51 @@ exit 0
 == window 09: Rianxo to Ribeira
   [   0.0 s] loaded 56369 ways
   1 km² of water behind road bridges does not count as sea
-  [ 606.6 s] shoreline
+  [   7.6 s] shoreline
   ferry Sanxenxo - Portonovo - A Illa de Ons: not for motor vehicles
   ferry Bueu - A Illa de Ons: not for motor vehicles
   ferry O Carril - Illa de Cortegada: not for motor vehicles
-  [ 622.9 s] graph 454771 nodes, 901252 edges
-  [ 636.9 s] 373 possible stops
-  [ 639.0 s] route standard
+  [  20.4 s] graph 454771 nodes, 901252 edges
+  [  32.7 s] 373 possible stops
+  [  34.8 s] route standard
 standard                 28.0 km   0.3 h  coverage 500m 13%  1km 26%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [ 640.8 s] route coastal_paved_land
-coastal_paved_land       35.4 km   0.8 h  coverage 500m 52%  1km 68%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [ 642.6 s] route coastal_paved_ferry
-coastal_paved_ferry      35.4 km   0.8 h  coverage 500m 52%  1km 68%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
-  [ 644.3 s] route coastal_gravel_land
-coastal_gravel_land      35.4 km   0.8 h  coverage 500m 52%  1km 68%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [ 646.1 s] route coastal_gravel_ferry
-coastal_gravel_ferry     35.4 km   0.8 h  coverage 500m 52%  1km 68%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [ 648.0 s] route exploration
+  coastal_paved_land: took in a stretch by the sea near (42.60837899999999, -8.858690299999996) (+10.9 km, 11.8 km more by the sea)
+  coastal_paved_land: took in a stretch by the sea near (42.58757159999999, -8.928091799999999) (+2.3 km, 2.6 km more by the sea)
+  [  42.0 s] route coastal_paved_land
+coastal_paved_land       48.6 km   1.2 h  coverage 500m 82%  1km 99%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: took in a stretch by the sea near (42.60837899999999, -8.858690299999996) (+10.9 km, 11.8 km more by the sea)
+  coastal_paved_ferry: took in a stretch by the sea near (42.58757159999999, -8.928091799999999) (+2.3 km, 2.6 km more by the sea)
+  [  47.4 s] route coastal_paved_ferry
+coastal_paved_ferry      48.6 km   1.2 h  coverage 500m 82%  1km 99%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: took in a stretch by the sea near (42.60837899999999, -8.858690299999996) (+10.9 km, 11.8 km more by the sea)
+  coastal_gravel_land: took in a stretch by the sea near (42.5889209, -8.924499099999997) (+2.3 km, 2.6 km more by the sea)
+  [  52.8 s] route coastal_gravel_land
+coastal_gravel_land      48.6 km   1.2 h  coverage 500m 82%  1km 99%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: took in a stretch by the sea near (42.60837899999999, -8.858690299999996) (+10.9 km, 11.8 km more by the sea)
+  coastal_gravel_ferry: took in a stretch by the sea near (42.5889209, -8.924499099999997) (+2.3 km, 2.6 km more by the sea)
+  [  58.4 s] route coastal_gravel_ferry
+coastal_gravel_ferry     48.6 km   1.2 h  coverage 500m 82%  1km 99%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  60.2 s] route exploration
 exploration              39.3 km   1.2 h  coverage 500m 66%  1km 81%  unpaved 2.6 km  ferries 0  unverified 2.6 km
 ok: window 09
 	Command being timed: "python engine/build_region.py window regions/spain-north/config.json work/spain-north 09"
-	User time (seconds): 650.25
-	System time (seconds): 1.22
+	User time (seconds): 62.40
+	System time (seconds): 1.52
 	Percent of CPU this job got: 100%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 10:51.14
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:03.42
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 2732352
+	Maximum resident set size (kbytes): 2756432
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 737260
-	Voluntary context switches: 97
-	Involuntary context switches: 4723
+	Minor (reclaiming a frame) page faults: 775181
+	Voluntary context switches: 173
+	Involuntary context switches: 715
 	Swaps: 0
-	File system inputs: 952
-	File system outputs: 3264
+	File system inputs: 3120
+	File system outputs: 4552
 	Socket messages sent: 0
 	Socket messages received: 0
 	Signals delivered: 0
@@ -513,42 +543,54 @@ exit 0
 == window 10: Ribeira to Porto do Son
   [   0.0 s] loaded 27434 ways
   1 km² of water behind road bridges does not count as sea
-  [ 395.1 s] shoreline
+  [   4.7 s] shoreline
   ferry Sanxenxo - Portonovo - A Illa de Ons: not for motor vehicles
   ferry Bueu - A Illa de Ons: not for motor vehicles
-  [ 401.4 s] graph 223892 nodes, 445535 edges
-  [ 408.3 s] 211 possible stops
-  [ 409.4 s] route standard
+  [   9.4 s] graph 223892 nodes, 445535 edges
+  [  14.2 s] 211 possible stops
+  [  15.0 s] route standard
 standard                 21.4 km   0.3 h  coverage 500m 10%  1km 27%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [ 411.2 s] route coastal_paved_land
-coastal_paved_land       27.2 km   0.5 h  coverage 500m 12%  1km 35%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [ 413.1 s] route coastal_paved_ferry
-coastal_paved_ferry      27.2 km   0.5 h  coverage 500m 12%  1km 35%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
-  [ 415.0 s] route coastal_gravel_land
-coastal_gravel_land      27.2 km   0.5 h  coverage 500m 12%  1km 35%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [ 417.0 s] route coastal_gravel_ferry
-coastal_gravel_ferry     27.2 km   0.5 h  coverage 500m 12%  1km 35%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [ 419.4 s] route exploration
+  coastal_paved_land: took in a stretch by the sea near (42.53126879999999, -8.999367999999997) (+11.0 km, 10.9 km more by the sea)
+  coastal_paved_land: took in a stretch by the sea near (42.5202901, -9.0195847) (+3.9 km, 3.9 km more by the sea)
+  coastal_paved_land: took in a stretch by the sea near (42.52712739999999, -9.0320102) (+7.2 km, 4.0 km more by the sea)
+  [  21.4 s] route coastal_paved_land
+coastal_paved_land       49.2 km   1.1 h  coverage 500m 34%  1km 62%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: took in a stretch by the sea near (42.53126879999999, -8.999367999999997) (+11.0 km, 10.9 km more by the sea)
+  coastal_paved_ferry: took in a stretch by the sea near (42.5202901, -9.0195847) (+3.9 km, 3.9 km more by the sea)
+  coastal_paved_ferry: took in a stretch by the sea near (42.52712739999999, -9.0320102) (+7.2 km, 4.0 km more by the sea)
+  [  26.4 s] route coastal_paved_ferry
+coastal_paved_ferry      49.2 km   1.1 h  coverage 500m 34%  1km 62%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: took in a stretch by the sea near (42.53126879999999, -8.999367999999997) (+11.0 km, 10.9 km more by the sea)
+  coastal_gravel_land: took in a stretch by the sea near (42.5202901, -9.0195847) (+3.9 km, 3.9 km more by the sea)
+  coastal_gravel_land: took in a stretch by the sea near (42.52712739999999, -9.0320102) (+7.2 km, 4.0 km more by the sea)
+  [  32.4 s] route coastal_gravel_land
+coastal_gravel_land      49.2 km   1.1 h  coverage 500m 34%  1km 62%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: took in a stretch by the sea near (42.53126879999999, -8.999367999999997) (+11.0 km, 10.9 km more by the sea)
+  coastal_gravel_ferry: took in a stretch by the sea near (42.5202901, -9.0195847) (+3.9 km, 3.9 km more by the sea)
+  coastal_gravel_ferry: took in a stretch by the sea near (42.52712739999999, -9.0320102) (+7.2 km, 4.0 km more by the sea)
+  [  37.7 s] route coastal_gravel_ferry
+coastal_gravel_ferry     49.2 km   1.1 h  coverage 500m 34%  1km 62%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  40.4 s] route exploration
 exploration              30.4 km   1.2 h  coverage 500m 24%  1km 39%  unpaved 6.0 km  ferries 0  unverified 5.7 km
 ok: window 10
 	Command being timed: "python engine/build_region.py window regions/spain-north/config.json work/spain-north 10"
-	User time (seconds): 419.94
-	System time (seconds): 1.73
+	User time (seconds): 41.01
+	System time (seconds): 1.22
 	Percent of CPU this job got: 100%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 7:01.23
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:41.87
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 1994796
+	Maximum resident set size (kbytes): 2019308
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 896967
-	Voluntary context switches: 272
-	Involuntary context switches: 2530
+	Minor (reclaiming a frame) page faults: 930168
+	Voluntary context switches: 260
+	Involuntary context switches: 423
 	Swaps: 0
-	File system inputs: 952
-	File system outputs: 1872
+	File system inputs: 3328
+	File system outputs: 3608
 	Socket messages sent: 0
 	Socket messages received: 0
 	Signals delivered: 0
@@ -559,41 +601,41 @@ exit 0
 == window 11: Porto do Son to Noia
   [   0.0 s] loaded 40593 ways
   9 km² of water behind road bridges does not count as sea
-  [ 107.5 s] shoreline
+  [   3.0 s] shoreline
   ferry O Carril - Illa de Cortegada: not for motor vehicles
-  [ 115.2 s] graph 353650 nodes, 709091 edges
-  [ 121.6 s] 227 possible stops
-  [ 122.6 s] route standard
+  [  11.0 s] graph 353650 nodes, 709091 edges
+  [  17.9 s] 227 possible stops
+  [  19.3 s] route standard
 standard                 15.0 km   0.2 h  coverage 500m 67%  1km 97%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [ 123.5 s] route coastal_paved_land
+  [  21.0 s] route coastal_paved_land
 coastal_paved_land       21.0 km   0.4 h  coverage 500m 77%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [ 124.3 s] route coastal_paved_ferry
+  [  22.4 s] route coastal_paved_ferry
 coastal_paved_ferry      21.0 km   0.4 h  coverage 500m 77%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
-  [ 125.2 s] route coastal_gravel_land
+  [  23.8 s] route coastal_gravel_land
 coastal_gravel_land      21.2 km   0.4 h  coverage 500m 77%  1km 100%  unpaved 0.3 km  ferries 0  unverified 0.0 km
-  [ 126.1 s] route coastal_gravel_ferry
+  [  25.2 s] route coastal_gravel_ferry
 coastal_gravel_ferry     21.2 km   0.4 h  coverage 500m 77%  1km 100%  unpaved 0.3 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [ 126.9 s] route exploration
+  [  26.3 s] route exploration
 exploration              20.9 km   0.5 h  coverage 500m 77%  1km 100%  unpaved 1.6 km  ferries 0  unverified 0.7 km
 ok: window 11
 	Command being timed: "python engine/build_region.py window regions/spain-north/config.json work/spain-north 11"
-	User time (seconds): 128.60
-	System time (seconds): 0.75
-	Percent of CPU this job got: 100%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:08.84
+	User time (seconds): 28.37
+	System time (seconds): 0.74
+	Percent of CPU this job got: 103%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:28.25
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 1831392
+	Maximum resident set size (kbytes): 1851268
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 484744
-	Voluntary context switches: 40
-	Involuntary context switches: 1528
+	Minor (reclaiming a frame) page faults: 487854
+	Voluntary context switches: 114
+	Involuntary context switches: 439
 	Swaps: 0
-	File system inputs: 952
-	File system outputs: 1952
+	File system inputs: 3120
+	File system outputs: 2808
 	Socket messages sent: 0
 	Socket messages received: 0
 	Signals delivered: 0
@@ -604,41 +646,43 @@ exit 0
 == window 12: Noia to Muros
   [   0.0 s] loaded 34064 ways
   1 km² of water behind road bridges does not count as sea
-  [ 111.0 s] shoreline
+  [   2.2 s] shoreline
   ferry O Carril - Illa de Cortegada: not for motor vehicles
-  [ 120.5 s] graph 313745 nodes, 630018 edges
-  [ 127.2 s] 199 possible stops
-  [ 128.9 s] route standard
+  [   9.7 s] graph 313745 nodes, 630018 edges
+  [  16.1 s] 199 possible stops
+  [  17.6 s] route standard
 standard                 29.5 km   0.4 h  coverage 500m 61%  1km 86%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [ 130.3 s] route coastal_paved_land
-coastal_paved_land       32.1 km   0.6 h  coverage 500m 64%  1km 88%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [ 131.6 s] route coastal_paved_ferry
-coastal_paved_ferry      32.1 km   0.6 h  coverage 500m 64%  1km 88%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
-  [ 132.9 s] route coastal_gravel_land
+  coastal_paved_land: took in a stretch by the sea near (42.8196009, -8.9065758) (+4.6 km, 2.4 km more by the sea)
+  [  20.3 s] route coastal_paved_land
+coastal_paved_land       36.7 km   0.7 h  coverage 500m 70%  1km 96%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: took in a stretch by the sea near (42.8196009, -8.9065758) (+4.6 km, 2.4 km more by the sea)
+  [  22.5 s] route coastal_paved_ferry
+coastal_paved_ferry      36.7 km   0.7 h  coverage 500m 70%  1km 96%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  23.9 s] route coastal_gravel_land
 coastal_gravel_land      37.8 km   1.0 h  coverage 500m 76%  1km 99%  unpaved 3.3 km  ferries 0  unverified 0.0 km
-  [ 134.3 s] route coastal_gravel_ferry
+  [  25.4 s] route coastal_gravel_ferry
 coastal_gravel_ferry     37.8 km   1.0 h  coverage 500m 76%  1km 99%  unpaved 3.3 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [ 135.7 s] route exploration
+  [  26.7 s] route exploration
 exploration              35.9 km   1.0 h  coverage 500m 73%  1km 100%  unpaved 3.4 km  ferries 0  unverified 1.6 km
 ok: window 12
 	Command being timed: "python engine/build_region.py window regions/spain-north/config.json work/spain-north 12"
-	User time (seconds): 137.40
-	System time (seconds): 0.92
-	Percent of CPU this job got: 100%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:17.78
+	User time (seconds): 28.51
+	System time (seconds): 0.91
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:28.68
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 1659460
+	Maximum resident set size (kbytes): 1678832
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 453146
-	Voluntary context switches: 130
-	Involuntary context switches: 1136
+	Minor (reclaiming a frame) page faults: 457376
+	Voluntary context switches: 117
+	Involuntary context switches: 357
 	Swaps: 0
-	File system inputs: 952
-	File system outputs: 2472
+	File system inputs: 3120
+	File system outputs: 3416
 	Socket messages sent: 0
 	Socket messages received: 0
 	Signals delivered: 0
@@ -648,40 +692,44 @@ exit 0
 ##### work/spain-north/13/out/log.txt
 == window 13: Muros to Cee
   [   0.0 s] loaded 28218 ways
-  [ 185.4 s] shoreline
-  [ 192.4 s] graph 242284 nodes, 488904 edges
-  [ 197.6 s] 200 possible stops
-  [ 198.9 s] route standard
+  [   3.5 s] shoreline
+  [  10.0 s] graph 242284 nodes, 488904 edges
+  [  15.3 s] 200 possible stops
+  [  16.4 s] route standard
 standard                 39.7 km   0.6 h  coverage 500m 50%  1km 77%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [ 200.0 s] route coastal_paved_land
-coastal_paved_land       41.5 km   0.8 h  coverage 500m 53%  1km 77%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [ 201.0 s] route coastal_paved_ferry
-coastal_paved_ferry      41.5 km   0.8 h  coverage 500m 53%  1km 77%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
-  [ 202.0 s] route coastal_gravel_land
-coastal_gravel_land      41.5 km   0.8 h  coverage 500m 53%  1km 77%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [ 203.1 s] route coastal_gravel_ferry
-coastal_gravel_ferry     41.5 km   0.8 h  coverage 500m 53%  1km 77%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [ 204.4 s] route exploration
+  coastal_paved_land: took in a stretch by the sea near (42.80367170000001, -9.1383807) (+3.4 km, 3.8 km more by the sea)
+  [  18.2 s] route coastal_paved_land
+coastal_paved_land       44.9 km   0.9 h  coverage 500m 60%  1km 84%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: took in a stretch by the sea near (42.80367170000001, -9.1383807) (+3.4 km, 3.8 km more by the sea)
+  [  19.7 s] route coastal_paved_ferry
+coastal_paved_ferry      44.9 km   0.9 h  coverage 500m 60%  1km 84%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: took in a stretch by the sea near (42.80367170000001, -9.1383807) (+3.4 km, 3.8 km more by the sea)
+  [  21.1 s] route coastal_gravel_land
+coastal_gravel_land      44.9 km   0.9 h  coverage 500m 60%  1km 84%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: took in a stretch by the sea near (42.80367170000001, -9.1383807) (+3.4 km, 3.8 km more by the sea)
+  [  22.6 s] route coastal_gravel_ferry
+coastal_gravel_ferry     44.9 km   0.9 h  coverage 500m 60%  1km 84%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  23.7 s] route exploration
 exploration              43.3 km   1.1 h  coverage 500m 55%  1km 79%  unpaved 2.8 km  ferries 0  unverified 3.2 km
 ok: window 13
 	Command being timed: "python engine/build_region.py window regions/spain-north/config.json work/spain-north 13"
-	User time (seconds): 205.85
-	System time (seconds): 0.74
-	Percent of CPU this job got: 100%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 3:26.13
+	User time (seconds): 25.32
+	System time (seconds): 0.66
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:25.42
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 1468796
+	Maximum resident set size (kbytes): 1493192
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 385701
-	Voluntary context switches: 126
-	Involuntary context switches: 1428
+	Minor (reclaiming a frame) page faults: 405250
+	Voluntary context switches: 109
+	Involuntary context switches: 497
 	Swaps: 0
-	File system inputs: 952
-	File system outputs: 2568
+	File system inputs: 3120
+	File system outputs: 3520
 	Socket messages sent: 0
 	Socket messages received: 0
 	Signals delivered: 0
@@ -691,45 +739,55 @@ exit 0
 ##### work/spain-north/14/out/log.txt
 == window 14: Cee to Laxe
   [   0.0 s] loaded 32242 ways
-  [ 658.9 s] shoreline
-  [ 670.6 s] graph 281405 nodes, 570127 edges
-  [ 675.3 s] 199 possible stops
-  [ 675.9 s] waypoint Fisterra (17 m from the road)
-  [ 676.3 s] waypoint Cabo Touriñan (0 m from the road)
-  [ 676.7 s] waypoint Muxía (18 m from the road)
-  [ 677.1 s] waypoint Camariñas (8 m from the road)
-  [ 677.6 s] waypoint Cabo Vilán (0 m from the road)
-  [ 680.1 s] route standard
+  [  11.3 s] shoreline
+  [  22.4 s] graph 281405 nodes, 570127 edges
+  [  27.6 s] 199 possible stops
+  [  28.3 s] waypoint Fisterra (17 m from the road)
+  [  28.7 s] waypoint Cabo Touriñan (0 m from the road)
+  [  29.1 s] waypoint Muxía (18 m from the road)
+  [  29.6 s] waypoint Camariñas (8 m from the road)
+  [  30.0 s] waypoint Cabo Vilán (0 m from the road)
+  [  32.7 s] route standard
 standard                127.0 km   2.6 h  coverage 500m 32%  1km 59%  unpaved 7.5 km  ferries 0  unverified 0.0 km
-  [ 682.4 s] route coastal_paved_land
-coastal_paved_land      132.9 km   2.8 h  coverage 500m 35%  1km 63%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [ 684.7 s] route coastal_paved_ferry
-coastal_paved_ferry     132.9 km   2.8 h  coverage 500m 35%  1km 63%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
-  [ 687.1 s] route coastal_gravel_land
-coastal_gravel_land     134.3 km   3.1 h  coverage 500m 43%  1km 72%  unpaved 14.5 km  ferries 0  unverified 0.0 km
-  [ 690.1 s] route coastal_gravel_ferry
-coastal_gravel_ferry    134.3 km   3.1 h  coverage 500m 43%  1km 72%  unpaved 14.5 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [ 692.9 s] route exploration
+  coastal_paved_land: took in a stretch by the sea near (43.186797399999996, -9.090490999999998) (+2.6 km, 2.0 km more by the sea)
+  coastal_paved_land: took in a stretch by the sea near (43.0131255, -9.2623958) (+2.8 km, 1.9 km more by the sea)
+  [  38.1 s] route coastal_paved_land
+coastal_paved_land      138.3 km   3.0 h  coverage 500m 38%  1km 67%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: took in a stretch by the sea near (43.186797399999996, -9.090490999999998) (+2.6 km, 2.0 km more by the sea)
+  coastal_paved_ferry: took in a stretch by the sea near (43.0131255, -9.2623958) (+2.8 km, 1.9 km more by the sea)
+  [  43.2 s] route coastal_paved_ferry
+coastal_paved_ferry     138.3 km   3.0 h  coverage 500m 38%  1km 67%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: took in a stretch by the sea near (43.19582440000001, -9.0326711) (+2.0 km, 1.6 km more by the sea)
+  coastal_gravel_land: took in a stretch by the sea near (43.186797399999996, -9.090490999999998) (+2.6 km, 2.0 km more by the sea)
+  coastal_gravel_land: took in a stretch by the sea near (43.0131255, -9.2623958) (+2.8 km, 1.9 km more by the sea)
+  [  48.4 s] route coastal_gravel_land
+coastal_gravel_land     141.7 km   3.3 h  coverage 500m 46%  1km 77%  unpaved 14.7 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: took in a stretch by the sea near (43.19582440000001, -9.0326711) (+2.0 km, 1.6 km more by the sea)
+  coastal_gravel_ferry: took in a stretch by the sea near (43.186797399999996, -9.090490999999998) (+2.6 km, 2.0 km more by the sea)
+  coastal_gravel_ferry: took in a stretch by the sea near (43.0131255, -9.2623958) (+2.8 km, 1.9 km more by the sea)
+  [  53.1 s] route coastal_gravel_ferry
+coastal_gravel_ferry    141.7 km   3.3 h  coverage 500m 46%  1km 77%  unpaved 14.7 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  56.1 s] route exploration
 exploration             132.8 km   5.0 h  coverage 500m 50%  1km 82%  unpaved 33.6 km  ferries 0  unverified 20.4 km
 ok: window 14
 	Command being timed: "python engine/build_region.py window regions/spain-north/config.json work/spain-north 14"
-	User time (seconds): 694.09
-	System time (seconds): 1.18
-	Percent of CPU this job got: 100%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 11:34.83
+	User time (seconds): 58.20
+	System time (seconds): 1.01
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:58.29
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 1544052
+	Maximum resident set size (kbytes): 1568724
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 604899
-	Voluntary context switches: 215
-	Involuntary context switches: 5314
+	Minor (reclaiming a frame) page faults: 616954
+	Voluntary context switches: 234
+	Involuntary context switches: 581
 	Swaps: 0
-	File system inputs: 952
-	File system outputs: 6560
+	File system inputs: 3120
+	File system outputs: 7656
 	Socket messages sent: 0
 	Socket messages received: 0
 	Signals delivered: 0
@@ -739,40 +797,40 @@ exit 0
 ##### work/spain-north/15/out/log.txt
 == window 15: Laxe to Malpica
   [   0.0 s] loaded 21094 ways
-  [ 181.3 s] shoreline
-  [ 185.9 s] graph 182784 nodes, 369825 edges
-  [ 188.5 s] 88 possible stops
-  [ 189.4 s] route standard
+  [   2.7 s] shoreline
+  [   6.2 s] graph 182784 nodes, 369825 edges
+  [   8.4 s] 88 possible stops
+  [   9.0 s] route standard
 standard                 26.3 km   0.5 h  coverage 500m 8%  1km 19%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [ 190.1 s] route coastal_paved_land
+  [  13.6 s] route coastal_paved_land
 coastal_paved_land       31.4 km   0.7 h  coverage 500m 8%  1km 24%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [ 190.8 s] route coastal_paved_ferry
+  [  16.6 s] route coastal_paved_ferry
 coastal_paved_ferry      31.4 km   0.7 h  coverage 500m 8%  1km 24%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
-  [ 191.6 s] route coastal_gravel_land
+  [  20.2 s] route coastal_gravel_land
 coastal_gravel_land      31.4 km   0.7 h  coverage 500m 8%  1km 24%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [ 192.4 s] route coastal_gravel_ferry
+  [  23.9 s] route coastal_gravel_ferry
 coastal_gravel_ferry     31.4 km   0.7 h  coverage 500m 8%  1km 24%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [ 193.5 s] route exploration
+  [  24.8 s] route exploration
 exploration              31.4 km   0.7 h  coverage 500m 8%  1km 24%  unpaved 0.3 km  ferries 0  unverified 0.3 km
 ok: window 15
 	Command being timed: "python engine/build_region.py window regions/spain-north/config.json work/spain-north 15"
-	User time (seconds): 194.78
-	System time (seconds): 0.53
-	Percent of CPU this job got: 100%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 3:14.76
+	User time (seconds): 25.42
+	System time (seconds): 0.45
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:25.88
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 977108
+	Maximum resident set size (kbytes): 1001100
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 257125
-	Voluntary context switches: 46
-	Involuntary context switches: 1254
+	Minor (reclaiming a frame) page faults: 299600
+	Voluntary context switches: 144
+	Involuntary context switches: 846
 	Swaps: 0
-	File system inputs: 952
-	File system outputs: 1936
+	File system inputs: 3120
+	File system outputs: 2784
 	Socket messages sent: 0
 	Socket messages received: 0
 	Signals delivered: 0
@@ -782,40 +840,56 @@ exit 0
 ##### work/spain-north/16/out/log.txt
 == window 16: Malpica to A Coruña
   [   0.0 s] loaded 59415 ways
-  [1166.6 s] shoreline
-  [1175.6 s] graph 341568 nodes, 657100 edges
-  [1183.8 s] 199 possible stops
-  [1186.1 s] route standard
+  [  20.6 s] shoreline
+  [  30.0 s] graph 341568 nodes, 657100 edges
+  [  39.3 s] 199 possible stops
+  [  41.8 s] route standard
 standard                 50.8 km   0.6 h  coverage 500m 3%  1km 5%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [1187.7 s] route coastal_paved_land
-coastal_paved_land       53.8 km   1.2 h  coverage 500m 29%  1km 55%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [1189.4 s] route coastal_paved_ferry
-coastal_paved_ferry      53.8 km   1.2 h  coverage 500m 29%  1km 55%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
-  [1191.0 s] route coastal_gravel_land
-coastal_gravel_land      54.6 km   1.3 h  coverage 500m 30%  1km 57%  unpaved 1.0 km  ferries 0  unverified 0.0 km
-  [1192.6 s] route coastal_gravel_ferry
-coastal_gravel_ferry     54.6 km   1.3 h  coverage 500m 30%  1km 57%  unpaved 1.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [1194.3 s] route exploration
+  coastal_paved_land: took in a stretch by the sea near (43.368218799999994, -8.410367999999998) (+2.3 km, 2.5 km more by the sea)
+  coastal_paved_land: took in a stretch by the sea near (43.376582500000005, -8.423938600000003) (+5.8 km, 3.7 km more by the sea)
+  coastal_paved_land: took in a stretch by the sea near (43.3785793, -8.4435443) (+5.2 km, 3.2 km more by the sea)
+  coastal_paved_land: took in a stretch by the sea near (43.30158659999999, -8.6504781) (+4.7 km, 2.0 km more by the sea)
+  [  47.5 s] route coastal_paved_land
+coastal_paved_land       71.7 km   1.8 h  coverage 500m 38%  1km 65%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: took in a stretch by the sea near (43.368218799999994, -8.410367999999998) (+2.3 km, 2.5 km more by the sea)
+  coastal_paved_ferry: took in a stretch by the sea near (43.376582500000005, -8.423938600000003) (+5.8 km, 3.7 km more by the sea)
+  coastal_paved_ferry: took in a stretch by the sea near (43.3785793, -8.4435443) (+5.2 km, 3.2 km more by the sea)
+  coastal_paved_ferry: took in a stretch by the sea near (43.30158659999999, -8.6504781) (+4.7 km, 2.0 km more by the sea)
+  [  53.0 s] route coastal_paved_ferry
+coastal_paved_ferry      71.7 km   1.8 h  coverage 500m 38%  1km 65%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: took in a stretch by the sea near (43.368218799999994, -8.410367999999998) (+2.3 km, 2.5 km more by the sea)
+  coastal_gravel_land: took in a stretch by the sea near (43.2848009, -8.660580100000002) (+3.3 km, 2.7 km more by the sea)
+  coastal_gravel_land: took in a stretch by the sea near (43.376582500000005, -8.423938600000003) (+5.8 km, 3.7 km more by the sea)
+  coastal_gravel_land: took in a stretch by the sea near (43.3785793, -8.4435443) (+5.2 km, 3.2 km more by the sea)
+  [  59.5 s] route coastal_gravel_land
+coastal_gravel_land      71.2 km   1.8 h  coverage 500m 39%  1km 67%  unpaved 2.1 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: took in a stretch by the sea near (43.368218799999994, -8.410367999999998) (+2.3 km, 2.5 km more by the sea)
+  coastal_gravel_ferry: took in a stretch by the sea near (43.2848009, -8.660580100000002) (+3.3 km, 2.7 km more by the sea)
+  coastal_gravel_ferry: took in a stretch by the sea near (43.376582500000005, -8.423938600000003) (+5.8 km, 3.7 km more by the sea)
+  coastal_gravel_ferry: took in a stretch by the sea near (43.3785793, -8.4435443) (+5.2 km, 3.2 km more by the sea)
+  [  65.2 s] route coastal_gravel_ferry
+coastal_gravel_ferry     71.2 km   1.8 h  coverage 500m 39%  1km 67%  unpaved 2.1 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  67.2 s] route exploration
 exploration              56.8 km   2.9 h  coverage 500m 50%  1km 71%  unpaved 17.5 km  ferries 0  unverified 17.3 km
 ok: window 16
 	Command being timed: "python engine/build_region.py window regions/spain-north/config.json work/spain-north 16"
-	User time (seconds): 1196.10
-	System time (seconds): 1.23
+	User time (seconds): 69.37
+	System time (seconds): 1.26
 	Percent of CPU this job got: 100%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 19:56.94
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:10.16
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 2118332
+	Maximum resident set size (kbytes): 2156996
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 597052
-	Voluntary context switches: 198
-	Involuntary context switches: 8375
+	Minor (reclaiming a frame) page faults: 597256
+	Voluntary context switches: 196
+	Involuntary context switches: 799
 	Swaps: 0
-	File system inputs: 952
-	File system outputs: 3264
+	File system inputs: 3120
+	File system outputs: 5024
 	Socket messages sent: 0
 	Socket messages received: 0
 	Signals delivered: 0
@@ -823,43 +897,60 @@ ok: window 16
 	Exit status: 0
 exit 0
 ##### work/spain-north/17/out/log.txt
-== window 17: A Coruña to Betanzos
   [   0.0 s] loaded 68292 ways
   4 km² of water behind road bridges does not count as sea
-  [ 560.9 s] shoreline
-  [ 569.7 s] graph 428791 nodes, 829582 edges
-  [ 580.4 s] 301 possible stops
-  [ 582.0 s] route standard
+  [   9.4 s] shoreline
+  [  18.7 s] graph 428791 nodes, 829582 edges
+  [  32.1 s] 301 possible stops
+  [  34.0 s] route standard
 standard                 24.5 km   0.2 h  coverage 500m 0%  1km 1%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [ 583.8 s] route coastal_paved_land
-coastal_paved_land       44.1 km   1.0 h  coverage 500m 39%  1km 64%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [ 585.4 s] route coastal_paved_ferry
-coastal_paved_ferry      44.1 km   1.0 h  coverage 500m 39%  1km 64%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
-  [ 586.9 s] route coastal_gravel_land
-coastal_gravel_land      44.3 km   1.0 h  coverage 500m 42%  1km 69%  unpaved 0.6 km  ferries 0  unverified 0.0 km
-  [ 588.4 s] route coastal_gravel_ferry
-coastal_gravel_ferry     44.3 km   1.0 h  coverage 500m 42%  1km 69%  unpaved 0.6 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [ 589.9 s] route exploration
+  coastal_paved_land: took in a stretch by the sea near (43.384206799999994, -8.3456293) (+2.6 km, 2.6 km more by the sea)
+  coastal_paved_land: took in a stretch by the sea near (43.36148149999999, -8.4050491) (+3.9 km, 3.5 km more by the sea)
+  coastal_paved_land: took in a stretch by the sea near (43.369939399999986, -8.387950399999998) (+4.2 km, 4.2 km more by the sea)
+  coastal_paved_land: took in a stretch by the sea near (43.383110399999985, -8.401620299999998) (+3.9 km, 3.4 km more by the sea)
+  coastal_paved_land: took in a stretch by the sea near (43.3822153, -8.2916475) (+4.3 km, 3.0 km more by the sea)
+  [  43.5 s] route coastal_paved_land
+coastal_paved_land       62.9 km   1.6 h  coverage 500m 60%  1km 93%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: took in a stretch by the sea near (43.384206799999994, -8.3456293) (+2.6 km, 2.6 km more by the sea)
+  coastal_paved_ferry: took in a stretch by the sea near (43.36148149999999, -8.4050491) (+3.9 km, 3.5 km more by the sea)
+  coastal_paved_ferry: took in a stretch by the sea near (43.369939399999986, -8.387950399999998) (+4.2 km, 4.2 km more by the sea)
+  coastal_paved_ferry: took in a stretch by the sea near (43.383110399999985, -8.401620299999998) (+3.9 km, 3.4 km more by the sea)
+  coastal_paved_ferry: took in a stretch by the sea near (43.3822153, -8.2916475) (+4.3 km, 3.0 km more by the sea)
+  [  54.5 s] route coastal_paved_ferry
+coastal_paved_ferry      62.9 km   1.6 h  coverage 500m 60%  1km 93%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: took in a stretch by the sea near (43.384206799999994, -8.3456293) (+2.6 km, 2.6 km more by the sea)
+  coastal_gravel_land: took in a stretch by the sea near (43.36148149999999, -8.4050491) (+3.9 km, 3.5 km more by the sea)
+  coastal_gravel_land: took in a stretch by the sea near (43.369939399999986, -8.387950399999998) (+4.2 km, 4.2 km more by the sea)
+  coastal_gravel_land: took in a stretch by the sea near (43.383110399999985, -8.401620299999998) (+3.9 km, 3.4 km more by the sea)
+  [  64.5 s] route coastal_gravel_land
+coastal_gravel_land      58.8 km   1.5 h  coverage 500m 62%  1km 95%  unpaved 0.6 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: took in a stretch by the sea near (43.384206799999994, -8.3456293) (+2.6 km, 2.6 km more by the sea)
+  coastal_gravel_ferry: took in a stretch by the sea near (43.36148149999999, -8.4050491) (+3.9 km, 3.5 km more by the sea)
+  coastal_gravel_ferry: took in a stretch by the sea near (43.369939399999986, -8.387950399999998) (+4.2 km, 4.2 km more by the sea)
+  coastal_gravel_ferry: took in a stretch by the sea near (43.383110399999985, -8.401620299999998) (+3.9 km, 3.4 km more by the sea)
+  [  74.6 s] route coastal_gravel_ferry
+coastal_gravel_ferry     58.8 km   1.5 h  coverage 500m 62%  1km 95%  unpaved 0.6 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  76.4 s] route exploration
 exploration              45.7 km   1.6 h  coverage 500m 50%  1km 71%  unpaved 6.7 km  ferries 0  unverified 6.7 km
 ok: window 17
 	Command being timed: "python engine/build_region.py window regions/spain-north/config.json work/spain-north 17"
-	User time (seconds): 591.64
-	System time (seconds): 1.19
+	User time (seconds): 78.60
+	System time (seconds): 1.29
 	Percent of CPU this job got: 100%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 9:52.47
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:19.62
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 2734044
+	Maximum resident set size (kbytes): 2758420
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 794067
-	Voluntary context switches: 147
-	Involuntary context switches: 4832
+	Minor (reclaiming a frame) page faults: 778540
+	Voluntary context switches: 145
+	Involuntary context switches: 773
 	Swaps: 0
-	File system inputs: 952
-	File system outputs: 3720
+	File system inputs: 3120
+	File system outputs: 5576
 	Socket messages sent: 0
 	Socket messages received: 0
 	Signals delivered: 0
@@ -870,40 +961,40 @@ exit 0
 == window 18: Betanzos to Pontedeume
   [   0.0 s] loaded 55525 ways
   4 km² of water behind road bridges does not count as sea
-  [ 206.4 s] shoreline
-  [ 215.7 s] graph 371660 nodes, 724110 edges
-  [ 223.7 s] 272 possible stops
-  [ 225.1 s] route standard
+  [   5.1 s] shoreline
+  [  15.7 s] graph 371660 nodes, 724110 edges
+  [  26.0 s] 272 possible stops
+  [  28.0 s] route standard
 standard                 19.2 km   0.2 h  coverage 500m 18%  1km 28%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [ 226.3 s] route coastal_paved_land
+  [  30.3 s] route coastal_paved_land
 coastal_paved_land       26.2 km   0.5 h  coverage 500m 92%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [ 227.4 s] route coastal_paved_ferry
+  [  32.2 s] route coastal_paved_ferry
 coastal_paved_ferry      26.2 km   0.5 h  coverage 500m 92%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
-  [ 228.4 s] route coastal_gravel_land
+  [  34.1 s] route coastal_gravel_land
 coastal_gravel_land      26.2 km   0.5 h  coverage 500m 92%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [ 229.6 s] route coastal_gravel_ferry
+  [  36.0 s] route coastal_gravel_ferry
 coastal_gravel_ferry     26.2 km   0.5 h  coverage 500m 92%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [ 230.6 s] route exploration
+  [  37.5 s] route exploration
 exploration              25.9 km   0.8 h  coverage 500m 88%  1km 100%  unpaved 3.1 km  ferries 0  unverified 3.1 km
 ok: window 18
 	Command being timed: "python engine/build_region.py window regions/spain-north/config.json work/spain-north 18"
-	User time (seconds): 232.51
-	System time (seconds): 0.76
-	Percent of CPU this job got: 100%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 3:52.84
+	User time (seconds): 39.98
+	System time (seconds): 0.98
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:40.29
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 2166248
+	Maximum resident set size (kbytes): 2168536
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 588206
-	Voluntary context switches: 105
-	Involuntary context switches: 1113
+	Minor (reclaiming a frame) page faults: 592957
+	Voluntary context switches: 113
+	Involuntary context switches: 572
 	Swaps: 0
-	File system inputs: 944
-	File system outputs: 2280
+	File system inputs: 3120
+	File system outputs: 3128
 	Socket messages sent: 0
 	Socket messages received: 0
 	Signals delivered: 0
@@ -914,40 +1005,44 @@ exit 0
 == window 19: Pontedeume to Ferrol
   [   0.0 s] loaded 55724 ways
   4 km² of water behind road bridges does not count as sea
-  [ 396.7 s] shoreline
-  [ 405.8 s] graph 337739 nodes, 647601 edges
-  [ 416.4 s] 270 possible stops
-  [ 418.1 s] route standard
+  [  10.1 s] shoreline
+  [  19.7 s] graph 337739 nodes, 647601 edges
+  [  29.9 s] 270 possible stops
+  [  31.7 s] route standard
 standard                 17.5 km   0.2 h  coverage 500m 6%  1km 18%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [ 419.8 s] route coastal_paved_land
-coastal_paved_land       28.2 km   0.6 h  coverage 500m 34%  1km 48%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [ 421.4 s] route coastal_paved_ferry
-coastal_paved_ferry      28.2 km   0.6 h  coverage 500m 34%  1km 48%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
-  [ 423.0 s] route coastal_gravel_land
-coastal_gravel_land      28.2 km   0.6 h  coverage 500m 34%  1km 48%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [ 424.7 s] route coastal_gravel_ferry
-coastal_gravel_ferry     28.2 km   0.6 h  coverage 500m 34%  1km 48%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [ 426.3 s] route exploration
+  coastal_paved_land: took in a stretch by the sea near (43.45084299999999, -8.2672017) (+10.6 km, 10.8 km more by the sea)
+  [  50.6 s] route coastal_paved_land
+coastal_paved_land       38.8 km   0.9 h  coverage 500m 55%  1km 81%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: took in a stretch by the sea near (43.45084299999999, -8.2672017) (+10.6 km, 10.8 km more by the sea)
+  [  69.0 s] route coastal_paved_ferry
+coastal_paved_ferry      38.8 km   0.9 h  coverage 500m 55%  1km 81%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: took in a stretch by the sea near (43.45084299999999, -8.2672017) (+10.6 km, 10.8 km more by the sea)
+  [  86.7 s] route coastal_gravel_land
+coastal_gravel_land      38.8 km   0.9 h  coverage 500m 55%  1km 81%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: took in a stretch by the sea near (43.45084299999999, -8.2672017) (+10.6 km, 10.8 km more by the sea)
+  [ 105.9 s] route coastal_gravel_ferry
+coastal_gravel_ferry     38.8 km   0.9 h  coverage 500m 55%  1km 81%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [ 107.7 s] route exploration
 exploration              46.8 km   1.8 h  coverage 500m 76%  1km 99%  unpaved 8.3 km  ferries 0  unverified 8.0 km
 ok: window 19
 	Command being timed: "python engine/build_region.py window regions/spain-north/config.json work/spain-north 19"
-	User time (seconds): 428.04
-	System time (seconds): 1.29
+	User time (seconds): 109.99
+	System time (seconds): 1.23
 	Percent of CPU this job got: 100%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 7:08.87
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:50.56
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 2225144
+	Maximum resident set size (kbytes): 2248968
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 655365
-	Voluntary context switches: 118
-	Involuntary context switches: 2912
+	Minor (reclaiming a frame) page faults: 610202
+	Voluntary context switches: 237
+	Involuntary context switches: 938
 	Swaps: 0
-	File system inputs: 952
-	File system outputs: 2792
+	File system inputs: 3120
+	File system outputs: 4144
 	Socket messages sent: 0
 	Socket messages received: 0
 	Signals delivered: 0
@@ -958,40 +1053,48 @@ exit 0
 == window 20: Ferrol to Cedeira
   [   0.0 s] loaded 53346 ways
   4 km² of water behind road bridges does not count as sea
-  [ 453.7 s] shoreline
-  [ 461.9 s] graph 333740 nodes, 641671 edges
-  [ 470.2 s] 249 possible stops
-  [ 471.7 s] route standard
+  [   9.1 s] shoreline
+  [  16.4 s] graph 333740 nodes, 641671 edges
+  [  24.1 s] 249 possible stops
+  [  25.6 s] route standard
 standard                 35.0 km   0.5 h  coverage 500m 2%  1km 10%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [ 473.2 s] route coastal_paved_land
-coastal_paved_land       63.3 km   1.4 h  coverage 500m 20%  1km 42%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [ 474.8 s] route coastal_paved_ferry
-coastal_paved_ferry      63.3 km   1.4 h  coverage 500m 20%  1km 42%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
-  [ 476.4 s] route coastal_gravel_land
-coastal_gravel_land      63.2 km   1.4 h  coverage 500m 20%  1km 43%  unpaved 0.2 km  ferries 0  unverified 0.0 km
-  [ 477.9 s] route coastal_gravel_ferry
-coastal_gravel_ferry     63.2 km   1.4 h  coverage 500m 20%  1km 43%  unpaved 0.2 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [ 479.6 s] route exploration
+  coastal_paved_land: took in a stretch by the sea near (43.54391509999999, -8.296589499999998) (+2.0 km, 1.7 km more by the sea)
+  coastal_paved_land: took in a stretch by the sea near (43.63988959999999, -8.090440299999996) (+2.4 km, 2.8 km more by the sea)
+  [  36.2 s] route coastal_paved_land
+coastal_paved_land       67.6 km   1.5 h  coverage 500m 26%  1km 47%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: took in a stretch by the sea near (43.54391509999999, -8.296589499999998) (+2.0 km, 1.7 km more by the sea)
+  coastal_paved_ferry: took in a stretch by the sea near (43.63988959999999, -8.090440299999996) (+2.4 km, 2.8 km more by the sea)
+  [  46.1 s] route coastal_paved_ferry
+coastal_paved_ferry      67.6 km   1.5 h  coverage 500m 26%  1km 47%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: took in a stretch by the sea near (43.54391509999999, -8.296589499999998) (+2.0 km, 1.7 km more by the sea)
+  coastal_gravel_land: took in a stretch by the sea near (43.63988959999999, -8.090440299999996) (+2.4 km, 2.8 km more by the sea)
+  [  56.1 s] route coastal_gravel_land
+coastal_gravel_land      67.6 km   1.5 h  coverage 500m 26%  1km 48%  unpaved 0.2 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: took in a stretch by the sea near (43.54391509999999, -8.296589499999998) (+2.0 km, 1.7 km more by the sea)
+  coastal_gravel_ferry: took in a stretch by the sea near (43.63988959999999, -8.090440299999996) (+2.4 km, 2.8 km more by the sea)
+  [  66.2 s] route coastal_gravel_ferry
+coastal_gravel_ferry     67.6 km   1.5 h  coverage 500m 26%  1km 48%  unpaved 0.2 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  67.8 s] route exploration
 exploration              62.3 km   2.9 h  coverage 500m 37%  1km 58%  unpaved 16.5 km  ferries 0  unverified 16.6 km
 ok: window 20
 	Command being timed: "python engine/build_region.py window regions/spain-north/config.json work/spain-north 20"
-	User time (seconds): 480.83
-	System time (seconds): 1.23
+	User time (seconds): 68.67
+	System time (seconds): 1.64
 	Percent of CPU this job got: 100%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 8:01.57
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:09.94
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 2307400
+	Maximum resident set size (kbytes): 2331768
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 872894
-	Voluntary context switches: 214
-	Involuntary context switches: 6420
+	Minor (reclaiming a frame) page faults: 1335075
+	Voluntary context switches: 242
+	Involuntary context switches: 612
 	Swaps: 0
-	File system inputs: 952
-	File system outputs: 3144
+	File system inputs: 3328
+	File system outputs: 4064
 	Socket messages sent: 0
 	Socket messages received: 0
 	Signals delivered: 0
@@ -1002,40 +1105,40 @@ exit 0
 == window 21: Cedeira to Cariño
   [   0.0 s] loaded 21759 ways
   3 km² of water behind road bridges does not count as sea
-  [  64.7 s] shoreline
-  [  71.5 s] graph 212657 nodes, 422324 edges
-  [  75.6 s] 133 possible stops
-  [  76.6 s] route standard
+  [   1.8 s] shoreline
+  [   7.0 s] graph 212657 nodes, 422324 edges
+  [  10.6 s] 133 possible stops
+  [  11.5 s] route standard
 standard                 27.2 km   0.4 h  coverage 500m 4%  1km 9%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  77.5 s] route coastal_paved_land
+  [  13.3 s] route coastal_paved_land
 coastal_paved_land       31.0 km   0.7 h  coverage 500m 16%  1km 49%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  78.4 s] route coastal_paved_ferry
+  [  14.3 s] route coastal_paved_ferry
 coastal_paved_ferry      31.0 km   0.7 h  coverage 500m 16%  1km 49%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
-  [  79.2 s] route coastal_gravel_land
+  [  15.3 s] route coastal_gravel_land
 coastal_gravel_land      31.0 km   0.7 h  coverage 500m 16%  1km 49%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  80.6 s] route coastal_gravel_ferry
+  [  16.3 s] route coastal_gravel_ferry
 coastal_gravel_ferry     31.0 km   0.7 h  coverage 500m 16%  1km 49%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [  81.5 s] route exploration
+  [  17.1 s] route exploration
 exploration              32.5 km   1.0 h  coverage 500m 16%  1km 54%  unpaved 2.6 km  ferries 0  unverified 2.6 km
 ok: window 21
 	Command being timed: "python engine/build_region.py window regions/spain-north/config.json work/spain-north 21"
-	User time (seconds): 83.02
-	System time (seconds): 0.60
-	Percent of CPU this job got: 100%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:23.21
+	User time (seconds): 18.78
+	System time (seconds): 0.56
+	Percent of CPU this job got: 104%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:18.53
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 1052476
+	Maximum resident set size (kbytes): 1076832
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 277333
-	Voluntary context switches: 34
-	Involuntary context switches: 776
+	Minor (reclaiming a frame) page faults: 281152
+	Voluntary context switches: 98
+	Involuntary context switches: 466
 	Swaps: 0
-	File system inputs: 952
-	File system outputs: 1784
+	File system inputs: 3120
+	File system outputs: 2640
 	Socket messages sent: 0
 	Socket messages received: 0
 	Signals delivered: 0
@@ -1045,41 +1148,47 @@ exit 0
 ##### work/spain-north/22/out/log.txt
 == window 22: Cariño to O Vicedo
   [   0.0 s] loaded 14126 ways
-  [  53.5 s] shoreline
-  [  57.9 s] graph 198508 nodes, 400073 edges
-  [  60.1 s] 102 possible stops
-  [  60.4 s] waypoint Punta da Estaca de Bares (0 m from the road)
-  [  61.3 s] route standard
+  [   1.0 s] shoreline
+  [   4.7 s] graph 198508 nodes, 400073 edges
+  [   6.9 s] 102 possible stops
+  [   7.2 s] waypoint Punta da Estaca de Bares (0 m from the road)
+  [   7.9 s] route standard
 standard                 55.8 km   0.9 h  coverage 500m 24%  1km 42%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  62.6 s] route coastal_paved_land
-coastal_paved_land       60.7 km   1.3 h  coverage 500m 39%  1km 65%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  64.4 s] route coastal_paved_ferry
-coastal_paved_ferry      60.7 km   1.3 h  coverage 500m 39%  1km 65%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
-  [  65.7 s] route coastal_gravel_land
-coastal_gravel_land      60.7 km   1.3 h  coverage 500m 39%  1km 65%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  67.1 s] route coastal_gravel_ferry
-coastal_gravel_ferry     60.7 km   1.3 h  coverage 500m 39%  1km 65%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [  69.3 s] route exploration
+  coastal_paved_land: took in a stretch by the sea near (43.71972, -7.866866700000001) (+4.4 km, 2.0 km more by the sea)
+  [  10.7 s] route coastal_paved_land
+coastal_paved_land       65.1 km   1.4 h  coverage 500m 42%  1km 71%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: took in a stretch by the sea near (43.71972, -7.866866700000001) (+4.4 km, 2.0 km more by the sea)
+  [  12.9 s] route coastal_paved_ferry
+coastal_paved_ferry      65.1 km   1.4 h  coverage 500m 42%  1km 71%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: took in a stretch by the sea near (43.73632620000001, -7.749461900000001) (+4.0 km, 1.9 km more by the sea)
+  coastal_gravel_land: took in a stretch by the sea near (43.71972, -7.866866700000001) (+4.4 km, 2.0 km more by the sea)
+  [  14.8 s] route coastal_gravel_land
+coastal_gravel_land      69.0 km   1.5 h  coverage 500m 46%  1km 76%  unpaved 0.7 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: took in a stretch by the sea near (43.73632620000001, -7.749461900000001) (+4.0 km, 1.9 km more by the sea)
+  coastal_gravel_ferry: took in a stretch by the sea near (43.71972, -7.866866700000001) (+4.4 km, 2.0 km more by the sea)
+  [  17.2 s] route coastal_gravel_ferry
+coastal_gravel_ferry     69.0 km   1.5 h  coverage 500m 46%  1km 76%  unpaved 0.7 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  19.2 s] route exploration
 exploration              59.2 km   2.4 h  coverage 500m 45%  1km 69%  unpaved 12.0 km  ferries 0  unverified 12.5 km
 ok: window 22
 	Command being timed: "python engine/build_region.py window regions/spain-north/config.json work/spain-north 22"
-	User time (seconds): 70.37
-	System time (seconds): 0.56
-	Percent of CPU this job got: 100%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:10.48
+	User time (seconds): 20.44
+	System time (seconds): 0.80
+	Percent of CPU this job got: 104%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:20.37
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 1299456
+	Maximum resident set size (kbytes): 1323684
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 445981
-	Voluntary context switches: 57
-	Involuntary context switches: 509
+	Minor (reclaiming a frame) page faults: 503777
+	Voluntary context switches: 347
+	Involuntary context switches: 288
 	Swaps: 0
-	File system inputs: 944
-	File system outputs: 2896
+	File system inputs: 3120
+	File system outputs: 3912
 	Socket messages sent: 0
 	Socket messages received: 0
 	Signals delivered: 0
@@ -1089,40 +1198,42 @@ exit 0
 ##### work/spain-north/23/out/log.txt
 == window 23: O Vicedo to Viveiro
   [   0.0 s] loaded 14267 ways
-  [  37.8 s] shoreline
-  [  42.2 s] graph 203610 nodes, 409270 edges
-  [  44.3 s] 85 possible stops
-  [  44.9 s] route standard
+  [   0.6 s] shoreline
+  [   4.6 s] graph 203610 nodes, 409270 edges
+  [   7.2 s] 85 possible stops
+  [   7.7 s] route standard
 standard                 14.4 km   0.2 h  coverage 500m 27%  1km 41%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  45.3 s] route coastal_paved_land
+  [   8.6 s] route coastal_paved_land
 coastal_paved_land       19.6 km   0.4 h  coverage 500m 45%  1km 79%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  45.8 s] route coastal_paved_ferry
+  [   9.2 s] route coastal_paved_ferry
 coastal_paved_ferry      19.6 km   0.4 h  coverage 500m 45%  1km 79%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
-  [  46.2 s] route coastal_gravel_land
-coastal_gravel_land      19.6 km   0.4 h  coverage 500m 45%  1km 79%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  46.7 s] route coastal_gravel_ferry
-coastal_gravel_ferry     19.6 km   0.4 h  coverage 500m 45%  1km 79%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [  47.1 s] route exploration
+  coastal_gravel_land: took in a stretch by the sea near (43.71497159999999, -7.610752) (+10.5 km, 4.3 km more by the sea)
+  [  10.6 s] route coastal_gravel_land
+coastal_gravel_land      30.1 km   0.7 h  coverage 500m 58%  1km 94%  unpaved 2.7 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: took in a stretch by the sea near (43.71497159999999, -7.610752) (+10.5 km, 4.3 km more by the sea)
+  [  12.0 s] route coastal_gravel_ferry
+coastal_gravel_ferry     30.1 km   0.7 h  coverage 500m 58%  1km 94%  unpaved 2.7 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  12.5 s] route exploration
 exploration              23.4 km   1.4 h  coverage 500m 75%  1km 96%  unpaved 10.0 km  ferries 0  unverified 10.0 km
 ok: window 23
 	Command being timed: "python engine/build_region.py window regions/spain-north/config.json work/spain-north 23"
-	User time (seconds): 48.39
-	System time (seconds): 0.33
-	Percent of CPU this job got: 101%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:48.21
+	User time (seconds): 13.84
+	System time (seconds): 0.60
+	Percent of CPU this job got: 105%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:13.66
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 875464
+	Maximum resident set size (kbytes): 1119236
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 230113
-	Voluntary context switches: 98
-	Involuntary context switches: 406
+	Minor (reclaiming a frame) page faults: 324467
+	Voluntary context switches: 207
+	Involuntary context switches: 190
 	Swaps: 0
-	File system inputs: 944
-	File system outputs: 1680
+	File system inputs: 3120
+	File system outputs: 2696
 	Socket messages sent: 0
 	Socket messages received: 0
 	Signals delivered: 0
@@ -1132,40 +1243,46 @@ exit 0
 ##### work/spain-north/24/out/log.txt
 == window 24: Viveiro to Burela
   [   0.0 s] loaded 18047 ways
-  [  38.4 s] shoreline
-  [  44.0 s] graph 241255 nodes, 485620 edges
-  [  47.3 s] 115 possible stops
-  [  48.2 s] route standard
+  [   0.8 s] shoreline
+  [   5.5 s] graph 241255 nodes, 485620 edges
+  [   8.6 s] 115 possible stops
+  [   9.3 s] route standard
 standard                 24.8 km   0.3 h  coverage 500m 8%  1km 22%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  48.9 s] route coastal_paved_land
-coastal_paved_land       36.2 km   0.9 h  coverage 500m 47%  1km 75%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  49.6 s] route coastal_paved_ferry
-coastal_paved_ferry      36.2 km   0.9 h  coverage 500m 47%  1km 75%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
-  [  50.4 s] route coastal_gravel_land
-coastal_gravel_land      36.2 km   0.9 h  coverage 500m 47%  1km 75%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  51.1 s] route coastal_gravel_ferry
-coastal_gravel_ferry     36.2 km   0.9 h  coverage 500m 47%  1km 75%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [  52.1 s] route exploration
+  coastal_paved_land: took in a stretch by the sea near (43.67704679999999, -7.5943812999999984) (+3.8 km, 1.8 km more by the sea)
+  [  10.9 s] route coastal_paved_land
+coastal_paved_land       40.0 km   1.0 h  coverage 500m 47%  1km 75%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: took in a stretch by the sea near (43.67704679999999, -7.5943812999999984) (+3.8 km, 1.8 km more by the sea)
+  [  12.2 s] route coastal_paved_ferry
+coastal_paved_ferry      40.0 km   1.0 h  coverage 500m 47%  1km 75%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: took in a stretch by the sea near (43.7221374, -7.4710465) (+2.5 km, 2.5 km more by the sea)
+  coastal_gravel_land: took in a stretch by the sea near (43.67704679999999, -7.5943812999999984) (+3.8 km, 1.8 km more by the sea)
+  [  14.7 s] route coastal_gravel_land
+coastal_gravel_land      42.5 km   1.1 h  coverage 500m 52%  1km 80%  unpaved 0.9 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: took in a stretch by the sea near (43.7221374, -7.4710465) (+2.5 km, 2.5 km more by the sea)
+  coastal_gravel_ferry: took in a stretch by the sea near (43.67704679999999, -7.5943812999999984) (+3.8 km, 1.8 km more by the sea)
+  [  16.6 s] route coastal_gravel_ferry
+coastal_gravel_ferry     42.5 km   1.1 h  coverage 500m 52%  1km 80%  unpaved 0.9 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  17.5 s] route exploration
 exploration              40.5 km   1.7 h  coverage 500m 56%  1km 87%  unpaved 7.8 km  ferries 0  unverified 7.9 km
 ok: window 24
 	Command being timed: "python engine/build_region.py window regions/spain-north/config.json work/spain-north 24"
-	User time (seconds): 53.55
-	System time (seconds): 0.49
-	Percent of CPU this job got: 100%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:53.63
+	User time (seconds): 19.01
+	System time (seconds): 0.61
+	Percent of CPU this job got: 103%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:18.92
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 1134164
+	Maximum resident set size (kbytes): 1158628
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 361727
-	Voluntary context switches: 83
-	Involuntary context switches: 379
+	Minor (reclaiming a frame) page faults: 362730
+	Voluntary context switches: 120
+	Involuntary context switches: 258
 	Swaps: 0
-	File system inputs: 944
-	File system outputs: 2736
+	File system inputs: 3120
+	File system outputs: 3856
 	Socket messages sent: 0
 	Socket messages received: 0
 	Signals delivered: 0
@@ -1175,40 +1292,40 @@ exit 0
 ##### work/spain-north/25/out/log.txt
 == window 25: Burela to Foz
   [   0.0 s] loaded 17117 ways
-  [  22.8 s] shoreline
-  [  29.4 s] graph 227316 nodes, 457636 edges
-  [  31.8 s] 91 possible stops
-  [  32.9 s] route standard
+  [   0.7 s] shoreline
+  [   6.5 s] graph 227316 nodes, 457636 edges
+  [   8.9 s] 91 possible stops
+  [  10.0 s] route standard
 standard                 14.5 km   0.2 h  coverage 500m 41%  1km 96%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  33.6 s] route coastal_paved_land
+  [  12.7 s] route coastal_paved_land
 coastal_paved_land       17.4 km   0.4 h  coverage 500m 90%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  34.2 s] route coastal_paved_ferry
+  [  15.1 s] route coastal_paved_ferry
 coastal_paved_ferry      17.4 km   0.4 h  coverage 500m 90%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
-  [  34.9 s] route coastal_gravel_land
+  [  18.0 s] route coastal_gravel_land
 coastal_gravel_land      17.4 km   0.4 h  coverage 500m 90%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  35.6 s] route coastal_gravel_ferry
+  [  20.5 s] route coastal_gravel_ferry
 coastal_gravel_ferry     17.4 km   0.4 h  coverage 500m 90%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [  36.2 s] route exploration
+  [  21.2 s] route exploration
 exploration              17.5 km   0.6 h  coverage 500m 93%  1km 100%  unpaved 1.6 km  ferries 0  unverified 2.5 km
 ok: window 25
 	Command being timed: "python engine/build_region.py window regions/spain-north/config.json work/spain-north 25"
-	User time (seconds): 37.87
-	System time (seconds): 0.37
-	Percent of CPU this job got: 101%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:37.57
+	User time (seconds): 22.90
+	System time (seconds): 0.46
+	Percent of CPU this job got: 103%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:22.67
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 858612
+	Maximum resident set size (kbytes): 949692
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 228508
-	Voluntary context switches: 158
-	Involuntary context switches: 392
+	Minor (reclaiming a frame) page faults: 258150
+	Voluntary context switches: 98
+	Involuntary context switches: 417
 	Swaps: 0
-	File system inputs: 952
-	File system outputs: 1480
+	File system inputs: 3120
+	File system outputs: 2328
 	Socket messages sent: 0
 	Socket messages received: 0
 	Signals delivered: 0
@@ -1219,40 +1336,40 @@ exit 0
 == window 26: Foz to Ribadeo
   [   0.0 s] loaded 21034 ways
   7 km² of water behind road bridges does not count as sea
-  [  41.6 s] shoreline
-  [  48.3 s] graph 279919 nodes, 563574 edges
-  [  51.4 s] 146 possible stops
-  [  52.1 s] route standard
+  [   0.9 s] shoreline
+  [   6.7 s] graph 279919 nodes, 563574 edges
+  [   9.7 s] 146 possible stops
+  [  10.5 s] route standard
 standard                 27.5 km   0.3 h  coverage 500m 1%  1km 5%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  53.1 s] route coastal_paved_land
+  [  12.2 s] route coastal_paved_land
 coastal_paved_land       34.6 km   0.8 h  coverage 500m 92%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  54.0 s] route coastal_paved_ferry
+  [  13.3 s] route coastal_paved_ferry
 coastal_paved_ferry      34.6 km   0.8 h  coverage 500m 92%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
-  [  54.9 s] route coastal_gravel_land
+  [  14.3 s] route coastal_gravel_land
 coastal_gravel_land      35.2 km   0.8 h  coverage 500m 97%  1km 100%  unpaved 0.6 km  ferries 0  unverified 0.0 km
-  [  55.9 s] route coastal_gravel_ferry
+  [  15.4 s] route coastal_gravel_ferry
 coastal_gravel_ferry     35.2 km   0.8 h  coverage 500m 97%  1km 100%  unpaved 0.6 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [  57.7 s] route exploration
+  [  17.2 s] route exploration
 exploration              34.9 km   1.6 h  coverage 500m 97%  1km 100%  unpaved 8.1 km  ferries 0  unverified 9.1 km
 ok: window 26
 	Command being timed: "python engine/build_region.py window regions/spain-north/config.json work/spain-north 26"
-	User time (seconds): 59.09
+	User time (seconds): 18.54
 	System time (seconds): 0.49
-	Percent of CPU this job got: 100%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:59.12
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:18.67
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 1448808
+	Maximum resident set size (kbytes): 1472896
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 379457
-	Voluntary context switches: 95
-	Involuntary context switches: 454
+	Minor (reclaiming a frame) page faults: 382625
+	Voluntary context switches: 222
+	Involuntary context switches: 270
 	Swaps: 0
-	File system inputs: 944
-	File system outputs: 2824
+	File system inputs: 3328
+	File system outputs: 3664
 	Socket messages sent: 0
 	Socket messages received: 0
 	Signals delivered: 0
@@ -1263,40 +1380,46 @@ exit 0
 == window 27: Ribadeo to Luarca
   [   0.0 s] loaded 19499 ways
   7 km² of water behind road bridges does not count as sea
-  [  74.0 s] shoreline
-  [  82.6 s] graph 318122 nodes, 640897 edges
-  [  86.7 s] 163 possible stops
-  [  88.5 s] route standard
+  [   2.0 s] shoreline
+  [  10.3 s] graph 318122 nodes, 640897 edges
+  [  15.1 s] 163 possible stops
+  [  17.0 s] route standard
 standard                 46.7 km   0.5 h  coverage 500m 2%  1km 4%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  90.1 s] route coastal_paved_land
-coastal_paved_land       70.6 km   1.6 h  coverage 500m 26%  1km 77%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  92.1 s] route coastal_paved_ferry
-coastal_paved_ferry      70.6 km   1.6 h  coverage 500m 26%  1km 77%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
-  [  93.7 s] route coastal_gravel_land
-coastal_gravel_land      72.2 km   1.8 h  coverage 500m 29%  1km 79%  unpaved 1.8 km  ferries 0  unverified 0.0 km
-  [  95.2 s] route coastal_gravel_ferry
-coastal_gravel_ferry     72.2 km   1.8 h  coverage 500m 29%  1km 79%  unpaved 1.8 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [  97.2 s] route exploration
+  coastal_paved_land: took in a stretch by the sea near (43.5570891, -6.7652182) (+2.8 km, 1.5 km more by the sea)
+  [  20.2 s] route coastal_paved_land
+coastal_paved_land       73.3 km   1.6 h  coverage 500m 28%  1km 83%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: took in a stretch by the sea near (43.5570891, -6.7652182) (+2.8 km, 1.5 km more by the sea)
+  [  22.5 s] route coastal_paved_ferry
+coastal_paved_ferry      73.3 km   1.6 h  coverage 500m 28%  1km 83%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: took in a stretch by the sea near (43.555691, -7.024513) (+2.6 km, 2.6 km more by the sea)
+  coastal_gravel_land: took in a stretch by the sea near (43.5570891, -6.7652182) (+2.8 km, 1.5 km more by the sea)
+  [  25.1 s] route coastal_gravel_land
+coastal_gravel_land      77.5 km   2.2 h  coverage 500m 35%  1km 86%  unpaved 4.9 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: took in a stretch by the sea near (43.555691, -7.024513) (+2.6 km, 2.6 km more by the sea)
+  coastal_gravel_ferry: took in a stretch by the sea near (43.5570891, -6.7652182) (+2.8 km, 1.5 km more by the sea)
+  [  27.7 s] route coastal_gravel_ferry
+coastal_gravel_ferry     77.5 km   2.2 h  coverage 500m 35%  1km 86%  unpaved 4.9 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  29.6 s] route exploration
 exploration              79.9 km   4.2 h  coverage 500m 51%  1km 94%  unpaved 26.1 km  ferries 0  unverified 20.9 km
 ok: window 27
 	Command being timed: "python engine/build_region.py window regions/spain-north/config.json work/spain-north 27"
-	User time (seconds): 98.52
-	System time (seconds): 1.05
-	Percent of CPU this job got: 100%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:39.01
+	User time (seconds): 31.16
+	System time (seconds): 1.24
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:31.62
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 1491480
+	Maximum resident set size (kbytes): 1514916
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 505152
-	Voluntary context switches: 123
-	Involuntary context switches: 763
+	Minor (reclaiming a frame) page faults: 546819
+	Voluntary context switches: 208
+	Involuntary context switches: 315
 	Swaps: 0
-	File system inputs: 952
-	File system outputs: 3496
+	File system inputs: 3120
+	File system outputs: 4432
 	Socket messages sent: 0
 	Socket messages received: 0
 	Signals delivered: 0
@@ -1306,40 +1429,44 @@ exit 0
 ##### work/spain-north/28/out/log.txt
 == window 28: Luarca to Cudillero
   [   0.0 s] loaded 16993 ways
-  [  31.4 s] shoreline
-  [  38.0 s] graph 245653 nodes, 488928 edges
-  [  41.2 s] 103 possible stops
-  [  42.3 s] route standard
+  [   0.5 s] shoreline
+  [   5.5 s] graph 245653 nodes, 488928 edges
+  [   8.5 s] 103 possible stops
+  [   9.4 s] route standard
 standard                 37.3 km   0.4 h  coverage 500m 1%  1km 13%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  43.4 s] route coastal_paved_land
-coastal_paved_land       57.6 km   1.1 h  coverage 500m 12%  1km 54%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  44.4 s] route coastal_paved_ferry
-coastal_paved_ferry      57.6 km   1.1 h  coverage 500m 12%  1km 54%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
-  [  45.4 s] route coastal_gravel_land
-coastal_gravel_land      59.3 km   1.3 h  coverage 500m 14%  1km 59%  unpaved 2.3 km  ferries 0  unverified 0.0 km
-  [  46.5 s] route coastal_gravel_ferry
-coastal_gravel_ferry     59.3 km   1.3 h  coverage 500m 14%  1km 59%  unpaved 2.3 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [  47.6 s] route exploration
+  coastal_paved_land: took in a stretch by the sea near (43.5700851, -6.194701499999999) (+2.9 km, 1.6 km more by the sea)
+  [  12.1 s] route coastal_paved_land
+coastal_paved_land       60.5 km   1.1 h  coverage 500m 15%  1km 59%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: took in a stretch by the sea near (43.5700851, -6.194701499999999) (+2.9 km, 1.6 km more by the sea)
+  [  14.6 s] route coastal_paved_ferry
+coastal_paved_ferry      60.5 km   1.1 h  coverage 500m 15%  1km 59%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: took in a stretch by the sea near (43.5700851, -6.194701499999999) (+2.9 km, 1.6 km more by the sea)
+  [  16.9 s] route coastal_gravel_land
+coastal_gravel_land      62.2 km   1.4 h  coverage 500m 17%  1km 64%  unpaved 2.3 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: took in a stretch by the sea near (43.5700851, -6.194701499999999) (+2.9 km, 1.6 km more by the sea)
+  [  19.8 s] route coastal_gravel_ferry
+coastal_gravel_ferry     62.2 km   1.4 h  coverage 500m 17%  1km 64%  unpaved 2.3 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  20.7 s] route exploration
 exploration              65.9 km   3.5 h  coverage 500m 32%  1km 72%  unpaved 22.5 km  ferries 0  unverified 20.0 km
 ok: window 28
 	Command being timed: "python engine/build_region.py window regions/spain-north/config.json work/spain-north 28"
-	User time (seconds): 49.15
-	System time (seconds): 0.62
-	Percent of CPU this job got: 101%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:49.09
+	User time (seconds): 22.06
+	System time (seconds): 0.66
+	Percent of CPU this job got: 103%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:22.06
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 1019300
+	Maximum resident set size (kbytes): 1041284
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 352986
-	Voluntary context switches: 59
-	Involuntary context switches: 804
+	Minor (reclaiming a frame) page faults: 381485
+	Voluntary context switches: 201
+	Involuntary context switches: 457
 	Swaps: 0
-	File system inputs: 952
-	File system outputs: 3144
+	File system inputs: 3120
+	File system outputs: 4096
 	Socket messages sent: 0
 	Socket messages received: 0
 	Signals delivered: 0
@@ -1349,40 +1476,44 @@ exit 0
 ##### work/spain-north/29/out/log.txt
 == window 29: Cudillero to Avilés
   [   0.0 s] loaded 35312 ways
-  [  26.9 s] shoreline
-  [  32.7 s] graph 254861 nodes, 489379 edges
-  [  37.8 s] 136 possible stops
-  [  38.8 s] route standard
+  [   0.7 s] shoreline
+  [   5.7 s] graph 254861 nodes, 489379 edges
+  [   9.6 s] 136 possible stops
+  [  10.5 s] route standard
 standard                 26.4 km   0.3 h  coverage 500m 2%  1km 6%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  39.8 s] route coastal_paved_land
-coastal_paved_land       36.2 km   0.8 h  coverage 500m 31%  1km 68%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  40.7 s] route coastal_paved_ferry
-coastal_paved_ferry      36.2 km   0.8 h  coverage 500m 31%  1km 68%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
-  [  41.6 s] route coastal_gravel_land
-coastal_gravel_land      36.2 km   0.8 h  coverage 500m 31%  1km 68%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  42.5 s] route coastal_gravel_ferry
-coastal_gravel_ferry     36.2 km   0.8 h  coverage 500m 31%  1km 68%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [  43.5 s] route exploration
+  coastal_paved_land: took in a stretch by the sea near (43.57118299999999, -5.9571687) (+2.8 km, 2.8 km more by the sea)
+  [  13.2 s] route coastal_paved_land
+coastal_paved_land       39.0 km   0.9 h  coverage 500m 34%  1km 69%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: took in a stretch by the sea near (43.57118299999999, -5.9571687) (+2.8 km, 2.8 km more by the sea)
+  [  14.8 s] route coastal_paved_ferry
+coastal_paved_ferry      39.0 km   0.9 h  coverage 500m 34%  1km 69%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: took in a stretch by the sea near (43.57118299999999, -5.9571687) (+2.8 km, 2.8 km more by the sea)
+  [  16.9 s] route coastal_gravel_land
+coastal_gravel_land      39.0 km   0.9 h  coverage 500m 34%  1km 69%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: took in a stretch by the sea near (43.57118299999999, -5.9571687) (+2.8 km, 2.8 km more by the sea)
+  [  18.8 s] route coastal_gravel_ferry
+coastal_gravel_ferry     39.0 km   0.9 h  coverage 500m 34%  1km 69%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  19.7 s] route exploration
 exploration              35.3 km   0.9 h  coverage 500m 31%  1km 66%  unpaved 0.8 km  ferries 0  unverified 0.8 km
 ok: window 29
 	Command being timed: "python engine/build_region.py window regions/spain-north/config.json work/spain-north 29"
-	User time (seconds): 45.07
-	System time (seconds): 0.56
+	User time (seconds): 21.08
+	System time (seconds): 0.43
 	Percent of CPU this job got: 101%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:45.10
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:21.15
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 1239704
+	Maximum resident set size (kbytes): 1263164
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 333569
-	Voluntary context switches: 190
-	Involuntary context switches: 436
+	Minor (reclaiming a frame) page faults: 336816
+	Voluntary context switches: 158
+	Involuntary context switches: 316
 	Swaps: 0
-	File system inputs: 952
-	File system outputs: 2376
+	File system inputs: 3328
+	File system outputs: 3296
 	Socket messages sent: 0
 	Socket messages received: 0
 	Signals delivered: 0
@@ -1392,40 +1523,48 @@ exit 0
 ##### work/spain-north/30/out/log.txt
 == window 30: Avilés to Gijón
   [   0.0 s] loaded 37998 ways
-  [  20.2 s] shoreline
-  [  25.1 s] graph 215862 nodes, 412217 edges
-  [  28.6 s] 88 possible stops
-  [  29.7 s] route standard
+  [   0.6 s] shoreline
+  [   5.8 s] graph 215862 nodes, 412217 edges
+  [   9.7 s] 88 possible stops
+  [  10.9 s] route standard
 standard                 26.9 km   0.3 h  coverage 500m 2%  1km 5%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  31.1 s] route coastal_paved_land
-coastal_paved_land       45.6 km   1.0 h  coverage 500m 21%  1km 55%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  32.1 s] route coastal_paved_ferry
-coastal_paved_ferry      45.6 km   1.0 h  coverage 500m 21%  1km 55%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
-  [  33.0 s] route coastal_gravel_land
-coastal_gravel_land      46.0 km   1.0 h  coverage 500m 23%  1km 55%  unpaved 0.2 km  ferries 0  unverified 0.0 km
-  [  34.0 s] route coastal_gravel_ferry
-coastal_gravel_ferry     46.0 km   1.0 h  coverage 500m 23%  1km 55%  unpaved 0.2 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [  35.1 s] route exploration
+  coastal_paved_land: took in a stretch by the sea near (43.619178600000005, -5.7890123) (+4.4 km, 4.1 km more by the sea)
+  coastal_paved_land: took in a stretch by the sea near (43.5959492, -5.9269075) (+2.5 km, 1.8 km more by the sea)
+  [  68.2 s] route coastal_paved_land
+coastal_paved_land       52.5 km   1.2 h  coverage 500m 26%  1km 62%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: took in a stretch by the sea near (43.619178600000005, -5.7890123) (+4.4 km, 4.1 km more by the sea)
+  coastal_paved_ferry: took in a stretch by the sea near (43.5959492, -5.9269075) (+2.5 km, 1.8 km more by the sea)
+  [ 120.9 s] route coastal_paved_ferry
+coastal_paved_ferry      52.5 km   1.2 h  coverage 500m 26%  1km 62%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: took in a stretch by the sea near (43.619178600000005, -5.7890123) (+4.4 km, 4.1 km more by the sea)
+  coastal_gravel_land: took in a stretch by the sea near (43.596094599999994, -5.926913899999998) (+2.5 km, 1.8 km more by the sea)
+  [ 176.0 s] route coastal_gravel_land
+coastal_gravel_land      52.9 km   1.2 h  coverage 500m 27%  1km 62%  unpaved 0.2 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: took in a stretch by the sea near (43.619178600000005, -5.7890123) (+4.4 km, 4.1 km more by the sea)
+  coastal_gravel_ferry: took in a stretch by the sea near (43.596094599999994, -5.926913899999998) (+2.5 km, 1.8 km more by the sea)
+  [ 230.5 s] route coastal_gravel_ferry
+coastal_gravel_ferry     52.9 km   1.2 h  coverage 500m 27%  1km 62%  unpaved 0.2 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [ 231.7 s] route exploration
 exploration              48.8 km   1.8 h  coverage 500m 31%  1km 61%  unpaved 6.9 km  ferries 0  unverified 6.7 km
 ok: window 30
 	Command being timed: "python engine/build_region.py window regions/spain-north/config.json work/spain-north 30"
-	User time (seconds): 36.27
-	System time (seconds): 0.68
-	Percent of CPU this job got: 101%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:36.58
+	User time (seconds): 225.07
+	System time (seconds): 4.46
+	Percent of CPU this job got: 98%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 3:53.47
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 1093900
+	Maximum resident set size (kbytes): 1261788
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 406673
-	Voluntary context switches: 117
-	Involuntary context switches: 512
+	Minor (reclaiming a frame) page faults: 2559442
+	Voluntary context switches: 957
+	Involuntary context switches: 1678
 	Swaps: 0
-	File system inputs: 952
-	File system outputs: 3152
+	File system inputs: 3120
+	File system outputs: 4392
 	Socket messages sent: 0
 	Socket messages received: 0
 	Signals delivered: 0
@@ -1435,40 +1574,40 @@ exit 0
 ##### work/spain-north/31/out/log.txt
 == window 31: Gijón to Villaviciosa
   [   0.0 s] loaded 57255 ways
-  [  19.2 s] shoreline
-  [  29.7 s] graph 359552 nodes, 689053 edges
-  [  37.4 s] 150 possible stops
-  [  39.5 s] route standard
+  [   0.6 s] shoreline
+  [   9.0 s] graph 359552 nodes, 689053 edges
+  [  16.5 s] 150 possible stops
+  [  18.3 s] route standard
 standard                 26.7 km   0.3 h  coverage 500m 2%  1km 5%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  41.5 s] route coastal_paved_land
+  [  21.0 s] route coastal_paved_land
 coastal_paved_land       47.3 km   1.0 h  coverage 500m 30%  1km 61%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  43.5 s] route coastal_paved_ferry
+  [  23.3 s] route coastal_paved_ferry
 coastal_paved_ferry      47.3 km   1.0 h  coverage 500m 30%  1km 61%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
-  [  45.4 s] route coastal_gravel_land
+  [  25.5 s] route coastal_gravel_land
 coastal_gravel_land      48.4 km   1.1 h  coverage 500m 31%  1km 66%  unpaved 0.5 km  ferries 0  unverified 0.0 km
-  [  47.4 s] route coastal_gravel_ferry
+  [  27.9 s] route coastal_gravel_ferry
 coastal_gravel_ferry     48.4 km   1.1 h  coverage 500m 31%  1km 66%  unpaved 0.5 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [  49.7 s] route exploration
+  [  29.8 s] route exploration
 exploration              33.4 km   0.9 h  coverage 500m 25%  1km 48%  unpaved 1.7 km  ferries 0  unverified 2.4 km
 ok: window 31
 	Command being timed: "python engine/build_region.py window regions/spain-north/config.json work/spain-north 31"
-	User time (seconds): 51.25
-	System time (seconds): 1.39
-	Percent of CPU this job got: 100%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:52.21
+	User time (seconds): 31.71
+	System time (seconds): 1.16
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:32.06
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 1873360
+	Maximum resident set size (kbytes): 1897296
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 674952
-	Voluntary context switches: 263
-	Involuntary context switches: 448
+	Minor (reclaiming a frame) page faults: 687840
+	Voluntary context switches: 264
+	Involuntary context switches: 454
 	Swaps: 0
-	File system inputs: 952
-	File system outputs: 2608
+	File system inputs: 3120
+	File system outputs: 3464
 	Socket messages sent: 0
 	Socket messages received: 0
 	Signals delivered: 0
@@ -1478,40 +1617,40 @@ exit 0
 ##### work/spain-north/32/out/log.txt
 == window 32: Villaviciosa to Ribadesella
   [   0.0 s] loaded 23760 ways
-  [   9.2 s] shoreline
-  [  16.8 s] graph 285991 nodes, 570406 edges
-  [  20.6 s] 122 possible stops
-  [  21.9 s] route standard
+  [   0.2 s] shoreline
+  [   5.9 s] graph 285991 nodes, 570406 edges
+  [   9.3 s] 122 possible stops
+  [  10.3 s] route standard
 standard                 37.8 km   0.4 h  coverage 500m 6%  1km 29%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  23.0 s] route coastal_paved_land
+  [  18.4 s] route coastal_paved_land
 coastal_paved_land       49.4 km   1.0 h  coverage 500m 35%  1km 76%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  24.0 s] route coastal_paved_ferry
+  [  26.3 s] route coastal_paved_ferry
 coastal_paved_ferry      49.4 km   1.0 h  coverage 500m 35%  1km 76%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
-  [  25.1 s] route coastal_gravel_land
+  [  34.5 s] route coastal_gravel_land
 coastal_gravel_land      49.3 km   1.3 h  coverage 500m 39%  1km 80%  unpaved 2.7 km  ferries 0  unverified 0.0 km
-  [  26.1 s] route coastal_gravel_ferry
+  [  42.7 s] route coastal_gravel_ferry
 coastal_gravel_ferry     49.3 km   1.3 h  coverage 500m 39%  1km 80%  unpaved 2.7 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [  27.2 s] route exploration
+  [  43.6 s] route exploration
 exploration              49.2 km   2.0 h  coverage 500m 48%  1km 87%  unpaved 10.1 km  ferries 0  unverified 5.8 km
 ok: window 32
 	Command being timed: "python engine/build_region.py window regions/spain-north/config.json work/spain-north 32"
-	User time (seconds): 28.74
-	System time (seconds): 0.56
+	User time (seconds): 44.51
+	System time (seconds): 1.19
 	Percent of CPU this job got: 101%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:28.87
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:45.14
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 1191864
+	Maximum resident set size (kbytes): 1688280
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 352533
-	Voluntary context switches: 112
-	Involuntary context switches: 459
+	Minor (reclaiming a frame) page faults: 766244
+	Voluntary context switches: 278
+	Involuntary context switches: 719
 	Swaps: 0
-	File system inputs: 952
-	File system outputs: 2736
+	File system inputs: 3120
+	File system outputs: 3592
 	Socket messages sent: 0
 	Socket messages received: 0
 	Signals delivered: 0
@@ -1521,40 +1660,40 @@ exit 0
 ##### work/spain-north/33/out/log.txt
 == window 33: Ribadesella to Llanes
   [   0.0 s] loaded 15389 ways
-  [  20.2 s] shoreline
-  [  24.2 s] graph 184796 nodes, 368636 edges
-  [  26.4 s] 98 possible stops
-  [  27.0 s] route standard
+  [   0.5 s] shoreline
+  [   3.9 s] graph 184796 nodes, 368636 edges
+  [   6.0 s] 98 possible stops
+  [   6.5 s] route standard
 standard                 31.4 km   0.3 h  coverage 500m 7%  1km 19%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  27.5 s] route coastal_paved_land
+  [   7.6 s] route coastal_paved_land
 coastal_paved_land       36.6 km   0.8 h  coverage 500m 18%  1km 67%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  28.1 s] route coastal_paved_ferry
+  [   8.2 s] route coastal_paved_ferry
 coastal_paved_ferry      36.6 km   0.8 h  coverage 500m 18%  1km 67%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
-  [  28.7 s] route coastal_gravel_land
+  [   8.9 s] route coastal_gravel_land
 coastal_gravel_land      36.3 km   0.8 h  coverage 500m 18%  1km 67%  unpaved 0.7 km  ferries 0  unverified 0.0 km
-  [  29.2 s] route coastal_gravel_ferry
+  [   9.6 s] route coastal_gravel_ferry
 coastal_gravel_ferry     36.3 km   0.8 h  coverage 500m 18%  1km 67%  unpaved 0.7 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [  29.9 s] route exploration
+  [  10.2 s] route exploration
 exploration              38.9 km   2.1 h  coverage 500m 44%  1km 90%  unpaved 13.5 km  ferries 0  unverified 10.9 km
 ok: window 33
 	Command being timed: "python engine/build_region.py window regions/spain-north/config.json work/spain-north 33"
-	User time (seconds): 31.21
-	System time (seconds): 0.32
-	Percent of CPU this job got: 101%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:31.02
+	User time (seconds): 11.58
+	System time (seconds): 0.33
+	Percent of CPU this job got: 104%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:11.36
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 880396
+	Maximum resident set size (kbytes): 903548
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 232178
-	Voluntary context switches: 58
-	Involuntary context switches: 350
+	Minor (reclaiming a frame) page faults: 236309
+	Voluntary context switches: 73
+	Involuntary context switches: 223
 	Swaps: 0
-	File system inputs: 944
-	File system outputs: 2344
+	File system inputs: 3328
+	File system outputs: 3200
 	Socket messages sent: 0
 	Socket messages received: 0
 	Signals delivered: 0
@@ -1564,40 +1703,40 @@ exit 0
 ##### work/spain-north/34/out/log.txt
 == window 34: Llanes to San Vicente de la Barquera
   [   0.0 s] loaded 18399 ways
-  [  62.1 s] shoreline
-  [  67.3 s] graph 234606 nodes, 464975 edges
-  [  69.5 s] 87 possible stops
-  [  70.3 s] route standard
+  [   1.7 s] shoreline
+  [   6.4 s] graph 234606 nodes, 464975 edges
+  [   9.1 s] 87 possible stops
+  [  10.0 s] route standard
 standard                 34.5 km   0.4 h  coverage 500m 7%  1km 31%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  71.2 s] route coastal_paved_land
+  [  11.8 s] route coastal_paved_land
 coastal_paved_land       45.7 km   0.9 h  coverage 500m 18%  1km 64%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  72.1 s] route coastal_paved_ferry
+  [  13.3 s] route coastal_paved_ferry
 coastal_paved_ferry      45.7 km   0.9 h  coverage 500m 18%  1km 64%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
-  [  73.0 s] route coastal_gravel_land
+  [  14.8 s] route coastal_gravel_land
 coastal_gravel_land      46.2 km   1.2 h  coverage 500m 22%  1km 65%  unpaved 3.4 km  ferries 0  unverified 0.0 km
-  [  73.9 s] route coastal_gravel_ferry
+  [  16.7 s] route coastal_gravel_ferry
 coastal_gravel_ferry     46.2 km   1.2 h  coverage 500m 22%  1km 65%  unpaved 3.4 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [  75.2 s] route exploration
+  [  18.1 s] route exploration
 exploration              49.9 km   2.3 h  coverage 500m 28%  1km 81%  unpaved 13.1 km  ferries 0  unverified 10.3 km
 ok: window 34
 	Command being timed: "python engine/build_region.py window regions/spain-north/config.json work/spain-north 34"
-	User time (seconds): 76.21
-	System time (seconds): 0.71
-	Percent of CPU this job got: 100%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:16.52
+	User time (seconds): 19.31
+	System time (seconds): 0.99
+	Percent of CPU this job got: 103%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:19.59
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 1271100
+	Maximum resident set size (kbytes): 1294656
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 560743
-	Voluntary context switches: 355
-	Involuntary context switches: 493
+	Minor (reclaiming a frame) page faults: 571804
+	Voluntary context switches: 173
+	Involuntary context switches: 665
 	Swaps: 0
-	File system inputs: 944
-	File system outputs: 3096
+	File system inputs: 3120
+	File system outputs: 3936
 	Socket messages sent: 0
 	Socket messages received: 0
 	Signals delivered: 0
@@ -1607,40 +1746,40 @@ exit 0
 ##### work/spain-north/35/out/log.txt
 == window 35: San Vicente de la Barquera to Comillas
   [   0.0 s] loaded 13870 ways
-  [  28.8 s] shoreline
-  [  33.1 s] graph 179942 nodes, 353800 edges
-  [  34.9 s] 57 possible stops
-  [  35.6 s] route standard
+  [   1.0 s] shoreline
+  [   4.3 s] graph 179942 nodes, 353800 edges
+  [   6.5 s] 57 possible stops
+  [   6.9 s] route standard
 standard                 11.1 km   0.1 h  coverage 500m 1%  1km 39%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  36.1 s] route coastal_paved_land
+  [   7.8 s] route coastal_paved_land
 coastal_paved_land       13.7 km   0.2 h  coverage 500m 56%  1km 86%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  36.7 s] route coastal_paved_ferry
+  [   8.4 s] route coastal_paved_ferry
 coastal_paved_ferry      13.7 km   0.2 h  coverage 500m 56%  1km 86%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
-  [  37.2 s] route coastal_gravel_land
+  [   8.9 s] route coastal_gravel_land
 coastal_gravel_land      13.7 km   0.2 h  coverage 500m 56%  1km 86%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  37.8 s] route coastal_gravel_ferry
+  [   9.4 s] route coastal_gravel_ferry
 coastal_gravel_ferry     13.7 km   0.2 h  coverage 500m 56%  1km 86%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [  38.6 s] route exploration
+  [   9.8 s] route exploration
 exploration              13.7 km   0.2 h  coverage 500m 56%  1km 86%  unpaved 0.0 km  ferries 0  unverified 0.0 km
 ok: window 35
 	Command being timed: "python engine/build_region.py window regions/spain-north/config.json work/spain-north 35"
-	User time (seconds): 39.87
-	System time (seconds): 0.44
-	Percent of CPU this job got: 101%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:39.86
+	User time (seconds): 11.27
+	System time (seconds): 0.38
+	Percent of CPU this job got: 105%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:11.03
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 750748
+	Maximum resident set size (kbytes): 774668
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 226749
-	Voluntary context switches: 40
-	Involuntary context switches: 332
+	Minor (reclaiming a frame) page faults: 202271
+	Voluntary context switches: 105
+	Involuntary context switches: 351
 	Swaps: 0
-	File system inputs: 952
-	File system outputs: 1512
+	File system inputs: 3120
+	File system outputs: 2360
 	Socket messages sent: 0
 	Socket messages received: 0
 	Signals delivered: 0
@@ -1650,40 +1789,40 @@ exit 0
 ##### work/spain-north/36/out/log.txt
 == window 36: Comillas to Suances
   [   0.0 s] loaded 44802 ways
-  [  62.6 s] shoreline
-  [  74.1 s] graph 364691 nodes, 698154 edges
-  [  82.3 s] 136 possible stops
-  [  84.6 s] route standard
+  [   2.3 s] shoreline
+  [  11.1 s] graph 364691 nodes, 698154 edges
+  [  18.8 s] 136 possible stops
+  [  20.8 s] route standard
 standard                 25.3 km   0.4 h  coverage 500m 8%  1km 41%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  86.1 s] route coastal_paved_land
+  [  22.9 s] route coastal_paved_land
 coastal_paved_land       30.7 km   0.7 h  coverage 500m 32%  1km 72%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  87.6 s] route coastal_paved_ferry
+  [  24.6 s] route coastal_paved_ferry
 coastal_paved_ferry      30.7 km   0.7 h  coverage 500m 32%  1km 72%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
-  [  89.1 s] route coastal_gravel_land
+  [  26.2 s] route coastal_gravel_land
 coastal_gravel_land      32.2 km   0.8 h  coverage 500m 43%  1km 75%  unpaved 2.8 km  ferries 0  unverified 0.0 km
-  [  90.6 s] route coastal_gravel_ferry
+  [  27.9 s] route coastal_gravel_ferry
 coastal_gravel_ferry     32.2 km   0.8 h  coverage 500m 43%  1km 75%  unpaved 2.8 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [  92.1 s] route exploration
+  [  29.2 s] route exploration
 exploration              33.4 km   1.7 h  coverage 500m 65%  1km 94%  unpaved 11.5 km  ferries 0  unverified 9.5 km
 ok: window 36
 	Command being timed: "python engine/build_region.py window regions/spain-north/config.json work/spain-north 36"
-	User time (seconds): 93.86
-	System time (seconds): 1.21
-	Percent of CPU this job got: 100%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:34.81
+	User time (seconds): 31.11
+	System time (seconds): 1.14
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:31.56
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 2187020
+	Maximum resident set size (kbytes): 2189092
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 590385
-	Voluntary context switches: 128
-	Involuntary context switches: 663
+	Minor (reclaiming a frame) page faults: 594507
+	Voluntary context switches: 308
+	Involuntary context switches: 337
 	Swaps: 0
-	File system inputs: 952
-	File system outputs: 2736
+	File system inputs: 3120
+	File system outputs: 3584
 	Socket messages sent: 0
 	Socket messages received: 0
 	Signals delivered: 0
@@ -1693,7 +1832,7 @@ exit 0
 ##### work/spain-north/37/out/log.txt
 == window 37: Suances to Santander
   [   0.0 s] loaded 65257 ways
-  [  62.1 s] shoreline
+  [   2.0 s] shoreline
   ferry Santander - Pedreña - Somo: not for motor vehicles
   ferry Portsmouth - Santander: motor vehicles, 12 boarding points
   ferry Santander - Pedreña - Somo: not for motor vehicles
@@ -1701,39 +1840,43 @@ exit 0
   ferry Plymouth (UK) - Santander (E): motor vehicles, 12 boarding points
   ferry Santander - Pedreña - Somo: not for motor vehicles
   ferry Santander - Pedreña - Somo: not for motor vehicles
-  [  74.5 s] graph 402803 nodes, 760278 edges
-  [  85.6 s] 154 possible stops
-  [  88.8 s] route standard
+  [  12.6 s] graph 402803 nodes, 760278 edges
+  [  23.0 s] 154 possible stops
+  [  25.8 s] route standard
 standard                 31.1 km   0.3 h  coverage 500m 2%  1km 5%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  94.0 s] route coastal_paved_land
-coastal_paved_land       54.7 km   1.3 h  coverage 500m 33%  1km 56%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  97.4 s] route coastal_paved_ferry
-coastal_paved_ferry      54.7 km   1.3 h  coverage 500m 33%  1km 56%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
-  [ 100.8 s] route coastal_gravel_land
-coastal_gravel_land      54.7 km   1.3 h  coverage 500m 33%  1km 56%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [ 104.3 s] route coastal_gravel_ferry
-coastal_gravel_ferry     54.7 km   1.3 h  coverage 500m 33%  1km 56%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [ 109.0 s] route exploration
+  coastal_paved_land: took in a stretch by the sea near (43.491041300000006, -3.8013611) (+2.6 km, 1.7 km more by the sea)
+  [  93.8 s] route coastal_paved_land
+coastal_paved_land       57.3 km   1.4 h  coverage 500m 37%  1km 63%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: took in a stretch by the sea near (43.491041300000006, -3.8013611) (+2.6 km, 1.7 km more by the sea)
+  [ 160.2 s] route coastal_paved_ferry
+coastal_paved_ferry      57.3 km   1.4 h  coverage 500m 37%  1km 63%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: took in a stretch by the sea near (43.491041300000006, -3.8013611) (+2.6 km, 1.7 km more by the sea)
+  [ 228.2 s] route coastal_gravel_land
+coastal_gravel_land      57.3 km   1.4 h  coverage 500m 37%  1km 63%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: took in a stretch by the sea near (43.491041300000006, -3.8013611) (+2.6 km, 1.7 km more by the sea)
+  [ 296.6 s] route coastal_gravel_ferry
+coastal_gravel_ferry     57.3 km   1.4 h  coverage 500m 37%  1km 63%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [ 300.7 s] route exploration
 exploration              61.8 km   2.3 h  coverage 500m 51%  1km 81%  unpaved 9.9 km  ferries 0  unverified 9.6 km
 ok: window 37
 	Command being timed: "python engine/build_region.py window regions/spain-north/config.json work/spain-north 37"
-	User time (seconds): 109.62
-	System time (seconds): 2.79
+	User time (seconds): 295.47
+	System time (seconds): 8.75
 	Percent of CPU this job got: 100%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:52.31
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 5:03.64
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 3402036
+	Maximum resident set size (kbytes): 3620764
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 1403749
-	Voluntary context switches: 639
-	Involuntary context switches: 888
+	Minor (reclaiming a frame) page faults: 5387474
+	Voluntary context switches: 1400
+	Involuntary context switches: 3422
 	Swaps: 0
-	File system inputs: 952
-	File system outputs: 4608
+	File system inputs: 3120
+	File system outputs: 5640
 	Socket messages sent: 0
 	Socket messages received: 0
 	Signals delivered: 0
@@ -1741,51 +1884,60 @@ ok: window 37
 	Exit status: 0
 exit 0
 ##### work/spain-north/38/out/log.txt
-== window 38: Santander to Santoña
-  [   0.0 s] loaded 64424 ways
-  [ 122.7 s] shoreline
   ferry Santander - Pedreña - Somo: not for motor vehicles
-  ferry Portsmouth - Santander: motor vehicles, 12 boarding points
-  ferry Santander - Pedreña - Somo: not for motor vehicles
-  ferry Santoña - Laredo: not for motor vehicles
-  ferry Santander - Playa de El Puntal: not for motor vehicles
-  ferry Plymouth (UK) - Santander (E): motor vehicles, 12 boarding points
-  ferry Ruta Tres Mares: not for motor vehicles
-  ferry Santander - Pedreña - Somo: not for motor vehicles
-  ferry Santander - Pedreña - Somo: not for motor vehicles
-  [ 136.0 s] graph 443965 nodes, 849276 edges
-  [ 146.1 s] 164 possible stops
-  [ 150.2 s] route standard
+  [  12.9 s] graph 443965 nodes, 849276 edges
+  [  21.5 s] 164 possible stops
+  [  24.6 s] route standard
 standard                 44.5 km   0.5 h  coverage 500m 3%  1km 8%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [ 153.1 s] route coastal_paved_land
-coastal_paved_land       63.1 km   1.5 h  coverage 500m 22%  1km 53%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [ 155.9 s] route coastal_paved_ferry
-coastal_paved_ferry      63.1 km   1.5 h  coverage 500m 22%  1km 53%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
-  [ 158.6 s] route coastal_gravel_land
-coastal_gravel_land      63.1 km   1.5 h  coverage 500m 22%  1km 53%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [ 161.4 s] route coastal_gravel_ferry
-coastal_gravel_ferry     63.1 km   1.5 h  coverage 500m 22%  1km 53%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [ 164.5 s] route exploration
+  coastal_paved_land: took in a stretch by the sea near (43.4699145, -3.7249668) (+2.7 km, 2.6 km more by the sea)
+  coastal_paved_land: took in a stretch by the sea near (43.49123809999999, -3.5217857) (+3.0 km, 2.5 km more by the sea)
+  coastal_paved_land: took in a stretch by the sea near (43.4399186, -3.4472069999999997) (+2.9 km, 1.9 km more by the sea)
+  coastal_paved_land: took in a stretch by the sea near (43.419390400000005, -3.8252981) (+3.9 km, 2.3 km more by the sea)
+  coastal_paved_land: took in a stretch by the sea near (43.50215979999999, -3.5432916) (+3.9 km, 1.6 km more by the sea)
+  [  99.7 s] route coastal_paved_land
+coastal_paved_land       79.5 km   2.0 h  coverage 500m 38%  1km 71%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: took in a stretch by the sea near (43.4699145, -3.7249668) (+2.7 km, 2.6 km more by the sea)
+  coastal_paved_ferry: took in a stretch by the sea near (43.49123809999999, -3.5217857) (+3.0 km, 2.5 km more by the sea)
+  coastal_paved_ferry: took in a stretch by the sea near (43.4399186, -3.4472069999999997) (+2.9 km, 1.9 km more by the sea)
+  coastal_paved_ferry: took in a stretch by the sea near (43.419390400000005, -3.8252981) (+3.9 km, 2.3 km more by the sea)
+  coastal_paved_ferry: took in a stretch by the sea near (43.50215979999999, -3.5432916) (+3.9 km, 1.6 km more by the sea)
+  [ 173.1 s] route coastal_paved_ferry
+coastal_paved_ferry      79.5 km   2.0 h  coverage 500m 38%  1km 71%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: took in a stretch by the sea near (43.4699145, -3.7249668) (+2.7 km, 2.6 km more by the sea)
+  coastal_gravel_land: took in a stretch by the sea near (43.49123809999999, -3.5217857) (+3.0 km, 2.5 km more by the sea)
+  coastal_gravel_land: took in a stretch by the sea near (43.4399186, -3.4472069999999997) (+2.9 km, 1.9 km more by the sea)
+  coastal_gravel_land: took in a stretch by the sea near (43.419390400000005, -3.8252981) (+3.9 km, 2.3 km more by the sea)
+  coastal_gravel_land: took in a stretch by the sea near (43.50215979999999, -3.5432916) (+3.9 km, 1.6 km more by the sea)
+  [ 246.1 s] route coastal_gravel_land
+coastal_gravel_land      79.5 km   2.0 h  coverage 500m 38%  1km 71%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: took in a stretch by the sea near (43.4699145, -3.7249668) (+2.7 km, 2.6 km more by the sea)
+  coastal_gravel_ferry: took in a stretch by the sea near (43.49123809999999, -3.5217857) (+3.0 km, 2.5 km more by the sea)
+  coastal_gravel_ferry: took in a stretch by the sea near (43.4399186, -3.4472069999999997) (+2.9 km, 1.9 km more by the sea)
+  coastal_gravel_ferry: took in a stretch by the sea near (43.419390400000005, -3.8252981) (+3.9 km, 2.3 km more by the sea)
+  coastal_gravel_ferry: took in a stretch by the sea near (43.50215979999999, -3.5432916) (+3.9 km, 1.6 km more by the sea)
+  [ 320.6 s] route coastal_gravel_ferry
+coastal_gravel_ferry     79.5 km   2.0 h  coverage 500m 38%  1km 71%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [ 322.8 s] route exploration
 exploration              63.7 km   1.9 h  coverage 500m 28%  1km 55%  unpaved 4.9 km  ferries 0  unverified 5.1 km
 ok: window 38
 	Command being timed: "python engine/build_region.py window regions/spain-north/config.json work/spain-north 38"
-	User time (seconds): 165.76
-	System time (seconds): 2.36
-	Percent of CPU this job got: 100%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:47.81
+	User time (seconds): 317.80
+	System time (seconds): 7.51
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 5:25.53
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 2946520
+	Maximum resident set size (kbytes): 3225988
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 1135731
-	Voluntary context switches: 327
-	Involuntary context switches: 1686
+	Minor (reclaiming a frame) page faults: 6011094
+	Voluntary context switches: 1318
+	Involuntary context switches: 1902
 	Swaps: 0
-	File system inputs: 952
-	File system outputs: 5368
+	File system inputs: 3328
+	File system outputs: 7096
 	Socket messages sent: 0
 	Socket messages received: 0
 	Signals delivered: 0
@@ -1795,42 +1947,50 @@ exit 0
 ##### work/spain-north/39/out/log.txt
 == window 39: Santoña to Laredo
   [   0.0 s] loaded 21825 ways
-  [  28.6 s] shoreline
+  [   1.7 s] shoreline
   ferry Santoña - Laredo: not for motor vehicles
   ferry Ruta Tres Mares: not for motor vehicles
-  [  33.7 s] graph 225289 nodes, 441009 edges
-  [  36.7 s] 75 possible stops
-  [  37.5 s] route standard
+  [   7.3 s] graph 225289 nodes, 441009 edges
+  [  11.0 s] 75 possible stops
+  [  12.0 s] route standard
 standard                 13.8 km   0.2 h  coverage 500m 0%  1km 24%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  38.6 s] route coastal_paved_land
-coastal_paved_land       15.3 km   0.4 h  coverage 500m 31%  1km 52%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  39.7 s] route coastal_paved_ferry
-coastal_paved_ferry      15.3 km   0.4 h  coverage 500m 31%  1km 52%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
-  [  41.4 s] route coastal_gravel_land
-coastal_gravel_land      14.7 km   0.3 h  coverage 500m 31%  1km 52%  unpaved 0.6 km  ferries 0  unverified 0.0 km
-  [  42.5 s] route coastal_gravel_ferry
-coastal_gravel_ferry     14.7 km   0.3 h  coverage 500m 31%  1km 52%  unpaved 0.6 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [  43.9 s] route exploration
+  coastal_paved_land: took in a stretch by the sea near (43.42125189999999, -3.4439521) (+3.9 km, 3.9 km more by the sea)
+  coastal_paved_land: took in a stretch by the sea near (43.429256699999996, -3.4487944) (+2.6 km, 2.6 km more by the sea)
+  [  25.5 s] route coastal_paved_land
+coastal_paved_land       21.8 km   0.6 h  coverage 500m 98%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: took in a stretch by the sea near (43.42125189999999, -3.4439521) (+3.9 km, 3.9 km more by the sea)
+  coastal_paved_ferry: took in a stretch by the sea near (43.429256699999996, -3.4487944) (+2.6 km, 2.6 km more by the sea)
+  [  38.0 s] route coastal_paved_ferry
+coastal_paved_ferry      21.8 km   0.6 h  coverage 500m 98%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: took in a stretch by the sea near (43.409161999999995, -3.4373941) (+3.2 km, 3.2 km more by the sea)
+  coastal_gravel_land: took in a stretch by the sea near (43.4443668, -3.4602174) (+3.9 km, 2.9 km more by the sea)
+  [  60.4 s] route coastal_gravel_land
+coastal_gravel_land      21.8 km   0.6 h  coverage 500m 71%  1km 100%  unpaved 0.6 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: took in a stretch by the sea near (43.409161999999995, -3.4373941) (+3.2 km, 3.2 km more by the sea)
+  coastal_gravel_ferry: took in a stretch by the sea near (43.4443668, -3.4602174) (+3.9 km, 2.9 km more by the sea)
+  [  83.2 s] route coastal_gravel_ferry
+coastal_gravel_ferry     21.8 km   0.6 h  coverage 500m 71%  1km 100%  unpaved 0.6 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  84.8 s] route exploration
 exploration              14.7 km   0.3 h  coverage 500m 31%  1km 52%  unpaved 0.6 km  ferries 0  unverified 0.0 km
 ok: window 39
 	Command being timed: "python engine/build_region.py window regions/spain-north/config.json work/spain-north 39"
-	User time (seconds): 45.10
-	System time (seconds): 0.74
-	Percent of CPU this job got: 101%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:45.22
+	User time (seconds): 85.99
+	System time (seconds): 1.37
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:26.57
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 1427504
+	Maximum resident set size (kbytes): 1688344
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 479939
-	Voluntary context switches: 223
-	Involuntary context switches: 441
+	Minor (reclaiming a frame) page faults: 659841
+	Voluntary context switches: 338
+	Involuntary context switches: 1432
 	Swaps: 0
-	File system inputs: 952
-	File system outputs: 1824
+	File system inputs: 3120
+	File system outputs: 2984
 	Socket messages sent: 0
 	Socket messages received: 0
 	Signals delivered: 0
@@ -1840,7 +2000,7 @@ exit 0
 ##### work/spain-north/40/out/log.txt
 == window 40: Laredo to Castro Urdiales
   [   0.0 s] loaded 41534 ways
-  [  66.2 s] shoreline
+  [   2.0 s] shoreline
   ferry 201337673: not for motor vehicles
   ferry Santoña - Laredo: not for motor vehicles
   ferry Gasolino Portugalete - Getxo: not for motor vehicles
@@ -1850,39 +2010,43 @@ exit 0
   ferry Ruta Tres Mares: not for motor vehicles
   ferry El Bote Tours: not for motor vehicles
   ferry El Bote Tours: not for motor vehicles
-  [  74.6 s] graph 333096 nodes, 643416 edges
-  [  79.3 s] 97 possible stops
-  [  80.6 s] route standard
+  [   8.6 s] graph 333096 nodes, 643416 edges
+  [  12.5 s] 97 possible stops
+  [  13.5 s] route standard
 standard                 22.8 km   0.2 h  coverage 500m 34%  1km 63%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  81.8 s] route coastal_paved_land
-coastal_paved_land       23.9 km   0.4 h  coverage 500m 35%  1km 63%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  83.0 s] route coastal_paved_ferry
-coastal_paved_ferry      23.9 km   0.4 h  coverage 500m 35%  1km 63%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
-  [  84.1 s] route coastal_gravel_land
-coastal_gravel_land      23.9 km   0.4 h  coverage 500m 35%  1km 63%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  85.3 s] route coastal_gravel_ferry
-coastal_gravel_ferry     23.9 km   0.4 h  coverage 500m 35%  1km 63%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [  86.5 s] route exploration
+  coastal_paved_land: took in a stretch by the sea near (43.41099150000001, -3.3721839) (+3.5 km, 1.5 km more by the sea)
+  [  15.5 s] route coastal_paved_land
+coastal_paved_land       27.4 km   0.5 h  coverage 500m 41%  1km 74%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: took in a stretch by the sea near (43.41099150000001, -3.3721839) (+3.5 km, 1.5 km more by the sea)
+  [  17.2 s] route coastal_paved_ferry
+coastal_paved_ferry      27.4 km   0.5 h  coverage 500m 41%  1km 74%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: took in a stretch by the sea near (43.41099150000001, -3.3721839) (+3.5 km, 1.5 km more by the sea)
+  [  18.9 s] route coastal_gravel_land
+coastal_gravel_land      27.4 km   0.5 h  coverage 500m 41%  1km 74%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: took in a stretch by the sea near (43.41099150000001, -3.3721839) (+3.5 km, 1.5 km more by the sea)
+  [  21.3 s] route coastal_gravel_ferry
+coastal_gravel_ferry     27.4 km   0.5 h  coverage 500m 41%  1km 74%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  22.2 s] route exploration
 exploration              29.2 km   1.1 h  coverage 500m 52%  1km 78%  unpaved 5.6 km  ferries 0  unverified 5.6 km
 ok: window 40
 	Command being timed: "python engine/build_region.py window regions/spain-north/config.json work/spain-north 40"
-	User time (seconds): 88.17
-	System time (seconds): 0.82
-	Percent of CPU this job got: 100%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:28.59
+	User time (seconds): 24.06
+	System time (seconds): 0.56
+	Percent of CPU this job got: 103%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:23.91
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 1533248
+	Maximum resident set size (kbytes): 1558116
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 412961
-	Voluntary context switches: 71
-	Involuntary context switches: 1710
+	Minor (reclaiming a frame) page faults: 449000
+	Voluntary context switches: 75
+	Involuntary context switches: 313
 	Swaps: 0
-	File system inputs: 952
-	File system outputs: 1872
+	File system inputs: 3328
+	File system outputs: 2880
 	Socket messages sent: 0
 	Socket messages received: 0
 	Signals delivered: 0
@@ -1892,7 +2056,7 @@ exit 0
 ##### work/spain-north/41/out/log.txt
 == window 41: Castro Urdiales to Getxo
   [   0.0 s] loaded 82108 ways
-  [  59.1 s] shoreline
+  [   2.6 s] shoreline
   ferry 201337673: not for motor vehicles
   ferry Gasolino Portugalete - Getxo: not for motor vehicles
   ferry Portsmouth-Bilbao: not for motor vehicles
@@ -1900,39 +2064,43 @@ exit 0
   ferry Rosslare (IRL) - Bilbao (E): motor vehicles, 12 boarding points
   ferry El Bote Tours: not for motor vehicles
   ferry El Bote Tours: not for motor vehicles
-  [  68.1 s] graph 419544 nodes, 777407 edges
-  [  73.8 s] 95 possible stops
-  [  75.3 s] route standard
+  [  13.3 s] graph 419544 nodes, 777407 edges
+  [  20.2 s] 95 possible stops
+  [  22.3 s] route standard
 standard                 27.7 km   0.3 h  coverage 500m 16%  1km 29%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  76.5 s] route coastal_paved_land
-coastal_paved_land       33.1 km   0.7 h  coverage 500m 28%  1km 52%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  77.7 s] route coastal_paved_ferry
-coastal_paved_ferry      33.1 km   0.7 h  coverage 500m 28%  1km 52%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
-  [  78.9 s] route coastal_gravel_land
-coastal_gravel_land      33.1 km   0.7 h  coverage 500m 28%  1km 52%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  80.2 s] route coastal_gravel_ferry
-coastal_gravel_ferry     33.1 km   0.7 h  coverage 500m 28%  1km 52%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [  81.6 s] route exploration
+  coastal_paved_land: took in a stretch by the sea near (43.34144889999999, -3.0243963000000003) (+2.7 km, 2.7 km more by the sea)
+  [  27.8 s] route coastal_paved_land
+coastal_paved_land       35.8 km   0.8 h  coverage 500m 32%  1km 56%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: took in a stretch by the sea near (43.34144889999999, -3.0243963000000003) (+2.7 km, 2.7 km more by the sea)
+  [  33.0 s] route coastal_paved_ferry
+coastal_paved_ferry      35.8 km   0.8 h  coverage 500m 32%  1km 56%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: took in a stretch by the sea near (43.34144889999999, -3.0243963000000003) (+2.7 km, 2.7 km more by the sea)
+  [  38.9 s] route coastal_gravel_land
+coastal_gravel_land      35.8 km   0.8 h  coverage 500m 32%  1km 56%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: took in a stretch by the sea near (43.34144889999999, -3.0243963000000003) (+2.7 km, 2.7 km more by the sea)
+  [  44.1 s] route coastal_gravel_ferry
+coastal_gravel_ferry     35.8 km   0.8 h  coverage 500m 32%  1km 56%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  46.0 s] route exploration
 exploration              32.2 km   0.9 h  coverage 500m 30%  1km 53%  unpaved 2.2 km  ferries 0  unverified 2.5 km
 ok: window 41
 	Command being timed: "python engine/build_region.py window regions/spain-north/config.json work/spain-north 41"
-	User time (seconds): 83.58
-	System time (seconds): 0.86
-	Percent of CPU this job got: 100%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:23.97
+	User time (seconds): 48.17
+	System time (seconds): 1.42
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:49.02
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 1921772
+	Maximum resident set size (kbytes): 1946584
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 659622
-	Voluntary context switches: 69
-	Involuntary context switches: 556
+	Minor (reclaiming a frame) page faults: 671614
+	Voluntary context switches: 388
+	Involuntary context switches: 1095
 	Swaps: 0
-	File system inputs: 944
-	File system outputs: 3168
+	File system inputs: 3120
+	File system outputs: 4184
 	Socket messages sent: 0
 	Socket messages received: 0
 	Signals delivered: 0
@@ -1942,7 +2110,7 @@ exit 0
 ##### work/spain-north/42/out/log.txt
 == window 42: Getxo to Bermeo
   [   0.0 s] loaded 98899 ways
-  [  49.6 s] shoreline
+  [   2.1 s] shoreline
   ferry 201337673: not for motor vehicles
   ferry Gasolino Portugalete - Getxo: not for motor vehicles
   ferry Portsmouth-Bilbao: not for motor vehicles
@@ -1952,39 +2120,43 @@ exit 0
   ferry El Bote Tours: not for motor vehicles
   ferry El Bote Tours: not for motor vehicles
   ferry Urdaibaiboat: not for motor vehicles
-  [  62.7 s] graph 555881 nodes, 1037717 edges
-  [  71.8 s] 118 possible stops
-  [  74.4 s] route standard
+  [  14.4 s] graph 555881 nodes, 1037717 edges
+  [  22.9 s] 118 possible stops
+  [  25.9 s] route standard
 standard                 41.6 km   0.5 h  coverage 500m 2%  1km 6%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  76.2 s] route coastal_paved_land
-coastal_paved_land       50.2 km   1.1 h  coverage 500m 29%  1km 75%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  78.0 s] route coastal_paved_ferry
-coastal_paved_ferry      50.2 km   1.1 h  coverage 500m 29%  1km 75%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
-  [  79.7 s] route coastal_gravel_land
-coastal_gravel_land      50.2 km   1.1 h  coverage 500m 29%  1km 75%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  81.6 s] route coastal_gravel_ferry
-coastal_gravel_ferry     50.2 km   1.1 h  coverage 500m 29%  1km 75%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [  83.5 s] route exploration
+  coastal_paved_land: took in a stretch by the sea near (43.36600039999998, -3.0224523999999997) (+5.6 km, 4.8 km more by the sea)
+  [  29.8 s] route coastal_paved_land
+coastal_paved_land       55.9 km   1.3 h  coverage 500m 36%  1km 80%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: took in a stretch by the sea near (43.36600039999998, -3.0224523999999997) (+5.6 km, 4.8 km more by the sea)
+  [  33.4 s] route coastal_paved_ferry
+coastal_paved_ferry      55.9 km   1.3 h  coverage 500m 36%  1km 80%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: took in a stretch by the sea near (43.36600039999998, -3.0224523999999997) (+5.6 km, 4.8 km more by the sea)
+  [  37.8 s] route coastal_gravel_land
+coastal_gravel_land      55.9 km   1.3 h  coverage 500m 36%  1km 80%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: took in a stretch by the sea near (43.36600039999998, -3.0224523999999997) (+5.6 km, 4.8 km more by the sea)
+  [  41.4 s] route coastal_gravel_ferry
+coastal_gravel_ferry     55.9 km   1.3 h  coverage 500m 36%  1km 80%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  43.7 s] route exploration
 exploration              49.4 km   1.4 h  coverage 500m 37%  1km 82%  unpaved 3.5 km  ferries 0  unverified 2.4 km
 ok: window 42
 	Command being timed: "python engine/build_region.py window regions/spain-north/config.json work/spain-north 42"
-	User time (seconds): 85.71
-	System time (seconds): 1.48
-	Percent of CPU this job got: 100%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:26.90
+	User time (seconds): 45.75
+	System time (seconds): 1.79
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:46.95
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 2580012
+	Maximum resident set size (kbytes): 2582396
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 906192
-	Voluntary context switches: 263
-	Involuntary context switches: 740
+	Minor (reclaiming a frame) page faults: 949838
+	Voluntary context switches: 540
+	Involuntary context switches: 1396
 	Swaps: 0
-	File system inputs: 952
-	File system outputs: 3888
+	File system inputs: 3120
+	File system outputs: 4976
 	Socket messages sent: 0
 	Socket messages received: 0
 	Signals delivered: 0
@@ -1994,42 +2166,42 @@ exit 0
 ##### work/spain-north/43/out/log.txt
 == window 43: Bermeo to Lekeitio
   [   0.0 s] loaded 56030 ways
-  [  15.3 s] shoreline
+  [   0.8 s] shoreline
   ferry Urdaibaiboat: not for motor vehicles
   ferry Urdaibaiboat: not for motor vehicles
-  [  28.3 s] graph 434449 nodes, 831358 edges
-  [  34.2 s] 84 possible stops
-  [  36.6 s] route standard
+  [  12.1 s] graph 434449 nodes, 831358 edges
+  [  17.7 s] 84 possible stops
+  [  20.1 s] route standard
 standard                 34.6 km   0.7 h  coverage 500m 17%  1km 27%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  39.5 s] route coastal_paved_land
+  [ 254.8 s] route coastal_paved_land
 coastal_paved_land       39.9 km   0.8 h  coverage 500m 23%  1km 47%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  42.6 s] route coastal_paved_ferry
+  [ 488.4 s] route coastal_paved_ferry
 coastal_paved_ferry      39.9 km   0.8 h  coverage 500m 23%  1km 47%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
-  [  45.6 s] route coastal_gravel_land
+  [ 714.3 s] route coastal_gravel_land
 coastal_gravel_land      39.9 km   0.8 h  coverage 500m 23%  1km 47%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  48.5 s] route coastal_gravel_ferry
+  [ 941.5 s] route coastal_gravel_ferry
 coastal_gravel_ferry     39.9 km   0.8 h  coverage 500m 23%  1km 47%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [  53.1 s] route exploration
+  [ 945.5 s] route exploration
 exploration              45.5 km   1.6 h  coverage 500m 34%  1km 66%  unpaved 6.6 km  ferries 0  unverified 6.6 km
 ok: window 43
 	Command being timed: "python engine/build_region.py window regions/spain-north/config.json work/spain-north 43"
-	User time (seconds): 53.89
-	System time (seconds): 2.13
-	Percent of CPU this job got: 100%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:55.94
+	User time (seconds): 936.60
+	System time (seconds): 10.79
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 15:48.92
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 2769028
+	Maximum resident set size (kbytes): 4099612
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 1084469
-	Voluntary context switches: 432
-	Involuntary context switches: 574
+	Minor (reclaiming a frame) page faults: 5727090
+	Voluntary context switches: 3579
+	Involuntary context switches: 8026
 	Swaps: 0
-	File system inputs: 952
-	File system outputs: 3104
+	File system inputs: 3128
+	File system outputs: 3976
 	Socket messages sent: 0
 	Socket messages received: 0
 	Signals delivered: 0
@@ -2039,43 +2211,51 @@ exit 0
 ##### work/spain-north/44/out/log.txt
 == window 44: Lekeitio to Zumaia
   [   0.0 s] loaded 51052 ways
-  [  14.7 s] shoreline
+  [   0.7 s] shoreline
   ferry Zumaia: not for motor vehicles
   ferry Urdaibaiboat: not for motor vehicles
   ferry Urdaibaiboat: not for motor vehicles
-  [  27.7 s] graph 501672 nodes, 978331 edges
-  [  33.7 s] 85 possible stops
-  [  36.7 s] route standard
+  [  11.5 s] graph 501672 nodes, 978331 edges
+  [  16.8 s] 85 possible stops
+  [  19.1 s] route standard
 standard                 40.0 km   0.6 h  coverage 500m 53%  1km 76%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  39.2 s] route coastal_paved_land
-coastal_paved_land       38.8 km   0.7 h  coverage 500m 60%  1km 73%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  41.5 s] route coastal_paved_ferry
-coastal_paved_ferry      38.8 km   0.7 h  coverage 500m 60%  1km 73%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
-  [  43.8 s] route coastal_gravel_land
-coastal_gravel_land      38.5 km   0.9 h  coverage 500m 62%  1km 82%  unpaved 1.9 km  ferries 0  unverified 0.0 km
-  [  46.1 s] route coastal_gravel_ferry
-coastal_gravel_ferry     38.5 km   0.9 h  coverage 500m 62%  1km 82%  unpaved 1.9 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [  48.9 s] route exploration
+  coastal_paved_land: took in a stretch by the sea near (43.297923399999995, -2.3392169) (+2.5 km, 2.7 km more by the sea)
+  coastal_paved_land: took in a stretch by the sea near (43.365618, -2.5015865000000006) (+2.9 km, 2.9 km more by the sea)
+  [  24.8 s] route coastal_paved_land
+coastal_paved_land       44.2 km   0.8 h  coverage 500m 69%  1km 80%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: took in a stretch by the sea near (43.297923399999995, -2.3392169) (+2.5 km, 2.7 km more by the sea)
+  coastal_paved_ferry: took in a stretch by the sea near (43.365618, -2.5015865000000006) (+2.9 km, 2.9 km more by the sea)
+  [  30.9 s] route coastal_paved_ferry
+coastal_paved_ferry      44.2 km   0.8 h  coverage 500m 69%  1km 80%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: took in a stretch by the sea near (43.2978249, -2.3392731999999996) (+2.5 km, 2.7 km more by the sea)
+  coastal_gravel_land: took in a stretch by the sea near (43.365618, -2.5015865000000006) (+2.9 km, 2.9 km more by the sea)
+  [  54.4 s] route coastal_gravel_land
+coastal_gravel_land      43.9 km   1.0 h  coverage 500m 70%  1km 89%  unpaved 1.9 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: took in a stretch by the sea near (43.2978249, -2.3392731999999996) (+2.5 km, 2.7 km more by the sea)
+  coastal_gravel_ferry: took in a stretch by the sea near (43.365618, -2.5015865000000006) (+2.9 km, 2.9 km more by the sea)
+  [  78.7 s] route coastal_gravel_ferry
+coastal_gravel_ferry     43.9 km   1.0 h  coverage 500m 70%  1km 89%  unpaved 1.9 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  80.9 s] route exploration
 exploration              42.8 km   1.2 h  coverage 500m 71%  1km 90%  unpaved 4.8 km  ferries 0  unverified 2.8 km
 ok: window 44
 	Command being timed: "python engine/build_region.py window regions/spain-north/config.json work/spain-north 44"
-	User time (seconds): 49.96
-	System time (seconds): 1.87
+	User time (seconds): 80.08
+	System time (seconds): 3.55
 	Percent of CPU this job got: 100%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:51.37
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:23.29
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 2426612
+	Maximum resident set size (kbytes): 2742204
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 978685
-	Voluntary context switches: 383
-	Involuntary context switches: 408
+	Minor (reclaiming a frame) page faults: 2768966
+	Voluntary context switches: 1030
+	Involuntary context switches: 688
 	Swaps: 0
-	File system inputs: 952
-	File system outputs: 3280
+	File system inputs: 3328
+	File system outputs: 4400
 	Socket messages sent: 0
 	Socket messages received: 0
 	Signals delivered: 0
@@ -2085,44 +2265,48 @@ exit 0
 ##### work/spain-north/45/out/log.txt
 == window 45: Zumaia to Donostia / San Sebastián
   [   0.0 s] loaded 76583 ways
-  [  21.1 s] shoreline
+  [   1.1 s] shoreline
   ferry Donostia - Santa Clara: not for motor vehicles
   ferry 28514568: not for motor vehicles
   ferry Hondarribia - Hendaia: not for motor vehicles
   ferry Zumaia: not for motor vehicles
-  [  34.3 s] graph 519200 nodes, 981092 edges
-  [  40.6 s] 79 possible stops
-  [  42.9 s] route standard
+  [  15.1 s] graph 519200 nodes, 981092 edges
+  [  22.9 s] 79 possible stops
+  [  25.9 s] route standard
 standard                 30.8 km   0.3 h  coverage 500m 33%  1km 48%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  44.6 s] route coastal_paved_land
-coastal_paved_land       38.4 km   0.9 h  coverage 500m 50%  1km 85%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  46.4 s] route coastal_paved_ferry
-coastal_paved_ferry      38.4 km   0.9 h  coverage 500m 50%  1km 85%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
-  [  48.2 s] route coastal_gravel_land
-coastal_gravel_land      38.4 km   0.9 h  coverage 500m 50%  1km 85%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  50.0 s] route coastal_gravel_ferry
-coastal_gravel_ferry     38.4 km   0.9 h  coverage 500m 50%  1km 85%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [  51.9 s] route exploration
+  coastal_paved_land: took in a stretch by the sea near (43.315307600000004, -1.9814521999999992) (+3.8 km, 3.5 km more by the sea)
+  [  29.1 s] route coastal_paved_land
+coastal_paved_land       42.1 km   1.0 h  coverage 500m 50%  1km 85%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: took in a stretch by the sea near (43.315307600000004, -1.9814521999999992) (+3.8 km, 3.5 km more by the sea)
+  [  32.1 s] route coastal_paved_ferry
+coastal_paved_ferry      42.1 km   1.0 h  coverage 500m 50%  1km 85%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: took in a stretch by the sea near (43.315307600000004, -1.9814521999999992) (+3.8 km, 3.5 km more by the sea)
+  [  35.0 s] route coastal_gravel_land
+coastal_gravel_land      42.1 km   1.0 h  coverage 500m 50%  1km 85%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: took in a stretch by the sea near (43.315307600000004, -1.9814521999999992) (+3.8 km, 3.5 km more by the sea)
+  [  38.0 s] route coastal_gravel_ferry
+coastal_gravel_ferry     42.1 km   1.0 h  coverage 500m 50%  1km 85%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  40.5 s] route exploration
 exploration              38.4 km   1.1 h  coverage 500m 53%  1km 85%  unpaved 2.5 km  ferries 0  unverified 2.5 km
 ok: window 45
 	Command being timed: "python engine/build_region.py window regions/spain-north/config.json work/spain-north 45"
-	User time (seconds): 53.86
-	System time (seconds): 1.22
-	Percent of CPU this job got: 100%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:54.68
+	User time (seconds): 42.70
+	System time (seconds): 1.65
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:43.67
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 2472232
+	Maximum resident set size (kbytes): 2474256
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 981910
-	Voluntary context switches: 213
-	Involuntary context switches: 457
+	Minor (reclaiming a frame) page faults: 1048229
+	Voluntary context switches: 563
+	Involuntary context switches: 575
 	Swaps: 0
-	File system inputs: 944
-	File system outputs: 3768
+	File system inputs: 3120
+	File system outputs: 4824
 	Socket messages sent: 0
 	Socket messages received: 0
 	Signals delivered: 0
@@ -2133,43 +2317,47 @@ exit 0
 == window 46: Donostia / San Sebastián to Hondarribia
   [   0.0 s] loaded 66382 ways
   note: incomplete coastline in this area, using raw coastline as shoreline
-  [   0.4 s] shoreline
+  [   0.2 s] shoreline
   ferry Donostia - Santa Clara: not for motor vehicles
   ferry 28514568: not for motor vehicles
   ferry Hondarribia - Hendaia: not for motor vehicles
-  [   7.9 s] graph 391590 nodes, 735101 edges
-  [  11.8 s] 73 possible stops
-  [  13.7 s] route standard
+  [   8.5 s] graph 391590 nodes, 735101 edges
+  [  13.3 s] 73 possible stops
+  [  15.4 s] route standard
 standard                 21.8 km   0.2 h  coverage 500m 4%  1km 13%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  14.6 s] route coastal_paved_land
-coastal_paved_land       26.4 km   0.5 h  coverage 500m 26%  1km 44%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  15.6 s] route coastal_paved_ferry
-coastal_paved_ferry      26.4 km   0.5 h  coverage 500m 26%  1km 44%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
-  [  16.6 s] route coastal_gravel_land
-coastal_gravel_land      26.4 km   0.5 h  coverage 500m 26%  1km 44%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  17.5 s] route coastal_gravel_ferry
-coastal_gravel_ferry     26.4 km   0.5 h  coverage 500m 26%  1km 44%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [  18.6 s] route exploration
+  coastal_paved_land: took in a stretch by the sea near (43.38282259999999, -1.7967931) (+5.9 km, 5.9 km more by the sea)
+  [  17.3 s] route coastal_paved_land
+coastal_paved_land       32.3 km   0.7 h  coverage 500m 38%  1km 57%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: took in a stretch by the sea near (43.38282259999999, -1.7967931) (+5.9 km, 5.9 km more by the sea)
+  [  18.9 s] route coastal_paved_ferry
+coastal_paved_ferry      32.3 km   0.7 h  coverage 500m 38%  1km 57%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: took in a stretch by the sea near (43.3818118, -1.7977597000000003) (+5.7 km, 5.7 km more by the sea)
+  [  20.5 s] route coastal_gravel_land
+coastal_gravel_land      32.2 km   0.7 h  coverage 500m 38%  1km 57%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: took in a stretch by the sea near (43.3818118, -1.7977597000000003) (+5.7 km, 5.7 km more by the sea)
+  [  22.1 s] route coastal_gravel_ferry
+coastal_gravel_ferry     32.2 km   0.7 h  coverage 500m 38%  1km 57%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  23.3 s] route exploration
 exploration              26.4 km   0.7 h  coverage 500m 26%  1km 44%  unpaved 0.0 km  ferries 0  unverified 0.1 km
 ok: window 46
 	Command being timed: "python engine/build_region.py window regions/spain-north/config.json work/spain-north 46"
-	User time (seconds): 20.36
-	System time (seconds): 0.76
+	User time (seconds): 25.47
+	System time (seconds): 0.97
 	Percent of CPU this job got: 102%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:20.61
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:25.85
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 1807276
+	Maximum resident set size (kbytes): 1831332
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 610622
-	Voluntary context switches: 26
-	Involuntary context switches: 271
+	Minor (reclaiming a frame) page faults: 615627
+	Voluntary context switches: 184
+	Involuntary context switches: 1020
 	Swaps: 0
-	File system inputs: 944
-	File system outputs: 2464
+	File system inputs: 3120
+	File system outputs: 3656
 	Socket messages sent: 0
 	Socket messages received: 0
 	Signals delivered: 0
@@ -2177,10 +2365,10 @@ ok: window 46
 	Exit status: 0
 exit 0
 window 01: removed 0.9 km out and back at A Guarda
-window 01: removed 3.8 km out and back at A Guarda
-window 01: removed 3.8 km out and back at A Guarda
-window 01: removed 3.8 km out and back at A Guarda
-window 01: removed 3.8 km out and back at A Guarda
+window 01: removed 0.5 km out and back at A Guarda
+window 01: removed 0.5 km out and back at A Guarda
+window 01: removed 0.5 km out and back at A Guarda
+window 01: removed 0.5 km out and back at A Guarda
 window 03: removed 0.2 km out and back at Vigo
 window 03: removed 0.2 km out and back at Vigo
 window 03: removed 0.2 km out and back at Vigo
@@ -2254,11 +2442,11 @@ window 45: removed 0.4 km out and back at Zumaia
 window 45: removed 0.3 km out and back at Zumaia
 window 45: removed 0.3 km out and back at Zumaia
 standard                1441.2 km   19.4 h  1km 31%  ferries 0  stops 855
-coastal_paved_land      1818.2 km   39.3 h  1km 65%  ferries 0  stops 1047
-coastal_paved_ferry     1818.2 km   39.3 h  1km 65%  ferries 0  stops 1047  (same)
-coastal_gravel_land     1833.5 km   41.6 h  1km 67%  ferries 0  stops 1048
-coastal_gravel_ferry    1833.5 km   41.6 h  1km 67%  ferries 0  stops 1048  (same)
+coastal_paved_land      2054.8 km   45.8 h  1km 73%  ferries 0  stops 1061
+coastal_paved_ferry     2054.8 km   45.8 h  1km 73%  ferries 0  stops 1061  (same)
+coastal_gravel_land     2079.6 km   48.8 h  1km 75%  ferries 0  stops 1061
+coastal_gravel_ferry    2079.6 km   48.8 h  1km 75%  ferries 0  stops 1061  (same)
 exploration             1922.0 km   71.8 h  1km 75%  ferries 0  stops -
 windows failed: []
-wrote outputs/spain-north/map.html (12741 KB)
-wrote site/data/spain-north.json (2251 KB)
+wrote outputs/spain-north/map.html (13242 KB)
+wrote site/data/spain-north.json (2493 KB)
