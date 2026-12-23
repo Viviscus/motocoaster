@@ -5,9 +5,9 @@
   "riding_time_h": 6.71,
   "average_speed_kmh": 64.6,
   "shoreline_coverage": {
-   "within_500m": 0.109,
+   "within_500m": 0.11,
    "within_1km": 0.23,
-   "shore_points": 4469
+   "shore_points": 4457
   },
   "km_unpaved": 0.0,
   "ferry_crossings": 0,
@@ -22,9 +22,9 @@
   "riding_time_h": 8.99,
   "average_speed_kmh": 52.7,
   "shoreline_coverage": {
-   "within_500m": 0.222,
-   "within_1km": 0.387,
-   "shore_points": 4469
+   "within_500m": 0.223,
+   "within_1km": 0.388,
+   "shore_points": 4457
   },
   "km_unpaved": 0.0,
   "ferry_crossings": 0,
@@ -39,9 +39,9 @@
   "riding_time_h": 8.99,
   "average_speed_kmh": 52.7,
   "shoreline_coverage": {
-   "within_500m": 0.222,
-   "within_1km": 0.387,
-   "shore_points": 4469
+   "within_500m": 0.223,
+   "within_1km": 0.388,
+   "shore_points": 4457
   },
   "km_unpaved": 0.0,
   "ferry_crossings": 0,
@@ -57,9 +57,9 @@
   "riding_time_h": 9.23,
   "average_speed_kmh": 51.5,
   "shoreline_coverage": {
-   "within_500m": 0.222,
-   "within_1km": 0.387,
-   "shore_points": 4469
+   "within_500m": 0.223,
+   "within_1km": 0.388,
+   "shore_points": 4457
   },
   "km_unpaved": 3.0,
   "ferry_crossings": 0,
@@ -274,9 +274,9 @@
   "riding_time_h": 9.23,
   "average_speed_kmh": 51.5,
   "shoreline_coverage": {
-   "within_500m": 0.222,
-   "within_1km": 0.387,
-   "shore_points": 4469
+   "within_500m": 0.223,
+   "within_1km": 0.388,
+   "shore_points": 4457
   },
   "km_unpaved": 3.0,
   "ferry_crossings": 0,
@@ -293,9 +293,9 @@
   "riding_time_h": 15.26,
   "average_speed_kmh": 32.7,
   "shoreline_coverage": {
-   "within_500m": 0.242,
-   "within_1km": 0.421,
-   "shore_points": 4469
+   "within_500m": 0.243,
+   "within_1km": 0.422,
+   "shore_points": 4457
   },
   "km_unpaved": 59.8,
   "ferry_crossings": 0,
