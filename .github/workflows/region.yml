@@ -6,6 +6,9 @@ on:
       region:
         description: "Region to build (folder name under regions/)"
         default: portugal
+      publish:
+        description: "Publish the result on the website (false: test run, results only as a download)"
+        default: "true"
   # started by hand only, one region at a time (no builds on push: they filled the shared build queue)
 
 permissions:
@@ -139,8 +142,19 @@ jobs:
           python engine/build_region.py join regions/$REGION/config.json work/$REGION outputs/$REGION 2>&1 | tee -a logs/region-$REGION.log
           python engine/make_map.py outputs/$REGION/page_config.json outputs/$REGION 2>&1 | tee -a logs/region-$REGION.log
           python engine/build_site.py outputs/$REGION site/data regions/$REGION/config.json 2>&1 | tee -a logs/region-$REGION.log
-      - name: Commit results and log
+          # never publish a route with gaps
+          grep -q "windows failed: \[\]" logs/region-$REGION.log || { echo "some windows failed: not publishing"; exit 1; }
+      - uses: actions/upload-artifact@v4
         if: always()
+        with:
+          name: result-${{ env.REGION }}
+          path: |
+            outputs/${{ env.REGION }}
+            logs/region-${{ env.REGION }}.log
+            site/data/${{ env.REGION }}.json
+          retention-days: 7
+      - name: Commit results and log
+        if: success() && inputs.publish != 'false'
         run: |
           git config user.name "motocoaster-bot"
           git config user.email "actions@users.noreply.github.com"

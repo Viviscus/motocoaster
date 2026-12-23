@@ -140,10 +140,40 @@ def find_extremes(cfg, pbf, work):
     return found
 
 
+TIDAL_WATER = {"river", "estuary", "lagoon", "tidal", "bay"}
+TIDAL_WETLAND = {"tidalflat", "saltmarsh", "mangrove"}
+
+
+def is_tidal_water(t):
+    """Water areas that can be part of the sea where they meet it: estuaries, lagoons, tidal flats.
+    Lakes and ponds are not."""
+    if t.get("tidal") == "yes":
+        return True
+    if t.get("natural") == "water":
+        return t.get("water") in TIDAL_WATER
+    if t.get("natural") == "wetland":
+        return t.get("wetland") in TIDAL_WETLAND
+    return t.get("natural") == "bay"
+
+
 class Collect(osmium.SimpleHandler):
     def __init__(self):
         super().__init__()
         self.el = []
+
+    def area(self, a):
+        t = dict(a.tags)
+        if not is_tidal_water(t):
+            return
+        try:
+            for outer in a.outer_rings():
+                ring = [[round(n.lon, 6), round(n.lat, 6)] for n in outer]
+                holes = [[[round(n.lon, 6), round(n.lat, 6)] for n in inner] for inner in a.inner_rings(outer)]
+                if len(ring) >= 4:
+                    self.el.append({"type": "water", "id": a.id, "outer": ring, "inner": holes,
+                                    "tags": {k: t[k] for k in ("natural", "water", "wetland", "tidal") if k in t}})
+        except (osmium.InvalidLocationError, RuntimeError):
+            return
 
     def node(self, n):
         t = dict(n.tags)
@@ -226,7 +256,8 @@ def main():
         os.makedirs(wdir, exist_ok=True)
         cut, filt = os.path.join(cut_dir, f"{wid}.pbf"), os.path.join(wdir, "filtered.pbf")
         subprocess.run(["osmium", "tags-filter", cut, "w/highway", "w/natural=coastline", "w/route=ferry",
-                        "n/barrier", "n/place", "nwr/tourism", "nwr/amenity", "-o", filt, "--overwrite"], check=True)
+                        "n/barrier", "n/place", "nwr/tourism", "nwr/amenity", "wr/natural=water,wetland,bay", "wr/tidal=yes",
+                        "-o", filt, "--overwrite"], check=True)
         h = Collect()
         h.apply_file(filt, locations=True)
         with gzip.open(os.path.join(wdir, "osm.json.gz"), "wt") as f:

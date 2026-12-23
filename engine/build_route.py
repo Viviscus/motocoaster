@@ -163,7 +163,7 @@ class Proj:
         return self.inv.transform(x, y)
 
 
-def build_shoreline(coast_ways, bbox_poly, proj, bridge_ways=(), island_point=None):
+def build_shoreline(coast_ways, bbox_poly, proj, bridge_ways=(), island_point=None, water_areas=()):
     """The shoreline the route keeps close to. Water behind a road bridge (the inner part of a ria or an
     estuary) does not count as sea: where a road crosses an inlet, the route takes the bridge instead of
     riding around the whole inlet."""
@@ -203,6 +203,24 @@ def build_shoreline(coast_ways, bbox_poly, proj, bridge_ways=(), island_point=No
         if isinstance(raw_shore, MultiLineString):
             raw_shore = max(raw_shore.geoms, key=lambda g: g.length)
         return Polygon(), Polygon(), raw_shore
+    if water_areas:
+        # estuaries, lagoons and tidal flats mapped as water, not as sea (the coastline stops at their mouth):
+        # where they meet the sea they count as sea; narrow rivers drop out again below (estuary_width_m)
+        polys = []
+        for a in water_areas:
+            try:
+                p = Polygon([proj.xy(x, y) for x, y in a["outer"]], [[proj.xy(x, y) for x, y in r] for r in a["inner"] if len(r) >= 4])
+                polys.append(p if p.is_valid else p.buffer(0))
+            except (ValueError, shapely.errors.GEOSException):
+                continue
+        water = unary_union(polys).intersection(bbox_poly) if polys else Polygon()
+        comps = list(water.geoms) if hasattr(water, "geoms") else [water]
+        near = sea.buffer(30)
+        tidal = [c for c in comps if not c.is_empty and c.intersects(near)]
+        if tidal:
+            added = sum(c.area for c in tidal)
+            sea = unary_union([sea] + tidal)
+            print(f"  {added / 1e6:.0f} km² of estuaries and tidal water count as sea", flush=True)
     w = SETTINGS["estuary_width_m"] / 2
     opened = sea.buffer(-w).buffer(w)
     if bridge_ways:
@@ -920,7 +938,8 @@ def main():
     bridge_ways = [w for w in ways if w.get("tags", {}).get("bridge", "no") != "no" and "highway" in w["tags"]
                    and classify(w["tags"])[0] in ("public", "confirmed")]
     island_point = Point(proj.xy(config["start"]["lon"], config["start"]["lat"])) if config.get("island") else None
-    sea, gen_sea, shore_full = build_shoreline(coast_ways, bbox_poly, proj, bridge_ways, island_point)
+    water_areas = [e for e in raw["elements"] if e["type"] == "water"]
+    sea, gen_sea, shore_full = build_shoreline(coast_ways, bbox_poly, proj, bridge_ways, island_point, water_areas)
     raw_shore = sea.boundary.difference(bbox_poly.exterior.buffer(SETTINGS["estuary_width_m"] + 5)) if not sea.is_empty else None
     tick("shoreline")
     # a window starts and ends where the route passes its anchor towns ("road"), else at the town itself
