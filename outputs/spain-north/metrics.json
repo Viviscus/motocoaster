@@ -5,9 +5,9 @@
   "riding_time_h": 19.01,
   "average_speed_kmh": 75.4,
   "shoreline_coverage": {
-   "within_500m": 0.171,
-   "within_1km": 0.314,
-   "shore_points": 18045
+   "within_500m": 0.173,
+   "within_1km": 0.316,
+   "shore_points": 18068
   },
   "km_unpaved": 7.5,
   "ferry_crossings": 0,
@@ -18,56 +18,56 @@
  },
  "coastal_paved_land": {
   "variant": "coastal_paved_land",
-  "length_km": 1821.2,
-  "riding_time_h": 34.53,
+  "length_km": 1830.1,
+  "riding_time_h": 34.71,
   "average_speed_kmh": 52.7,
   "shoreline_coverage": {
-   "within_500m": 0.385,
-   "within_1km": 0.677,
-   "shore_points": 18045
+   "within_500m": 0.393,
+   "within_1km": 0.684,
+   "shore_points": 18068
   },
   "km_unpaved": 0.0,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 1821.3
+   "public": 1830.1
   },
-  "stops": 1054
+  "stops": 1053
  },
  "coastal_paved_ferry": {
   "variant": "coastal_paved_ferry",
-  "length_km": 1821.2,
-  "riding_time_h": 34.53,
+  "length_km": 1830.1,
+  "riding_time_h": 34.71,
   "average_speed_kmh": 52.7,
   "shoreline_coverage": {
-   "within_500m": 0.385,
-   "within_1km": 0.677,
-   "shore_points": 18045
+   "within_500m": 0.393,
+   "within_1km": 0.684,
+   "shore_points": 18068
   },
   "km_unpaved": 0.0,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 1821.3
+   "public": 1830.1
   },
   "same_as": "coastal_paved_land",
-  "stops": 1054
+  "stops": 1053
  },
  "coastal_gravel_land": {
   "variant": "coastal_gravel_land",
-  "length_km": 1843.7,
-  "riding_time_h": 37.14,
+  "length_km": 1852.6,
+  "riding_time_h": 37.32,
   "average_speed_kmh": 49.6,
   "shoreline_coverage": {
-   "within_500m": 0.405,
-   "within_1km": 0.697,
-   "shore_points": 18045
+   "within_500m": 0.412,
+   "within_1km": 0.704,
+   "shore_points": 18068
   },
   "km_unpaved": 37.2,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 1828.0,
+   "public": 1836.8,
    "confirmed": 15.6
   },
-  "stops": 1055,
+  "stops": 1054,
   "inland_stretches": [
    {
     "km": 26.8,
@@ -91,19 +91,8 @@
     ]
    },
    {
-    "km": 18.1,
-    "max_distance_m": 8708,
-    "roads": [
-     "Bermeo to Lekeitio",
-     "BI-2238",
-     "BI-3215",
-     "BI-3223",
-     "Gernika - Lekeitio errepidea"
-    ]
-   },
-   {
     "km": 15.4,
-    "max_distance_m": 3284,
+    "max_distance_m": 3175,
     "roads": [
      "Laxe to Malpica",
      "AC-424",
@@ -164,8 +153,8 @@
     ]
    },
    {
-    "km": 11.6,
-    "max_distance_m": 2420,
+    "km": 11.3,
+    "max_distance_m": 2379,
     "roads": [
      "Laredo to Castro Urdiales",
      "A-8",
@@ -201,6 +190,17 @@
      "Camiño da Pedreira",
      "Camiño de Bardás",
      "Camiño do Corgo"
+    ]
+   },
+   {
+    "km": 9.7,
+    "max_distance_m": 4349,
+    "roads": [
+     "Bermeo to Lekeitio",
+     "BI-2238",
+     "BI-3215",
+     "BI-3234",
+     "Gernika - Lekeitio errepidea"
     ]
    },
    {
@@ -281,38 +281,38 @@
  },
  "coastal_gravel_ferry": {
   "variant": "coastal_gravel_ferry",
-  "length_km": 1843.7,
-  "riding_time_h": 37.14,
+  "length_km": 1852.6,
+  "riding_time_h": 37.32,
   "average_speed_kmh": 49.6,
   "shoreline_coverage": {
-   "within_500m": 0.405,
-   "within_1km": 0.697,
-   "shore_points": 18045
+   "within_500m": 0.412,
+   "within_1km": 0.704,
+   "shore_points": 18068
   },
   "km_unpaved": 37.2,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 1828.0,
+   "public": 1836.8,
    "confirmed": 15.6
   },
   "same_as": "coastal_gravel_land",
-  "stops": 1055
+  "stops": 1054
  },
  "exploration": {
   "variant": "exploration",
-  "length_km": 1879.7,
-  "riding_time_h": 65.3,
-  "average_speed_kmh": 28.8,
+  "length_km": 1888.3,
+  "riding_time_h": 65.45,
+  "average_speed_kmh": 28.9,
   "shoreline_coverage": {
-   "within_500m": 0.471,
-   "within_1km": 0.756,
-   "shore_points": 18045
+   "within_500m": 0.479,
+   "within_1km": 0.762,
+   "shore_points": 18068
   },
-  "km_unpaved": 321.8,
+  "km_unpaved": 321.5,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 1566.7,
-   "unverified": 289.8,
+   "public": 1575.6,
+   "unverified": 289.6,
    "confirmed": 23.1
   }
  },

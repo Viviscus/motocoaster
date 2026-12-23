@@ -5,9 +5,9 @@
   "riding_time_h": 14.79,
   "average_speed_kmh": 79.2,
   "shoreline_coverage": {
-   "within_500m": 0.063,
-   "within_1km": 0.135,
-   "shore_points": 10810
+   "within_500m": 0.06,
+   "within_1km": 0.13,
+   "shore_points": 11290
   },
   "km_unpaved": 2.2,
   "ferry_crossings": 0,
@@ -22,9 +22,9 @@
   "riding_time_h": 22.27,
   "average_speed_kmh": 57.7,
   "shoreline_coverage": {
-   "within_500m": 0.282,
-   "within_1km": 0.489,
-   "shore_points": 10810
+   "within_500m": 0.271,
+   "within_1km": 0.468,
+   "shore_points": 11290
   },
   "km_unpaved": 0.2,
   "ferry_crossings": 0,
@@ -39,9 +39,9 @@
   "riding_time_h": 23.64,
   "average_speed_kmh": 50.2,
   "shoreline_coverage": {
-   "within_500m": 0.288,
-   "within_1km": 0.503,
-   "shore_points": 10810
+   "within_500m": 0.276,
+   "within_1km": 0.483,
+   "shore_points": 11290
   },
   "km_unpaved": 0.2,
   "ferry_crossings": 4,
@@ -56,9 +56,9 @@
   "riding_time_h": 25.94,
   "average_speed_kmh": 50.2,
   "shoreline_coverage": {
-   "within_500m": 0.305,
-   "within_1km": 0.523,
-   "shore_points": 10810
+   "within_500m": 0.292,
+   "within_1km": 0.501,
+   "shore_points": 11290
   },
   "km_unpaved": 87.0,
   "ferry_crossings": 0,
@@ -209,7 +209,7 @@
    },
    {
     "km": 13.0,
-    "max_distance_m": 7161,
+    "max_distance_m": 6338,
     "roads": [
      "Ayamonte to Vila Real de Santo António",
      "A 22",
@@ -290,9 +290,9 @@
   "riding_time_h": 26.66,
   "average_speed_kmh": 45.1,
   "shoreline_coverage": {
-   "within_500m": 0.31,
-   "within_1km": 0.537,
-   "shore_points": 10810
+   "within_500m": 0.298,
+   "within_1km": 0.515,
+   "shore_points": 11290
   },
   "km_unpaved": 79.8,
   "ferry_crossings": 4,
@@ -308,9 +308,9 @@
   "riding_time_h": 65.76,
   "average_speed_kmh": 21.1,
   "shoreline_coverage": {
-   "within_500m": 0.467,
-   "within_1km": 0.721,
-   "shore_points": 10810
+   "within_500m": 0.448,
+   "within_1km": 0.691,
+   "shore_points": 11290
   },
   "km_unpaved": 479.1,
   "ferry_crossings": 0,
