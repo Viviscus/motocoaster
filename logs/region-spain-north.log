@@ -2066,14 +2066,16 @@ exit 0
 ##### work/spain-north/43/out/log.txt
 == window 43: Bermeo to Lekeitio
   [   0.0 s] loaded 56030 ways
-  [   0.5 s] shoreline
+  [   0.8 s] shoreline
   ferry Urdaibaiboat: not for motor vehicles
   ferry Urdaibaiboat: not for motor vehicles
-  [  10.2 s] graph 434449 nodes, 831358 edges
-  [  15.8 s] 84 possible stops
-  [  17.6 s] route standard
+  [  12.5 s] graph 434449 nodes, 831358 edges
+  [  18.5 s] 84 possible stops
+  [  21.1 s] route standard
 standard                 34.6 km   0.7 h  coverage 500m 17%  1km 27%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [ 147.3 s] route coastal_paved_land
+  [ 189.2 s] route coastal_paved_land
+coastal_paved_land       39.5 km   0.7 h  coverage 500m 21%  1km 45%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [ 351.4 s] route coastal_paved_ferry
 ##### work/spain-north/44/out/log.txt
 == window 44: Lekeitio to Zumaia
   [   0.0 s] loaded 51052 ways
