@@ -38,7 +38,7 @@ SETTINGS = {
     "pull_gap_m": 1500,             # ... and are worth a look where the route passes further away than this
     "pull_rejoin_m": 6000,          # the detour leaves and rejoins the route this far before and after
     "pull_max_extra_m": 15000,      # longest detour taken in
-    "pull_min_share": 0.4,          # at least this share of the extra distance must be new road by the sea
+    "pull_min_share": 0.6,          # at least this share of the extra distance must be new road by the sea
     "pull_loop_min_share": 0.6,     # ... and this share for a loop that leaves and rejoins the route at the same point
     "pull_candidates": 30,          # places tried per round
     "pull_max_per_window": 8,
