@@ -1,73 +1,73 @@
 {
  "standard": {
   "variant": "standard",
-  "length_km": 1358.1,
-  "riding_time_h": 17.77,
-  "average_speed_kmh": 76.4,
+  "length_km": 1432.7,
+  "riding_time_h": 19.01,
+  "average_speed_kmh": 75.4,
   "shoreline_coverage": {
-   "within_500m": 0.165,
-   "within_1km": 0.308,
-   "shore_points": 17508
+   "within_500m": 0.171,
+   "within_1km": 0.314,
+   "shore_points": 18045
   },
   "km_unpaved": 7.5,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 1358.1
+   "public": 1432.8
   },
-  "stops": 836
+  "stops": 856
  },
  "coastal_paved_land": {
   "variant": "coastal_paved_land",
-  "length_km": 1743.3,
-  "riding_time_h": 33.15,
-  "average_speed_kmh": 52.6,
+  "length_km": 1821.2,
+  "riding_time_h": 34.53,
+  "average_speed_kmh": 52.7,
   "shoreline_coverage": {
    "within_500m": 0.385,
-   "within_1km": 0.68,
-   "shore_points": 17508
+   "within_1km": 0.677,
+   "shore_points": 18045
   },
   "km_unpaved": 0.0,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 1743.3
+   "public": 1821.3
   },
-  "stops": 1031
+  "stops": 1054
  },
  "coastal_paved_ferry": {
   "variant": "coastal_paved_ferry",
-  "length_km": 1743.3,
-  "riding_time_h": 33.15,
-  "average_speed_kmh": 52.6,
+  "length_km": 1821.2,
+  "riding_time_h": 34.53,
+  "average_speed_kmh": 52.7,
   "shoreline_coverage": {
    "within_500m": 0.385,
-   "within_1km": 0.68,
-   "shore_points": 17508
+   "within_1km": 0.677,
+   "shore_points": 18045
   },
   "km_unpaved": 0.0,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 1743.3
+   "public": 1821.3
   },
   "same_as": "coastal_paved_land",
-  "stops": 1031
+  "stops": 1054
  },
  "coastal_gravel_land": {
   "variant": "coastal_gravel_land",
-  "length_km": 1766.0,
-  "riding_time_h": 35.59,
+  "length_km": 1843.7,
+  "riding_time_h": 37.14,
   "average_speed_kmh": 49.6,
   "shoreline_coverage": {
-   "within_500m": 0.404,
-   "within_1km": 0.699,
-   "shore_points": 17508
+   "within_500m": 0.405,
+   "within_1km": 0.697,
+   "shore_points": 18045
   },
-  "km_unpaved": 35.4,
+  "km_unpaved": 37.2,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 1751.5,
-   "confirmed": 14.3
+   "public": 1828.0,
+   "confirmed": 15.6
   },
-  "stops": 1032,
+  "stops": 1055,
   "inland_stretches": [
    {
     "km": 26.8,
@@ -88,6 +88,17 @@
      "AC-862",
      "DP-6121",
      "DP-6122"
+    ]
+   },
+   {
+    "km": 18.1,
+    "max_distance_m": 8708,
+    "roads": [
+     "Bermeo to Lekeitio",
+     "BI-2238",
+     "BI-3215",
+     "BI-3223",
+     "Gernika - Lekeitio errepidea"
     ]
    },
    {
@@ -265,55 +276,44 @@
      "CT-1",
      "N-643"
     ]
-   },
-   {
-    "km": 7.8,
-    "max_distance_m": 3718,
-    "roads": [
-     "Cee to Laxe",
-     "AC-432",
-     "Camiño do Campo Turco",
-     "DP-1603",
-     "Estrada de Leis"
-    ]
    }
   ]
  },
  "coastal_gravel_ferry": {
   "variant": "coastal_gravel_ferry",
-  "length_km": 1766.0,
-  "riding_time_h": 35.59,
+  "length_km": 1843.7,
+  "riding_time_h": 37.14,
   "average_speed_kmh": 49.6,
   "shoreline_coverage": {
-   "within_500m": 0.404,
-   "within_1km": 0.699,
-   "shore_points": 17508
+   "within_500m": 0.405,
+   "within_1km": 0.697,
+   "shore_points": 18045
   },
-  "km_unpaved": 35.4,
+  "km_unpaved": 37.2,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 1751.5,
-   "confirmed": 14.3
+   "public": 1828.0,
+   "confirmed": 15.6
   },
   "same_as": "coastal_gravel_land",
-  "stops": 1032
+  "stops": 1055
  },
  "exploration": {
   "variant": "exploration",
-  "length_km": 1792.0,
-  "riding_time_h": 62.65,
-  "average_speed_kmh": 28.6,
+  "length_km": 1879.7,
+  "riding_time_h": 65.3,
+  "average_speed_kmh": 28.8,
   "shoreline_coverage": {
-   "within_500m": 0.47,
-   "within_1km": 0.755,
-   "shore_points": 17508
+   "within_500m": 0.471,
+   "within_1km": 0.756,
+   "shore_points": 18045
   },
-  "km_unpaved": 310.9,
+  "km_unpaved": 321.8,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 1489.3,
-   "unverified": 280.8,
-   "confirmed": 21.8
+   "public": 1566.7,
+   "unverified": 289.8,
+   "confirmed": 23.1
   }
  },
  "settings": {
@@ -321,11 +321,8 @@
  },
  "windows": {
   "total": 47,
-  "computed": 45,
-  "failed": [
-   "43",
-   "44"
-  ]
+  "computed": 47,
+  "failed": []
  },
  "benchmark": {
   "id": "spain-north",
