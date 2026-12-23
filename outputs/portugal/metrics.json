@@ -35,35 +35,35 @@
  },
  "coastal_paved_ferry": {
   "variant": "coastal_paved_ferry",
-  "length_km": 1189.4,
-  "riding_time_h": 23.74,
-  "average_speed_kmh": 50.1,
+  "length_km": 1185.9,
+  "riding_time_h": 23.64,
+  "average_speed_kmh": 50.2,
   "shoreline_coverage": {
-   "within_500m": 0.289,
-   "within_1km": 0.504,
+   "within_500m": 0.288,
+   "within_1km": 0.503,
    "shore_points": 10810
   },
   "km_unpaved": 0.2,
   "ferry_crossings": 4,
   "km_by_access_status": {
-   "public": 1189.4
+   "public": 1185.8
   },
   "stops": 287
  },
  "coastal_gravel_land": {
   "variant": "coastal_gravel_land",
-  "length_km": 1305.2,
-  "riding_time_h": 26.05,
-  "average_speed_kmh": 50.1,
+  "length_km": 1301.1,
+  "riding_time_h": 25.94,
+  "average_speed_kmh": 50.2,
   "shoreline_coverage": {
-   "within_500m": 0.306,
-   "within_1km": 0.526,
+   "within_500m": 0.305,
+   "within_1km": 0.523,
    "shore_points": 10810
   },
-  "km_unpaved": 88.5,
+  "km_unpaved": 87.0,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 1292.8,
+   "public": 1288.7,
    "confirmed": 12.4
   },
   "stops": 325,
@@ -146,6 +146,14 @@
     ]
    },
    {
+    "km": 23.0,
+    "max_distance_m": 3920,
+    "roads": [
+     "Lagos to Carrapateira",
+     "ER 268"
+    ]
+   },
+   {
     "km": 22.4,
     "max_distance_m": 4991,
     "roads": [
@@ -153,14 +161,6 @@
      "EN 109",
      "Estrada Atlântica",
      "Rua do Osso da Baleia"
-    ]
-   },
-   {
-    "km": 22.1,
-    "max_distance_m": 3920,
-    "roads": [
-     "Lagos to Carrapateira",
-     "ER 268"
     ]
    },
    {
@@ -286,18 +286,18 @@
  },
  "coastal_gravel_ferry": {
   "variant": "coastal_gravel_ferry",
-  "length_km": 1208.7,
-  "riding_time_h": 26.87,
-  "average_speed_kmh": 45.0,
+  "length_km": 1201.1,
+  "riding_time_h": 26.66,
+  "average_speed_kmh": 45.1,
   "shoreline_coverage": {
-   "within_500m": 0.314,
-   "within_1km": 0.541,
+   "within_500m": 0.31,
+   "within_1km": 0.537,
    "shore_points": 10810
   },
-  "km_unpaved": 81.3,
+  "km_unpaved": 79.8,
   "ferry_crossings": 4,
   "km_by_access_status": {
-   "public": 1202.3,
+   "public": 1194.6,
    "confirmed": 6.4
   },
   "stops": 285
