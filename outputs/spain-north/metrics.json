@@ -1,73 +1,73 @@
 {
  "standard": {
   "variant": "standard",
-  "length_km": 1432.7,
-  "riding_time_h": 19.01,
-  "average_speed_kmh": 75.4,
+  "length_km": 1439.4,
+  "riding_time_h": 19.12,
+  "average_speed_kmh": 75.3,
   "shoreline_coverage": {
-   "within_500m": 0.173,
-   "within_1km": 0.316,
-   "shore_points": 18068
+   "within_500m": 0.171,
+   "within_1km": 0.313,
+   "shore_points": 18107
   },
   "km_unpaved": 7.5,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 1432.8
+   "public": 1439.4
   },
-  "stops": 856
+  "stops": 859
  },
  "coastal_paved_land": {
   "variant": "coastal_paved_land",
-  "length_km": 1830.1,
-  "riding_time_h": 34.71,
-  "average_speed_kmh": 52.7,
+  "length_km": 1838.8,
+  "riding_time_h": 34.85,
+  "average_speed_kmh": 52.8,
   "shoreline_coverage": {
-   "within_500m": 0.393,
-   "within_1km": 0.684,
-   "shore_points": 18068
+   "within_500m": 0.387,
+   "within_1km": 0.676,
+   "shore_points": 18107
   },
   "km_unpaved": 0.0,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 1830.1
+   "public": 1838.8
   },
-  "stops": 1053
+  "stops": 1060
  },
  "coastal_paved_ferry": {
   "variant": "coastal_paved_ferry",
-  "length_km": 1830.1,
-  "riding_time_h": 34.71,
-  "average_speed_kmh": 52.7,
+  "length_km": 1838.8,
+  "riding_time_h": 34.85,
+  "average_speed_kmh": 52.8,
   "shoreline_coverage": {
-   "within_500m": 0.393,
-   "within_1km": 0.684,
-   "shore_points": 18068
+   "within_500m": 0.387,
+   "within_1km": 0.676,
+   "shore_points": 18107
   },
   "km_unpaved": 0.0,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 1830.1
+   "public": 1838.8
   },
   "same_as": "coastal_paved_land",
-  "stops": 1053
+  "stops": 1060
  },
  "coastal_gravel_land": {
   "variant": "coastal_gravel_land",
-  "length_km": 1852.6,
-  "riding_time_h": 37.32,
-  "average_speed_kmh": 49.6,
+  "length_km": 1863.0,
+  "riding_time_h": 37.49,
+  "average_speed_kmh": 49.7,
   "shoreline_coverage": {
-   "within_500m": 0.412,
-   "within_1km": 0.704,
-   "shore_points": 18068
+   "within_500m": 0.404,
+   "within_1km": 0.696,
+   "shore_points": 18107
   },
   "km_unpaved": 37.2,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 1836.8,
+   "public": 1847.3,
    "confirmed": 15.6
   },
-  "stops": 1054,
+  "stops": 1061,
   "inland_stretches": [
    {
     "km": 26.8,
@@ -132,6 +132,15 @@
     ]
    },
    {
+    "km": 11.8,
+    "max_distance_m": 2656,
+    "roads": [
+     "Donostia / San Sebastián to Hondarribia",
+     "GI-3440",
+     "Gornutz-Montaña auzoa"
+    ]
+   },
+   {
     "km": 11.7,
     "max_distance_m": 4169,
     "roads": [
@@ -159,16 +168,6 @@
      "Laredo to Castro Urdiales",
      "A-8",
      "N-634"
-    ]
-   },
-   {
-    "km": 11.2,
-    "max_distance_m": 2504,
-    "roads": [
-     "Donostia / San Sebastián to Hondarribia",
-     "Akartegi auzoa",
-     "GI-3440",
-     "Gornutz-Montaña auzoa"
     ]
    },
    {
@@ -246,6 +245,17 @@
     ]
    },
    {
+    "km": 8.6,
+    "max_distance_m": 2443,
+    "roads": [
+     "Donostia / San Sebastián to Hondarribia",
+     "Buenavista etorbidea",
+     "GI-2638",
+     "GI-3440",
+     "GI-636"
+    ]
+   },
+   {
     "km": 8.2,
     "max_distance_m": 3457,
     "roads": [
@@ -266,52 +276,42 @@
      "Camino de la pedregosa",
      "Camín de Las Pedregosas"
     ]
-   },
-   {
-    "km": 8.1,
-    "max_distance_m": 3123,
-    "roads": [
-     "Cudillero to Avilés",
-     "AS-318",
-     "CT-1",
-     "N-643"
-    ]
    }
   ]
  },
  "coastal_gravel_ferry": {
   "variant": "coastal_gravel_ferry",
-  "length_km": 1852.6,
-  "riding_time_h": 37.32,
-  "average_speed_kmh": 49.6,
+  "length_km": 1863.0,
+  "riding_time_h": 37.49,
+  "average_speed_kmh": 49.7,
   "shoreline_coverage": {
-   "within_500m": 0.412,
-   "within_1km": 0.704,
-   "shore_points": 18068
+   "within_500m": 0.404,
+   "within_1km": 0.696,
+   "shore_points": 18107
   },
   "km_unpaved": 37.2,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 1836.8,
+   "public": 1847.3,
    "confirmed": 15.6
   },
   "same_as": "coastal_gravel_land",
-  "stops": 1054
+  "stops": 1061
  },
  "exploration": {
   "variant": "exploration",
-  "length_km": 1888.3,
-  "riding_time_h": 65.45,
+  "length_km": 1895.0,
+  "riding_time_h": 65.56,
   "average_speed_kmh": 28.9,
   "shoreline_coverage": {
-   "within_500m": 0.479,
-   "within_1km": 0.762,
-   "shore_points": 18068
+   "within_500m": 0.47,
+   "within_1km": 0.75,
+   "shore_points": 18107
   },
   "km_unpaved": 321.5,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 1575.6,
+   "public": 1582.3,
    "unverified": 289.6,
    "confirmed": 23.1
   }
@@ -320,13 +320,13 @@
   "shore_sample_spacing_m": 100
  },
  "windows": {
-  "total": 47,
-  "computed": 47,
+  "total": 48,
+  "computed": 48,
   "failed": []
  },
  "benchmark": {
   "id": "spain-north",
-  "name": "Spain north coast: Caminha to Hondarribia",
+  "name": "Spain north coast: Caminha to Hendaye",
   "start": {
    "name": "Caminha",
    "lat": 41.8745,
@@ -335,17 +335,18 @@
    "margin_deg": 0.2
   },
   "end": {
-   "name": "Hondarribia",
-   "lat": 43.368,
-   "lon": -1.793,
-   "area": "Basque Coast"
+   "name": "Hendaye",
+   "lat": 43.36,
+   "lon": -1.775,
+   "area": "Basque Coast",
+   "margin_deg": 0.2
   },
   "projected_crs": "EPSG:25830",
   "bbox": {
    "south": 41.4745,
    "north": 44.14,
    "west": -9.863999999999999,
-   "east": -1.193
+   "east": -1.1749999999999998
   }
  }
 }
