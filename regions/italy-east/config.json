@@ -1,0 +1,465 @@
+{
+ "country": "IT",
+ "projected_crs": "EPSG:3035",
+ "default_margin_deg": 0.2,
+ "country_name": "Italy",
+ "day_ride_hours": 5,
+ "id": "italy-east",
+ "name": "Italy Ionian and Adriatic coast: Reggio Calabria to Ankaran",
+ "pbf_url": "https://download.geofabrik.de/europe/italy/sud-latest.osm.pbf",
+ "extra_pbf_urls": [
+  "https://download.geofabrik.de/europe/italy/centro-latest.osm.pbf",
+  "https://download.geofabrik.de/europe/italy/nord-est-latest.osm.pbf",
+  "https://download.geofabrik.de/europe/slovenia-latest.osm.pbf"
+ ],
+ "extreme_directions": [
+  "southern",
+  "south-eastern",
+  "eastern",
+  "northern",
+  "north-eastern"
+ ],
+ "anchors": [
+  {
+   "name": "Reggio Calabria",
+   "lat": 38.111,
+   "lon": 15.647,
+   "area": "Ionian Calabria",
+   "margin_deg": 0.12
+  },
+  {
+   "name": "Melito di Porto Salvo",
+   "lat": 37.92,
+   "lon": 15.785,
+   "area": "Ionian Calabria"
+  },
+  {
+   "name": "Bova Marina",
+   "lat": 37.93,
+   "lon": 15.92,
+   "area": "Ionian Calabria"
+  },
+  {
+   "name": "Brancaleone",
+   "lat": 37.96,
+   "lon": 16.1,
+   "area": "Ionian Calabria"
+  },
+  {
+   "name": "Bianco",
+   "lat": 38.09,
+   "lon": 16.15,
+   "area": "Ionian Calabria"
+  },
+  {
+   "name": "Locri",
+   "lat": 38.24,
+   "lon": 16.26,
+   "area": "Ionian Calabria"
+  },
+  {
+   "name": "Roccella Ionica",
+   "lat": 38.32,
+   "lon": 16.4,
+   "area": "Ionian Calabria"
+  },
+  {
+   "name": "Soverato",
+   "lat": 38.685,
+   "lon": 16.55,
+   "area": "Ionian Calabria"
+  },
+  {
+   "name": "Catanzaro Lido",
+   "lat": 38.82,
+   "lon": 16.62,
+   "area": "Capo Rizzuto and Crotone"
+  },
+  {
+   "name": "Le Castella",
+   "lat": 38.91,
+   "lon": 17.025,
+   "area": "Capo Rizzuto and Crotone"
+  },
+  {
+   "name": "Crotone",
+   "lat": 39.08,
+   "lon": 17.125,
+   "area": "Capo Rizzuto and Crotone",
+   "margin_deg": 0.12
+  },
+  {
+   "name": "Cirò Marina",
+   "lat": 39.37,
+   "lon": 17.13,
+   "area": "Capo Rizzuto and Crotone"
+  },
+  {
+   "name": "Cariati",
+   "lat": 39.495,
+   "lon": 16.955,
+   "area": "Gulf of Taranto"
+  },
+  {
+   "name": "Schiavonea",
+   "lat": 39.65,
+   "lon": 16.53,
+   "area": "Gulf of Taranto"
+  },
+  {
+   "name": "Trebisacce",
+   "lat": 39.87,
+   "lon": 16.53,
+   "area": "Gulf of Taranto"
+  },
+  {
+   "name": "Policoro",
+   "lat": 40.21,
+   "lon": 16.68,
+   "area": "Gulf of Taranto"
+  },
+  {
+   "name": "Metaponto",
+   "lat": 40.37,
+   "lon": 16.81,
+   "area": "Gulf of Taranto"
+  },
+  {
+   "name": "Taranto",
+   "lat": 40.47,
+   "lon": 17.24,
+   "area": "Gulf of Taranto",
+   "margin_deg": 0.15
+  },
+  {
+   "name": "Porto Cesareo",
+   "lat": 40.26,
+   "lon": 17.895,
+   "area": "Salento"
+  },
+  {
+   "name": "Gallipoli",
+   "lat": 40.055,
+   "lon": 17.98,
+   "area": "Salento"
+  },
+  {
+   "name": "Torre San Giovanni",
+   "lat": 39.89,
+   "lon": 18.11,
+   "area": "Salento"
+  },
+  {
+   "name": "Santa Maria di Leuca",
+   "lat": 39.795,
+   "lon": 18.36,
+   "area": "Salento"
+  },
+  {
+   "name": "Castro",
+   "lat": 40.0,
+   "lon": 18.43,
+   "area": "Salento"
+  },
+  {
+   "name": "Otranto",
+   "lat": 40.145,
+   "lon": 18.49,
+   "area": "Salento"
+  },
+  {
+   "name": "San Foca",
+   "lat": 40.3,
+   "lon": 18.4,
+   "area": "Salento"
+  },
+  {
+   "name": "Brindisi",
+   "lat": 40.635,
+   "lon": 17.94,
+   "area": "Adriatic Puglia",
+   "margin_deg": 0.12
+  },
+  {
+   "name": "Villanova di Ostuni",
+   "lat": 40.78,
+   "lon": 17.59,
+   "area": "Adriatic Puglia"
+  },
+  {
+   "name": "Monopoli",
+   "lat": 40.95,
+   "lon": 17.3,
+   "area": "Adriatic Puglia"
+  },
+  {
+   "name": "Bari",
+   "lat": 41.125,
+   "lon": 16.87,
+   "area": "Adriatic Puglia",
+   "margin_deg": 0.12
+  },
+  {
+   "name": "Molfetta",
+   "lat": 41.205,
+   "lon": 16.6,
+   "area": "Adriatic Puglia"
+  },
+  {
+   "name": "Trani",
+   "lat": 41.28,
+   "lon": 16.42,
+   "area": "Adriatic Puglia"
+  },
+  {
+   "name": "Barletta",
+   "lat": 41.32,
+   "lon": 16.285,
+   "area": "Adriatic Puglia"
+  },
+  {
+   "name": "Margherita di Savoia",
+   "lat": 41.37,
+   "lon": 16.15,
+   "area": "Adriatic Puglia"
+  },
+  {
+   "name": "Manfredonia",
+   "lat": 41.63,
+   "lon": 15.92,
+   "area": "Gargano"
+  },
+  {
+   "name": "Mattinata",
+   "lat": 41.71,
+   "lon": 16.05,
+   "area": "Gargano"
+  },
+  {
+   "name": "Vieste",
+   "lat": 41.88,
+   "lon": 16.18,
+   "area": "Gargano"
+  },
+  {
+   "name": "Peschici",
+   "lat": 41.945,
+   "lon": 16.015,
+   "area": "Gargano"
+  },
+  {
+   "name": "Rodi Garganico",
+   "lat": 41.93,
+   "lon": 15.88,
+   "area": "Gargano"
+  },
+  {
+   "name": "Lesina",
+   "lat": 41.86,
+   "lon": 15.355,
+   "area": "Gargano"
+  },
+  {
+   "name": "Termoli",
+   "lat": 42.0,
+   "lon": 14.995,
+   "area": "Molise and Abruzzo Coast"
+  },
+  {
+   "name": "Vasto",
+   "lat": 42.115,
+   "lon": 14.71,
+   "area": "Molise and Abruzzo Coast"
+  },
+  {
+   "name": "Ortona",
+   "lat": 42.355,
+   "lon": 14.405,
+   "area": "Molise and Abruzzo Coast"
+  },
+  {
+   "name": "Pescara",
+   "lat": 42.465,
+   "lon": 14.215,
+   "area": "Molise and Abruzzo Coast",
+   "margin_deg": 0.12
+  },
+  {
+   "name": "Giulianova",
+   "lat": 42.755,
+   "lon": 13.96,
+   "area": "Molise and Abruzzo Coast"
+  },
+  {
+   "name": "San Benedetto del Tronto",
+   "lat": 42.95,
+   "lon": 13.88,
+   "area": "Marche Coast"
+  },
+  {
+   "name": "Porto San Giorgio",
+   "lat": 43.18,
+   "lon": 13.795,
+   "area": "Marche Coast"
+  },
+  {
+   "name": "Porto Recanati",
+   "lat": 43.43,
+   "lon": 13.665,
+   "area": "Marche Coast"
+  },
+  {
+   "name": "Sirolo",
+   "lat": 43.52,
+   "lon": 13.61,
+   "area": "Marche Coast"
+  },
+  {
+   "name": "Ancona",
+   "lat": 43.62,
+   "lon": 13.51,
+   "area": "Marche Coast",
+   "margin_deg": 0.12
+  },
+  {
+   "name": "Senigallia",
+   "lat": 43.715,
+   "lon": 13.22,
+   "area": "Marche Coast"
+  },
+  {
+   "name": "Fano",
+   "lat": 43.84,
+   "lon": 13.02,
+   "area": "Marche Coast"
+  },
+  {
+   "name": "Pesaro",
+   "lat": 43.91,
+   "lon": 12.915,
+   "area": "Marche Coast"
+  },
+  {
+   "name": "Cattolica",
+   "lat": 43.96,
+   "lon": 12.74,
+   "area": "Romagna Riviera"
+  },
+  {
+   "name": "Rimini",
+   "lat": 44.06,
+   "lon": 12.57,
+   "area": "Romagna Riviera"
+  },
+  {
+   "name": "Cesenatico",
+   "lat": 44.2,
+   "lon": 12.4,
+   "area": "Romagna Riviera"
+  },
+  {
+   "name": "Marina di Ravenna",
+   "lat": 44.485,
+   "lon": 12.285,
+   "area": "Romagna Riviera",
+   "margin_deg": 0.15
+  },
+  {
+   "name": "Comacchio",
+   "lat": 44.695,
+   "lon": 12.18,
+   "area": "Po Delta",
+   "margin_deg": 0.3
+  },
+  {
+   "name": "Goro",
+   "lat": 44.85,
+   "lon": 12.3,
+   "area": "Po Delta",
+   "margin_deg": 0.3
+  },
+  {
+   "name": "Porto Viro",
+   "lat": 45.03,
+   "lon": 12.22,
+   "area": "Po Delta",
+   "margin_deg": 0.3
+  },
+  {
+   "name": "Rosolina Mare",
+   "lat": 45.13,
+   "lon": 12.32,
+   "area": "Po Delta"
+  },
+  {
+   "name": "Chioggia",
+   "lat": 45.22,
+   "lon": 12.28,
+   "area": "Venetian Lagoon"
+  },
+  {
+   "name": "Jesolo",
+   "lat": 45.51,
+   "lon": 12.64,
+   "area": "Venetian Lagoon"
+  },
+  {
+   "name": "Caorle",
+   "lat": 45.6,
+   "lon": 12.885,
+   "area": "Venetian Lagoon"
+  },
+  {
+   "name": "Bibione",
+   "lat": 45.635,
+   "lon": 13.04,
+   "area": "Friuli Coast"
+  },
+  {
+   "name": "Marano Lagunare",
+   "lat": 45.765,
+   "lon": 13.165,
+   "area": "Friuli Coast"
+  },
+  {
+   "name": "Grado",
+   "lat": 45.68,
+   "lon": 13.39,
+   "area": "Friuli Coast"
+  },
+  {
+   "name": "Monfalcone",
+   "lat": 45.81,
+   "lon": 13.53,
+   "area": "Gulf of Trieste"
+  },
+  {
+   "name": "Duino",
+   "lat": 45.775,
+   "lon": 13.6,
+   "area": "Gulf of Trieste"
+  },
+  {
+   "name": "Trieste",
+   "lat": 45.65,
+   "lon": 13.77,
+   "area": "Gulf of Trieste",
+   "margin_deg": 0.12
+  },
+  {
+   "name": "Muggia",
+   "lat": 45.605,
+   "lon": 13.77,
+   "area": "Gulf of Trieste",
+   "margin_deg": 0.2
+  },
+  {
+   "name": "Ankaran",
+   "lat": 45.578,
+   "lon": 13.737,
+   "area": "Gulf of Trieste",
+   "margin_deg": 0.2
+  }
+ ],
+ "notes": "Italy's Ionian and Adriatic coast, from Reggio Calabria to the first Slovenian town at Ankaran (the last window crosses the border with Slovenian map data). The Po delta windows are wider so that the route can reach the bridges over the delta's branches. Around the Venetian lagoon the land version rides through Mestre; the ferry version can use the lagoon ferries. Each anchor's area names the stretch of coast from it to the next."
+}

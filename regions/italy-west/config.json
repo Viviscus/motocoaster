@@ -1,0 +1,476 @@
+{
+ "country": "IT",
+ "projected_crs": "EPSG:3035",
+ "default_margin_deg": 0.2,
+ "country_name": "Italy",
+ "day_ride_hours": 5,
+ "id": "italy-west",
+ "name": "Italy Tyrrhenian coast: Menton to Reggio Calabria",
+ "pbf_url": "https://download.geofabrik.de/europe/italy/nord-ovest-latest.osm.pbf",
+ "extra_pbf_urls": [
+  "https://download.geofabrik.de/europe/italy/centro-latest.osm.pbf",
+  "https://download.geofabrik.de/europe/italy/sud-latest.osm.pbf",
+  "https://download.geofabrik.de/europe/france/provence-alpes-cote-d-azur-latest.osm.pbf",
+  "https://download.geofabrik.de/europe/monaco-latest.osm.pbf"
+ ],
+ "clip": {
+  "west": 7.47
+ },
+ "anchors": [
+  {
+   "name": "Menton",
+   "lat": 43.776,
+   "lon": 7.502,
+   "area": "Riviera di Ponente",
+   "margin_deg": 0.2
+  },
+  {
+   "name": "Ventimiglia",
+   "lat": 43.791,
+   "lon": 7.607,
+   "area": "Riviera di Ponente",
+   "margin_deg": 0.2
+  },
+  {
+   "name": "Sanremo",
+   "lat": 43.817,
+   "lon": 7.776,
+   "area": "Riviera di Ponente"
+  },
+  {
+   "name": "Imperia",
+   "lat": 43.886,
+   "lon": 8.03,
+   "area": "Riviera di Ponente"
+  },
+  {
+   "name": "Alassio",
+   "lat": 44.005,
+   "lon": 8.17,
+   "area": "Riviera di Ponente"
+  },
+  {
+   "name": "Finale Ligure",
+   "lat": 44.169,
+   "lon": 8.343,
+   "area": "Riviera di Ponente"
+  },
+  {
+   "name": "Savona",
+   "lat": 44.309,
+   "lon": 8.48,
+   "area": "Riviera di Ponente",
+   "margin_deg": 0.12
+  },
+  {
+   "name": "Varazze",
+   "lat": 44.36,
+   "lon": 8.577,
+   "area": "Riviera di Ponente"
+  },
+  {
+   "name": "Arenzano",
+   "lat": 44.403,
+   "lon": 8.684,
+   "area": "Riviera di Ponente"
+  },
+  {
+   "name": "Genova",
+   "lat": 44.405,
+   "lon": 8.93,
+   "area": "Riviera di Levante",
+   "margin_deg": 0.12
+  },
+  {
+   "name": "Camogli",
+   "lat": 44.35,
+   "lon": 9.155,
+   "area": "Riviera di Levante"
+  },
+  {
+   "name": "Rapallo",
+   "lat": 44.35,
+   "lon": 9.231,
+   "area": "Riviera di Levante"
+  },
+  {
+   "name": "Sestri Levante",
+   "lat": 44.271,
+   "lon": 9.395,
+   "area": "Riviera di Levante"
+  },
+  {
+   "name": "Levanto",
+   "lat": 44.17,
+   "lon": 9.613,
+   "area": "Riviera di Levante"
+  },
+  {
+   "name": "La Spezia",
+   "lat": 44.103,
+   "lon": 9.824,
+   "area": "Riviera di Levante",
+   "margin_deg": 0.12
+  },
+  {
+   "name": "Lerici",
+   "lat": 44.076,
+   "lon": 9.911,
+   "area": "Riviera di Levante"
+  },
+  {
+   "name": "Marina di Carrara",
+   "lat": 44.04,
+   "lon": 10.04,
+   "area": "Versilia and Pisa"
+  },
+  {
+   "name": "Viareggio",
+   "lat": 43.87,
+   "lon": 10.25,
+   "area": "Versilia and Pisa"
+  },
+  {
+   "name": "Marina di Pisa",
+   "lat": 43.672,
+   "lon": 10.276,
+   "area": "Versilia and Pisa",
+   "margin_deg": 0.15
+  },
+  {
+   "name": "Livorno",
+   "lat": 43.55,
+   "lon": 10.31,
+   "area": "Etruscan Coast",
+   "margin_deg": 0.12
+  },
+  {
+   "name": "Castiglioncello",
+   "lat": 43.405,
+   "lon": 10.41,
+   "area": "Etruscan Coast"
+  },
+  {
+   "name": "Marina di Cecina",
+   "lat": 43.31,
+   "lon": 10.49,
+   "area": "Etruscan Coast"
+  },
+  {
+   "name": "San Vincenzo",
+   "lat": 43.1,
+   "lon": 10.54,
+   "area": "Etruscan Coast"
+  },
+  {
+   "name": "Follonica",
+   "lat": 42.92,
+   "lon": 10.76,
+   "area": "Maremma"
+  },
+  {
+   "name": "Castiglione della Pescaia",
+   "lat": 42.765,
+   "lon": 10.88,
+   "area": "Maremma"
+  },
+  {
+   "name": "Marina di Grosseto",
+   "lat": 42.72,
+   "lon": 10.98,
+   "area": "Maremma"
+  },
+  {
+   "name": "Talamone",
+   "lat": 42.555,
+   "lon": 11.135,
+   "area": "Maremma"
+  },
+  {
+   "name": "Orbetello",
+   "lat": 42.44,
+   "lon": 11.21,
+   "area": "Maremma"
+  },
+  {
+   "name": "Montalto Marina",
+   "lat": 42.33,
+   "lon": 11.58,
+   "area": "Lazio Coast"
+  },
+  {
+   "name": "Lido di Tarquinia",
+   "lat": 42.21,
+   "lon": 11.71,
+   "area": "Lazio Coast"
+  },
+  {
+   "name": "Civitavecchia",
+   "lat": 42.093,
+   "lon": 11.795,
+   "area": "Lazio Coast",
+   "margin_deg": 0.12
+  },
+  {
+   "name": "Santa Marinella",
+   "lat": 42.035,
+   "lon": 11.85,
+   "area": "Lazio Coast"
+  },
+  {
+   "name": "Ladispoli",
+   "lat": 41.95,
+   "lon": 12.075,
+   "area": "Lazio Coast"
+  },
+  {
+   "name": "Fiumicino",
+   "lat": 41.77,
+   "lon": 12.235,
+   "area": "Rome Coast",
+   "margin_deg": 0.15
+  },
+  {
+   "name": "Ostia",
+   "lat": 41.73,
+   "lon": 12.28,
+   "area": "Rome Coast",
+   "margin_deg": 0.12
+  },
+  {
+   "name": "Anzio",
+   "lat": 41.447,
+   "lon": 12.627,
+   "area": "Rome Coast"
+  },
+  {
+   "name": "Sabaudia",
+   "lat": 41.3,
+   "lon": 13.02,
+   "area": "Riviera di Ulisse"
+  },
+  {
+   "name": "San Felice Circeo",
+   "lat": 41.235,
+   "lon": 13.09,
+   "area": "Riviera di Ulisse"
+  },
+  {
+   "name": "Terracina",
+   "lat": 41.285,
+   "lon": 13.25,
+   "area": "Riviera di Ulisse"
+  },
+  {
+   "name": "Sperlonga",
+   "lat": 41.26,
+   "lon": 13.43,
+   "area": "Riviera di Ulisse"
+  },
+  {
+   "name": "Gaeta",
+   "lat": 41.213,
+   "lon": 13.57,
+   "area": "Riviera di Ulisse"
+  },
+  {
+   "name": "Formia",
+   "lat": 41.256,
+   "lon": 13.606,
+   "area": "Riviera di Ulisse"
+  },
+  {
+   "name": "Mondragone",
+   "lat": 41.115,
+   "lon": 13.88,
+   "area": "Gulf of Naples"
+  },
+  {
+   "name": "Castel Volturno",
+   "lat": 41.03,
+   "lon": 13.94,
+   "area": "Gulf of Naples"
+  },
+  {
+   "name": "Pozzuoli",
+   "lat": 40.823,
+   "lon": 14.12,
+   "area": "Gulf of Naples",
+   "margin_deg": 0.12
+  },
+  {
+   "name": "Napoli",
+   "lat": 40.836,
+   "lon": 14.25,
+   "area": "Gulf of Naples",
+   "margin_deg": 0.12
+  },
+  {
+   "name": "Torre del Greco",
+   "lat": 40.786,
+   "lon": 14.37,
+   "area": "Gulf of Naples",
+   "margin_deg": 0.12
+  },
+  {
+   "name": "Castellammare di Stabia",
+   "lat": 40.7,
+   "lon": 14.48,
+   "area": "Sorrento and Amalfi Coast"
+  },
+  {
+   "name": "Sorrento",
+   "lat": 40.626,
+   "lon": 14.376,
+   "area": "Sorrento and Amalfi Coast"
+  },
+  {
+   "name": "Positano",
+   "lat": 40.628,
+   "lon": 14.485,
+   "area": "Sorrento and Amalfi Coast"
+  },
+  {
+   "name": "Amalfi",
+   "lat": 40.634,
+   "lon": 14.603,
+   "area": "Sorrento and Amalfi Coast"
+  },
+  {
+   "name": "Salerno",
+   "lat": 40.68,
+   "lon": 14.76,
+   "area": "Cilento",
+   "margin_deg": 0.12
+  },
+  {
+   "name": "Paestum",
+   "lat": 40.42,
+   "lon": 15.005,
+   "area": "Cilento"
+  },
+  {
+   "name": "Agropoli",
+   "lat": 40.35,
+   "lon": 14.99,
+   "area": "Cilento"
+  },
+  {
+   "name": "Acciaroli",
+   "lat": 40.176,
+   "lon": 15.03,
+   "area": "Cilento"
+  },
+  {
+   "name": "Palinuro",
+   "lat": 40.035,
+   "lon": 15.28,
+   "area": "Cilento"
+  },
+  {
+   "name": "Marina di Camerota",
+   "lat": 40.0,
+   "lon": 15.38,
+   "area": "Cilento"
+  },
+  {
+   "name": "Sapri",
+   "lat": 40.074,
+   "lon": 15.63,
+   "area": "Riviera dei Cedri"
+  },
+  {
+   "name": "Maratea",
+   "lat": 39.99,
+   "lon": 15.715,
+   "area": "Riviera dei Cedri"
+  },
+  {
+   "name": "Praia a Mare",
+   "lat": 39.895,
+   "lon": 15.78,
+   "area": "Riviera dei Cedri"
+  },
+  {
+   "name": "Scalea",
+   "lat": 39.81,
+   "lon": 15.79,
+   "area": "Riviera dei Cedri"
+  },
+  {
+   "name": "Diamante",
+   "lat": 39.68,
+   "lon": 15.82,
+   "area": "Riviera dei Cedri"
+  },
+  {
+   "name": "Paola",
+   "lat": 39.36,
+   "lon": 16.04,
+   "area": "Tyrrhenian Calabria"
+  },
+  {
+   "name": "Amantea",
+   "lat": 39.135,
+   "lon": 16.075,
+   "area": "Tyrrhenian Calabria"
+  },
+  {
+   "name": "Gizzeria Lido",
+   "lat": 38.95,
+   "lon": 16.2,
+   "area": "Tyrrhenian Calabria"
+  },
+  {
+   "name": "Pizzo",
+   "lat": 38.735,
+   "lon": 16.16,
+   "area": "Coast of the Gods"
+  },
+  {
+   "name": "Tropea",
+   "lat": 38.677,
+   "lon": 15.9,
+   "area": "Coast of the Gods"
+  },
+  {
+   "name": "Nicotera Marina",
+   "lat": 38.556,
+   "lon": 15.917,
+   "area": "Coast of the Gods"
+  },
+  {
+   "name": "Gioia Tauro",
+   "lat": 38.426,
+   "lon": 15.9,
+   "area": "Costa Viola"
+  },
+  {
+   "name": "Palmi",
+   "lat": 38.36,
+   "lon": 15.85,
+   "area": "Costa Viola"
+  },
+  {
+   "name": "Scilla",
+   "lat": 38.255,
+   "lon": 15.715,
+   "area": "Costa Viola"
+  },
+  {
+   "name": "Villa San Giovanni",
+   "lat": 38.22,
+   "lon": 15.635,
+   "area": "Costa Viola"
+  },
+  {
+   "name": "Reggio Calabria",
+   "lat": 38.111,
+   "lon": 15.647,
+   "area": "Costa Viola",
+   "margin_deg": 0.12
+  }
+ ],
+ "notes": "Italy's coast is split in two at the Strait of Messina: this is the Ligurian and Tyrrhenian coast, from the first French town at Menton (the first window crosses the border with French map data, using the same anchors and margins as the France Mediterranean region) to Reggio Calabria. Windows are clipped at 7.47° E so that no French cape counts as one of this coast's extremes. Anchors marked via are waypoints on peninsulas. Each anchor's area names the stretch of coast from it to the next. No extreme points are marked on this coast: Italy's west and south lie at its ends (the French border and the Strait of Messina).",
+ "extreme_points": false
+}

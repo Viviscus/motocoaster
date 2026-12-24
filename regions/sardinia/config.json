@@ -1,0 +1,190 @@
+{
+ "country": "IT",
+ "projected_crs": "EPSG:32632",
+ "default_margin_deg": 0.2,
+ "country_name": "Italy",
+ "day_ride_hours": 5,
+ "id": "sardinia",
+ "name": "Sardinia: round trip from Olbia",
+ "island": true,
+ "pbf_url": "https://download.geofabrik.de/europe/italy/isole-latest.osm.pbf",
+ "extreme_scope": "Sardinia",
+ "anchors": [
+  {
+   "name": "Olbia",
+   "lat": 40.923,
+   "lon": 9.5,
+   "area": "East Coast",
+   "margin_deg": 0.12
+  },
+  {
+   "name": "San Teodoro",
+   "lat": 40.77,
+   "lon": 9.67,
+   "area": "East Coast"
+  },
+  {
+   "name": "Budoni",
+   "lat": 40.705,
+   "lon": 9.705,
+   "area": "East Coast"
+  },
+  {
+   "name": "La Caletta",
+   "lat": 40.61,
+   "lon": 9.75,
+   "area": "East Coast"
+  },
+  {
+   "name": "Orosei",
+   "lat": 40.38,
+   "lon": 9.69,
+   "area": "East Coast"
+  },
+  {
+   "name": "Dorgali",
+   "lat": 40.29,
+   "lon": 9.585,
+   "area": "Ogliastra"
+  },
+  {
+   "name": "Tortolì",
+   "lat": 39.925,
+   "lon": 9.655,
+   "area": "Ogliastra"
+  },
+  {
+   "name": "Bari Sardo",
+   "lat": 39.84,
+   "lon": 9.645,
+   "area": "Ogliastra"
+  },
+  {
+   "name": "Muravera",
+   "lat": 39.42,
+   "lon": 9.575,
+   "area": "Ogliastra"
+  },
+  {
+   "name": "Villasimius",
+   "lat": 39.14,
+   "lon": 9.52,
+   "area": "South Coast"
+  },
+  {
+   "name": "Cagliari",
+   "lat": 39.215,
+   "lon": 9.11,
+   "area": "South Coast",
+   "margin_deg": 0.12
+  },
+  {
+   "name": "Pula",
+   "lat": 38.97,
+   "lon": 9.0,
+   "area": "South Coast"
+  },
+  {
+   "name": "Chia",
+   "lat": 38.89,
+   "lon": 8.88,
+   "area": "South Coast"
+  },
+  {
+   "name": "Teulada",
+   "lat": 38.97,
+   "lon": 8.77,
+   "area": "South-West Coast"
+  },
+  {
+   "name": "Portoscuso",
+   "lat": 39.205,
+   "lon": 8.38,
+   "area": "South-West Coast"
+  },
+  {
+   "name": "Buggerru",
+   "lat": 39.4,
+   "lon": 8.4,
+   "area": "South-West Coast",
+   "margin_deg": 0.25
+  },
+  {
+   "name": "Oristano",
+   "lat": 39.905,
+   "lon": 8.59,
+   "area": "West Coast",
+   "margin_deg": 0.15
+  },
+  {
+   "name": "Santa Caterina di Pittinuri",
+   "lat": 40.105,
+   "lon": 8.49,
+   "area": "West Coast"
+  },
+  {
+   "name": "Bosa",
+   "lat": 40.3,
+   "lon": 8.5,
+   "area": "West Coast"
+  },
+  {
+   "name": "Alghero",
+   "lat": 40.56,
+   "lon": 8.32,
+   "area": "North-West Coast",
+   "margin_deg": 0.12
+  },
+  {
+   "name": "Porto Torres",
+   "lat": 40.835,
+   "lon": 8.4,
+   "area": "North-West Coast",
+   "margin_deg": 0.15
+  },
+  {
+   "name": "Castelsardo",
+   "lat": 40.915,
+   "lon": 8.715,
+   "area": "North Coast"
+  },
+  {
+   "name": "Isola Rossa",
+   "lat": 41.005,
+   "lon": 8.87,
+   "area": "North Coast"
+  },
+  {
+   "name": "Santa Teresa Gallura",
+   "lat": 41.24,
+   "lon": 9.19,
+   "area": "North Coast"
+  },
+  {
+   "name": "Palau",
+   "lat": 41.18,
+   "lon": 9.385,
+   "area": "Costa Smeralda"
+  },
+  {
+   "name": "Cannigione",
+   "lat": 41.105,
+   "lon": 9.44,
+   "area": "Costa Smeralda"
+  },
+  {
+   "name": "Porto Cervo",
+   "lat": 41.135,
+   "lon": 9.535,
+   "area": "Costa Smeralda"
+  },
+  {
+   "name": "Olbia",
+   "lat": 40.923,
+   "lon": 9.5,
+   "area": "Costa Smeralda",
+   "margin_deg": 0.12
+  }
+ ],
+ "notes": "A round trip around Sardinia from Olbia, where most ferries arrive: down the east coast (inland through the mountains where the Gulf of Orosei has no coast road), along the south coast to Cagliari, up the west coast and back along the north coast. island: true keeps the island's own coast as the shoreline. Extremes are those of Sardinia."
+}

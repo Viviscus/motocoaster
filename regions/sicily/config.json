@@ -1,0 +1,249 @@
+{
+ "country": "IT",
+ "projected_crs": "EPSG:32633",
+ "default_margin_deg": 0.2,
+ "country_name": "Italy",
+ "day_ride_hours": 5,
+ "id": "sicily",
+ "name": "Sicily: round trip from Messina",
+ "island": true,
+ "pbf_url": "https://download.geofabrik.de/europe/italy/isole-latest.osm.pbf",
+ "extreme_scope": "Sicily",
+ "anchors": [
+  {
+   "name": "Messina",
+   "lat": 38.193,
+   "lon": 15.554,
+   "area": "Tyrrhenian Coast",
+   "margin_deg": 0.12
+  },
+  {
+   "name": "Torre Faro",
+   "lat": 38.266,
+   "lon": 15.645,
+   "area": "Tyrrhenian Coast"
+  },
+  {
+   "name": "Milazzo",
+   "lat": 38.22,
+   "lon": 15.24,
+   "area": "Tyrrhenian Coast"
+  },
+  {
+   "name": "Patti",
+   "lat": 38.14,
+   "lon": 14.965,
+   "area": "Tyrrhenian Coast"
+  },
+  {
+   "name": "Capo d'Orlando",
+   "lat": 38.155,
+   "lon": 14.745,
+   "area": "Tyrrhenian Coast"
+  },
+  {
+   "name": "Sant'Agata di Militello",
+   "lat": 38.07,
+   "lon": 14.635,
+   "area": "Tyrrhenian Coast"
+  },
+  {
+   "name": "Santo Stefano di Camastra",
+   "lat": 38.015,
+   "lon": 14.35,
+   "area": "Tyrrhenian Coast"
+  },
+  {
+   "name": "Cefalù",
+   "lat": 38.04,
+   "lon": 14.02,
+   "area": "Palermo Coast"
+  },
+  {
+   "name": "Termini Imerese",
+   "lat": 37.985,
+   "lon": 13.7,
+   "area": "Palermo Coast"
+  },
+  {
+   "name": "Palermo",
+   "lat": 38.115,
+   "lon": 13.36,
+   "area": "Palermo Coast",
+   "margin_deg": 0.12
+  },
+  {
+   "name": "Mondello",
+   "lat": 38.2,
+   "lon": 13.32,
+   "area": "Palermo Coast"
+  },
+  {
+   "name": "Isola delle Femmine",
+   "lat": 38.2,
+   "lon": 13.25,
+   "area": "Palermo Coast"
+  },
+  {
+   "name": "Terrasini",
+   "lat": 38.155,
+   "lon": 13.08,
+   "area": "West Sicily"
+  },
+  {
+   "name": "Castellammare del Golfo",
+   "lat": 38.025,
+   "lon": 12.88,
+   "area": "West Sicily"
+  },
+  {
+   "name": "Custonaci",
+   "lat": 38.08,
+   "lon": 12.67,
+   "area": "West Sicily"
+  },
+  {
+   "name": "Trapani",
+   "lat": 38.015,
+   "lon": 12.51,
+   "area": "West Sicily",
+   "margin_deg": 0.12
+  },
+  {
+   "name": "Marsala",
+   "lat": 37.8,
+   "lon": 12.435,
+   "area": "West Sicily"
+  },
+  {
+   "name": "Mazara del Vallo",
+   "lat": 37.65,
+   "lon": 12.59,
+   "area": "West Sicily"
+  },
+  {
+   "name": "Marinella di Selinunte",
+   "lat": 37.585,
+   "lon": 12.84,
+   "area": "South Coast"
+  },
+  {
+   "name": "Sciacca",
+   "lat": 37.505,
+   "lon": 13.08,
+   "area": "South Coast"
+  },
+  {
+   "name": "Porto Empedocle",
+   "lat": 37.29,
+   "lon": 13.525,
+   "area": "South Coast"
+  },
+  {
+   "name": "San Leone",
+   "lat": 37.26,
+   "lon": 13.58,
+   "area": "South Coast"
+  },
+  {
+   "name": "Licata",
+   "lat": 37.1,
+   "lon": 13.94,
+   "area": "South Coast"
+  },
+  {
+   "name": "Gela",
+   "lat": 37.065,
+   "lon": 14.25,
+   "area": "South Coast"
+  },
+  {
+   "name": "Scoglitti",
+   "lat": 36.89,
+   "lon": 14.43,
+   "area": "South-East Corner"
+  },
+  {
+   "name": "Marina di Ragusa",
+   "lat": 36.78,
+   "lon": 14.555,
+   "area": "South-East Corner"
+  },
+  {
+   "name": "Pozzallo",
+   "lat": 36.73,
+   "lon": 14.85,
+   "area": "South-East Corner"
+  },
+  {
+   "name": "Portopalo di Capo Passero",
+   "lat": 36.68,
+   "lon": 15.135,
+   "area": "South-East Corner"
+  },
+  {
+   "name": "Marzamemi",
+   "lat": 36.74,
+   "lon": 15.12,
+   "area": "South-East Corner"
+  },
+  {
+   "name": "Lido di Noto",
+   "lat": 36.86,
+   "lon": 15.13,
+   "area": "South-East Corner"
+  },
+  {
+   "name": "Siracusa",
+   "lat": 37.065,
+   "lon": 15.29,
+   "area": "Ionian Coast",
+   "margin_deg": 0.12
+  },
+  {
+   "name": "Augusta",
+   "lat": 37.23,
+   "lon": 15.22,
+   "area": "Ionian Coast"
+  },
+  {
+   "name": "Catania",
+   "lat": 37.5,
+   "lon": 15.09,
+   "area": "Ionian Coast",
+   "margin_deg": 0.12
+  },
+  {
+   "name": "Acireale",
+   "lat": 37.61,
+   "lon": 15.17,
+   "area": "Ionian Coast"
+  },
+  {
+   "name": "Giardini-Naxos",
+   "lat": 37.82,
+   "lon": 15.27,
+   "area": "Ionian Coast"
+  },
+  {
+   "name": "Letojanni",
+   "lat": 37.885,
+   "lon": 15.305,
+   "area": "Ionian Coast"
+  },
+  {
+   "name": "Santa Teresa di Riva",
+   "lat": 37.945,
+   "lon": 15.37,
+   "area": "Ionian Coast"
+  },
+  {
+   "name": "Messina",
+   "lat": 38.193,
+   "lon": 15.554,
+   "area": "Ionian Coast",
+   "margin_deg": 0.12
+  }
+ ],
+ "notes": "A round trip around Sicily from Messina, where the ferries from Villa San Giovanni arrive: along the north coast to Palermo and Trapani, along the south coast and back up the Ionian coast. island: true keeps the island's own coast as the shoreline. Extremes are those of Sicily."
+}
