@@ -1,0 +1,346 @@
+{
+ "standard": {
+  "variant": "standard",
+  "length_km": 1052.8,
+  "riding_time_h": 15.74,
+  "average_speed_kmh": 66.9,
+  "shoreline_coverage": {
+   "within_500m": 0.127,
+   "within_1km": 0.233,
+   "shore_points": 12859
+  },
+  "km_unpaved": 2.9,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 1053.0
+  },
+  "stops": 158
+ },
+ "coastal_paved_land": {
+  "variant": "coastal_paved_land",
+  "length_km": 1215.5,
+  "riding_time_h": 21.01,
+  "average_speed_kmh": 57.9,
+  "shoreline_coverage": {
+   "within_500m": 0.228,
+   "within_1km": 0.398,
+   "shore_points": 12859
+  },
+  "km_unpaved": 5.1,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 1215.7
+  },
+  "stops": 173
+ },
+ "coastal_paved_ferry": {
+  "variant": "coastal_paved_ferry",
+  "length_km": 1222.7,
+  "riding_time_h": 23.0,
+  "average_speed_kmh": 53.2,
+  "shoreline_coverage": {
+   "within_500m": 0.236,
+   "within_1km": 0.403,
+   "shore_points": 12859
+  },
+  "km_unpaved": 5.1,
+  "ferry_crossings": 2,
+  "km_by_access_status": {
+   "public": 1222.8
+  },
+  "stops": 175
+ },
+ "coastal_gravel_land": {
+  "variant": "coastal_gravel_land",
+  "length_km": 1239.9,
+  "riding_time_h": 23.79,
+  "average_speed_kmh": 52.1,
+  "shoreline_coverage": {
+   "within_500m": 0.256,
+   "within_1km": 0.44,
+   "shore_points": 12859
+  },
+  "km_unpaved": 65.8,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 1225.4,
+   "confirmed": 14.3
+  },
+  "stops": 170,
+  "inland_stretches": [
+   {
+    "km": 56.0,
+    "max_distance_m": 12545,
+    "roads": [
+     "Dorgali to Tortolì",
+     "Corso Umberto Primo",
+     "SP63",
+     "SS125",
+     "Via Mentana"
+    ]
+   },
+   {
+    "km": 53.3,
+    "max_distance_m": 8560,
+    "roads": [
+     "Bari Sardo to Muravera",
+     "SS125",
+     "SS125var",
+     "SS387",
+     "Traversa prima Via Tigellio Cucca"
+    ]
+   },
+   {
+    "km": 30.4,
+    "max_distance_m": 8984,
+    "roads": [
+     "Buggerru to Oristano",
+     "SP66",
+     "SS126",
+     "Via Bau"
+    ]
+   },
+   {
+    "km": 26.5,
+    "max_distance_m": 9422,
+    "roads": [
+     "Santa Caterina di Pittinuri to Bosa",
+     "Piazza Giovanni Ventitreesimo",
+     "Planargia 1",
+     "SP102",
+     "SS292"
+    ]
+   },
+   {
+    "km": 22.0,
+    "max_distance_m": 5828,
+    "roads": [
+     "Orosei to Dorgali",
+     "Largo Giuseppe Verdi",
+     "Panoramica",
+     "SS125",
+     "Via Giuseppe Verdi"
+    ]
+   },
+   {
+    "km": 20.7,
+    "max_distance_m": 3792,
+    "roads": [
+     "Alghero to Porto Torres",
+     "Nuova Strada di Stintino",
+     "SP34",
+     "SP34;SP57",
+     "SP57"
+    ]
+   },
+   {
+    "km": 19.5,
+    "max_distance_m": 6650,
+    "roads": [
+     "Teulada to Portoscuso",
+     "SP110",
+     "SP71",
+     "SP73",
+     "SS195"
+    ]
+   },
+   {
+    "km": 18.8,
+    "max_distance_m": 4610,
+    "roads": [
+     "Alghero to Porto Torres",
+     "SP117",
+     "SP118",
+     "SP18",
+     "SP55bis"
+    ]
+   },
+   {
+    "km": 16.4,
+    "max_distance_m": 4002,
+    "roads": [
+     "Isola Rossa to Santa Teresa Gallura",
+     "SP90"
+    ]
+   },
+   {
+    "km": 15.4,
+    "max_distance_m": 4781,
+    "roads": [
+     "Buggerru to Oristano",
+     "Porta Sant'Antonio",
+     "SP49",
+     "SP56",
+     "SP97"
+    ]
+   },
+   {
+    "km": 13.0,
+    "max_distance_m": 2278,
+    "roads": [
+     "Teulada to Portoscuso",
+     "SP73",
+     "SS195",
+     "Strada Provinciale 73",
+     "Via Sa Sarina"
+    ]
+   },
+   {
+    "km": 11.1,
+    "max_distance_m": 3335,
+    "roads": [
+     "La Caletta to Orosei",
+     "SS125",
+     "Viale Cala Ginepro"
+    ]
+   },
+   {
+    "km": 11.0,
+    "max_distance_m": 2513,
+    "roads": [
+     "Buggerru to Oristano",
+     "SP69",
+     "Strada 14 Ovest",
+     "Strada 18 Ovest",
+     "Strada longitudinale 22"
+    ]
+   },
+   {
+    "km": 10.7,
+    "max_distance_m": 4576,
+    "roads": [
+     "Oristano to Santa Caterina di Pittinuri",
+     "SP66",
+     "SP7",
+     "Strada Comunale Mari Ermi",
+     "Strada Provinciale 7"
+    ]
+   },
+   {
+    "km": 10.3,
+    "max_distance_m": 3000,
+    "roads": [
+     "Santa Teresa Gallura to Palau",
+     "SS133",
+     "SS133bis"
+    ]
+   },
+   {
+    "km": 10.2,
+    "max_distance_m": 3309,
+    "roads": [
+     "Isola Rossa to Santa Teresa Gallura",
+     "SP90"
+    ]
+   },
+   {
+    "km": 10.1,
+    "max_distance_m": 2971,
+    "roads": [
+     "Alghero to Porto Torres",
+     "SP18",
+     "SP57",
+     "Strada Vicinale La Muntagna",
+     "Strada Vicinale Maragazza - La Chintana"
+    ]
+   },
+   {
+    "km": 9.9,
+    "max_distance_m": 3456,
+    "roads": [
+     "Alghero to Porto Torres",
+     "SP34",
+     "SP57",
+     "Via Galileo Galilei"
+    ]
+   },
+   {
+    "km": 9.8,
+    "max_distance_m": 3660,
+    "roads": [
+     "Portoscuso to Buggerru",
+     "SP83"
+    ]
+   },
+   {
+    "km": 9.5,
+    "max_distance_m": 3388,
+    "roads": [
+     "Muravera to Villasimius",
+     "SP20",
+     "SP97",
+     "exSS125"
+    ]
+   }
+  ]
+ },
+ "coastal_gravel_ferry": {
+  "variant": "coastal_gravel_ferry",
+  "length_km": 1246.3,
+  "riding_time_h": 25.74,
+  "average_speed_kmh": 48.4,
+  "shoreline_coverage": {
+   "within_500m": 0.264,
+   "within_1km": 0.445,
+   "shore_points": 12859
+  },
+  "km_unpaved": 64.3,
+  "ferry_crossings": 2,
+  "km_by_access_status": {
+   "public": 1231.9,
+   "confirmed": 14.3
+  },
+  "stops": 172
+ },
+ "exploration": {
+  "variant": "exploration",
+  "length_km": 1348.0,
+  "riding_time_h": 61.42,
+  "average_speed_kmh": 21.9,
+  "shoreline_coverage": {
+   "within_500m": 0.363,
+   "within_1km": 0.576,
+   "shore_points": 12859
+  },
+  "km_unpaved": 438.8,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 960.5,
+   "unverified": 367.1,
+   "confirmed": 20.3
+  }
+ },
+ "settings": {
+  "shore_sample_spacing_m": 100
+ },
+ "windows": {
+  "total": 27,
+  "computed": 27,
+  "failed": []
+ },
+ "benchmark": {
+  "id": "sardinia",
+  "name": "Sardinia: round trip from Olbia",
+  "start": {
+   "name": "Olbia",
+   "lat": 40.923,
+   "lon": 9.5,
+   "area": "East Coast",
+   "margin_deg": 0.12
+  },
+  "end": {
+   "name": "Olbia",
+   "lat": 40.923,
+   "lon": 9.5,
+   "area": "Costa Smeralda",
+   "margin_deg": 0.12
+  },
+  "projected_crs": "EPSG:32632",
+  "bbox": {
+   "south": 38.49,
+   "north": 41.64,
+   "west": 7.720000000000001,
+   "east": 10.35
+  }
+ }
+}

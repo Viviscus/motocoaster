@@ -1,0 +1,1445 @@
+##### work/sardinia/00/out/log.txt
+== window 00: Olbia to San Teodoro
+  [   0.0 s] loaded 30787 ways
+  63 km² of estuaries and tidal water count as sea
+  [   2.5 s] shoreline
+  ferry Civitavecchia - Olbia: motor vehicles, 12 boarding points
+  ferry 23979760: not for motor vehicles
+  ferry Genova - Olbia: motor vehicles, 8 boarding points
+  ferry Piombino - Olbia: motor vehicles, 12 boarding points
+  ferry Golfo Aranci - Livorno: not for motor vehicles
+  ferry Savona - Golfo Aranci: motor vehicles, 1 boarding points
+  ferry Golfo Aranci - Porto Vecchio: motor vehicles, 0 boarding points
+  ferry Livorno - Olbia: motor vehicles, 12 boarding points
+  ferry Golfo Aranci - Porto Vecchio: motor vehicles, 1 boarding points
+  [   9.0 s] graph 268273 nodes, 530145 edges
+  [  10.9 s] 59 possible stops
+  [  11.9 s] route standard
+standard                 29.3 km   0.3 h  coverage 500m 0%  1km 3%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  18.4 s] route coastal_paved_land
+coastal_paved_land       29.0 km   0.4 h  coverage 500m 2%  1km 15%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  20.8 s] route coastal_paved_ferry
+coastal_paved_ferry      29.0 km   0.4 h  coverage 500m 2%  1km 15%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: took in a stretch by the sea near (40.814199, 9.6853684) (+4.4 km, 3.1 km more by the sea)
+  [  24.8 s] route coastal_gravel_land
+coastal_gravel_land      35.8 km   0.6 h  coverage 500m 6%  1km 24%  unpaved 2.9 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: took in a stretch by the sea near (40.814199, 9.6853684) (+4.4 km, 3.1 km more by the sea)
+  [  28.6 s] route coastal_gravel_ferry
+coastal_gravel_ferry     35.8 km   0.6 h  coverage 500m 6%  1km 24%  unpaved 2.9 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  29.6 s] route exploration
+exploration              36.2 km   1.0 h  coverage 500m 8%  1km 28%  unpaved 5.0 km  ferries 0  unverified 3.8 km
+ok: window 00
+	Command being timed: "python engine/build_region.py window regions/sardinia/config.json work/sardinia 00"
+	User time (seconds): 30.48
+	System time (seconds): 0.64
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:31.18
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1112204
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 293526
+	Voluntary context switches: 231
+	Involuntary context switches: 393
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 3056
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/sardinia/01/out/log.txt
+== window 01: San Teodoro to Budoni
+  [   0.0 s] loaded 20587 ways
+  3 km² of estuaries and tidal water count as sea
+  [   1.3 s] shoreline
+  ferry Civitavecchia - Olbia: motor vehicles, 12 boarding points
+  ferry 23979760: not for motor vehicles
+  ferry Genova - Olbia: motor vehicles, 8 boarding points
+  ferry Piombino - Olbia: motor vehicles, 12 boarding points
+  ferry Golfo Aranci - Livorno: not for motor vehicles
+  ferry Savona - Golfo Aranci: motor vehicles, 0 boarding points
+  ferry Livorno - Olbia: motor vehicles, 12 boarding points
+  ferry Golfo Aranci - Porto Vecchio: motor vehicles, 0 boarding points
+  [   4.9 s] graph 169732 nodes, 332422 edges
+  [   6.3 s] 40 possible stops
+  [   6.7 s] route standard
+standard                 13.1 km   0.2 h  coverage 500m 0%  1km 5%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   9.6 s] route coastal_paved_land
+coastal_paved_land       12.0 km   0.2 h  coverage 500m 11%  1km 56%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  10.3 s] route coastal_paved_ferry
+coastal_paved_ferry      12.0 km   0.2 h  coverage 500m 11%  1km 56%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  10.8 s] route coastal_gravel_land
+coastal_gravel_land      11.8 km   0.3 h  coverage 500m 11%  1km 58%  unpaved 1.0 km  ferries 0  unverified 0.0 km
+  [  11.4 s] route coastal_gravel_ferry
+coastal_gravel_ferry     11.8 km   0.3 h  coverage 500m 11%  1km 58%  unpaved 1.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  11.8 s] route exploration
+exploration              11.8 km   0.3 h  coverage 500m 11%  1km 58%  unpaved 1.0 km  ferries 0  unverified 0.0 km
+ok: window 01
+	Command being timed: "python engine/build_region.py window regions/sardinia/config.json work/sardinia 01"
+	User time (seconds): 13.58
+	System time (seconds): 0.33
+	Percent of CPU this job got: 107%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:12.90
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 702424
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 186774
+	Voluntary context switches: 98
+	Involuntary context switches: 163
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 1888
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/sardinia/02/out/log.txt
+== window 02: Budoni to La Caletta
+  [   0.0 s] loaded 16235 ways
+  3 km² of estuaries and tidal water count as sea
+  [   0.8 s] shoreline
+  ferry 23979760: not for motor vehicles
+  ferry Genova - Arbatax: not for motor vehicles
+  [   3.9 s] graph 158576 nodes, 315313 edges
+  [   5.0 s] 39 possible stops
+  [   5.4 s] route standard
+standard                 16.2 km   0.2 h  coverage 500m 8%  1km 30%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_land: smoothed 1 short detours off the road
+  [   8.1 s] route coastal_paved_land
+coastal_paved_land       18.0 km   0.3 h  coverage 500m 35%  1km 63%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: smoothed 1 short detours off the road
+  [   8.6 s] route coastal_paved_ferry
+coastal_paved_ferry      18.0 km   0.3 h  coverage 500m 35%  1km 63%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: smoothed 1 short detours off the road
+  [   9.0 s] route coastal_gravel_land
+coastal_gravel_land      19.0 km   0.4 h  coverage 500m 36%  1km 69%  unpaved 1.9 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: smoothed 1 short detours off the road
+  [   9.5 s] route coastal_gravel_ferry
+coastal_gravel_ferry     19.0 km   0.4 h  coverage 500m 36%  1km 69%  unpaved 1.9 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [   9.9 s] route exploration
+exploration              23.7 km   0.8 h  coverage 500m 71%  1km 97%  unpaved 5.1 km  ferries 0  unverified 2.3 km
+ok: window 02
+	Command being timed: "python engine/build_region.py window regions/sardinia/config.json work/sardinia 02"
+	User time (seconds): 10.93
+	System time (seconds): 0.27
+	Percent of CPU this job got: 103%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:10.85
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 661580
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 194647
+	Voluntary context switches: 102
+	Involuntary context switches: 376
+	Swaps: 0
+	File system inputs: 3328
+	File system outputs: 2056
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/sardinia/03/out/log.txt
+== window 03: La Caletta to Orosei
+  [   0.0 s] loaded 19101 ways
+  178 km² of estuaries and tidal water count as sea
+  [   1.0 s] shoreline
+  ferry Genova - Arbatax: not for motor vehicles
+  [   8.1 s] graph 196416 nodes, 392149 edges
+  [   9.6 s] 39 possible stops
+  [   9.9 s] waypoint Capo Comino (0 m from the road)
+  [  10.5 s] route standard
+standard                 42.5 km   0.7 h  coverage 500m 24%  1km 43%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_land: smoothed 1 short detours off the road
+  [  17.1 s] route coastal_paved_land
+coastal_paved_land       47.6 km   0.8 h  coverage 500m 32%  1km 66%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: smoothed 1 short detours off the road
+  [  18.1 s] route coastal_paved_ferry
+coastal_paved_ferry      47.6 km   0.8 h  coverage 500m 32%  1km 66%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: smoothed 1 short detours off the road
+  [  19.4 s] route coastal_gravel_land
+coastal_gravel_land      46.3 km   0.9 h  coverage 500m 37%  1km 67%  unpaved 2.4 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: smoothed 1 short detours off the road
+  [  20.8 s] route coastal_gravel_ferry
+coastal_gravel_ferry     46.3 km   0.9 h  coverage 500m 37%  1km 67%  unpaved 2.4 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  22.1 s] route exploration
+exploration              48.7 km   2.8 h  coverage 500m 65%  1km 83%  unpaved 23.9 km  ferries 0  unverified 18.8 km
+ok: window 03
+	Command being timed: "python engine/build_region.py window regions/sardinia/config.json work/sardinia 03"
+	User time (seconds): 23.71
+	System time (seconds): 0.52
+	Percent of CPU this job got: 103%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:23.44
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 868508
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 238340
+	Voluntary context switches: 213
+	Involuntary context switches: 323
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 3096
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/sardinia/04/out/log.txt
+== window 04: Orosei to Dorgali
+  [   0.0 s] loaded 16614 ways
+  234 km² of estuaries and tidal water count as sea
+  [   0.8 s] shoreline
+  ferry Genova - Arbatax: not for motor vehicles
+  [   6.3 s] graph 201512 nodes, 403895 edges
+  [   7.1 s] 15 possible stops
+  [   7.7 s] route standard
+standard                 20.4 km   0.3 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  13.2 s] route coastal_paved_land
+coastal_paved_land       34.8 km   0.6 h  coverage 500m 19%  1km 23%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  15.1 s] route coastal_paved_ferry
+coastal_paved_ferry      34.8 km   0.6 h  coverage 500m 19%  1km 23%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  17.2 s] route coastal_gravel_land
+coastal_gravel_land      34.8 km   0.6 h  coverage 500m 19%  1km 23%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  19.2 s] route coastal_gravel_ferry
+coastal_gravel_ferry     34.8 km   0.6 h  coverage 500m 19%  1km 23%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  19.8 s] route exploration
+exploration              31.5 km   1.6 h  coverage 500m 58%  1km 66%  unpaved 10.6 km  ferries 0  unverified 11.3 km
+ok: window 04
+	Command being timed: "python engine/build_region.py window regions/sardinia/config.json work/sardinia 04"
+	User time (seconds): 21.42
+	System time (seconds): 0.52
+	Percent of CPU this job got: 103%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:21.17
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 799376
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 218194
+	Voluntary context switches: 183
+	Involuntary context switches: 341
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2592
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/sardinia/05/out/log.txt
+== window 05: Dorgali to Tortolì
+  [   0.0 s] loaded 29164 ways
+  235 km² of estuaries and tidal water count as sea
+  [   0.7 s] shoreline
+  ferry Cagliari - Arbatax: not for motor vehicles
+  ferry Civitavecchia - Arbatax: not for motor vehicles
+  ferry Genova - Arbatax: not for motor vehicles
+  [   8.1 s] graph 348255 nodes, 700066 edges
+  [   9.8 s] 41 possible stops
+  [  11.0 s] route standard
+standard                 64.6 km   0.9 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  22.2 s] route coastal_paved_land
+coastal_paved_land       66.5 km   0.9 h  coverage 500m 3%  1km 5%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  26.6 s] route coastal_paved_ferry
+coastal_paved_ferry      66.5 km   0.9 h  coverage 500m 3%  1km 5%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  30.7 s] route coastal_gravel_land
+coastal_gravel_land      66.5 km   0.9 h  coverage 500m 3%  1km 5%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  35.2 s] route coastal_gravel_ferry
+coastal_gravel_ferry     66.5 km   0.9 h  coverage 500m 3%  1km 5%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  38.4 s] route exploration
+exploration              80.0 km   4.8 h  coverage 500m 6%  1km 14%  unpaved 36.7 km  ferries 0  unverified 36.1 km
+ok: window 05
+	Command being timed: "python engine/build_region.py window regions/sardinia/config.json work/sardinia 05"
+	User time (seconds): 39.14
+	System time (seconds): 1.26
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:39.92
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2487072
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 849538
+	Voluntary context switches: 334
+	Involuntary context switches: 430
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 4264
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/sardinia/06/out/log.txt
+== window 06: Tortolì to Bari Sardo
+  [   0.0 s] loaded 17693 ways
+  1 km² of estuaries and tidal water count as sea
+  [   0.5 s] shoreline
+  ferry Cagliari - Arbatax: not for motor vehicles
+  ferry Civitavecchia - Arbatax: not for motor vehicles
+  ferry Genova - Arbatax: not for motor vehicles
+  [   6.6 s] graph 207978 nodes, 418695 edges
+  [   8.0 s] 33 possible stops
+  [   8.6 s] route standard
+standard                 11.4 km   0.1 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  14.4 s] route coastal_paved_land
+coastal_paved_land       18.7 km   0.4 h  coverage 500m 61%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  15.1 s] route coastal_paved_ferry
+coastal_paved_ferry      18.7 km   0.4 h  coverage 500m 61%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: rode the main road instead of town streets in 1 places
+  [  15.8 s] route coastal_gravel_land
+coastal_gravel_land      18.7 km   0.4 h  coverage 500m 61%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: rode the main road instead of town streets in 1 places
+  [  16.7 s] route coastal_gravel_ferry
+coastal_gravel_ferry     18.7 km   0.4 h  coverage 500m 61%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  17.2 s] route exploration
+exploration              20.0 km   0.8 h  coverage 500m 76%  1km 100%  unpaved 4.8 km  ferries 0  unverified 4.4 km
+ok: window 06
+	Command being timed: "python engine/build_region.py window regions/sardinia/config.json work/sardinia 06"
+	User time (seconds): 18.71
+	System time (seconds): 0.41
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:18.57
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 840892
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 218907
+	Voluntary context switches: 127
+	Involuntary context switches: 298
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 1880
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/sardinia/07/out/log.txt
+== window 07: Bari Sardo to Muravera
+  [   0.0 s] loaded 26216 ways
+  3 km² of estuaries and tidal water count as sea
+  [   0.7 s] shoreline
+  ferry Cagliari - Arbatax: not for motor vehicles
+  ferry Civitavecchia - Arbatax: not for motor vehicles
+  ferry Genova - Arbatax: not for motor vehicles
+  [   8.5 s] graph 316750 nodes, 637343 edges
+  [  10.4 s] 45 possible stops
+  [  11.5 s] route standard
+standard                 56.0 km   0.7 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  23.1 s] route coastal_paved_land
+coastal_paved_land       63.1 km   1.0 h  coverage 500m 4%  1km 6%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  26.4 s] route coastal_paved_ferry
+coastal_paved_ferry      63.1 km   1.0 h  coverage 500m 4%  1km 6%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  30.1 s] route coastal_gravel_land
+coastal_gravel_land      65.6 km   1.3 h  coverage 500m 10%  1km 13%  unpaved 1.8 km  ferries 0  unverified 0.0 km
+  [  33.8 s] route coastal_gravel_ferry
+coastal_gravel_ferry     65.6 km   1.3 h  coverage 500m 10%  1km 13%  unpaved 1.8 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  35.0 s] route exploration
+exploration              81.2 km   5.3 h  coverage 500m 64%  1km 82%  unpaved 40.5 km  ferries 0  unverified 31.4 km
+ok: window 07
+	Command being timed: "python engine/build_region.py window regions/sardinia/config.json work/sardinia 07"
+	User time (seconds): 36.82
+	System time (seconds): 0.73
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:36.75
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1269620
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 426285
+	Voluntary context switches: 284
+	Involuntary context switches: 429
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 3888
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/sardinia/08/out/log.txt
+== window 08: Muravera to Villasimius
+  [   0.0 s] loaded 12874 ways
+  2 km² of estuaries and tidal water count as sea
+  [   0.8 s] shoreline
+  ferry Cagliari - Napoli: not for motor vehicles
+  ferry Civitavecchia - Cagliari: not for motor vehicles
+  ferry Cagliari - Arbatax: not for motor vehicles
+  ferry Cagliari - Palermo: motor vehicles, 0 boarding points
+  ferry عنابة - Civitavecchia: not for motor vehicles
+  [   5.0 s] graph 151597 nodes, 303915 edges
+  [   5.8 s] 22 possible stops
+  [   6.0 s] waypoint Punta Molentis (0 m from the road)
+  [   6.5 s] route standard
+standard                 47.3 km   0.7 h  coverage 500m 8%  1km 27%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  10.3 s] route coastal_paved_land
+coastal_paved_land       51.2 km   1.0 h  coverage 500m 34%  1km 71%  unpaved 2.4 km  ferries 0  unverified 0.0 km
+  [  11.3 s] route coastal_paved_ferry
+coastal_paved_ferry      51.2 km   1.0 h  coverage 500m 34%  1km 71%  unpaved 2.4 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  13.4 s] route coastal_gravel_land
+coastal_gravel_land      51.2 km   1.0 h  coverage 500m 34%  1km 71%  unpaved 2.4 km  ferries 0  unverified 0.0 km
+  [  15.4 s] route coastal_gravel_ferry
+coastal_gravel_ferry     51.2 km   1.0 h  coverage 500m 34%  1km 71%  unpaved 2.4 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  16.1 s] route exploration
+exploration              56.7 km   2.8 h  coverage 500m 52%  1km 85%  unpaved 20.9 km  ferries 0  unverified 17.4 km
+ok: window 08
+	Command being timed: "python engine/build_region.py window regions/sardinia/config.json work/sardinia 08"
+	User time (seconds): 17.83
+	System time (seconds): 0.47
+	Percent of CPU this job got: 105%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:17.36
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 696428
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 211168
+	Voluntary context switches: 96
+	Involuntary context switches: 316
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2600
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/sardinia/09/out/log.txt
+== window 09: Villasimius to Cagliari
+  [   0.0 s] loaded 45136 ways
+  729 km² of estuaries and tidal water count as sea
+  [   0.8 s] shoreline
+  ferry Cagliari - Napoli: not for motor vehicles
+  ferry Civitavecchia - Cagliari: not for motor vehicles
+  ferry Cagliari - Arbatax: not for motor vehicles
+  ferry Cagliari - Palermo: motor vehicles, 9 boarding points
+  ferry عنابة - Civitavecchia: not for motor vehicles
+  [   6.7 s] graph 253537 nodes, 483246 edges
+  [   9.3 s] 46 possible stops
+  [  10.7 s] route standard
+standard                 55.7 km   0.8 h  coverage 500m 17%  1km 31%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  14.9 s] route coastal_paved_land
+coastal_paved_land       56.0 km   0.9 h  coverage 500m 57%  1km 77%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  16.1 s] route coastal_paved_ferry
+coastal_paved_ferry      56.0 km   0.9 h  coverage 500m 57%  1km 77%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: rode the main road instead of town streets in 1 places
+  [  17.8 s] route coastal_gravel_land
+coastal_gravel_land      55.7 km   0.9 h  coverage 500m 57%  1km 77%  unpaved 1.5 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: rode the main road instead of town streets in 1 places
+  [  19.2 s] route coastal_gravel_ferry
+coastal_gravel_ferry     55.7 km   0.9 h  coverage 500m 57%  1km 77%  unpaved 1.5 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  20.1 s] route exploration
+exploration              56.9 km   1.1 h  coverage 500m 59%  1km 77%  unpaved 2.6 km  ferries 0  unverified 0.6 km
+ok: window 09
+	Command being timed: "python engine/build_region.py window regions/sardinia/config.json work/sardinia 09"
+	User time (seconds): 21.68
+	System time (seconds): 0.51
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:21.68
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1202668
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 387964
+	Voluntary context switches: 81
+	Involuntary context switches: 326
+	Swaps: 0
+	File system inputs: 3328
+	File system outputs: 4256
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/sardinia/10/out/log.txt
+== window 10: Cagliari to Pula
+  [   0.0 s] loaded 40573 ways
+  7 km² of estuaries and tidal water count as sea
+  [   0.6 s] shoreline
+  ferry Cagliari - Napoli: not for motor vehicles
+  ferry Civitavecchia - Cagliari: not for motor vehicles
+  ferry Cagliari - Arbatax: not for motor vehicles
+  ferry Cagliari - Palermo: motor vehicles, 9 boarding points
+  [   6.9 s] graph 213524 nodes, 403468 edges
+  [   9.5 s] 35 possible stops
+  [  11.1 s] route standard
+standard                 39.4 km   0.6 h  coverage 500m 23%  1km 34%  unpaved 1.3 km  ferries 0  unverified 0.0 km
+  coastal_paved_land: smoothed 1 short detours off the road
+  [  15.8 s] route coastal_paved_land
+coastal_paved_land       50.7 km   1.0 h  coverage 500m 41%  1km 70%  unpaved 1.3 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: smoothed 1 short detours off the road
+  [  17.5 s] route coastal_paved_ferry
+coastal_paved_ferry      50.7 km   1.0 h  coverage 500m 41%  1km 70%  unpaved 1.3 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: took in a stretch by the sea near (39.06525719999999, 9.0289466) (+4.4 km, 4.4 km more by the sea)
+  coastal_gravel_land: smoothed 1 short detours off the road
+  [  19.2 s] route coastal_gravel_land
+coastal_gravel_land      55.7 km   1.3 h  coverage 500m 48%  1km 79%  unpaved 4.3 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: took in a stretch by the sea near (39.06525719999999, 9.0289466) (+4.4 km, 4.4 km more by the sea)
+  coastal_gravel_ferry: smoothed 1 short detours off the road
+  [  20.9 s] route coastal_gravel_ferry
+coastal_gravel_ferry     55.7 km   1.3 h  coverage 500m 48%  1km 79%  unpaved 4.3 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  22.2 s] route exploration
+exploration              50.9 km   1.4 h  coverage 500m 46%  1km 75%  unpaved 7.3 km  ferries 0  unverified 3.0 km
+ok: window 10
+	Command being timed: "python engine/build_region.py window regions/sardinia/config.json work/sardinia 10"
+	User time (seconds): 23.77
+	System time (seconds): 0.91
+	Percent of CPU this job got: 103%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:23.95
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1010644
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 396567
+	Voluntary context switches: 131
+	Involuntary context switches: 451
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 3328
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/sardinia/11/out/log.txt
+== window 11: Pula to Chia
+  [   0.0 s] loaded 7339 ways
+  0 km² of estuaries and tidal water count as sea
+  [   0.3 s] shoreline
+  [   2.2 s] graph 76488 nodes, 151588 edges
+  [   2.9 s] 13 possible stops
+  [   3.1 s] route standard
+standard                 16.7 km   0.3 h  coverage 500m 20%  1km 83%  unpaved 1.3 km  ferries 0  unverified 0.0 km
+  [   4.7 s] route coastal_paved_land
+coastal_paved_land       18.5 km   0.4 h  coverage 500m 49%  1km 83%  unpaved 1.3 km  ferries 0  unverified 0.0 km
+  [   5.0 s] route coastal_paved_ferry
+coastal_paved_ferry      18.5 km   0.4 h  coverage 500m 49%  1km 83%  unpaved 1.3 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [   5.3 s] route coastal_gravel_land
+coastal_gravel_land      18.5 km   0.4 h  coverage 500m 49%  1km 83%  unpaved 1.3 km  ferries 0  unverified 0.0 km
+  [   5.6 s] route coastal_gravel_ferry
+coastal_gravel_ferry     18.5 km   0.4 h  coverage 500m 49%  1km 83%  unpaved 1.3 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [   5.9 s] route exploration
+exploration              18.5 km   0.4 h  coverage 500m 49%  1km 83%  unpaved 1.6 km  ferries 0  unverified 0.3 km
+ok: window 11
+	Command being timed: "python engine/build_region.py window regions/sardinia/config.json work/sardinia 11"
+	User time (seconds): 7.34
+	System time (seconds): 0.25
+	Percent of CPU this job got: 113%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:06.71
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 362176
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 94971
+	Voluntary context switches: 99
+	Involuntary context switches: 197
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 1648
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/sardinia/12/out/log.txt
+== window 12: Chia to Teulada
+  [   0.0 s] loaded 9958 ways
+  0 km² of estuaries and tidal water count as sea
+  [   0.6 s] shoreline
+  [   3.1 s] graph 97817 nodes, 194860 edges
+  [   4.0 s] 23 possible stops
+  [   4.2 s] waypoint Capo Spartivento (0 m from the road)
+  [   4.5 s] route standard
+standard                 26.5 km   0.4 h  coverage 500m 4%  1km 14%  unpaved 0.3 km  ferries 0  unverified 0.0 km
+  [   6.4 s] route coastal_paved_land
+coastal_paved_land       31.2 km   0.5 h  coverage 500m 55%  1km 78%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   6.9 s] route coastal_paved_ferry
+coastal_paved_ferry      31.2 km   0.5 h  coverage 500m 55%  1km 78%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [   7.5 s] route coastal_gravel_land
+coastal_gravel_land      30.7 km   0.5 h  coverage 500m 55%  1km 78%  unpaved 0.3 km  ferries 0  unverified 0.0 km
+  [   8.0 s] route coastal_gravel_ferry
+coastal_gravel_ferry     30.7 km   0.5 h  coverage 500m 55%  1km 78%  unpaved 0.3 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [   8.3 s] route exploration
+exploration              30.9 km   0.9 h  coverage 500m 55%  1km 80%  unpaved 4.2 km  ferries 0  unverified 3.3 km
+ok: window 12
+	Command being timed: "python engine/build_region.py window regions/sardinia/config.json work/sardinia 12"
+	User time (seconds): 9.89
+	System time (seconds): 0.32
+	Percent of CPU this job got: 110%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:09.28
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 444828
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 117613
+	Voluntary context switches: 100
+	Involuntary context switches: 336
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2304
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/sardinia/13/out/log.txt
+== window 13: Teulada to Portoscuso
+  [   0.0 s] loaded 29911 ways
+  184 km² of estuaries and tidal water count as sea
+  [   1.8 s] shoreline
+  ferry Carloforte - Portovesme: motor vehicles, 24 boarding points
+  ferry Carloforte - Calasetta: motor vehicles, 24 boarding points
+  [   8.4 s] graph 262745 nodes, 524466 edges
+  [  10.2 s] 50 possible stops
+  [  10.6 s] waypoint Santu Antiogu/Sant'Antioco (0 m from the road)
+  [  11.9 s] route standard
+standard                 68.5 km   1.1 h  coverage 500m 6%  1km 14%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_land: smoothed 3 short detours off the road
+  [  18.2 s] route coastal_paved_land
+coastal_paved_land       66.9 km   1.1 h  coverage 500m 8%  1km 16%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: smoothed 1 short detours off the road
+  [  22.9 s] route coastal_paved_ferry
+coastal_paved_ferry      74.1 km   3.1 h  coverage 500m 15%  1km 20%  unpaved 0.0 km  ferries 2  unverified 0.0 km
+  coastal_gravel_land: smoothed 3 short detours off the road
+  [  27.0 s] route coastal_gravel_land
+coastal_gravel_land      78.3 km   1.5 h  coverage 500m 9%  1km 19%  unpaved 4.7 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: smoothed 1 short detours off the road
+  [  35.4 s] route coastal_gravel_ferry
+coastal_gravel_ferry     84.7 km   3.4 h  coverage 500m 16%  1km 24%  unpaved 3.2 km  ferries 2  unverified 0.0 km
+  [  37.5 s] route exploration
+exploration             100.8 km   6.8 h  coverage 500m 29%  1km 44%  unpaved 55.6 km  ferries 0  unverified 50.3 km
+ok: window 13
+	Command being timed: "python engine/build_region.py window regions/sardinia/config.json work/sardinia 13"
+	User time (seconds): 39.23
+	System time (seconds): 0.65
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:39.24
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1122664
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 309151
+	Voluntary context switches: 196
+	Involuntary context switches: 802
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 4360
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/sardinia/14/out/log.txt
+== window 14: Portoscuso to Buggerru
+  [   0.0 s] loaded 23179 ways
+  122 km² of estuaries and tidal water count as sea
+  [   1.1 s] shoreline
+  ferry Carloforte - Portovesme: motor vehicles, 24 boarding points
+  ferry Carloforte - Calasetta: motor vehicles, 24 boarding points
+  [   6.5 s] graph 185838 nodes, 370314 edges
+  [   7.5 s] 42 possible stops
+  [   7.9 s] route standard
+standard                 40.4 km   0.6 h  coverage 500m 22%  1km 42%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  13.8 s] route coastal_paved_land
+coastal_paved_land       41.5 km   0.7 h  coverage 500m 25%  1km 52%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  14.5 s] route coastal_paved_ferry
+coastal_paved_ferry      41.5 km   0.7 h  coverage 500m 25%  1km 52%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  15.1 s] route coastal_gravel_land
+coastal_gravel_land      39.4 km   0.9 h  coverage 500m 27%  1km 55%  unpaved 3.8 km  ferries 0  unverified 0.0 km
+  [  15.7 s] route coastal_gravel_ferry
+coastal_gravel_ferry     39.4 km   0.9 h  coverage 500m 27%  1km 55%  unpaved 3.8 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  16.2 s] route exploration
+exploration              38.5 km   1.3 h  coverage 500m 30%  1km 59%  unpaved 7.9 km  ferries 0  unverified 5.1 km
+ok: window 14
+	Command being timed: "python engine/build_region.py window regions/sardinia/config.json work/sardinia 14"
+	User time (seconds): 17.68
+	System time (seconds): 0.30
+	Percent of CPU this job got: 104%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:17.27
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 816364
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 214474
+	Voluntary context switches: 160
+	Involuntary context switches: 342
+	Swaps: 0
+	File system inputs: 3328
+	File system outputs: 2824
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/sardinia/15/out/log.txt
+== window 15: Buggerru to Oristano
+  [   0.0 s] loaded 56248 ways
+  162 km² of estuaries and tidal water count as sea
+  [   1.3 s] shoreline
+  ferry Carloforte - Portovesme: motor vehicles, 13 boarding points
+  [  12.4 s] graph 446225 nodes, 892025 edges
+  [  15.6 s] 105 possible stops
+  [  18.1 s] route standard
+standard                 83.2 km   1.1 h  coverage 500m 6%  1km 7%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  27.0 s] route coastal_paved_land
+coastal_paved_land      111.8 km   2.1 h  coverage 500m 17%  1km 24%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  29.9 s] route coastal_paved_ferry
+coastal_paved_ferry     111.8 km   2.1 h  coverage 500m 17%  1km 24%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  34.8 s] route coastal_gravel_land
+coastal_gravel_land      98.1 km   1.9 h  coverage 500m 19%  1km 27%  unpaved 5.9 km  ferries 0  unverified 0.0 km
+  [  39.1 s] route coastal_gravel_ferry
+coastal_gravel_ferry     98.1 km   1.9 h  coverage 500m 19%  1km 27%  unpaved 5.9 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  42.0 s] route exploration
+exploration             102.5 km   5.9 h  coverage 500m 30%  1km 44%  unpaved 49.3 km  ferries 0  unverified 39.7 km
+ok: window 15
+	Command being timed: "python engine/build_region.py window regions/sardinia/config.json work/sardinia 15"
+	User time (seconds): 43.62
+	System time (seconds): 1.36
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:44.25
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2408872
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 947140
+	Voluntary context switches: 449
+	Involuntary context switches: 481
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 5096
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/sardinia/16/out/log.txt
+== window 16: Oristano to Santa Caterina di Pittinuri
+  [   0.0 s] loaded 29175 ways
+  154 km² of estuaries and tidal water count as sea
+  [   0.6 s] shoreline
+  [   5.2 s] graph 203671 nodes, 408113 edges
+  [   6.8 s] 69 possible stops
+  [   7.4 s] route standard
+standard                 26.9 km   0.4 h  coverage 500m 5%  1km 8%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  12.5 s] route coastal_paved_land
+coastal_paved_land       51.8 km   0.9 h  coverage 500m 11%  1km 19%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  13.8 s] route coastal_paved_ferry
+coastal_paved_ferry      51.8 km   0.9 h  coverage 500m 11%  1km 19%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  14.9 s] route coastal_gravel_land
+coastal_gravel_land      65.6 km   2.1 h  coverage 500m 29%  1km 45%  unpaved 18.0 km  ferries 0  unverified 0.0 km
+  [  16.2 s] route coastal_gravel_ferry
+coastal_gravel_ferry     65.6 km   2.1 h  coverage 500m 29%  1km 45%  unpaved 18.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  16.9 s] route exploration
+exploration              65.1 km   4.0 h  coverage 500m 49%  1km 67%  unpaved 39.0 km  ferries 0  unverified 23.5 km
+ok: window 16
+	Command being timed: "python engine/build_region.py window regions/sardinia/config.json work/sardinia 16"
+	User time (seconds): 18.17
+	System time (seconds): 0.34
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:18.12
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 849456
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 237965
+	Voluntary context switches: 76
+	Involuntary context switches: 326
+	Swaps: 0
+	File system inputs: 3328
+	File system outputs: 3040
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/sardinia/17/out/log.txt
+== window 17: Santa Caterina di Pittinuri to Bosa
+  [   0.0 s] loaded 17982 ways
+  0 km² of estuaries and tidal water count as sea
+  [   0.4 s] shoreline
+  [   3.8 s] graph 151527 nodes, 304484 edges
+  [   5.0 s] 53 possible stops
+  [   5.5 s] route standard
+standard                 35.7 km   0.5 h  coverage 500m 8%  1km 10%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   8.9 s] route coastal_paved_land
+coastal_paved_land       39.1 km   0.6 h  coverage 500m 26%  1km 32%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   9.6 s] route coastal_paved_ferry
+coastal_paved_ferry      39.1 km   0.6 h  coverage 500m 26%  1km 32%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  10.3 s] route coastal_gravel_land
+coastal_gravel_land      38.5 km   0.6 h  coverage 500m 27%  1km 32%  unpaved 0.2 km  ferries 0  unverified 0.0 km
+  [  11.1 s] route coastal_gravel_ferry
+coastal_gravel_ferry     38.5 km   0.6 h  coverage 500m 27%  1km 32%  unpaved 0.2 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  12.2 s] route exploration
+exploration              59.0 km   3.9 h  coverage 500m 43%  1km 83%  unpaved 29.5 km  ferries 0  unverified 32.6 km
+ok: window 17
+	Command being timed: "python engine/build_region.py window regions/sardinia/config.json work/sardinia 17"
+	User time (seconds): 13.36
+	System time (seconds): 0.49
+	Percent of CPU this job got: 105%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:13.16
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 839172
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 239799
+	Voluntary context switches: 105
+	Involuntary context switches: 165
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2584
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/sardinia/18/out/log.txt
+== window 18: Bosa to Alghero
+  [   0.0 s] loaded 32271 ways
+  244 km² of estuaries and tidal water count as sea
+  [   0.9 s] shoreline
+  ferry 369233079: not for motor vehicles
+  ferry Alghero-Grotte di Nettuno: not for motor vehicles
+  [   6.5 s] graph 203990 nodes, 400801 edges
+  [   8.6 s] 47 possible stops
+  [   9.5 s] route standard
+standard                 45.6 km   0.7 h  coverage 500m 40%  1km 66%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  14.0 s] route coastal_paved_land
+coastal_paved_land       45.6 km   0.7 h  coverage 500m 40%  1km 66%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  15.0 s] route coastal_paved_ferry
+coastal_paved_ferry      45.6 km   0.7 h  coverage 500m 40%  1km 66%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: rode the main road instead of town streets in 1 places
+  [  16.0 s] route coastal_gravel_land
+coastal_gravel_land      45.6 km   0.7 h  coverage 500m 40%  1km 66%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: rode the main road instead of town streets in 1 places
+  [  17.0 s] route coastal_gravel_ferry
+coastal_gravel_ferry     45.6 km   0.7 h  coverage 500m 40%  1km 66%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  17.8 s] route exploration
+exploration              45.8 km   0.8 h  coverage 500m 40%  1km 66%  unpaved 0.8 km  ferries 0  unverified 0.0 km
+ok: window 18
+	Command being timed: "python engine/build_region.py window regions/sardinia/config.json work/sardinia 18"
+	User time (seconds): 19.91
+	System time (seconds): 0.41
+	Percent of CPU this job got: 104%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:19.51
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 840924
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 239341
+	Voluntary context switches: 96
+	Involuntary context switches: 272
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2664
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/sardinia/19/out/log.txt
+  17 km² of estuaries and tidal water count as sea
+  [   1.8 s] shoreline
+  ferry Stintino-Fornelli (Asinara): not for motor vehicles
+  ferry Vado Ligure - Porto Torres: motor vehicles, 4 boarding points
+  ferry Marseille - Porto Torres: not for motor vehicles
+  ferry 369233079: not for motor vehicles
+  ferry Genova - Porto Torres: motor vehicles, 12 boarding points
+  ferry Alghero-Grotte di Nettuno: not for motor vehicles
+  ferry Porto Torres - Cala Reale (Asinara): not for motor vehicles
+  ferry Civitavecchia - Porto Torres: not for motor vehicles
+  ferry Ajaccio - Porto Torres: motor vehicles, 4 boarding points
+  ferry Barcelona (E) – Posthudorra / Porto Torres (I): motor vehicles, 4 boarding points
+  ferry Toulon - Porto Torres: motor vehicles, 12 boarding points
+  ferry Porto Torres - Propriano: not for motor vehicles
+  ferry Porto Torres - Propriano: not for motor vehicles
+  [   5.0 s] graph 105449 nodes, 203863 edges
+  [   5.8 s] 18 possible stops
+  [   6.0 s] waypoint Capo Argentiera (0 m from the road)
+  [   6.1 s] waypoint Capo Falcone (0 m from the road)
+  [   6.7 s] route standard
+standard                105.2 km   1.8 h  coverage 500m 10%  1km 19%  unpaved 0.1 km  ferries 0  unverified 0.0 km
+  coastal_paved_land: rode the main road instead of town streets in 2 places
+  [  11.5 s] route coastal_paved_land
+coastal_paved_land      117.3 km   2.1 h  coverage 500m 17%  1km 28%  unpaved 0.1 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: rode the main road instead of town streets in 2 places
+  [  12.7 s] route coastal_paved_ferry
+coastal_paved_ferry     117.3 km   2.1 h  coverage 500m 17%  1km 28%  unpaved 0.1 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: rode the main road instead of town streets in 2 places
+  [  14.4 s] route coastal_gravel_land
+coastal_gravel_land     118.5 km   2.2 h  coverage 500m 19%  1km 29%  unpaved 3.8 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: rode the main road instead of town streets in 2 places
+  [  15.9 s] route coastal_gravel_ferry
+coastal_gravel_ferry    118.5 km   2.2 h  coverage 500m 19%  1km 29%  unpaved 3.8 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  17.3 s] route exploration
+exploration             123.5 km   6.3 h  coverage 500m 22%  1km 38%  unpaved 44.5 km  ferries 0  unverified 42.9 km
+ok: window 19
+	Command being timed: "python engine/build_region.py window regions/sardinia/config.json work/sardinia 19"
+	User time (seconds): 18.52
+	System time (seconds): 0.35
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:18.39
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 614980
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 203753
+	Voluntary context switches: 130
+	Involuntary context switches: 468
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 4984
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/sardinia/20/out/log.txt
+== window 20: Porto Torres to Castelsardo
+  [   0.0 s] loaded 30604 ways
+  0 km² of estuaries and tidal water count as sea
+  [   1.3 s] shoreline
+  ferry Stintino-Fornelli (Asinara): not for motor vehicles
+  ferry Vado Ligure - Porto Torres: motor vehicles, 4 boarding points
+  ferry Marseille - Porto Torres: not for motor vehicles
+  ferry Genova - Porto Torres: motor vehicles, 12 boarding points
+  ferry Battello Camping La Foce: not for motor vehicles
+  ferry Porto Torres - Cala Reale (Asinara): not for motor vehicles
+  ferry Civitavecchia - Porto Torres: not for motor vehicles
+  ferry Ajaccio - Porto Torres: motor vehicles, 4 boarding points
+  ferry Barcelona (E) – Posthudorra / Porto Torres (I): motor vehicles, 4 boarding points
+  ferry Toulon - Porto Torres: motor vehicles, 12 boarding points
+  ferry Porto Torres - Propriano: not for motor vehicles
+  ferry Porto Torres - Propriano: not for motor vehicles
+  [   6.2 s] graph 175375 nodes, 340459 edges
+  [   8.2 s] 43 possible stops
+  [   9.0 s] route standard
+standard                 33.5 km   0.5 h  coverage 500m 93%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  14.0 s] route coastal_paved_land
+coastal_paved_land       34.0 km   0.5 h  coverage 500m 93%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  14.9 s] route coastal_paved_ferry
+coastal_paved_ferry      34.0 km   0.5 h  coverage 500m 93%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  15.7 s] route coastal_gravel_land
+coastal_gravel_land      34.0 km   0.5 h  coverage 500m 93%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  16.6 s] route coastal_gravel_ferry
+coastal_gravel_ferry     34.0 km   0.5 h  coverage 500m 93%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  17.3 s] route exploration
+exploration              34.0 km   0.5 h  coverage 500m 93%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 20
+	Command being timed: "python engine/build_region.py window regions/sardinia/config.json work/sardinia 20"
+	User time (seconds): 18.49
+	System time (seconds): 0.44
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:18.67
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 749016
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 201747
+	Voluntary context switches: 151
+	Involuntary context switches: 285
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2528
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/sardinia/21/out/log.txt
+== window 21: Castelsardo to Isola Rossa
+  [   0.0 s] loaded 19121 ways
+  0 km² of estuaries and tidal water count as sea
+  [   0.3 s] shoreline
+  ferry Battello Camping La Foce: not for motor vehicles
+  ferry Civitavecchia - Porto Torres: not for motor vehicles
+  [   4.7 s] graph 149396 nodes, 295273 edges
+  [   6.3 s] 33 possible stops
+  [   7.0 s] route standard
+standard                 30.6 km   0.5 h  coverage 500m 8%  1km 14%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_land: smoothed 1 short detours off the road
+  [  10.9 s] route coastal_paved_land
+coastal_paved_land       38.0 km   0.8 h  coverage 500m 33%  1km 67%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: smoothed 1 short detours off the road
+  [  11.7 s] route coastal_paved_ferry
+coastal_paved_ferry      38.0 km   0.8 h  coverage 500m 33%  1km 67%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: smoothed 1 short detours off the road
+  [  12.5 s] route coastal_gravel_land
+coastal_gravel_land      38.3 km   0.8 h  coverage 500m 35%  1km 67%  unpaved 0.3 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: smoothed 1 short detours off the road
+  [  13.4 s] route coastal_gravel_ferry
+coastal_gravel_ferry     38.3 km   0.8 h  coverage 500m 35%  1km 67%  unpaved 0.3 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  14.0 s] route exploration
+exploration              40.2 km   2.2 h  coverage 500m 53%  1km 81%  unpaved 14.8 km  ferries 0  unverified 15.9 km
+ok: window 21
+	Command being timed: "python engine/build_region.py window regions/sardinia/config.json work/sardinia 21"
+	User time (seconds): 15.58
+	System time (seconds): 0.44
+	Percent of CPU this job got: 105%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:15.20
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 635568
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 171737
+	Voluntary context switches: 96
+	Involuntary context switches: 273
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2480
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/sardinia/22/out/log.txt
+== window 22: Isola Rossa to Santa Teresa Gallura
+  [   0.0 s] loaded 19107 ways
+  0 km² of estuaries and tidal water count as sea
+  [   1.3 s] shoreline
+  ferry Bonifacio - Santa Teresa di Gallura: motor vehicles, 12 boarding points
+  ferry Palau - La Maddalena: motor vehicles, 13 boarding points
+  ferry Marseille - Porto Vecchio: motor vehicles, 0 boarding points
+  ferry Battello Camping La Foce: not for motor vehicles
+  ferry Civitavecchia - Porto Torres: not for motor vehicles
+  ferry Giri Turistici della Maddalena: not for motor vehicles
+  ferry Porto Vecchio - Toulon: motor vehicles, 0 boarding points
+  ferry Barcelona (E) – Civitavecchia (I): not for motor vehicles
+  [   5.8 s] graph 206080 nodes, 413732 edges
+  [   6.9 s] 49 possible stops
+  [   7.4 s] route standard
+standard                 48.2 km   0.8 h  coverage 500m 12%  1km 28%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  11.6 s] route coastal_paved_land
+coastal_paved_land       53.0 km   0.9 h  coverage 500m 12%  1km 32%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  12.6 s] route coastal_paved_ferry
+coastal_paved_ferry      53.0 km   0.9 h  coverage 500m 12%  1km 32%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  13.4 s] route coastal_gravel_land
+coastal_gravel_land      54.4 km   1.1 h  coverage 500m 15%  1km 43%  unpaved 4.4 km  ferries 0  unverified 0.0 km
+  [  14.3 s] route coastal_gravel_ferry
+coastal_gravel_ferry     54.4 km   1.1 h  coverage 500m 15%  1km 43%  unpaved 4.4 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  15.4 s] route exploration
+exploration              67.2 km   2.6 h  coverage 500m 21%  1km 54%  unpaved 17.8 km  ferries 0  unverified 13.5 km
+ok: window 22
+	Command being timed: "python engine/build_region.py window regions/sardinia/config.json work/sardinia 22"
+	User time (seconds): 16.64
+	System time (seconds): 0.41
+	Percent of CPU this job got: 103%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:16.52
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 971868
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 319590
+	Voluntary context switches: 73
+	Involuntary context switches: 221
+	Swaps: 0
+	File system inputs: 3328
+	File system outputs: 2792
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/sardinia/23/out/log.txt
+== window 23: Santa Teresa Gallura to Palau
+  [   0.0 s] loaded 16327 ways
+  0 km² of estuaries and tidal water count as sea
+  [   3.5 s] shoreline
+  ferry Bonifacio - Santa Teresa di Gallura: motor vehicles, 12 boarding points
+  ferry Palau - La Maddalena: motor vehicles, 24 boarding points
+  ferry Marseille - Porto Vecchio: motor vehicles, 0 boarding points
+  ferry Civitavecchia - Porto Torres: not for motor vehicles
+  ferry Giri Turistici della Maddalena: not for motor vehicles
+  ferry Porto Vecchio - Toulon: motor vehicles, 0 boarding points
+  ferry Barcelona (E) – Civitavecchia (I): not for motor vehicles
+  ferry Golfo Aranci - Porto Vecchio: motor vehicles, 0 boarding points
+  [   6.4 s] graph 132089 nodes, 263543 edges
+  [   7.6 s] 45 possible stops
+  [   7.7 s] waypoint Punta Falcone (0 m from the road)
+  [   8.1 s] route standard
+standard                 29.9 km   0.5 h  coverage 500m 6%  1km 19%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_land: smoothed 1 short detours off the road
+  [  10.9 s] route coastal_paved_land
+coastal_paved_land       31.4 km   0.5 h  coverage 500m 9%  1km 23%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: smoothed 1 short detours off the road
+  [  12.1 s] route coastal_paved_ferry
+coastal_paved_ferry      31.4 km   0.5 h  coverage 500m 9%  1km 23%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: smoothed 1 short detours off the road
+  [  13.8 s] route coastal_gravel_land
+coastal_gravel_land      31.4 km   0.5 h  coverage 500m 9%  1km 23%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: smoothed 1 short detours off the road
+  [  15.2 s] route coastal_gravel_ferry
+coastal_gravel_ferry     31.4 km   0.5 h  coverage 500m 9%  1km 23%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  16.4 s] route exploration
+exploration              36.9 km   1.0 h  coverage 500m 14%  1km 33%  unpaved 3.6 km  ferries 0  unverified 4.0 km
+ok: window 23
+	Command being timed: "python engine/build_region.py window regions/sardinia/config.json work/sardinia 23"
+	User time (seconds): 17.92
+	System time (seconds): 0.38
+	Percent of CPU this job got: 104%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:17.43
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 759872
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 196290
+	Voluntary context switches: 160
+	Involuntary context switches: 1155
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2808
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/sardinia/24/out/log.txt
+== window 24: Palau to Cannigione
+  [   0.0 s] loaded 22930 ways
+  0 km² of estuaries and tidal water count as sea
+  [   5.8 s] shoreline
+  ferry Civitavecchia - Olbia: motor vehicles, 12 boarding points
+  ferry Bonifacio - Santa Teresa di Gallura: motor vehicles, 12 boarding points
+  ferry Genova - Olbia: motor vehicles, 8 boarding points
+  ferry Palau - La Maddalena: motor vehicles, 24 boarding points
+  ferry Marseille - Porto Vecchio: motor vehicles, 0 boarding points
+  ferry Piombino - Olbia: motor vehicles, 12 boarding points
+  ferry Golfo Aranci - Livorno: not for motor vehicles
+  ferry Civitavecchia - Porto Torres: not for motor vehicles
+  ferry Giri Turistici della Maddalena: not for motor vehicles
+  ferry Porto Vecchio - Toulon: motor vehicles, 0 boarding points
+  ferry Savona - Golfo Aranci: motor vehicles, 1 boarding points
+  ferry Barcelona (E) – Civitavecchia (I): not for motor vehicles
+  ferry Golfo Aranci - Porto Vecchio: motor vehicles, 0 boarding points
+  ferry Livorno - Olbia: motor vehicles, 12 boarding points
+  ferry Golfo Aranci - Porto Vecchio: motor vehicles, 1 boarding points
+  [   9.6 s] graph 150932 nodes, 295797 edges
+  [  11.1 s] 43 possible stops
+  [  11.7 s] route standard
+standard                 13.4 km   0.2 h  coverage 500m 60%  1km 84%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  15.2 s] route coastal_paved_land
+coastal_paved_land       13.4 km   0.2 h  coverage 500m 60%  1km 84%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  15.9 s] route coastal_paved_ferry
+coastal_paved_ferry      13.4 km   0.2 h  coverage 500m 60%  1km 84%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  16.5 s] route coastal_gravel_land
+coastal_gravel_land      13.4 km   0.2 h  coverage 500m 60%  1km 84%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  17.2 s] route coastal_gravel_ferry
+coastal_gravel_ferry     13.4 km   0.2 h  coverage 500m 60%  1km 84%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  17.6 s] route exploration
+exploration              13.4 km   0.2 h  coverage 500m 60%  1km 84%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 24
+	Command being timed: "python engine/build_region.py window regions/sardinia/config.json work/sardinia 24"
+	User time (seconds): 19.32
+	System time (seconds): 0.36
+	Percent of CPU this job got: 104%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:18.86
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 823704
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 214874
+	Voluntary context switches: 131
+	Involuntary context switches: 259
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 1952
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/sardinia/25/out/log.txt
+  60 km² of estuaries and tidal water count as sea
+  [   4.0 s] shoreline
+  ferry Civitavecchia - Olbia: motor vehicles, 12 boarding points
+  ferry Genova - Olbia: motor vehicles, 8 boarding points
+  ferry Palau - La Maddalena: motor vehicles, 24 boarding points
+  ferry Marseille - Porto Vecchio: motor vehicles, 0 boarding points
+  ferry Piombino - Olbia: motor vehicles, 12 boarding points
+  ferry Golfo Aranci - Livorno: not for motor vehicles
+  ferry Civitavecchia - Porto Torres: not for motor vehicles
+  ferry Giri Turistici della Maddalena: not for motor vehicles
+  ferry Porto Vecchio - Toulon: motor vehicles, 0 boarding points
+  ferry Savona - Golfo Aranci: motor vehicles, 1 boarding points
+  ferry Barcelona (E) – Civitavecchia (I): not for motor vehicles
+  ferry Golfo Aranci - Porto Vecchio: motor vehicles, 0 boarding points
+  ferry Livorno - Olbia: motor vehicles, 12 boarding points
+  ferry Golfo Aranci - Porto Vecchio: motor vehicles, 1 boarding points
+  [   6.8 s] graph 129946 nodes, 253682 edges
+  [   7.9 s] 39 possible stops
+  [   8.0 s] waypoint Capo Ferro (0 m from the road)
+  [   8.6 s] route standard
+standard                 23.4 km   0.4 h  coverage 500m 28%  1km 82%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_land: smoothed 2 short detours off the road
+  [  11.1 s] route coastal_paved_land
+coastal_paved_land       22.7 km   0.4 h  coverage 500m 24%  1km 78%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: smoothed 2 short detours off the road
+  [  11.7 s] route coastal_paved_ferry
+coastal_paved_ferry      22.7 km   0.4 h  coverage 500m 24%  1km 78%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: smoothed 2 short detours off the road
+  [  12.3 s] route coastal_gravel_land
+coastal_gravel_land      22.7 km   0.4 h  coverage 500m 24%  1km 78%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: smoothed 2 short detours off the road
+  [  12.8 s] route coastal_gravel_ferry
+coastal_gravel_ferry     22.7 km   0.4 h  coverage 500m 24%  1km 78%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  13.4 s] route exploration
+exploration              24.8 km   0.7 h  coverage 500m 42%  1km 82%  unpaved 1.9 km  ferries 0  unverified 1.9 km
+ok: window 25
+	Command being timed: "python engine/build_region.py window regions/sardinia/config.json work/sardinia 25"
+	User time (seconds): 14.64
+	System time (seconds): 0.35
+	Percent of CPU this job got: 103%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:14.45
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 625520
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 206270
+	Voluntary context switches: 131
+	Involuntary context switches: 352
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2480
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/sardinia/26/out/log.txt
+  ferry Genova - Olbia: motor vehicles, 8 boarding points
+  ferry Palau - La Maddalena: motor vehicles, 24 boarding points
+  ferry Piombino - Olbia: motor vehicles, 12 boarding points
+  ferry Golfo Aranci - Livorno: not for motor vehicles
+  ferry Giri Turistici della Maddalena: not for motor vehicles
+  ferry Savona - Golfo Aranci: motor vehicles, 1 boarding points
+  ferry Golfo Aranci - Porto Vecchio: motor vehicles, 0 boarding points
+  ferry Livorno - Olbia: motor vehicles, 12 boarding points
+  ferry Golfo Aranci - Porto Vecchio: motor vehicles, 1 boarding points
+  [   9.5 s] graph 193303 nodes, 378368 edges
+  [  11.3 s] 54 possible stops
+  [  12.0 s] route standard
+standard                 29.2 km   0.5 h  coverage 500m 3%  1km 14%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_land: took in a stretch by the sea near (41.0012874, 9.6224712) (+9.2 km, 5.7 km more by the sea)
+  coastal_paved_land: rode the main road instead of town streets in 1 places
+  coastal_paved_land: smoothed 1 short detours off the road
+  [  53.5 s] route coastal_paved_land
+coastal_paved_land       51.7 km   0.8 h  coverage 500m 14%  1km 44%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: took in a stretch by the sea near (41.0012874, 9.6224712) (+9.2 km, 5.7 km more by the sea)
+  coastal_paved_ferry: rode the main road instead of town streets in 1 places
+  coastal_paved_ferry: smoothed 1 short detours off the road
+  [ 103.7 s] route coastal_paved_ferry
+coastal_paved_ferry      51.7 km   0.8 h  coverage 500m 14%  1km 44%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: took in a stretch by the sea near (41.0012874, 9.6224712) (+9.2 km, 5.7 km more by the sea)
+  coastal_gravel_land: rode the main road instead of town streets in 1 places
+  coastal_gravel_land: smoothed 1 short detours off the road
+  [ 150.4 s] route coastal_gravel_land
+coastal_gravel_land      51.4 km   0.9 h  coverage 500m 20%  1km 51%  unpaved 4.9 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: took in a stretch by the sea near (41.0012874, 9.6224712) (+9.2 km, 5.7 km more by the sea)
+  coastal_gravel_ferry: rode the main road instead of town streets in 1 places
+  coastal_gravel_ferry: smoothed 1 short detours off the road
+  [ 204.7 s] route coastal_gravel_ferry
+coastal_gravel_ferry     51.4 km   0.9 h  coverage 500m 20%  1km 51%  unpaved 4.9 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [ 206.3 s] route exploration
+exploration              49.3 km   1.4 h  coverage 500m 18%  1km 51%  unpaved 9.8 km  ferries 0  unverified 4.9 km
+ok: window 26
+	Command being timed: "python engine/build_region.py window regions/sardinia/config.json work/sardinia 26"
+	User time (seconds): 206.34
+	System time (seconds): 1.83
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 3:27.61
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1303088
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 1466350
+	Voluntary context switches: 685
+	Involuntary context switches: 1234
+	Swaps: 0
+	File system inputs: 3328
+	File system outputs: 3656
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+window 01: removed 4.1 km out and back at San Teodoro
+window 02: removed 0.2 km out and back at Budoni
+window 04: removed 1.3 km out and back at Orosei
+window 04: removed 0.5 km out and back at Orosei
+window 04: removed 0.5 km out and back at Orosei
+window 04: removed 0.5 km out and back at Orosei
+window 04: removed 0.5 km out and back at Orosei
+window 05: removed 0.4 km out and back at Dorgali
+window 05: removed 4.6 km out and back at Dorgali
+window 05: removed 4.6 km out and back at Dorgali
+window 05: removed 4.6 km out and back at Dorgali
+window 05: removed 4.6 km out and back at Dorgali
+window 06: removed 0.3 km out and back at Tortolì
+window 07: removed 3.3 km out and back at Bari Sardo
+window 07: removed 3.3 km out and back at Bari Sardo
+window 07: removed 4.2 km out and back at Bari Sardo
+window 07: removed 4.2 km out and back at Bari Sardo
+window 09: removed 0.1 km out and back at Villasimius
+window 10: removed 0.2 km out and back at Cagliari
+window 10: removed 0.2 km out and back at Cagliari
+window 10: removed 0.2 km out and back at Cagliari
+window 10: removed 0.2 km out and back at Cagliari
+window 10: removed 0.2 km out and back at Cagliari
+window 11: removed 4.7 km out and back at Pula
+window 11: removed 4.7 km out and back at Pula
+window 11: removed 4.7 km out and back at Pula
+window 11: removed 4.7 km out and back at Pula
+window 11: removed 4.7 km out and back at Pula
+window 12: removed 1.3 km out and back at Chia
+window 12: removed 1.3 km out and back at Chia
+window 12: removed 1.3 km out and back at Chia
+window 12: removed 1.3 km out and back at Chia
+window 12: removed 1.3 km out and back at Chia
+window 15: removed 0.6 km out and back at Buggerru
+window 15: removed 0.6 km out and back at Buggerru
+window 15: removed 0.6 km out and back at Buggerru
+window 15: removed 0.6 km out and back at Buggerru
+window 15: removed 0.6 km out and back at Buggerru
+window 17: removed 0.3 km out and back at Santa Caterina di Pittinuri
+window 17: removed 0.2 km out and back at Santa Caterina di Pittinuri
+window 17: removed 0.2 km out and back at Santa Caterina di Pittinuri
+window 17: removed 0.2 km out and back at Santa Caterina di Pittinuri
+window 17: removed 0.2 km out and back at Santa Caterina di Pittinuri
+window 18: removed 0.7 km out and back at Bosa
+window 18: removed 0.7 km out and back at Bosa
+window 18: removed 0.7 km out and back at Bosa
+window 18: removed 0.7 km out and back at Bosa
+window 21: removed 0.4 km out and back at Castelsardo
+window 21: removed 0.4 km out and back at Castelsardo
+window 21: removed 0.4 km out and back at Castelsardo
+window 21: removed 0.4 km out and back at Castelsardo
+window 21: removed 0.4 km out and back at Castelsardo
+window 22: removed 0.2 km out and back at Isola Rossa
+window 22: removed 0.2 km out and back at Isola Rossa
+window 22: removed 0.2 km out and back at Isola Rossa
+window 22: removed 0.2 km out and back at Isola Rossa
+window 23: removed 0.3 km out and back at Santa Teresa Gallura
+window 26: removed 0.4 km out and back at Porto Cervo
+window 26: removed 0.4 km out and back at Porto Cervo
+window 26: removed 0.4 km out and back at Porto Cervo
+window 26: removed 0.4 km out and back at Porto Cervo
+window 26: removed 0.4 km out and back at Porto Cervo
+standard                1052.8 km   15.7 h  1km 23%  ferries 0  stops 158
+coastal_paved_land      1215.5 km   21.0 h  1km 40%  ferries 0  stops 173
+coastal_paved_ferry     1222.7 km   23.0 h  1km 40%  ferries 2  stops 175
+coastal_gravel_land     1239.9 km   23.8 h  1km 44%  ferries 0  stops 170
+coastal_gravel_ferry    1246.3 km   25.7 h  1km 44%  ferries 2  stops 172
+exploration             1348.0 km   61.4 h  1km 58%  ferries 0  stops -
+windows failed: []
+wrote outputs/sardinia/map.html (4730 KB)
+wrote site/data/sardinia.json (1728 KB)

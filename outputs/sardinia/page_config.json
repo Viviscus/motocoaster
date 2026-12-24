@@ -1,0 +1,25 @@
+{
+ "id": "sardinia",
+ "name": "Sardinia: round trip from Olbia",
+ "start": {
+  "name": "Olbia",
+  "lat": 40.923,
+  "lon": 9.5,
+  "area": "East Coast",
+  "margin_deg": 0.12
+ },
+ "end": {
+  "name": "Olbia",
+  "lat": 40.923,
+  "lon": 9.5,
+  "area": "Costa Smeralda",
+  "margin_deg": 0.12
+ },
+ "projected_crs": "EPSG:32632",
+ "bbox": {
+  "south": 38.49,
+  "north": 41.64,
+  "west": 7.720000000000001,
+  "east": 10.35
+ }
+}

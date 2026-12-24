@@ -72,6 +72,15 @@
   "island": true
  },
  {
+  "id": "sardinia",
+  "name": "Sardinia",
+  "file": "sardinia.json",
+  "km": 1221,
+  "stops": 171,
+  "updated": "2026-12-24",
+  "island": true
+ },
+ {
   "id": "sicily",
   "name": "Sicily",
   "file": "sicily.json",
