@@ -28,8 +28,6 @@
 #europe a:hover .done, #europe a:focus-visible .done { stroke: var(--paper); }
 #europe a { outline: none; }
 #europe .hit { fill: none; stroke: transparent; stroke-width: 16; }
-#europe .start { fill: var(--paper); stroke: var(--ink); stroke-width: 2; }
-#europe .startlabel { fill: var(--paper); font: 800 13px Overpass, system-ui, sans-serif; paint-order: stroke; stroke: var(--ink); stroke-width: 4px; }
 .overview figcaption { display: flex; flex-wrap: wrap; gap: 6px 22px; font-size: 14px; color: var(--muted); padding-left: 4px; }
 .key { display: inline-flex; align-items: center; gap: 8px; }
 .key i { display: inline-block; width: 28px; height: 0; }

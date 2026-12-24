@@ -1,7 +1,6 @@
 /* Motocoaster landing page: a rough map of the whole coastal road and the list of finished coasts.
    Data: data/europe.json (outline, engine/web/europe_base.mjs) and data/overview.json (engine/site_index.py). */
 const SVGNS = 'http://www.w3.org/2000/svg';
-const VEVEY = [6.843, 46.462];
 const LON0 = 10;  // centre meridian of the sinusoidal projection
 const rad = Math.PI / 180;
 const proj = ([lon, lat]) => [(lon - LON0) * Math.cos(lat * rad), -lat];
@@ -58,10 +57,6 @@ function drawMap(base, coasts) {
       p.style.strokeWidth = ((cls === 'hit' ? 16 : 3.4) / k).toFixed(3);
     }
   }
-  const [vx, vy] = proj(VEVEY);
-  node('circle', {class: 'start', cx: vx * k, cy: vy * k, r: 6}, svg);
-  const t = node('text', {class: 'startlabel', x: vx * k + 11, y: vy * k + 5}, svg);
-  t.textContent = 'Vevey';
 }
 
 function listCoasts(coasts) {
