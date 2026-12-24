@@ -1,0 +1,1363 @@
+##### work/corsica/00/out/log.txt
+== window 00: Bastia to Erbalunga
+  [   0.0 s] loaded 14338 ways
+  0 km² of estuaries and tidal water count as sea
+  [   1.0 s] shoreline
+  ferry Saint Florent Loto: not for motor vehicles
+  ferry Genova - تونس: motor vehicles, 0 boarding points
+  ferry Livorno - Bastia: motor vehicles, 12 boarding points
+  ferry Genova - Bastia: motor vehicles, 12 boarding points
+  ferry Genova - Olbia: motor vehicles, 0 boarding points
+  ferry Marseille - Bastia: motor vehicles, 12 boarding points
+  ferry Toulon - Bastia: motor vehicles, 11 boarding points
+  ferry Nice - Bastia: motor vehicles, 12 boarding points
+  ferry Genova - Arbatax: not for motor vehicles
+  ferry Savona - Golfo Aranci: motor vehicles, 0 boarding points
+  ferry Piombino - Bastia: motor vehicles, 12 boarding points
+  ferry Portoferraio - Bastia: motor vehicles, 12 boarding points
+  ferry Savona - Bastia: motor vehicles, 12 boarding points
+  ferry Nizza - Porto Vecchio: motor vehicles, 0 boarding points
+  [   3.9 s] graph 92905 nodes, 182704 edges
+  [   5.3 s] 85 possible stops
+  [   5.7 s] route standard
+standard                 10.1 km   0.2 h  coverage 500m 100%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   8.5 s] route coastal_paved_land
+coastal_paved_land       10.1 km   0.2 h  coverage 500m 100%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   9.1 s] route coastal_paved_ferry
+coastal_paved_ferry      10.1 km   0.2 h  coverage 500m 100%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [   9.6 s] route coastal_gravel_land
+coastal_gravel_land      10.1 km   0.2 h  coverage 500m 100%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  10.2 s] route coastal_gravel_ferry
+coastal_gravel_ferry     10.1 km   0.2 h  coverage 500m 100%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  10.6 s] route exploration
+exploration              10.1 km   0.2 h  coverage 500m 100%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 00
+	Command being timed: "python engine/build_region.py window regions/corsica/config.json work/corsica 00"
+	User time (seconds): 12.12
+	System time (seconds): 0.30
+	Percent of CPU this job got: 107%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:11.61
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 489320
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 126529
+	Voluntary context switches: 145
+	Involuntary context switches: 255
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 1920
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/corsica/01/out/log.txt
+== window 01: Erbalunga to Macinaggio
+  [   0.0 s] loaded 12047 ways
+  0 km² of estuaries and tidal water count as sea
+  [   1.9 s] shoreline
+  ferry Saint Florent Loto: not for motor vehicles
+  ferry Genova - تونس: motor vehicles, 0 boarding points
+  ferry Livorno - Bastia: motor vehicles, 12 boarding points
+  ferry Genova - Bastia: motor vehicles, 12 boarding points
+  ferry Genova - Olbia: motor vehicles, 0 boarding points
+  ferry Marseille - Bastia: motor vehicles, 12 boarding points
+  ferry Toulon - Bastia: motor vehicles, 11 boarding points
+  ferry Nice - Bastia: motor vehicles, 12 boarding points
+  ferry Genova - Arbatax: not for motor vehicles
+  ferry Livorno - L'Île-Rousse: motor vehicles, 0 boarding points
+  ferry Savona - Golfo Aranci: motor vehicles, 0 boarding points
+  ferry Piombino - Bastia: motor vehicles, 12 boarding points
+  ferry Portoferraio - Bastia: motor vehicles, 12 boarding points
+  ferry Savona - Bastia: motor vehicles, 12 boarding points
+  ferry Nizza - Porto Vecchio: motor vehicles, 0 boarding points
+  [   3.8 s] graph 78974 nodes, 156002 edges
+  [   4.9 s] 77 possible stops
+  [   5.3 s] route standard
+standard                 26.9 km   0.4 h  coverage 500m 100%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   7.1 s] route coastal_paved_land
+coastal_paved_land       26.9 km   0.4 h  coverage 500m 100%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   7.8 s] route coastal_paved_ferry
+coastal_paved_ferry      26.9 km   0.4 h  coverage 500m 100%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [   8.3 s] route coastal_gravel_land
+coastal_gravel_land      26.9 km   0.4 h  coverage 500m 100%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   8.8 s] route coastal_gravel_ferry
+coastal_gravel_ferry     26.9 km   0.4 h  coverage 500m 100%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [   9.1 s] route exploration
+exploration              26.9 km   0.4 h  coverage 500m 100%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 01
+	Command being timed: "python engine/build_region.py window regions/corsica/config.json work/corsica 01"
+	User time (seconds): 10.40
+	System time (seconds): 0.32
+	Percent of CPU this job got: 108%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:09.90
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 434584
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 143875
+	Voluntary context switches: 98
+	Involuntary context switches: 278
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2536
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/corsica/02/out/log.txt
+== window 02: Macinaggio to Centuri
+  [   0.0 s] loaded 3020 ways
+  0 km² of estuaries and tidal water count as sea
+  [   1.4 s] shoreline
+  ferry Genova - تونس: motor vehicles, 0 boarding points
+  ferry Livorno - Bastia: motor vehicles, 0 boarding points
+  ferry Genova - Bastia: motor vehicles, 0 boarding points
+  ferry Genova - Olbia: motor vehicles, 0 boarding points
+  ferry Marseille - Bastia: motor vehicles, 0 boarding points
+  ferry Toulon - Bastia: motor vehicles, 0 boarding points
+  ferry Nice - Bastia: motor vehicles, 0 boarding points
+  ferry Genova - Arbatax: not for motor vehicles
+  ferry Livorno - L'Île-Rousse: motor vehicles, 0 boarding points
+  ferry Savona - Golfo Aranci: motor vehicles, 0 boarding points
+  ferry Savona - Bastia: motor vehicles, 0 boarding points
+  ferry Nizza - Porto Vecchio: motor vehicles, 0 boarding points
+  [   2.2 s] graph 34505 nodes, 69317 edges
+  [   2.6 s] 49 possible stops
+  [   2.6 s] waypoint Barcaggio (0 m from the road)
+  [   2.8 s] route standard
+standard                 35.0 km   0.6 h  coverage 500m 19%  1km 35%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   4.4 s] route coastal_paved_land
+coastal_paved_land       35.8 km   0.6 h  coverage 500m 12%  1km 29%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   5.2 s] route coastal_paved_ferry
+coastal_paved_ferry      35.8 km   0.6 h  coverage 500m 12%  1km 29%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [   6.1 s] route coastal_gravel_land
+coastal_gravel_land      35.8 km   0.6 h  coverage 500m 12%  1km 29%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   6.8 s] route coastal_gravel_ferry
+coastal_gravel_ferry     35.8 km   0.6 h  coverage 500m 12%  1km 29%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [   8.0 s] route exploration
+exploration              33.3 km   1.3 h  coverage 500m 12%  1km 30%  unpaved 7.5 km  ferries 0  unverified 7.5 km
+ok: window 02
+	Command being timed: "python engine/build_region.py window regions/corsica/config.json work/corsica 02"
+	User time (seconds): 9.27
+	System time (seconds): 0.22
+	Percent of CPU this job got: 109%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:08.65
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 473504
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 136458
+	Voluntary context switches: 171
+	Involuntary context switches: 180
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 3000
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/corsica/03/out/log.txt
+== window 03: Centuri to Pino
+  [   0.0 s] loaded 5755 ways
+  0 km² of estuaries and tidal water count as sea
+  [   1.7 s] shoreline
+  ferry Saint Florent Loto: not for motor vehicles
+  ferry Genova - تونس: motor vehicles, 0 boarding points
+  ferry Livorno - Bastia: motor vehicles, 12 boarding points
+  ferry Genova - Bastia: motor vehicles, 12 boarding points
+  ferry Genova - Olbia: motor vehicles, 0 boarding points
+  ferry Marseille - Bastia: motor vehicles, 12 boarding points
+  ferry Toulon - Bastia: motor vehicles, 11 boarding points
+  ferry Nice - Bastia: motor vehicles, 12 boarding points
+  ferry Genova - Arbatax: not for motor vehicles
+  ferry Livorno - L'Île-Rousse: motor vehicles, 0 boarding points
+  ferry Savona - Golfo Aranci: motor vehicles, 0 boarding points
+  ferry Piombino - Bastia: motor vehicles, 12 boarding points
+  ferry Portoferraio - Bastia: motor vehicles, 12 boarding points
+  ferry Savona - Bastia: motor vehicles, 12 boarding points
+  ferry Nizza - Porto Vecchio: motor vehicles, 0 boarding points
+  [   2.8 s] graph 47813 nodes, 95057 edges
+  [   3.4 s] 60 possible stops
+  [   3.5 s] route standard
+standard                 16.3 km   0.3 h  coverage 500m 80%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   5.1 s] route coastal_paved_land
+coastal_paved_land       20.3 km   0.3 h  coverage 500m 96%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   5.5 s] route coastal_paved_ferry
+coastal_paved_ferry      20.3 km   0.3 h  coverage 500m 96%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [   5.8 s] route coastal_gravel_land
+coastal_gravel_land      20.3 km   0.3 h  coverage 500m 96%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   6.2 s] route coastal_gravel_ferry
+coastal_gravel_ferry     20.3 km   0.3 h  coverage 500m 96%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [   6.3 s] route exploration
+exploration              20.3 km   0.3 h  coverage 500m 96%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 03
+	Command being timed: "python engine/build_region.py window regions/corsica/config.json work/corsica 03"
+	User time (seconds): 7.18
+	System time (seconds): 0.24
+	Percent of CPU this job got: 106%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:06.99
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 312200
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 101133
+	Voluntary context switches: 114
+	Involuntary context switches: 243
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2200
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/corsica/04/out/log.txt
+== window 04: Pino to Nonza
+  [   0.0 s] loaded 12059 ways
+  0 km² of estuaries and tidal water count as sea
+  [   2.4 s] shoreline
+  ferry Saint Florent Loto: not for motor vehicles
+  ferry Genova - تونس: motor vehicles, 0 boarding points
+  ferry Livorno - Bastia: motor vehicles, 12 boarding points
+  ferry Genova - Bastia: motor vehicles, 12 boarding points
+  ferry Genova - Olbia: motor vehicles, 0 boarding points
+  ferry Marseille - Bastia: motor vehicles, 12 boarding points
+  ferry Toulon - Bastia: motor vehicles, 11 boarding points
+  ferry Nice - Bastia: motor vehicles, 12 boarding points
+  ferry Genova - Arbatax: not for motor vehicles
+  ferry Livorno - L'Île-Rousse: motor vehicles, 0 boarding points
+  ferry Savona - Golfo Aranci: motor vehicles, 0 boarding points
+  ferry Piombino - Bastia: motor vehicles, 12 boarding points
+  ferry Portoferraio - Bastia: motor vehicles, 12 boarding points
+  ferry Savona - Bastia: motor vehicles, 12 boarding points
+  ferry Nizza - Porto Vecchio: motor vehicles, 0 boarding points
+  [   4.9 s] graph 85643 nodes, 169447 edges
+  [   6.1 s] 75 possible stops
+  [   6.5 s] route standard
+standard                 21.6 km   0.3 h  coverage 500m 84%  1km 89%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   8.7 s] route coastal_paved_land
+coastal_paved_land       21.6 km   0.3 h  coverage 500m 84%  1km 89%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   9.3 s] route coastal_paved_ferry
+coastal_paved_ferry      21.6 km   0.3 h  coverage 500m 84%  1km 89%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [   9.8 s] route coastal_gravel_land
+coastal_gravel_land      21.6 km   0.3 h  coverage 500m 84%  1km 89%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  10.4 s] route coastal_gravel_ferry
+coastal_gravel_ferry     21.6 km   0.3 h  coverage 500m 84%  1km 89%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  10.7 s] route exploration
+exploration              21.6 km   0.3 h  coverage 500m 84%  1km 89%  unpaved 0.2 km  ferries 0  unverified 0.2 km
+ok: window 04
+	Command being timed: "python engine/build_region.py window regions/corsica/config.json work/corsica 04"
+	User time (seconds): 12.18
+	System time (seconds): 0.29
+	Percent of CPU this job got: 106%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:11.69
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 454392
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 140000
+	Voluntary context switches: 98
+	Involuntary context switches: 236
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2136
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/corsica/05/out/log.txt
+== window 05: Nonza to Saint-Florent
+  [   0.0 s] loaded 16450 ways
+  0 km² of estuaries and tidal water count as sea
+  [   0.9 s] shoreline
+  ferry Saint Florent Loto: not for motor vehicles
+  ferry Livorno - Bastia: motor vehicles, 12 boarding points
+  ferry Genova - Bastia: motor vehicles, 12 boarding points
+  ferry Marseille - Bastia: motor vehicles, 12 boarding points
+  ferry Toulon - Bastia: motor vehicles, 11 boarding points
+  ferry Nice - Bastia: motor vehicles, 12 boarding points
+  ferry Piombino - Bastia: motor vehicles, 12 boarding points
+  ferry Portoferraio - Bastia: motor vehicles, 12 boarding points
+  ferry Savona - Bastia: motor vehicles, 12 boarding points
+  [   3.4 s] graph 122257 nodes, 241631 edges
+  [   4.7 s] 102 possible stops
+  [   5.0 s] route standard
+standard                 19.3 km   0.3 h  coverage 500m 80%  1km 88%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   7.5 s] route coastal_paved_land
+coastal_paved_land       19.3 km   0.3 h  coverage 500m 80%  1km 88%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   7.9 s] route coastal_paved_ferry
+coastal_paved_ferry      19.3 km   0.3 h  coverage 500m 80%  1km 88%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [   8.3 s] route coastal_gravel_land
+coastal_gravel_land      19.3 km   0.3 h  coverage 500m 80%  1km 88%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   8.7 s] route coastal_gravel_ferry
+coastal_gravel_ferry     19.3 km   0.3 h  coverage 500m 80%  1km 88%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [   9.0 s] route exploration
+exploration              18.9 km   0.4 h  coverage 500m 80%  1km 88%  unpaved 1.3 km  ferries 0  unverified 1.3 km
+ok: window 05
+	Command being timed: "python engine/build_region.py window regions/corsica/config.json work/corsica 05"
+	User time (seconds): 10.20
+	System time (seconds): 0.23
+	Percent of CPU this job got: 103%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:10.03
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 599604
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 157231
+	Voluntary context switches: 73
+	Involuntary context switches: 241
+	Swaps: 0
+	File system inputs: 3328
+	File system outputs: 1936
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/corsica/06/out/log.txt
+== window 06: Saint-Florent to L'Île-Rousse
+  [   0.0 s] loaded 24044 ways
+  7 km² of estuaries and tidal water count as sea
+  [   2.6 s] shoreline
+  ferry Saint Florent Loto: not for motor vehicles
+  ferry Livorno - Bastia: motor vehicles, 12 boarding points
+  ferry Genova - Bastia: motor vehicles, 12 boarding points
+  ferry Marseille - Bastia: motor vehicles, 12 boarding points
+  ferry Toulon - Bastia: motor vehicles, 11 boarding points
+  ferry Nice - Bastia: motor vehicles, 12 boarding points
+  ferry Nice - L'Île-Rousse: motor vehicles, 12 boarding points
+  ferry Toulon - L'Île-Rousse: motor vehicles, 12 boarding points
+  ferry Marseille - L'Île-Rousse: not for motor vehicles
+  ferry L'Île-Rousse - Savona: not for motor vehicles
+  ferry Livorno - L'Île-Rousse: motor vehicles, 12 boarding points
+  ferry Piombino - Bastia: motor vehicles, 12 boarding points
+  ferry Portoferraio - Bastia: motor vehicles, 12 boarding points
+  ferry Savona - Bastia: motor vehicles, 12 boarding points
+  ferry Saint-Raphaël - Calvi: not for motor vehicles
+  [   7.3 s] graph 177449 nodes, 351692 edges
+  [  10.0 s] 154 possible stops
+  [  11.3 s] route standard
+standard                 45.3 km   0.7 h  coverage 500m 28%  1km 31%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  16.1 s] route coastal_paved_land
+coastal_paved_land       45.3 km   0.7 h  coverage 500m 28%  1km 31%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  17.7 s] route coastal_paved_ferry
+coastal_paved_ferry      45.3 km   0.7 h  coverage 500m 28%  1km 31%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  19.4 s] route coastal_gravel_land
+coastal_gravel_land      45.3 km   0.7 h  coverage 500m 28%  1km 31%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  21.1 s] route coastal_gravel_ferry
+coastal_gravel_ferry     45.3 km   0.7 h  coverage 500m 28%  1km 31%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  23.3 s] route exploration
+exploration              59.4 km   3.1 h  coverage 500m 28%  1km 33%  unpaved 22.7 km  ferries 0  unverified 1.5 km
+ok: window 06
+	Command being timed: "python engine/build_region.py window regions/corsica/config.json work/corsica 06"
+	User time (seconds): 24.92
+	System time (seconds): 0.83
+	Percent of CPU this job got: 103%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:24.83
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1139464
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 398301
+	Voluntary context switches: 200
+	Involuntary context switches: 314
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 3512
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/corsica/07/out/log.txt
+== window 07: L'Île-Rousse to Calvi
+  [   0.0 s] loaded 9228 ways
+  7 km² of estuaries and tidal water count as sea
+  [   2.1 s] shoreline
+  ferry Nice - L'Île-Rousse: motor vehicles, 12 boarding points
+  ferry Toulon - L'Île-Rousse: motor vehicles, 12 boarding points
+  ferry Marseille - L'Île-Rousse: not for motor vehicles
+  ferry L'Île-Rousse - Savona: not for motor vehicles
+  ferry Livorno - L'Île-Rousse: motor vehicles, 12 boarding points
+  ferry Saint-Raphaël - Calvi: not for motor vehicles
+  [   3.8 s] graph 75726 nodes, 151516 edges
+  [   4.6 s] 53 possible stops
+  [   4.9 s] route standard
+standard                 24.1 km   0.3 h  coverage 500m 28%  1km 55%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   7.3 s] route coastal_paved_land
+coastal_paved_land       24.3 km   0.4 h  coverage 500m 29%  1km 56%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   8.3 s] route coastal_paved_ferry
+coastal_paved_ferry      24.3 km   0.4 h  coverage 500m 29%  1km 56%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [   9.3 s] route coastal_gravel_land
+coastal_gravel_land      24.3 km   0.4 h  coverage 500m 29%  1km 56%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  10.4 s] route coastal_gravel_ferry
+coastal_gravel_ferry     24.3 km   0.4 h  coverage 500m 29%  1km 56%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  10.8 s] route exploration
+exploration              26.9 km   0.7 h  coverage 500m 33%  1km 73%  unpaved 2.5 km  ferries 0  unverified 2.5 km
+ok: window 07
+	Command being timed: "python engine/build_region.py window regions/corsica/config.json work/corsica 07"
+	User time (seconds): 12.13
+	System time (seconds): 0.36
+	Percent of CPU this job got: 107%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:11.63
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 427084
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 162169
+	Voluntary context switches: 96
+	Involuntary context switches: 473
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2240
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/corsica/08/out/log.txt
+== window 08: Calvi to Galéria
+  [   0.0 s] loaded 8520 ways
+  71 km² of estuaries and tidal water count as sea
+  [   4.2 s] shoreline
+  ferry Nice - L'Île-Rousse: motor vehicles, 12 boarding points
+  ferry Toulon - L'Île-Rousse: motor vehicles, 12 boarding points
+  ferry Marseille - L'Île-Rousse: not for motor vehicles
+  ferry L'Île-Rousse - Savona: not for motor vehicles
+  ferry Livorno - L'Île-Rousse: motor vehicles, 12 boarding points
+  ferry Porto - Capo Rosso: not for motor vehicles
+  ferry Porto - Scandola - Girolata: not for motor vehicles
+  ferry Genova - Ajaccio: motor vehicles, 0 boarding points
+  ferry Saint-Raphaël - Calvi: not for motor vehicles
+  [   6.1 s] graph 66382 nodes, 132705 edges
+  [   6.7 s] 48 possible stops
+  [   6.9 s] waypoint Punta Ricci (0 m from the road)
+  [   7.2 s] route standard
+standard                 38.4 km   0.6 h  coverage 500m 47%  1km 62%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   9.6 s] route coastal_paved_land
+coastal_paved_land       38.4 km   0.6 h  coverage 500m 47%  1km 62%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  10.1 s] route coastal_paved_ferry
+coastal_paved_ferry      38.4 km   0.6 h  coverage 500m 47%  1km 62%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  10.6 s] route coastal_gravel_land
+coastal_gravel_land      38.4 km   0.6 h  coverage 500m 47%  1km 62%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  11.1 s] route coastal_gravel_ferry
+coastal_gravel_ferry     38.4 km   0.6 h  coverage 500m 47%  1km 62%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  11.5 s] route exploration
+exploration              38.4 km   0.6 h  coverage 500m 47%  1km 62%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 08
+	Command being timed: "python engine/build_region.py window regions/corsica/config.json work/corsica 08"
+	User time (seconds): 12.88
+	System time (seconds): 0.34
+	Percent of CPU this job got: 106%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:12.46
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 519156
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 132608
+	Voluntary context switches: 95
+	Involuntary context switches: 269
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2752
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/corsica/09/out/log.txt
+== window 09: Galéria to Porto
+  [   0.0 s] loaded 8001 ways
+  80 km² of estuaries and tidal water count as sea
+  [   4.1 s] shoreline
+  ferry Porto - Capo Rosso: not for motor vehicles
+  ferry Porto - Scandola - Girolata: not for motor vehicles
+  ferry Genova - Ajaccio: motor vehicles, 0 boarding points
+  ferry Saint-Raphaël - Calvi: not for motor vehicles
+  [   6.1 s] graph 83430 nodes, 167131 edges
+  [   6.7 s] 52 possible stops
+  [   7.0 s] route standard
+standard                 51.5 km   0.8 h  coverage 500m 8%  1km 17%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  10.2 s] route coastal_paved_land
+coastal_paved_land       51.5 km   0.8 h  coverage 500m 8%  1km 17%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  11.0 s] route coastal_paved_ferry
+coastal_paved_ferry      51.5 km   0.8 h  coverage 500m 8%  1km 17%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  11.8 s] route coastal_gravel_land
+coastal_gravel_land      51.5 km   0.8 h  coverage 500m 8%  1km 17%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  12.7 s] route coastal_gravel_ferry
+coastal_gravel_ferry     51.5 km   0.8 h  coverage 500m 8%  1km 17%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  14.0 s] route exploration
+exploration              51.5 km   0.8 h  coverage 500m 8%  1km 17%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 09
+	Command being timed: "python engine/build_region.py window regions/corsica/config.json work/corsica 09"
+	User time (seconds): 14.77
+	System time (seconds): 0.48
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:14.82
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 858664
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 378586
+	Voluntary context switches: 274
+	Involuntary context switches: 350
+	Swaps: 0
+	File system inputs: 3328
+	File system outputs: 3568
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/corsica/10/out/log.txt
+== window 10: Porto to Piana
+  [   0.0 s] loaded 4915 ways
+  72 km² of estuaries and tidal water count as sea
+  [   3.6 s] shoreline
+  ferry Porto - Capo Rosso: not for motor vehicles
+  ferry Porto - Scandola - Girolata: not for motor vehicles
+  ferry Genova - Ajaccio: motor vehicles, 0 boarding points
+  [   5.4 s] graph 64812 nodes, 129898 edges
+  [   6.1 s] 41 possible stops
+  [   6.4 s] route standard
+standard                 13.0 km   0.2 h  coverage 500m 45%  1km 72%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   9.9 s] route coastal_paved_land
+coastal_paved_land       13.0 km   0.2 h  coverage 500m 45%  1km 72%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  10.4 s] route coastal_paved_ferry
+coastal_paved_ferry      13.0 km   0.2 h  coverage 500m 45%  1km 72%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  10.9 s] route coastal_gravel_land
+coastal_gravel_land      13.0 km   0.2 h  coverage 500m 45%  1km 72%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  11.4 s] route coastal_gravel_ferry
+coastal_gravel_ferry     13.0 km   0.2 h  coverage 500m 45%  1km 72%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  11.6 s] route exploration
+exploration              13.0 km   0.2 h  coverage 500m 45%  1km 72%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 10
+	Command being timed: "python engine/build_region.py window regions/corsica/config.json work/corsica 10"
+	User time (seconds): 12.08
+	System time (seconds): 0.35
+	Percent of CPU this job got: 98%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:12.62
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 362212
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 113776
+	Voluntary context switches: 149
+	Involuntary context switches: 313
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 1936
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/corsica/11/out/log.txt
+== window 11: Piana to Cargèse
+  [   0.0 s] loaded 8132 ways
+  229 km² of estuaries and tidal water count as sea
+  [   4.9 s] shoreline
+  ferry Porto - Capo Rosso: not for motor vehicles
+  ferry Porto - Scandola - Girolata: not for motor vehicles
+  ferry Genova - Ajaccio: motor vehicles, 0 boarding points
+  [   7.1 s] graph 83420 nodes, 165888 edges
+  [   8.1 s] 44 possible stops
+  [   8.2 s] waypoint Punta di Rizaghiu (0 m from the road)
+  [   8.6 s] route standard
+standard                 43.2 km   0.8 h  coverage 500m 4%  1km 32%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  11.7 s] route coastal_paved_land
+coastal_paved_land       42.6 km   0.8 h  coverage 500m 6%  1km 34%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  12.9 s] route coastal_paved_ferry
+coastal_paved_ferry      42.6 km   0.8 h  coverage 500m 6%  1km 34%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  13.9 s] route coastal_gravel_land
+coastal_gravel_land      42.6 km   0.8 h  coverage 500m 6%  1km 34%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  14.9 s] route coastal_gravel_ferry
+coastal_gravel_ferry     42.6 km   0.8 h  coverage 500m 6%  1km 34%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  15.8 s] route exploration
+exploration              41.0 km   1.6 h  coverage 500m 8%  1km 36%  unpaved 8.6 km  ferries 0  unverified 8.6 km
+ok: window 11
+	Command being timed: "python engine/build_region.py window regions/corsica/config.json work/corsica 11"
+	User time (seconds): 17.07
+	System time (seconds): 0.40
+	Percent of CPU this job got: 103%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:16.89
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 552752
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 224614
+	Voluntary context switches: 96
+	Involuntary context switches: 339
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2800
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/corsica/12/out/log.txt
+== window 12: Cargèse to Sagone
+  [   0.0 s] loaded 10871 ways
+  217 km² of estuaries and tidal water count as sea
+  [   2.8 s] shoreline
+  ferry Ajaccio - Toulon: motor vehicles, 12 boarding points
+  ferry Ajaccio-Porticcio: not for motor vehicles
+  ferry Marseille - Ajaccio: motor vehicles, 12 boarding points
+  ferry Nice - Ajaccio: motor vehicles, 12 boarding points
+  ferry Ajaccio - Porto Torres: motor vehicles, 12 boarding points
+  ferry Porto - Capo Rosso: not for motor vehicles
+  ferry Porto - Scandola - Girolata: not for motor vehicles
+  ferry Genova - Ajaccio: motor vehicles, 12 boarding points
+  [   4.8 s] graph 101874 nodes, 201431 edges
+  [   5.8 s] 54 possible stops
+  [   6.0 s] route standard
+standard                 12.7 km   0.2 h  coverage 500m 94%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   8.6 s] route coastal_paved_land
+coastal_paved_land       12.7 km   0.2 h  coverage 500m 94%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   8.9 s] route coastal_paved_ferry
+coastal_paved_ferry      12.7 km   0.2 h  coverage 500m 94%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [   9.3 s] route coastal_gravel_land
+coastal_gravel_land      12.7 km   0.2 h  coverage 500m 94%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   9.8 s] route coastal_gravel_ferry
+coastal_gravel_ferry     12.7 km   0.2 h  coverage 500m 94%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  10.1 s] route exploration
+exploration              12.7 km   0.2 h  coverage 500m 94%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 12
+	Command being timed: "python engine/build_region.py window regions/corsica/config.json work/corsica 12"
+	User time (seconds): 11.28
+	System time (seconds): 0.20
+	Percent of CPU this job got: 105%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:10.85
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 568808
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 146941
+	Voluntary context switches: 91
+	Involuntary context switches: 233
+	Swaps: 0
+	File system inputs: 3328
+	File system outputs: 1856
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/corsica/13/out/log.txt
+== window 13: Sagone to Ajaccio
+  [   0.0 s] loaded 15886 ways
+  439 km² of estuaries and tidal water count as sea
+  [  12.2 s] shoreline
+  ferry Ajaccio - Toulon: motor vehicles, 12 boarding points
+  ferry Ajaccio-Porticcio: not for motor vehicles
+  ferry Marseille - Ajaccio: motor vehicles, 12 boarding points
+  ferry Nice - Ajaccio: motor vehicles, 12 boarding points
+  ferry Ajaccio - Porto Torres: motor vehicles, 12 boarding points
+  ferry Porto - Capo Rosso: not for motor vehicles
+  ferry Porto - Scandola - Girolata: not for motor vehicles
+  ferry Genova - Ajaccio: motor vehicles, 12 boarding points
+  [  16.2 s] graph 156300 nodes, 310075 edges
+  [  18.1 s] 87 possible stops
+  [  19.3 s] route standard
+standard                 36.5 km   0.6 h  coverage 500m 20%  1km 23%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_land: took in a stretch by the sea near (41.9127774, 8.7235821) (+5.5 km, 4.2 km more by the sea)
+  coastal_paved_land: smoothed 2 short detours off the road
+  [  38.2 s] route coastal_paved_land
+coastal_paved_land       48.8 km   0.9 h  coverage 500m 37%  1km 40%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: took in a stretch by the sea near (41.9127774, 8.7235821) (+5.5 km, 4.2 km more by the sea)
+  coastal_paved_ferry: smoothed 2 short detours off the road
+  [  52.0 s] route coastal_paved_ferry
+coastal_paved_ferry      48.8 km   0.9 h  coverage 500m 37%  1km 40%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: took in a stretch by the sea near (41.9127774, 8.7235821) (+5.5 km, 4.2 km more by the sea)
+  coastal_gravel_land: smoothed 2 short detours off the road
+  [  66.3 s] route coastal_gravel_land
+coastal_gravel_land      48.8 km   0.9 h  coverage 500m 37%  1km 40%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: took in a stretch by the sea near (41.9127774, 8.7235821) (+5.5 km, 4.2 km more by the sea)
+  coastal_gravel_ferry: smoothed 2 short detours off the road
+  [  80.5 s] route coastal_gravel_ferry
+coastal_gravel_ferry     48.8 km   0.9 h  coverage 500m 37%  1km 40%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  81.7 s] route exploration
+exploration              38.1 km   1.5 h  coverage 500m 22%  1km 28%  unpaved 10.0 km  ferries 0  unverified 8.1 km
+ok: window 13
+	Command being timed: "python engine/build_region.py window regions/corsica/config.json work/corsica 13"
+	User time (seconds): 81.59
+	System time (seconds): 2.18
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:23.12
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1238216
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 1156178
+	Voluntary context switches: 506
+	Involuntary context switches: 882
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 3456
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/corsica/14/out/log.txt
+== window 14: Ajaccio to Porticcio
+  [   0.0 s] loaded 14369 ways
+  222 km² of estuaries and tidal water count as sea
+  [   6.1 s] shoreline
+  ferry Marseille - Propriano: not for motor vehicles
+  ferry Ajaccio - Toulon: motor vehicles, 12 boarding points
+  ferry Ajaccio-Porticcio: not for motor vehicles
+  ferry Marseille - Ajaccio: motor vehicles, 12 boarding points
+  ferry Nice - Ajaccio: motor vehicles, 12 boarding points
+  ferry Ajaccio - Porto Torres: motor vehicles, 12 boarding points
+  ferry Genova - Ajaccio: motor vehicles, 12 boarding points
+  [   8.9 s] graph 133954 nodes, 265379 edges
+  [  10.3 s] 74 possible stops
+  [  11.0 s] route standard
+standard                 16.8 km   0.2 h  coverage 500m 66%  1km 84%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  14.5 s] route coastal_paved_land
+coastal_paved_land       16.9 km   0.2 h  coverage 500m 66%  1km 84%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  15.2 s] route coastal_paved_ferry
+coastal_paved_ferry      16.9 km   0.2 h  coverage 500m 66%  1km 84%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  15.9 s] route coastal_gravel_land
+coastal_gravel_land      16.9 km   0.2 h  coverage 500m 66%  1km 84%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  16.5 s] route coastal_gravel_ferry
+coastal_gravel_ferry     16.9 km   0.2 h  coverage 500m 66%  1km 84%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  17.1 s] route exploration
+exploration              16.9 km   0.2 h  coverage 500m 66%  1km 84%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 14
+	Command being timed: "python engine/build_region.py window regions/corsica/config.json work/corsica 14"
+	User time (seconds): 18.16
+	System time (seconds): 0.30
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:18.01
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 665804
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 247973
+	Voluntary context switches: 136
+	Involuntary context switches: 317
+	Swaps: 0
+	File system inputs: 3328
+	File system outputs: 2288
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/corsica/15/out/log.txt
+== window 15: Porticcio to Porto Pollo
+  [   0.0 s] loaded 16264 ways
+  309 km² of estuaries and tidal water count as sea
+  [  12.4 s] shoreline
+  ferry 41403145: motor vehicles, 13 boarding points
+  ferry Marseille - Propriano: not for motor vehicles
+  ferry Ajaccio - Toulon: motor vehicles, 12 boarding points
+  ferry Ajaccio-Porticcio: not for motor vehicles
+  ferry Marseille - Ajaccio: motor vehicles, 12 boarding points
+  ferry Nice - Ajaccio: motor vehicles, 12 boarding points
+  ferry Ajaccio - Porto Torres: motor vehicles, 12 boarding points
+  ferry Genova - Ajaccio: motor vehicles, 12 boarding points
+  ferry Porto Torres - Propriano: not for motor vehicles
+  [  17.0 s] graph 152867 nodes, 303121 edges
+  [  19.3 s] 81 possible stops
+  [  20.4 s] route standard
+standard                 37.3 km   0.6 h  coverage 500m 9%  1km 14%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  26.6 s] route coastal_paved_land
+coastal_paved_land       45.1 km   0.7 h  coverage 500m 26%  1km 41%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  28.3 s] route coastal_paved_ferry
+coastal_paved_ferry      45.1 km   0.7 h  coverage 500m 26%  1km 41%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  29.9 s] route coastal_gravel_land
+coastal_gravel_land      43.2 km   0.9 h  coverage 500m 26%  1km 41%  unpaved 2.3 km  ferries 0  unverified 0.0 km
+  [  31.5 s] route coastal_gravel_ferry
+coastal_gravel_ferry     43.2 km   0.9 h  coverage 500m 26%  1km 41%  unpaved 2.3 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  32.4 s] route exploration
+exploration              40.3 km   1.3 h  coverage 500m 27%  1km 47%  unpaved 7.0 km  ferries 0  unverified 5.2 km
+ok: window 15
+	Command being timed: "python engine/build_region.py window regions/corsica/config.json work/corsica 15"
+	User time (seconds): 33.75
+	System time (seconds): 0.80
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:33.88
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 760508
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 307822
+	Voluntary context switches: 298
+	Involuntary context switches: 425
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 3168
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/corsica/16/out/log.txt
+== window 16: Porto Pollo to Propriano
+  [   0.0 s] loaded 9631 ways
+  87 km² of estuaries and tidal water count as sea
+  [   4.5 s] shoreline
+  ferry 41403145: motor vehicles, 13 boarding points
+  ferry Marseille - Propriano: not for motor vehicles
+  ferry Ajaccio - Toulon: motor vehicles, 0 boarding points
+  ferry Ajaccio-Porticcio: not for motor vehicles
+  ferry Marseille - Ajaccio: motor vehicles, 0 boarding points
+  ferry Nice - Ajaccio: motor vehicles, 0 boarding points
+  ferry Ajaccio - Porto Torres: motor vehicles, 0 boarding points
+  ferry Genova - Ajaccio: motor vehicles, 0 boarding points
+  ferry Porto Torres - Propriano: not for motor vehicles
+  [   6.8 s] graph 120291 nodes, 240712 edges
+  [   7.8 s] 76 possible stops
+  [   8.1 s] route standard
+standard                 19.8 km   0.3 h  coverage 500m 79%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  10.5 s] route coastal_paved_land
+coastal_paved_land       19.8 km   0.3 h  coverage 500m 79%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  10.9 s] route coastal_paved_ferry
+coastal_paved_ferry      19.8 km   0.3 h  coverage 500m 79%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  11.3 s] route coastal_gravel_land
+coastal_gravel_land      19.8 km   0.3 h  coverage 500m 79%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  11.7 s] route coastal_gravel_ferry
+coastal_gravel_ferry     19.8 km   0.3 h  coverage 500m 79%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  11.9 s] route exploration
+exploration              19.8 km   0.3 h  coverage 500m 79%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 16
+	Command being timed: "python engine/build_region.py window regions/corsica/config.json work/corsica 16"
+	User time (seconds): 13.24
+	System time (seconds): 0.37
+	Percent of CPU this job got: 106%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:12.81
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 795620
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 205967
+	Voluntary context switches: 248
+	Involuntary context switches: 339
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2128
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/corsica/17/out/log.txt
+  [  19.4 s] shoreline
+  ferry Bonifacio - Santa Teresa di Gallura: motor vehicles, 12 boarding points
+  ferry 41403145: motor vehicles, 13 boarding points
+  ferry Marseille - Porto Vecchio: motor vehicles, 12 boarding points
+  ferry Marseille - Propriano: not for motor vehicles
+  ferry Ajaccio - Toulon: motor vehicles, 0 boarding points
+  ferry Piantarella - Cavallo: not for motor vehicles
+  ferry Porto Vecchio - Toulon: motor vehicles, 12 boarding points
+  ferry Bonifacio - Lavezzi: not for motor vehicles
+  ferry Golfo Aranci - Porto Vecchio: motor vehicles, 12 boarding points
+  ferry Nizza - Porto Vecchio: motor vehicles, 12 boarding points
+  ferry Porto Torres - Propriano: not for motor vehicles
+  [  24.9 s] graph 197747 nodes, 395553 edges
+  [  27.2 s] 123 possible stops
+  [  27.6 s] waypoint Tizzano (0 m from the road)
+  [  29.1 s] route standard
+standard                103.0 km   1.6 h  coverage 500m 8%  1km 18%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_land: took in a stretch by the sea near (41.6722041, 8.9007185) (+4.5 km, 3.7 km more by the sea)
+  coastal_paved_land: rode the main road instead of town streets in 1 places
+  [  38.0 s] route coastal_paved_land
+coastal_paved_land      107.1 km   1.7 h  coverage 500m 10%  1km 19%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: took in a stretch by the sea near (41.6722041, 8.9007185) (+4.5 km, 3.7 km more by the sea)
+  coastal_paved_ferry: rode the main road instead of town streets in 1 places
+  [  43.0 s] route coastal_paved_ferry
+coastal_paved_ferry     107.1 km   1.7 h  coverage 500m 10%  1km 19%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: took in a stretch by the sea near (41.6722041, 8.9007185) (+4.5 km, 3.7 km more by the sea)
+  coastal_gravel_land: rode the main road instead of town streets in 1 places
+  [  49.1 s] route coastal_gravel_land
+coastal_gravel_land     107.1 km   1.7 h  coverage 500m 10%  1km 19%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: took in a stretch by the sea near (41.6722041, 8.9007185) (+4.5 km, 3.7 km more by the sea)
+  coastal_gravel_ferry: rode the main road instead of town streets in 1 places
+  [  54.6 s] route coastal_gravel_ferry
+coastal_gravel_ferry    107.1 km   1.7 h  coverage 500m 10%  1km 19%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  59.6 s] route exploration
+exploration              90.4 km   4.0 h  coverage 500m 10%  1km 21%  unpaved 26.9 km  ferries 0  unverified 26.9 km
+ok: window 17
+	Command being timed: "python engine/build_region.py window regions/corsica/config.json work/corsica 17"
+	User time (seconds): 59.60
+	System time (seconds): 2.43
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:01.39
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1790104
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 1106498
+	Voluntary context switches: 706
+	Involuntary context switches: 673
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 4992
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/corsica/18/out/log.txt
+== window 18: Bonifacio to Porto-Vecchio
+  [   0.0 s] loaded 15219 ways
+  2 km² of estuaries and tidal water count as sea
+  [   6.2 s] shoreline
+  ferry Bonifacio - Santa Teresa di Gallura: motor vehicles, 12 boarding points
+  ferry Marseille - Porto Vecchio: motor vehicles, 12 boarding points
+  ferry Piantarella - Cavallo: not for motor vehicles
+  ferry Porto Vecchio - Toulon: motor vehicles, 12 boarding points
+  ferry Bonifacio - Lavezzi: not for motor vehicles
+  ferry Golfo Aranci - Porto Vecchio: motor vehicles, 12 boarding points
+  ferry Nizza - Porto Vecchio: motor vehicles, 12 boarding points
+  [   9.3 s] graph 127809 nodes, 255641 edges
+  [  10.7 s] 89 possible stops
+  [  11.0 s] waypoint Pointe de Sperono (593 m from the road)
+  [  11.5 s] route standard
+standard                 40.4 km   0.7 h  coverage 500m 7%  1km 14%  unpaved 1.4 km  ferries 0  unverified 0.0 km
+  coastal_paved_land: smoothed 1 short detours off the road
+  [  16.3 s] route coastal_paved_land
+coastal_paved_land       58.6 km   1.0 h  coverage 500m 14%  1km 30%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: smoothed 1 short detours off the road
+  [  18.9 s] route coastal_paved_ferry
+coastal_paved_ferry      58.6 km   1.0 h  coverage 500m 14%  1km 30%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: smoothed 1 short detours off the road
+  [  21.2 s] route coastal_gravel_land
+coastal_gravel_land      60.1 km   1.0 h  coverage 500m 16%  1km 32%  unpaved 1.4 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: smoothed 1 short detours off the road
+  [  23.2 s] route coastal_gravel_ferry
+coastal_gravel_ferry     60.1 km   1.0 h  coverage 500m 16%  1km 32%  unpaved 1.4 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  24.8 s] route exploration
+exploration              60.9 km   1.7 h  coverage 500m 20%  1km 38%  unpaved 8.1 km  ferries 0  unverified 5.6 km
+ok: window 18
+	Command being timed: "python engine/build_region.py window regions/corsica/config.json work/corsica 18"
+	User time (seconds): 26.34
+	System time (seconds): 0.58
+	Percent of CPU this job got: 103%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:26.10
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 771500
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 323348
+	Voluntary context switches: 160
+	Involuntary context switches: 434
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 3608
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/corsica/19/out/log.txt
+== window 19: Porto-Vecchio to Solenzara
+  [   0.0 s] loaded 16242 ways
+  10 km² of estuaries and tidal water count as sea
+  [   2.9 s] shoreline
+  ferry Marseille - Porto Vecchio: motor vehicles, 12 boarding points
+  ferry Porto Vecchio - Toulon: motor vehicles, 12 boarding points
+  ferry Golfo Aranci - Porto Vecchio: motor vehicles, 12 boarding points
+  ferry Nizza - Porto Vecchio: motor vehicles, 12 boarding points
+  [   6.2 s] graph 143550 nodes, 287279 edges
+  [   7.8 s] 106 possible stops
+  [   8.5 s] route standard
+standard                 38.6 km   0.5 h  coverage 500m 37%  1km 43%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  13.9 s] route coastal_paved_land
+coastal_paved_land       43.8 km   0.7 h  coverage 500m 49%  1km 59%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  16.7 s] route coastal_paved_ferry
+coastal_paved_ferry      43.8 km   0.7 h  coverage 500m 49%  1km 59%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  19.2 s] route coastal_gravel_land
+coastal_gravel_land      43.8 km   0.7 h  coverage 500m 49%  1km 59%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  22.0 s] route coastal_gravel_ferry
+coastal_gravel_ferry     43.8 km   0.7 h  coverage 500m 49%  1km 59%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  22.6 s] route exploration
+exploration              46.1 km   1.2 h  coverage 500m 53%  1km 66%  unpaved 5.2 km  ferries 0  unverified 5.2 km
+ok: window 19
+	Command being timed: "python engine/build_region.py window regions/corsica/config.json work/corsica 19"
+	User time (seconds): 23.87
+	System time (seconds): 0.55
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:24.15
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 787176
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 251281
+	Voluntary context switches: 150
+	Involuntary context switches: 401
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 3312
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/corsica/20/out/log.txt
+== window 20: Solenzara to Ghisonaccia
+  [   0.0 s] loaded 8798 ways
+  10 km² of estuaries and tidal water count as sea
+  [   0.5 s] shoreline
+  ferry Nizza - Porto Vecchio: motor vehicles, 0 boarding points
+  [   2.4 s] graph 93620 nodes, 188316 edges
+  [   3.3 s] 67 possible stops
+  [   3.5 s] route standard
+standard                 18.3 km   0.2 h  coverage 500m 18%  1km 29%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   5.2 s] route coastal_paved_land
+coastal_paved_land       18.3 km   0.2 h  coverage 500m 18%  1km 29%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   5.7 s] route coastal_paved_ferry
+coastal_paved_ferry      18.3 km   0.2 h  coverage 500m 18%  1km 29%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [   6.1 s] route coastal_gravel_land
+coastal_gravel_land      18.3 km   0.2 h  coverage 500m 18%  1km 29%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   6.4 s] route coastal_gravel_ferry
+coastal_gravel_ferry     18.3 km   0.2 h  coverage 500m 18%  1km 29%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [   6.6 s] route exploration
+exploration              18.3 km   0.2 h  coverage 500m 18%  1km 29%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 20
+	Command being timed: "python engine/build_region.py window regions/corsica/config.json work/corsica 20"
+	User time (seconds): 7.88
+	System time (seconds): 0.27
+	Percent of CPU this job got: 110%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:07.40
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 462808
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 128851
+	Voluntary context switches: 96
+	Involuntary context switches: 257
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 1992
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/corsica/21/out/log.txt
+== window 21: Ghisonaccia to Aléria
+  [   0.0 s] loaded 7624 ways
+  9 km² of estuaries and tidal water count as sea
+  [   0.2 s] shoreline
+  ferry Genova - Olbia: motor vehicles, 0 boarding points
+  ferry Savona - Golfo Aranci: motor vehicles, 0 boarding points
+  ferry Nizza - Porto Vecchio: motor vehicles, 0 boarding points
+  [   2.5 s] graph 101678 nodes, 204660 edges
+  [   3.4 s] 67 possible stops
+  [   3.7 s] route standard
+standard                 14.6 km   0.2 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   5.7 s] route coastal_paved_land
+coastal_paved_land       14.6 km   0.2 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   6.5 s] route coastal_paved_ferry
+coastal_paved_ferry      14.6 km   0.2 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [   7.1 s] route coastal_gravel_land
+coastal_gravel_land      14.6 km   0.2 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   7.7 s] route coastal_gravel_ferry
+coastal_gravel_ferry     14.6 km   0.2 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [   8.1 s] route exploration
+exploration              22.5 km   1.0 h  coverage 500m 6%  1km 16%  unpaved 6.7 km  ferries 0  unverified 6.7 km
+ok: window 21
+	Command being timed: "python engine/build_region.py window regions/corsica/config.json work/corsica 21"
+	User time (seconds): 9.48
+	System time (seconds): 0.29
+	Percent of CPU this job got: 110%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:08.88
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 489836
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 131307
+	Voluntary context switches: 118
+	Involuntary context switches: 183
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 1504
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/corsica/22/out/log.txt
+== window 22: Aléria to Moriani-Plage
+  [   0.0 s] loaded 13229 ways
+  9 km² of estuaries and tidal water count as sea
+  [   0.1 s] shoreline
+  ferry Genova - Olbia: motor vehicles, 0 boarding points
+  ferry Savona - Golfo Aranci: motor vehicles, 0 boarding points
+  ferry Nizza - Porto Vecchio: motor vehicles, 0 boarding points
+  [   4.3 s] graph 129828 nodes, 259543 edges
+  [   5.8 s] 131 possible stops
+  [   6.0 s] waypoint Alesan (0 m from the road)
+  [   6.5 s] route standard
+standard                 34.5 km   0.5 h  coverage 500m 22%  1km 55%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_land: smoothed 1 short detours off the road
+  [  11.9 s] route coastal_paved_land
+coastal_paved_land       34.5 km   0.5 h  coverage 500m 22%  1km 55%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: smoothed 1 short detours off the road
+  [  12.7 s] route coastal_paved_ferry
+coastal_paved_ferry      34.5 km   0.5 h  coverage 500m 22%  1km 55%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: smoothed 1 short detours off the road
+  [  13.4 s] route coastal_gravel_land
+coastal_gravel_land      34.5 km   0.5 h  coverage 500m 22%  1km 55%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: smoothed 1 short detours off the road
+  [  14.1 s] route coastal_gravel_ferry
+coastal_gravel_ferry     34.5 km   0.5 h  coverage 500m 22%  1km 55%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  14.7 s] route exploration
+exploration              39.9 km   1.1 h  coverage 500m 32%  1km 64%  unpaved 5.0 km  ferries 0  unverified 5.0 km
+ok: window 22
+	Command being timed: "python engine/build_region.py window regions/corsica/config.json work/corsica 22"
+	User time (seconds): 15.70
+	System time (seconds): 0.28
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:15.69
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 604472
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 160476
+	Voluntary context switches: 210
+	Involuntary context switches: 311
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2272
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/corsica/23/out/log.txt
+== window 23: Moriani-Plage to Bastia
+  [   0.0 s] loaded 21113 ways
+  0 km² of estuaries and tidal water count as sea
+  [   0.5 s] shoreline
+  ferry Saint Florent Loto: not for motor vehicles
+  ferry Genova - تونس: motor vehicles, 0 boarding points
+  ferry Livorno - Bastia: motor vehicles, 12 boarding points
+  ferry Genova - Bastia: motor vehicles, 12 boarding points
+  ferry Genova - Olbia: motor vehicles, 0 boarding points
+  ferry Marseille - Bastia: motor vehicles, 12 boarding points
+  ferry Toulon - Bastia: motor vehicles, 11 boarding points
+  ferry Nice - Bastia: motor vehicles, 12 boarding points
+  ferry Genova - Arbatax: not for motor vehicles
+  ferry Savona - Golfo Aranci: motor vehicles, 0 boarding points
+  ferry Piombino - Bastia: motor vehicles, 12 boarding points
+  ferry Portoferraio - Bastia: motor vehicles, 12 boarding points
+  ferry Savona - Bastia: motor vehicles, 12 boarding points
+  ferry Nizza - Porto Vecchio: motor vehicles, 0 boarding points
+  [   4.5 s] graph 174754 nodes, 346929 edges
+  [   6.6 s] 193 possible stops
+  [   7.4 s] route standard
+standard                 40.1 km   0.5 h  coverage 500m 18%  1km 25%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  11.5 s] route coastal_paved_land
+coastal_paved_land       53.0 km   0.9 h  coverage 500m 49%  1km 64%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  12.9 s] route coastal_paved_ferry
+coastal_paved_ferry      53.0 km   0.9 h  coverage 500m 49%  1km 64%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  14.3 s] route coastal_gravel_land
+coastal_gravel_land      53.0 km   0.9 h  coverage 500m 49%  1km 64%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  15.7 s] route coastal_gravel_ferry
+coastal_gravel_ferry     53.0 km   0.9 h  coverage 500m 49%  1km 64%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  16.9 s] route exploration
+exploration              56.3 km   1.9 h  coverage 500m 60%  1km 90%  unpaved 9.8 km  ferries 0  unverified 9.8 km
+ok: window 23
+	Command being timed: "python engine/build_region.py window regions/corsica/config.json work/corsica 23"
+	User time (seconds): 18.02
+	System time (seconds): 0.59
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:18.10
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1035288
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 449360
+	Voluntary context switches: 146
+	Involuntary context switches: 252
+	Swaps: 0
+	File system inputs: 3328
+	File system outputs: 3056
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+window 02: removed 0.5 km out and back at Macinaggio
+window 02: removed 0.5 km out and back at Macinaggio
+window 02: removed 0.5 km out and back at Macinaggio
+window 02: removed 0.5 km out and back at Macinaggio
+window 02: removed 0.5 km out and back at Macinaggio
+window 03: removed 6.9 km out and back at Centuri
+window 03: removed 6.9 km out and back at Centuri
+window 03: removed 6.9 km out and back at Centuri
+window 03: removed 6.9 km out and back at Centuri
+window 04: removed 3.2 km out and back at Pino
+window 04: removed 3.2 km out and back at Pino
+window 04: removed 3.2 km out and back at Pino
+window 04: removed 3.2 km out and back at Pino
+window 09: removed 8.0 km out and back at Galéria
+window 09: removed 8.0 km out and back at Galéria
+window 09: removed 8.0 km out and back at Galéria
+window 09: removed 8.0 km out and back at Galéria
+window 09: removed 8.0 km out and back at Galéria
+window 10: removed 2.6 km out and back at Porto
+window 10: removed 2.6 km out and back at Porto
+window 10: removed 2.6 km out and back at Porto
+window 10: removed 2.6 km out and back at Porto
+window 10: removed 2.6 km out and back at Porto
+window 11: removed 0.5 km out and back at Piana
+window 11: removed 0.5 km out and back at Piana
+window 11: removed 0.5 km out and back at Piana
+window 11: removed 0.5 km out and back at Piana
+window 11: removed 0.5 km out and back at Piana
+window 14: removed 7.8 km out and back at Ajaccio
+window 14: removed 7.8 km out and back at Ajaccio
+window 14: removed 7.8 km out and back at Ajaccio
+window 14: removed 7.8 km out and back at Ajaccio
+window 15: removed 0.8 km out and back at Porticcio
+window 15: removed 0.8 km out and back at Porticcio
+window 15: removed 0.8 km out and back at Porticcio
+window 15: removed 0.8 km out and back at Porticcio
+window 15: removed 0.8 km out and back at Porticcio
+window 16: removed 5.6 km out and back at Porto Pollo
+window 16: removed 5.6 km out and back at Porto Pollo
+window 16: removed 5.6 km out and back at Porto Pollo
+window 16: removed 4.0 km out and back at Porto Pollo
+window 16: removed 4.0 km out and back at Porto Pollo
+window 18: removed 1.6 km out and back at Bonifacio
+window 18: removed 1.6 km out and back at Bonifacio
+window 18: removed 1.6 km out and back at Bonifacio
+window 18: removed 1.6 km out and back at Bonifacio
+window 18: removed 1.6 km out and back at Bonifacio
+window 19: removed 3.8 km out and back at Porto-Vecchio
+window 19: removed 3.8 km out and back at Porto-Vecchio
+window 19: removed 3.8 km out and back at Porto-Vecchio
+window 19: removed 3.8 km out and back at Porto-Vecchio
+window 20: removed 0.3 km out and back at Solenzara
+window 21: removed 0.1 km out and back at Ghisonaccia
+window 21: removed 0.1 km out and back at Ghisonaccia
+window 21: removed 0.1 km out and back at Ghisonaccia
+window 21: removed 0.1 km out and back at Ghisonaccia
+window 21: removed 0.1 km out and back at Ghisonaccia
+window 22: removed 0.3 km out and back at Aléria
+window 22: removed 0.3 km out and back at Aléria
+window 22: removed 0.3 km out and back at Aléria
+window 22: removed 0.3 km out and back at Aléria
+window 22: removed 0.3 km out and back at Aléria
+window 23: removed 0.3 km out and back at Moriani-Plage
+window 23: removed 0.3 km out and back at Moriani-Plage
+window 23: removed 0.3 km out and back at Moriani-Plage
+window 23: removed 0.3 km out and back at Moriani-Plage
+window 23: removed 0.3 km out and back at Moriani-Plage
+standard                 757.3 km   11.7 h  1km 38%  ferries 0  stops 144
+coastal_paved_land       822.3 km   13.2 h  1km 46%  ferries 0  stops 147
+coastal_paved_ferry      822.3 km   13.2 h  1km 46%  ferries 0  stops 147  (same)
+coastal_gravel_land      821.9 km   13.4 h  1km 46%  ferries 0  stops 148
+coastal_gravel_ferry     821.9 km   13.4 h  1km 46%  ferries 0  stops 148  (same)
+exploration              823.5 km   24.7 h  1km 50%  ferries 0  stops -
+windows failed: []
+wrote outputs/corsica/map.html (3273 KB)
+wrote site/data/corsica.json (757 KB)

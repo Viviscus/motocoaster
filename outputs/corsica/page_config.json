@@ -1,0 +1,25 @@
+{
+ "id": "corsica",
+ "name": "Corsica: round trip from Bastia",
+ "start": {
+  "name": "Bastia",
+  "lat": 42.697,
+  "lon": 9.45,
+  "area": "Cap Corse",
+  "margin_deg": 0.15
+ },
+ "end": {
+  "name": "Bastia",
+  "lat": 42.697,
+  "lon": 9.45,
+  "area": "East Coast",
+  "margin_deg": 0.15
+ },
+ "projected_crs": "EPSG:2154",
+ "bbox": {
+  "south": 40.988,
+  "north": 43.362,
+  "west": 7.996,
+  "east": 10.133
+ }
+}

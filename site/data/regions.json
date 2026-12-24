@@ -27,6 +27,15 @@
   "island": false
  },
  {
+  "id": "corsica",
+  "name": "Corsica",
+  "file": "corsica.json",
+  "km": 785,
+  "stops": 149,
+  "updated": "2026-12-24",
+  "island": true
+ },
+ {
   "id": "ibiza",
   "name": "Ibiza",
   "file": "ibiza.json",

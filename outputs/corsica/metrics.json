@@ -1,0 +1,334 @@
+{
+ "standard": {
+  "variant": "standard",
+  "length_km": 757.3,
+  "riding_time_h": 11.74,
+  "average_speed_kmh": 64.5,
+  "shoreline_coverage": {
+   "within_500m": 0.273,
+   "within_1km": 0.379,
+   "shore_points": 8180
+  },
+  "km_unpaved": 1.4,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 757.3
+  },
+  "stops": 144
+ },
+ "coastal_paved_land": {
+  "variant": "coastal_paved_land",
+  "length_km": 822.3,
+  "riding_time_h": 13.19,
+  "average_speed_kmh": 62.3,
+  "shoreline_coverage": {
+   "within_500m": 0.331,
+   "within_1km": 0.457,
+   "shore_points": 8180
+  },
+  "km_unpaved": 0.0,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 822.4
+  },
+  "stops": 147
+ },
+ "coastal_paved_ferry": {
+  "variant": "coastal_paved_ferry",
+  "length_km": 822.3,
+  "riding_time_h": 13.19,
+  "average_speed_kmh": 62.3,
+  "shoreline_coverage": {
+   "within_500m": 0.331,
+   "within_1km": 0.457,
+   "shore_points": 8180
+  },
+  "km_unpaved": 0.0,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 822.4
+  },
+  "same_as": "coastal_paved_land",
+  "stops": 147
+ },
+ "coastal_gravel_land": {
+  "variant": "coastal_gravel_land",
+  "length_km": 821.9,
+  "riding_time_h": 13.39,
+  "average_speed_kmh": 61.4,
+  "shoreline_coverage": {
+   "within_500m": 0.333,
+   "within_1km": 0.459,
+   "shore_points": 8180
+  },
+  "km_unpaved": 3.7,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 819.7,
+   "confirmed": 2.3
+  },
+  "stops": 148,
+  "inland_stretches": [
+   {
+    "km": 31.3,
+    "max_distance_m": 8691,
+    "roads": [
+     "Propriano to Bonifacio",
+     "D 48",
+     "T 40"
+    ]
+   },
+   {
+    "km": 28.8,
+    "max_distance_m": 8448,
+    "roads": [
+     "Saint-Florent to L'Île-Rousse",
+     "D 81",
+     "T 30"
+    ]
+   },
+   {
+    "km": 27.2,
+    "max_distance_m": 8140,
+    "roads": [
+     "Propriano to Bonifacio",
+     "D 121",
+     "D 21",
+     "D 48"
+    ]
+   },
+   {
+    "km": 27.1,
+    "max_distance_m": 6537,
+    "roads": [
+     "Moriani-Plage to Bastia",
+     "D 10",
+     "D 107",
+     "D 137",
+     "D 337"
+    ]
+   },
+   {
+    "km": 23.9,
+    "max_distance_m": 5159,
+    "roads": [
+     "Galéria to Porto",
+     "D 351",
+     "D 81"
+    ]
+   },
+   {
+    "km": 20.5,
+    "max_distance_m": 2725,
+    "roads": [
+     "Porticcio to Porto Pollo",
+     "Chemin d'a Stivanaghja",
+     "D 155",
+     "Stretta di Sant'Antonu"
+    ]
+   },
+   {
+    "km": 17.8,
+    "max_distance_m": 4499,
+    "roads": [
+     "Sagone to Ajaccio",
+     "D 61",
+     "D 81",
+     "Strada di Pevani"
+    ]
+   },
+   {
+    "km": 17.5,
+    "max_distance_m": 3368,
+    "roads": [
+     "Bonifacio to Porto-Vecchio",
+     "T 10",
+     "T 40"
+    ]
+   },
+   {
+    "km": 15.0,
+    "max_distance_m": 3465,
+    "roads": [
+     "Propriano to Bonifacio",
+     "D 622",
+     "T 40"
+    ]
+   },
+   {
+    "km": 14.6,
+    "max_distance_m": 5231,
+    "roads": [
+     "Piana to Cargèse",
+     "D 81",
+     "D 824",
+     "Piazza di a Culletta",
+     "Piazza di a Ghjesgia"
+    ]
+   },
+   {
+    "km": 14.6,
+    "max_distance_m": 5122,
+    "roads": [
+     "Ghisonaccia to Aléria",
+     "D 43",
+     "Strada Nova",
+     "T 10"
+    ]
+   },
+   {
+    "km": 14.5,
+    "max_distance_m": 4074,
+    "roads": [
+     "Aléria to Moriani-Plage",
+     "Chemin Terrenzana-Riva Bella",
+     "D 43",
+     "T 10"
+    ]
+   },
+   {
+    "km": 14.0,
+    "max_distance_m": 4005,
+    "roads": [
+     "Macinaggio to Centuri",
+     "D 153",
+     "D 80"
+    ]
+   },
+   {
+    "km": 13.3,
+    "max_distance_m": 4199,
+    "roads": [
+     "Solenzara to Ghisonaccia",
+     "Strada Nova",
+     "Strada Territuriale 10",
+     "T 10"
+    ]
+   },
+   {
+    "km": 11.6,
+    "max_distance_m": 3428,
+    "roads": [
+     "Macinaggio to Centuri",
+     "D 153",
+     "D 253",
+     "D 80"
+    ]
+   },
+   {
+    "km": 10.3,
+    "max_distance_m": 2597,
+    "roads": [
+     "Galéria to Porto",
+     "D 81"
+    ]
+   },
+   {
+    "km": 7.0,
+    "max_distance_m": 2444,
+    "roads": [
+     "Ajaccio to Porticcio",
+     "Bocca di a Seghja",
+     "D 55",
+     "T 21",
+     "T 40"
+    ]
+   },
+   {
+    "km": 6.5,
+    "max_distance_m": 1970,
+    "roads": [
+     "Propriano to Bonifacio",
+     "T 40"
+    ]
+   },
+   {
+    "km": 6.4,
+    "max_distance_m": 3023,
+    "roads": [
+     "Porto-Vecchio to Solenzara",
+     "D 168A",
+     "T 10"
+    ]
+   },
+   {
+    "km": 5.2,
+    "max_distance_m": 2374,
+    "roads": [
+     "L'Île-Rousse to Calvi",
+     "T 30"
+    ]
+   }
+  ]
+ },
+ "coastal_gravel_ferry": {
+  "variant": "coastal_gravel_ferry",
+  "length_km": 821.9,
+  "riding_time_h": 13.39,
+  "average_speed_kmh": 61.4,
+  "shoreline_coverage": {
+   "within_500m": 0.333,
+   "within_1km": 0.459,
+   "shore_points": 8180
+  },
+  "km_unpaved": 3.7,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 819.7,
+   "confirmed": 2.3
+  },
+  "same_as": "coastal_gravel_land",
+  "stops": 148
+ },
+ "exploration": {
+  "variant": "exploration",
+  "length_km": 823.5,
+  "riding_time_h": 24.73,
+  "average_speed_kmh": 33.3,
+  "shoreline_coverage": {
+   "within_500m": 0.342,
+   "within_1km": 0.495,
+   "shore_points": 8180
+  },
+  "km_unpaved": 121.5,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 704.4,
+   "unverified": 94.1,
+   "confirmed": 25.2
+  }
+ },
+ "settings": {
+  "shore_sample_spacing_m": 100
+ },
+ "windows": {
+  "total": 24,
+  "computed": 24,
+  "failed": []
+ },
+ "benchmark": {
+  "id": "corsica",
+  "name": "Corsica: round trip from Bastia",
+  "start": {
+   "name": "Bastia",
+   "lat": 42.697,
+   "lon": 9.45,
+   "area": "Cap Corse",
+   "margin_deg": 0.15
+  },
+  "end": {
+   "name": "Bastia",
+   "lat": 42.697,
+   "lon": 9.45,
+   "area": "East Coast",
+   "margin_deg": 0.15
+  },
+  "projected_crs": "EPSG:2154",
+  "bbox": {
+   "south": 40.988,
+   "north": 43.362,
+   "west": 7.996,
+   "east": 10.133
+  }
+ }
+}
