@@ -1,0 +1,343 @@
+{
+ "standard": {
+  "variant": "standard",
+  "length_km": 1082.4,
+  "riding_time_h": 14.6,
+  "average_speed_kmh": 74.1,
+  "shoreline_coverage": {
+   "within_500m": 0.222,
+   "within_1km": 0.415,
+   "shore_points": 11169
+  },
+  "km_unpaved": 1.1,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 1082.5
+  },
+  "stops": 208
+ },
+ "coastal_paved_land": {
+  "variant": "coastal_paved_land",
+  "length_km": 1143.9,
+  "riding_time_h": 20.67,
+  "average_speed_kmh": 55.3,
+  "shoreline_coverage": {
+   "within_500m": 0.582,
+   "within_1km": 0.788,
+   "shore_points": 11169
+  },
+  "km_unpaved": 0.0,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 1144.2
+  },
+  "stops": 288
+ },
+ "coastal_paved_ferry": {
+  "variant": "coastal_paved_ferry",
+  "length_km": 1171.5,
+  "riding_time_h": 23.86,
+  "average_speed_kmh": 49.1,
+  "shoreline_coverage": {
+   "within_500m": 0.584,
+   "within_1km": 0.786,
+   "shore_points": 11169
+  },
+  "km_unpaved": 0.0,
+  "ferry_crossings": 1,
+  "km_by_access_status": {
+   "public": 1171.8
+  },
+  "stops": 280
+ },
+ "coastal_gravel_land": {
+  "variant": "coastal_gravel_land",
+  "length_km": 1141.9,
+  "riding_time_h": 21.38,
+  "average_speed_kmh": 53.4,
+  "shoreline_coverage": {
+   "within_500m": 0.597,
+   "within_1km": 0.797,
+   "shore_points": 11169
+  },
+  "km_unpaved": 21.9,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 1142.3
+  },
+  "stops": 287,
+  "inland_stretches": [
+   {
+    "km": 23.7,
+    "max_distance_m": 8037,
+    "roads": [
+     "Castellammare del Golfo to Custonaci",
+     "Galleria Artificiale I",
+     "SB53",
+     "SP16",
+     "SP63"
+    ]
+   },
+   {
+    "km": 17.0,
+    "max_distance_m": 3744,
+    "roads": [
+     "Trapani to Marsala",
+     "Ponte Verderame",
+     "SP21",
+     "Via Capitano Francesco Paolo Sieli",
+     "Via Libica"
+    ]
+   },
+   {
+    "km": 17.0,
+    "max_distance_m": 3741,
+    "roads": [
+     "Sciacca to Porto Empedocle",
+     "SP30",
+     "SP75",
+     "SP87",
+     "SPR 22"
+    ]
+   },
+   {
+    "km": 12.0,
+    "max_distance_m": 5085,
+    "roads": [
+     "Mazara del Vallo to Marinella di Selinunte",
+     "SP56",
+     "SP81",
+     "SS115dir",
+     "Strada 6 Triscina"
+    ]
+   },
+   {
+    "km": 10.9,
+    "max_distance_m": 3101,
+    "roads": [
+     "San Leone to Licata",
+     "Galleria Santa Domenica",
+     "SP64-A",
+     "SS115",
+     "Strada Provinciale 71-B"
+    ]
+   },
+   {
+    "km": 8.6,
+    "max_distance_m": 3185,
+    "roads": [
+     "Marinella di Selinunte to Sciacca",
+     "Contrada Belice di Mare",
+     "SP56",
+     "Strada Provinciale 56 Campobello di Mazara verso Menfi",
+     "Via Felice Cavallaro"
+    ]
+   },
+   {
+    "km": 8.5,
+    "max_distance_m": 3188,
+    "roads": [
+     "Marinella di Selinunte to Sciacca",
+     "SP49",
+     "SP50",
+     "SP79-A"
+    ]
+   },
+   {
+    "km": 8.4,
+    "max_distance_m": 2541,
+    "roads": [
+     "Licata to Gela",
+     "Ponte di Manfria",
+     "SP186",
+     "SS115"
+    ]
+   },
+   {
+    "km": 8.2,
+    "max_distance_m": 2314,
+    "roads": [
+     "Augusta to Catania",
+     "SP53var",
+     "SS114",
+     "Strada Diciottesima Zona Industriale",
+     "Strada Primosole"
+    ]
+   },
+   {
+    "km": 7.3,
+    "max_distance_m": 3212,
+    "roads": [
+     "Sciacca to Porto Empedocle",
+     "SS115",
+     "Strada statale Sud Occidentale Sicula"
+    ]
+   },
+   {
+    "km": 7.0,
+    "max_distance_m": 2472,
+    "roads": [
+     "Marzamemi to Lido di Noto",
+     "SP19",
+     "SP59",
+     "Via Bruno Ragonese"
+    ]
+   },
+   {
+    "km": 6.7,
+    "max_distance_m": 2858,
+    "roads": [
+     "Gela to Scoglitti",
+     "SP31",
+     "SP51",
+     "Strada provinciale Scoglitti-Alcerito"
+    ]
+   },
+   {
+    "km": 4.9,
+    "max_distance_m": 2252,
+    "roads": [
+     "Mazara del Vallo to Marinella di Selinunte",
+     "SP51",
+     "Strada Vicinale di Punta Granitola",
+     "Via Balatelle"
+    ]
+   },
+   {
+    "km": 4.9,
+    "max_distance_m": 1784,
+    "roads": [
+     "San Leone to Licata"
+    ]
+   },
+   {
+    "km": 4.8,
+    "max_distance_m": 2012,
+    "roads": [
+     "Marsala to Mazara del Vallo",
+     "Via Capo Feto",
+     "Via Triglia Scaletta",
+     "Via dei Ponticcioli",
+     "Viale Torrazza"
+    ]
+   },
+   {
+    "km": 4.8,
+    "max_distance_m": 1877,
+    "roads": [
+     "Marzamemi to Lido di Noto",
+     "SP19",
+     "Strada comunale San Lorenzo-Terreni Nuovi-Palumma",
+     "Via Bruno Ragonese"
+    ]
+   },
+   {
+    "km": 4.8,
+    "max_distance_m": 2571,
+    "roads": [
+     "Augusta to Catania",
+     "SP57",
+     "SS114"
+    ]
+   },
+   {
+    "km": 4.4,
+    "max_distance_m": 1939,
+    "roads": [
+     "Gela to Scoglitti",
+     "SS115",
+     "Strada statale Sud Occidentale Sicula",
+     "Via Generale Cascino"
+    ]
+   },
+   {
+    "km": 4.1,
+    "max_distance_m": 1668,
+    "roads": [
+     "Scoglitti to Marina di Ragusa",
+     "SP105",
+     "SP85"
+    ]
+   },
+   {
+    "km": 3.5,
+    "max_distance_m": 2364,
+    "roads": [
+     "Mondello to Isola delle Femmine",
+     "Piazza Simon Bolivar",
+     "Via Carbone Partanna",
+     "Via Lorenzo Iandolino",
+     "Via Partanna Mondello"
+    ]
+   }
+  ]
+ },
+ "coastal_gravel_ferry": {
+  "variant": "coastal_gravel_ferry",
+  "length_km": 1169.5,
+  "riding_time_h": 24.57,
+  "average_speed_kmh": 47.6,
+  "shoreline_coverage": {
+   "within_500m": 0.599,
+   "within_1km": 0.795,
+   "shore_points": 11169
+  },
+  "km_unpaved": 21.9,
+  "ferry_crossings": 1,
+  "km_by_access_status": {
+   "public": 1169.9
+  },
+  "stops": 279
+ },
+ "exploration": {
+  "variant": "exploration",
+  "length_km": 1145.9,
+  "riding_time_h": 29.39,
+  "average_speed_kmh": 39.0,
+  "shoreline_coverage": {
+   "within_500m": 0.646,
+   "within_1km": 0.831,
+   "shore_points": 11169
+  },
+  "km_unpaved": 99.9,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 1066.0,
+   "unverified": 76.8,
+   "confirmed": 3.0
+  }
+ },
+ "settings": {
+  "shore_sample_spacing_m": 100
+ },
+ "windows": {
+  "total": 37,
+  "computed": 37,
+  "failed": []
+ },
+ "benchmark": {
+  "id": "sicily",
+  "name": "Sicily: round trip from Messina",
+  "start": {
+   "name": "Messina",
+   "lat": 38.193,
+   "lon": 15.554,
+   "area": "Tyrrhenian Coast",
+   "margin_deg": 0.12
+  },
+  "end": {
+   "name": "Messina",
+   "lat": 38.193,
+   "lon": 15.554,
+   "area": "Ionian Coast",
+   "margin_deg": 0.12
+  },
+  "projected_crs": "EPSG:32633",
+  "bbox": {
+   "south": 36.28,
+   "north": 38.666,
+   "west": 11.835,
+   "east": 16.245
+  }
+ }
+}

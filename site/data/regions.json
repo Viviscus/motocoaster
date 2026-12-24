@@ -70,5 +70,14 @@
   "stops": 91,
   "updated": "2026-12-23",
   "island": true
+ },
+ {
+  "id": "sicily",
+  "name": "Sicily",
+  "file": "sicily.json",
+  "km": 1130,
+  "stops": 288,
+  "updated": "2026-12-24",
+  "island": true
  }
 ]

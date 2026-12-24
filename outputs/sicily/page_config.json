@@ -1,0 +1,25 @@
+{
+ "id": "sicily",
+ "name": "Sicily: round trip from Messina",
+ "start": {
+  "name": "Messina",
+  "lat": 38.193,
+  "lon": 15.554,
+  "area": "Tyrrhenian Coast",
+  "margin_deg": 0.12
+ },
+ "end": {
+  "name": "Messina",
+  "lat": 38.193,
+  "lon": 15.554,
+  "area": "Ionian Coast",
+  "margin_deg": 0.12
+ },
+ "projected_crs": "EPSG:32633",
+ "bbox": {
+  "south": 36.28,
+  "north": 38.666,
+  "west": 11.835,
+  "east": 16.245
+ }
+}

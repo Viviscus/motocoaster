@@ -1,0 +1,1876 @@
+##### work/sicily/00/out/log.txt
+== window 00: Messina to Torre Faro
+  [   0.0 s] loaded 15170 ways
+  [   0.2 s] shoreline
+  ferry Messina - Villa San Giovanni: motor vehicles, 12 boarding points
+  ferry Tremestieri- Villa San Giovanni: not for motor vehicles
+  ferry Messina - Reggio di Calabria: not for motor vehicles
+  ferry Messina - Villa San Giovanni: not for motor vehicles
+  ferry Messina - Salerno: motor vehicles, 12 boarding points
+  ferry Tremestieri - Reggio di Calabria: motor vehicles, 12 boarding points
+  ferry Catania - Napoli: not for motor vehicles
+  ferry Messina - Stromboli: not for motor vehicles
+  ferry Messina - Villa San Giovanni: not for motor vehicles
+  ferry Vulcano - Messina: not for motor vehicles
+  ferry Vulcano - Reggio Calabria: not for motor vehicles
+  [   5.1 s] graph 172555 nodes, 333995 edges
+  [   7.5 s] 65 possible stops
+  [   8.2 s] route standard
+standard                 13.8 km   0.2 h  coverage 500m 95%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  12.4 s] route coastal_paved_land
+coastal_paved_land       13.9 km   0.2 h  coverage 500m 100%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  13.2 s] route coastal_paved_ferry
+coastal_paved_ferry      13.9 km   0.2 h  coverage 500m 100%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  14.0 s] route coastal_gravel_land
+coastal_gravel_land      13.9 km   0.2 h  coverage 500m 100%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  14.7 s] route coastal_gravel_ferry
+coastal_gravel_ferry     13.9 km   0.2 h  coverage 500m 100%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  15.3 s] route exploration
+exploration              13.9 km   0.2 h  coverage 500m 100%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 00
+	Command being timed: "python engine/build_region.py window regions/sicily/config.json work/sicily 00"
+	User time (seconds): 16.74
+	System time (seconds): 0.47
+	Percent of CPU this job got: 104%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:16.44
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 809344
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 209186
+	Voluntary context switches: 97
+	Involuntary context switches: 278
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2152
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/sicily/01/out/log.txt
+  0 km² of estuaries and tidal water count as sea
+  [   0.6 s] shoreline
+  ferry Messina - Villa San Giovanni: motor vehicles, 12 boarding points
+  ferry Milazzo - Stromboli: not for motor vehicles
+  ferry Tremestieri- Villa San Giovanni: not for motor vehicles
+  ferry Messina - Reggio di Calabria: not for motor vehicles
+  ferry Messina - Villa San Giovanni: not for motor vehicles
+  ferry Messina - Salerno: motor vehicles, 12 boarding points
+  ferry Tremestieri - Reggio di Calabria: motor vehicles, 12 boarding points
+  ferry Milazzo - Vulcano: motor vehicles, 12 boarding points
+  ferry Catania - Napoli: not for motor vehicles
+  ferry Messina - Stromboli: not for motor vehicles
+  ferry Lipari-Milazzo: not for motor vehicles
+  ferry Messina - Villa San Giovanni: not for motor vehicles
+  ferry Vulcano - Messina: not for motor vehicles
+  ferry Vulcano - Reggio Calabria: not for motor vehicles
+  [  10.1 s] graph 292964 nodes, 571536 edges
+  [  14.4 s] 116 possible stops
+  [  15.0 s] waypoint Acqualadroni (0 m from the road)
+  [  17.8 s] route standard
+standard                 49.4 km   0.7 h  coverage 500m 46%  1km 77%  unpaved 0.9 km  ferries 0  unverified 0.0 km
+  coastal_paved_land: smoothed 1 short detours off the road
+  [  27.3 s] route coastal_paved_land
+coastal_paved_land       50.0 km   0.9 h  coverage 500m 82%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: smoothed 1 short detours off the road
+  [  29.7 s] route coastal_paved_ferry
+coastal_paved_ferry      50.0 km   0.9 h  coverage 500m 82%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: smoothed 1 short detours off the road
+  [  32.2 s] route coastal_gravel_land
+coastal_gravel_land      49.4 km   0.9 h  coverage 500m 82%  1km 100%  unpaved 1.2 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: smoothed 1 short detours off the road
+  [  35.2 s] route coastal_gravel_ferry
+coastal_gravel_ferry     49.4 km   0.9 h  coverage 500m 82%  1km 100%  unpaved 1.2 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  36.9 s] route exploration
+exploration              48.2 km   1.0 h  coverage 500m 86%  1km 100%  unpaved 2.1 km  ferries 0  unverified 0.3 km
+ok: window 01
+	Command being timed: "python engine/build_region.py window regions/sicily/config.json work/sicily 01"
+	User time (seconds): 38.55
+	System time (seconds): 1.08
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:38.77
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1625952
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 510292
+	Voluntary context switches: 172
+	Involuntary context switches: 511
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 3920
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/sicily/02/out/log.txt
+  ferry Vulcano-Lipari: not for motor vehicles
+  ferry Milazzo - Stromboli: not for motor vehicles
+  ferry Vulcano - Salina: not for motor vehicles
+  ferry Milazzo - Vulcano: motor vehicles, 24 boarding points
+  ferry Capo d'Orlando - Vulcano: not for motor vehicles
+  ferry Lipari-Milazzo: not for motor vehicles
+  ferry Vulcano - Messina: not for motor vehicles
+  ferry Vulcano - Reggio Calabria: not for motor vehicles
+  ferry Vulcano - Lipari: motor vehicles, 12 boarding points
+  [  13.2 s] graph 427010 nodes, 847687 edges
+  [  18.9 s] 156 possible stops
+  [  21.0 s] route standard
+standard                 41.0 km   0.4 h  coverage 500m 18%  1km 54%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_land: took in a stretch by the sea near (38.2336908, 15.2406605) (+3.9 km, 3.4 km more by the sea)
+  coastal_paved_land: rode the main road instead of town streets in 1 places
+  coastal_paved_land: smoothed 1 short detours off the road
+  [  32.6 s] route coastal_paved_land
+coastal_paved_land       39.3 km   0.6 h  coverage 500m 55%  1km 74%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: took in a stretch by the sea near (38.2336908, 15.2406605) (+3.9 km, 3.4 km more by the sea)
+  coastal_paved_ferry: rode the main road instead of town streets in 1 places
+  coastal_paved_ferry: smoothed 1 short detours off the road
+  [  35.7 s] route coastal_paved_ferry
+coastal_paved_ferry      39.3 km   0.6 h  coverage 500m 55%  1km 74%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: took in a stretch by the sea near (38.2336908, 15.2406605) (+3.9 km, 3.4 km more by the sea)
+  coastal_gravel_land: rode the main road instead of town streets in 1 places
+  coastal_gravel_land: smoothed 1 short detours off the road
+  [  38.7 s] route coastal_gravel_land
+coastal_gravel_land      39.3 km   0.6 h  coverage 500m 55%  1km 74%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: took in a stretch by the sea near (38.2336908, 15.2406605) (+3.9 km, 3.4 km more by the sea)
+  coastal_gravel_ferry: rode the main road instead of town streets in 1 places
+  coastal_gravel_ferry: smoothed 1 short detours off the road
+  [  41.8 s] route coastal_gravel_ferry
+coastal_gravel_ferry     39.3 km   0.6 h  coverage 500m 55%  1km 74%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  43.5 s] route exploration
+exploration              37.1 km   0.7 h  coverage 500m 54%  1km 68%  unpaved 1.1 km  ferries 0  unverified 0.6 km
+ok: window 02
+	Command being timed: "python engine/build_region.py window regions/sicily/config.json work/sicily 02"
+	User time (seconds): 45.48
+	System time (seconds): 0.94
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:45.68
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1887548
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 543438
+	Voluntary context switches: 291
+	Involuntary context switches: 583
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 3080
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/sicily/03/out/log.txt
+== window 03: Patti to Capo d'Orlando
+  [   0.0 s] loaded 17070 ways
+  2 km² of estuaries and tidal water count as sea
+  [   0.2 s] shoreline
+  ferry Milazzo - Vulcano: motor vehicles, 0 boarding points
+  ferry Capo d'Orlando - Vulcano: not for motor vehicles
+  [   6.1 s] graph 276706 nodes, 551504 edges
+  [   8.9 s] 98 possible stops
+  [  10.0 s] route standard
+standard                 33.2 km   0.4 h  coverage 500m 28%  1km 52%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  15.0 s] route coastal_paved_land
+coastal_paved_land       31.6 km   0.5 h  coverage 500m 90%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  16.8 s] route coastal_paved_ferry
+coastal_paved_ferry      31.6 km   0.5 h  coverage 500m 90%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  18.1 s] route coastal_gravel_land
+coastal_gravel_land      31.6 km   0.5 h  coverage 500m 90%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  19.5 s] route coastal_gravel_ferry
+coastal_gravel_ferry     31.6 km   0.5 h  coverage 500m 90%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  20.1 s] route exploration
+exploration              32.8 km   0.5 h  coverage 500m 90%  1km 100%  unpaved 0.2 km  ferries 0  unverified 0.2 km
+ok: window 03
+	Command being timed: "python engine/build_region.py window regions/sicily/config.json work/sicily 03"
+	User time (seconds): 21.48
+	System time (seconds): 0.46
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:21.37
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1218420
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 350193
+	Voluntary context switches: 108
+	Involuntary context switches: 360
+	Swaps: 0
+	File system inputs: 3328
+	File system outputs: 3392
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/sicily/04/out/log.txt
+== window 04: Capo d'Orlando to Sant'Agata di Militello
+  [   0.0 s] loaded 12501 ways
+  2 km² of estuaries and tidal water count as sea
+  [   0.1 s] shoreline
+  ferry Capo d'Orlando - Vulcano: not for motor vehicles
+  [   4.8 s] graph 216094 nodes, 431508 edges
+  [   6.9 s] 62 possible stops
+  [   7.6 s] route standard
+standard                 16.1 km   0.2 h  coverage 500m 40%  1km 54%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  11.0 s] route coastal_paved_land
+coastal_paved_land       19.9 km   0.4 h  coverage 500m 99%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  11.8 s] route coastal_paved_ferry
+coastal_paved_ferry      19.9 km   0.4 h  coverage 500m 99%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  12.5 s] route coastal_gravel_land
+coastal_gravel_land      19.9 km   0.4 h  coverage 500m 99%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  13.2 s] route coastal_gravel_ferry
+coastal_gravel_ferry     19.9 km   0.4 h  coverage 500m 99%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  13.8 s] route exploration
+exploration              19.5 km   0.5 h  coverage 500m 98%  1km 100%  unpaved 1.3 km  ferries 0  unverified 1.3 km
+ok: window 04
+	Command being timed: "python engine/build_region.py window regions/sicily/config.json work/sicily 04"
+	User time (seconds): 15.10
+	System time (seconds): 0.36
+	Percent of CPU this job got: 104%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:14.87
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 933368
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 248951
+	Voluntary context switches: 73
+	Involuntary context switches: 306
+	Swaps: 0
+	File system inputs: 3328
+	File system outputs: 2008
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/sicily/05/out/log.txt
+== window 05: Sant'Agata di Militello to Santo Stefano di Camastra
+  [   0.0 s] loaded 18687 ways
+  1 km² of estuaries and tidal water count as sea
+  [   0.2 s] shoreline
+  ferry Capo d'Orlando - Vulcano: not for motor vehicles
+  [   8.2 s] graph 278390 nodes, 555587 edges
+  [  11.3 s] 58 possible stops
+  [  12.6 s] route standard
+standard                 35.2 km   0.3 h  coverage 500m 13%  1km 55%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  18.3 s] route coastal_paved_land
+coastal_paved_land       28.6 km   0.4 h  coverage 500m 90%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  19.6 s] route coastal_paved_ferry
+coastal_paved_ferry      28.6 km   0.4 h  coverage 500m 90%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  20.9 s] route coastal_gravel_land
+coastal_gravel_land      28.6 km   0.4 h  coverage 500m 90%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  22.2 s] route coastal_gravel_ferry
+coastal_gravel_ferry     28.6 km   0.4 h  coverage 500m 90%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  23.1 s] route exploration
+exploration              29.0 km   0.5 h  coverage 500m 90%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.7 km
+ok: window 05
+	Command being timed: "python engine/build_region.py window regions/sicily/config.json work/sicily 05"
+	User time (seconds): 24.78
+	System time (seconds): 0.70
+	Percent of CPU this job got: 103%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:24.61
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1121508
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 302846
+	Voluntary context switches: 96
+	Involuntary context switches: 543
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2360
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/sicily/06/out/log.txt
+== window 06: Santo Stefano di Camastra to Cefalù
+  [   0.0 s] loaded 17856 ways
+  2 km² of estuaries and tidal water count as sea
+  [   0.1 s] shoreline
+  [   5.6 s] graph 235279 nodes, 466987 edges
+  [   7.4 s] 27 possible stops
+  [   8.2 s] route standard
+standard                 35.6 km   0.4 h  coverage 500m 36%  1km 65%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  11.8 s] route coastal_paved_land
+coastal_paved_land       34.5 km   0.5 h  coverage 500m 91%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  12.7 s] route coastal_paved_ferry
+coastal_paved_ferry      34.5 km   0.5 h  coverage 500m 91%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  13.7 s] route coastal_gravel_land
+coastal_gravel_land      34.5 km   0.5 h  coverage 500m 91%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  14.6 s] route coastal_gravel_ferry
+coastal_gravel_ferry     34.5 km   0.5 h  coverage 500m 91%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  15.7 s] route exploration
+exploration              34.5 km   0.5 h  coverage 500m 91%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 06
+	Command being timed: "python engine/build_region.py window regions/sicily/config.json work/sicily 06"
+	User time (seconds): 17.33
+	System time (seconds): 0.52
+	Percent of CPU this job got: 104%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:17.02
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 925956
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 249113
+	Voluntary context switches: 200
+	Involuntary context switches: 1002
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2776
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/sicily/07/out/log.txt
+== window 07: Cefalù to Termini Imerese
+  [   0.0 s] loaded 24829 ways
+  2 km² of estuaries and tidal water count as sea
+  [   0.4 s] shoreline
+  ferry Civitavecchia - Termini Imerese: not for motor vehicles
+  [   5.6 s] graph 255997 nodes, 510967 edges
+  [   7.4 s] 48 possible stops
+  [   8.1 s] route standard
+standard                 35.6 km   0.4 h  coverage 500m 25%  1km 64%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  12.7 s] route coastal_paved_land
+coastal_paved_land       34.5 km   0.7 h  coverage 500m 70%  1km 89%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  13.5 s] route coastal_paved_ferry
+coastal_paved_ferry      34.5 km   0.7 h  coverage 500m 70%  1km 89%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  14.4 s] route coastal_gravel_land
+coastal_gravel_land      35.1 km   0.8 h  coverage 500m 71%  1km 89%  unpaved 0.3 km  ferries 0  unverified 0.0 km
+  [  15.2 s] route coastal_gravel_ferry
+coastal_gravel_ferry     35.1 km   0.8 h  coverage 500m 71%  1km 89%  unpaved 0.3 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  15.9 s] route exploration
+exploration              35.1 km   0.8 h  coverage 500m 71%  1km 89%  unpaved 0.3 km  ferries 0  unverified 0.0 km
+ok: window 07
+	Command being timed: "python engine/build_region.py window regions/sicily/config.json work/sicily 07"
+	User time (seconds): 17.26
+	System time (seconds): 0.39
+	Percent of CPU this job got: 103%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:17.11
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1025872
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 306876
+	Voluntary context switches: 112
+	Involuntary context switches: 261
+	Swaps: 0
+	File system inputs: 3328
+	File system outputs: 2520
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/sicily/08/out/log.txt
+== window 08: Termini Imerese to Palermo
+  [   0.0 s] loaded 46845 ways
+  2 km² of estuaries and tidal water count as sea
+  [   1.0 s] shoreline
+  ferry Cagliari - Palermo: motor vehicles, 12 boarding points
+  ferry Palermo - Alicudi: not for motor vehicles
+  ferry Napoli - Palermo: not for motor vehicles
+  ferry Genova-Palermo: motor vehicles, 12 boarding points
+  ferry Palermo - تونس: motor vehicles, 12 boarding points
+  ferry Palermo - Salerno: not for motor vehicles
+  ferry Livorno - Palermo: motor vehicles, 12 boarding points
+  ferry Civitavecchia - Termini Imerese: not for motor vehicles
+  ferry Palermo - Ustica: not for motor vehicles
+  ferry Napoli - Palermo: not for motor vehicles
+  ferry Palermo - Ustica: not for motor vehicles
+  [  10.6 s] graph 348054 nodes, 686951 edges
+  [  15.2 s] 69 possible stops
+  [  17.3 s] route standard
+standard                 40.1 km   0.4 h  coverage 500m 17%  1km 38%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  25.7 s] route coastal_paved_land
+coastal_paved_land       46.9 km   0.8 h  coverage 500m 95%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  27.5 s] route coastal_paved_ferry
+coastal_paved_ferry      46.9 km   0.8 h  coverage 500m 95%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  29.3 s] route coastal_gravel_land
+coastal_gravel_land      46.9 km   0.8 h  coverage 500m 95%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  31.2 s] route coastal_gravel_ferry
+coastal_gravel_ferry     46.9 km   0.8 h  coverage 500m 95%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  32.5 s] route exploration
+exploration              47.0 km   0.8 h  coverage 500m 95%  1km 100%  unpaved 0.2 km  ferries 0  unverified 0.2 km
+ok: window 08
+	Command being timed: "python engine/build_region.py window regions/sicily/config.json work/sicily 08"
+	User time (seconds): 34.05
+	System time (seconds): 0.81
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:34.71
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1402828
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 406168
+	Voluntary context switches: 108
+	Involuntary context switches: 702
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 3256
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/sicily/09/out/log.txt
+== window 09: Palermo to Mondello
+  [   0.0 s] loaded 34906 ways
+  0 km² of estuaries and tidal water count as sea
+  [   0.7 s] shoreline
+  ferry Cagliari - Palermo: motor vehicles, 12 boarding points
+  ferry Palermo - Alicudi: not for motor vehicles
+  ferry Napoli - Palermo: not for motor vehicles
+  ferry Genova-Palermo: motor vehicles, 12 boarding points
+  ferry Palermo - تونس: motor vehicles, 12 boarding points
+  ferry Palermo - Salerno: not for motor vehicles
+  ferry Livorno - Palermo: motor vehicles, 12 boarding points
+  ferry Palermo - Ustica: not for motor vehicles
+  ferry Napoli - Palermo: not for motor vehicles
+  ferry Palermo - Ustica: not for motor vehicles
+  [   5.8 s] graph 199965 nodes, 389756 edges
+  [   9.1 s] 49 possible stops
+  [  10.1 s] route standard
+standard                 16.4 km   0.2 h  coverage 500m 0%  1km 4%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  14.3 s] route coastal_paved_land
+coastal_paved_land       16.6 km   0.3 h  coverage 500m 64%  1km 87%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  15.3 s] route coastal_paved_ferry
+coastal_paved_ferry      16.6 km   0.3 h  coverage 500m 64%  1km 87%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  16.3 s] route coastal_gravel_land
+coastal_gravel_land      16.6 km   0.3 h  coverage 500m 64%  1km 87%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  17.3 s] route coastal_gravel_ferry
+coastal_gravel_ferry     16.6 km   0.3 h  coverage 500m 64%  1km 87%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  18.1 s] route exploration
+exploration              16.6 km   0.3 h  coverage 500m 64%  1km 87%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 09
+	Command being timed: "python engine/build_region.py window regions/sicily/config.json work/sicily 09"
+	User time (seconds): 19.94
+	System time (seconds): 0.43
+	Percent of CPU this job got: 104%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:19.50
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 899988
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 242138
+	Voluntary context switches: 96
+	Involuntary context switches: 898
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2080
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/sicily/10/out/log.txt
+== window 10: Mondello to Isola delle Femmine
+  [   0.0 s] loaded 32501 ways
+  0 km² of estuaries and tidal water count as sea
+  [   0.5 s] shoreline
+  ferry Cagliari - Palermo: motor vehicles, 12 boarding points
+  ferry Palermo - Alicudi: not for motor vehicles
+  ferry Napoli - Palermo: not for motor vehicles
+  ferry Genova-Palermo: motor vehicles, 12 boarding points
+  ferry Palermo - تونس: motor vehicles, 12 boarding points
+  ferry Palermo - Salerno: not for motor vehicles
+  ferry Livorno - Palermo: motor vehicles, 12 boarding points
+  ferry Palermo - Ustica: not for motor vehicles
+  ferry Napoli - Palermo: not for motor vehicles
+  ferry Palermo - Ustica: not for motor vehicles
+  [   4.6 s] graph 164931 nodes, 316859 edges
+  [   7.3 s] 38 possible stops
+  [   8.1 s] route standard
+standard                  7.5 km   0.1 h  coverage 500m 25%  1km 35%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  11.6 s] route coastal_paved_land
+coastal_paved_land        7.5 km   0.1 h  coverage 500m 25%  1km 35%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  12.8 s] route coastal_paved_ferry
+coastal_paved_ferry       7.5 km   0.1 h  coverage 500m 25%  1km 35%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  13.9 s] route coastal_gravel_land
+coastal_gravel_land       7.5 km   0.1 h  coverage 500m 25%  1km 35%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  15.1 s] route coastal_gravel_ferry
+coastal_gravel_ferry      7.5 km   0.1 h  coverage 500m 25%  1km 35%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  16.0 s] route exploration
+exploration               7.5 km   0.1 h  coverage 500m 25%  1km 35%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 10
+	Command being timed: "python engine/build_region.py window regions/sicily/config.json work/sicily 10"
+	User time (seconds): 17.13
+	System time (seconds): 0.58
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:17.25
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 825012
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 267095
+	Voluntary context switches: 183
+	Involuntary context switches: 736
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 1584
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/sicily/11/out/log.txt
+== window 11: Isola delle Femmine to Terrasini
+  [   0.0 s] loaded 35279 ways
+  [   0.4 s] shoreline
+  ferry Cagliari - Palermo: motor vehicles, 12 boarding points
+  ferry Palermo - Alicudi: not for motor vehicles
+  ferry Napoli - Palermo: not for motor vehicles
+  ferry Genova-Palermo: motor vehicles, 12 boarding points
+  ferry Palermo - تونس: motor vehicles, 12 boarding points
+  ferry Palermo - Salerno: not for motor vehicles
+  ferry Livorno - Palermo: motor vehicles, 12 boarding points
+  ferry Palermo - Ustica: not for motor vehicles
+  ferry Napoli - Palermo: not for motor vehicles
+  ferry Palermo - Ustica: not for motor vehicles
+  [   4.5 s] graph 196959 nodes, 380411 edges
+  [   7.1 s] 40 possible stops
+  [   7.8 s] route standard
+standard                 19.8 km   0.2 h  coverage 500m 38%  1km 67%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  11.1 s] route coastal_paved_land
+coastal_paved_land       20.3 km   0.5 h  coverage 500m 52%  1km 79%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  11.9 s] route coastal_paved_ferry
+coastal_paved_ferry      20.3 km   0.5 h  coverage 500m 52%  1km 79%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  12.6 s] route coastal_gravel_land
+coastal_gravel_land      20.3 km   0.5 h  coverage 500m 52%  1km 79%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  13.5 s] route coastal_gravel_ferry
+coastal_gravel_ferry     20.3 km   0.5 h  coverage 500m 52%  1km 79%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  14.1 s] route exploration
+exploration              20.3 km   0.5 h  coverage 500m 52%  1km 79%  unpaved 0.1 km  ferries 0  unverified 0.1 km
+ok: window 11
+	Command being timed: "python engine/build_region.py window regions/sicily/config.json work/sicily 11"
+	User time (seconds): 15.59
+	System time (seconds): 0.30
+	Percent of CPU this job got: 104%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:15.20
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 871584
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 238890
+	Voluntary context switches: 172
+	Involuntary context switches: 285
+	Swaps: 0
+	File system inputs: 3328
+	File system outputs: 1952
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/sicily/12/out/log.txt
+== window 12: Terrasini to Castellammare del Golfo
+  [   0.0 s] loaded 22635 ways
+  397 km² of estuaries and tidal water count as sea
+  [   0.7 s] shoreline
+  ferry Palermo - تونس: motor vehicles, 0 boarding points
+  ferry Trapani - Ustica: not for motor vehicles
+  [   5.8 s] graph 204126 nodes, 405441 edges
+  [   8.7 s] 50 possible stops
+  [   9.7 s] route standard
+standard                 32.2 km   0.3 h  coverage 500m 2%  1km 16%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_land: rode the main road instead of town streets in 1 places
+  [  14.3 s] route coastal_paved_land
+coastal_paved_land       33.5 km   0.6 h  coverage 500m 62%  1km 88%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: rode the main road instead of town streets in 1 places
+  [  15.4 s] route coastal_paved_ferry
+coastal_paved_ferry      33.5 km   0.6 h  coverage 500m 62%  1km 88%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  16.5 s] route coastal_gravel_land
+coastal_gravel_land      33.8 km   0.6 h  coverage 500m 63%  1km 88%  unpaved 0.8 km  ferries 0  unverified 0.0 km
+  [  17.5 s] route coastal_gravel_ferry
+coastal_gravel_ferry     33.8 km   0.6 h  coverage 500m 63%  1km 88%  unpaved 0.8 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  18.3 s] route exploration
+exploration              33.9 km   0.6 h  coverage 500m 64%  1km 88%  unpaved 0.4 km  ferries 0  unverified 0.1 km
+ok: window 12
+	Command being timed: "python engine/build_region.py window regions/sicily/config.json work/sicily 12"
+	User time (seconds): 19.54
+	System time (seconds): 0.50
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:19.63
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 842808
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 227047
+	Voluntary context switches: 147
+	Involuntary context switches: 325
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2560
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/sicily/13/out/log.txt
+== window 13: Castellammare del Golfo to Custonaci
+  [   0.0 s] loaded 18855 ways
+  394 km² of estuaries and tidal water count as sea
+  [   1.1 s] shoreline
+  ferry Trapani - Favignana: motor vehicles, 12 boarding points
+  ferry Trapani - Pantelleria: not for motor vehicles
+  ferry Palermo - تونس: motor vehicles, 0 boarding points
+  ferry Trapani - Ustica: not for motor vehicles
+  ferry Trapani - Levanzo: not for motor vehicles
+  ferry Mozia - Saline: not for motor vehicles
+  ferry Mozia - Imbarcadero Storico "G. Whitaker": not for motor vehicles
+  [   5.5 s] graph 159440 nodes, 316694 edges
+  [   7.9 s] 58 possible stops
+  [   8.8 s] route standard
+standard                 27.2 km   0.4 h  coverage 500m 2%  1km 7%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  13.8 s] route coastal_paved_land
+coastal_paved_land       31.5 km   0.6 h  coverage 500m 5%  1km 14%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  16.2 s] route coastal_paved_ferry
+coastal_paved_ferry      31.5 km   0.6 h  coverage 500m 5%  1km 14%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  18.2 s] route coastal_gravel_land
+coastal_gravel_land      33.8 km   0.7 h  coverage 500m 8%  1km 17%  unpaved 3.5 km  ferries 0  unverified 0.0 km
+  [  20.3 s] route coastal_gravel_ferry
+coastal_gravel_ferry     33.8 km   0.7 h  coverage 500m 8%  1km 17%  unpaved 3.5 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  22.3 s] route exploration
+exploration              32.5 km   1.0 h  coverage 500m 10%  1km 18%  unpaved 6.1 km  ferries 0  unverified 3.4 km
+ok: window 13
+	Command being timed: "python engine/build_region.py window regions/sicily/config.json work/sicily 13"
+	User time (seconds): 23.82
+	System time (seconds): 0.81
+	Percent of CPU this job got: 103%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:23.90
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1038140
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 349415
+	Voluntary context switches: 185
+	Involuntary context switches: 566
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2520
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/sicily/14/out/log.txt
+== window 14: Custonaci to Trapani
+  [   0.0 s] loaded 14384 ways
+  21 km² of estuaries and tidal water count as sea
+  [   0.9 s] shoreline
+  ferry Trapani - Favignana: motor vehicles, 24 boarding points
+  ferry Levanzo - Marettimo: not for motor vehicles
+  ferry Trapani - Pantelleria: not for motor vehicles
+  ferry Levanzo - Favignana: motor vehicles, 24 boarding points
+  ferry Favignana-Marettimo: motor vehicles, 12 boarding points
+  ferry Marsala-Favignana: motor vehicles, 12 boarding points
+  ferry Palermo - تونس: motor vehicles, 0 boarding points
+  ferry Trapani - Ustica: not for motor vehicles
+  ferry Trapani - Levanzo: not for motor vehicles
+  ferry Mozia - Saline: not for motor vehicles
+  ferry Mozia - Imbarcadero Storico "G. Whitaker": not for motor vehicles
+  ferry Genova - Tripoli/طرابلس - جنوي: not for motor vehicles
+  [   3.2 s] graph 119261 nodes, 237343 edges
+  [   4.4 s] 58 possible stops
+  [   4.8 s] route standard
+standard                 19.1 km   0.3 h  coverage 500m 69%  1km 90%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   6.4 s] route coastal_paved_land
+coastal_paved_land       20.7 km   0.4 h  coverage 500m 83%  1km 94%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   6.8 s] route coastal_paved_ferry
+coastal_paved_ferry      20.7 km   0.4 h  coverage 500m 83%  1km 94%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [   7.2 s] route coastal_gravel_land
+coastal_gravel_land      20.7 km   0.4 h  coverage 500m 83%  1km 94%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   7.6 s] route coastal_gravel_ferry
+coastal_gravel_ferry     20.7 km   0.4 h  coverage 500m 83%  1km 94%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [   7.9 s] route exploration
+exploration              21.0 km   0.7 h  coverage 500m 100%  1km 100%  unpaved 2.9 km  ferries 0  unverified 2.9 km
+ok: window 14
+	Command being timed: "python engine/build_region.py window regions/sicily/config.json work/sicily 14"
+	User time (seconds): 9.23
+	System time (seconds): 0.28
+	Percent of CPU this job got: 109%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:08.67
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 558068
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 143148
+	Voluntary context switches: 98
+	Involuntary context switches: 237
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2040
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/sicily/15/out/log.txt
+  ferry Trapani - Pantelleria: not for motor vehicles
+  ferry Levanzo - Favignana: motor vehicles, 24 boarding points
+  ferry 198579894: not for motor vehicles
+  ferry Favignana-Marettimo: motor vehicles, 12 boarding points
+  ferry Marsala-Favignana: motor vehicles, 24 boarding points
+  ferry Trapani - Ustica: not for motor vehicles
+  ferry Trapani - Levanzo: not for motor vehicles
+  ferry Mozia - Saline: not for motor vehicles
+  ferry Mozia - Imbarcadero Storico "G. Whitaker": not for motor vehicles
+  ferry Mazara - Pantelleria: not for motor vehicles
+  ferry Genova - Tripoli/طرابلس - جنوي: not for motor vehicles
+  [   4.0 s] graph 103942 nodes, 207644 edges
+  [   5.2 s] 53 possible stops
+  [   5.4 s] waypoint Faro Scoglio Palumbo (92 m from the road)
+  [   5.5 s] waypoint Capo Lilibeo (0 m from the road)
+  [   6.2 s] route standard
+standard                 36.7 km   0.6 h  coverage 500m 24%  1km 44%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_land: smoothed 1 short detours off the road
+  [  10.5 s] route coastal_paved_land
+coastal_paved_land       36.2 km   0.6 h  coverage 500m 26%  1km 46%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: took in a stretch by the sea near (37.8279857, 12.4699156) (+14.4 km, 9.5 km more by the sea)
+  coastal_paved_ferry: rode the main road instead of town streets in 1 places
+  coastal_paved_ferry: smoothed 1 short detours off the road
+  [  12.4 s] route coastal_paved_ferry
+coastal_paved_ferry      63.8 km   3.8 h  coverage 500m 31%  1km 42%  unpaved 0.0 km  ferries 1  unverified 0.0 km
+  coastal_gravel_land: smoothed 1 short detours off the road
+  [  14.3 s] route coastal_gravel_land
+coastal_gravel_land      36.2 km   0.6 h  coverage 500m 26%  1km 46%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: took in a stretch by the sea near (37.8279857, 12.4699156) (+14.4 km, 9.5 km more by the sea)
+  coastal_gravel_ferry: rode the main road instead of town streets in 1 places
+  coastal_gravel_ferry: smoothed 1 short detours off the road
+  [  17.7 s] route coastal_gravel_ferry
+coastal_gravel_ferry     63.8 km   3.8 h  coverage 500m 31%  1km 42%  unpaved 0.0 km  ferries 1  unverified 0.0 km
+  [  19.3 s] route exploration
+exploration              37.5 km   0.7 h  coverage 500m 28%  1km 50%  unpaved 1.1 km  ferries 0  unverified 1.2 km
+ok: window 15
+	Command being timed: "python engine/build_region.py window regions/sicily/config.json work/sicily 15"
+	User time (seconds): 20.20
+	System time (seconds): 0.42
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:20.14
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 738484
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 305258
+	Voluntary context switches: 88
+	Involuntary context switches: 300
+	Swaps: 0
+	File system inputs: 3328
+	File system outputs: 2936
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/sicily/16/out/log.txt
+== window 16: Marsala to Mazara del Vallo
+  [   0.0 s] loaded 15304 ways
+  21 km² of estuaries and tidal water count as sea
+  [   1.0 s] shoreline
+  ferry Trapani - Favignana: motor vehicles, 12 boarding points
+  ferry Levanzo - Marettimo: not for motor vehicles
+  ferry Trapani - Pantelleria: not for motor vehicles
+  ferry Levanzo - Favignana: motor vehicles, 24 boarding points
+  ferry 198579894: not for motor vehicles
+  ferry Favignana-Marettimo: motor vehicles, 12 boarding points
+  ferry Marsala-Favignana: motor vehicles, 24 boarding points
+  ferry Trapani - Levanzo: not for motor vehicles
+  ferry Mozia - Saline: not for motor vehicles
+  ferry Mozia - Imbarcadero Storico "G. Whitaker": not for motor vehicles
+  ferry Mazara - Pantelleria: not for motor vehicles
+  ferry Genova - Tripoli/طرابلس - جنوي: not for motor vehicles
+  [   3.2 s] graph 103904 nodes, 209533 edges
+  [   4.2 s] 43 possible stops
+  [   4.3 s] waypoint Citta (0 m from the road)
+  [   4.7 s] route standard
+standard                 32.4 km   0.5 h  coverage 500m 20%  1km 60%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   6.7 s] route coastal_paved_land
+coastal_paved_land       32.5 km   0.6 h  coverage 500m 56%  1km 83%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   7.2 s] route coastal_paved_ferry
+coastal_paved_ferry      32.5 km   0.6 h  coverage 500m 56%  1km 83%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [   7.8 s] route coastal_gravel_land
+coastal_gravel_land      32.2 km   0.7 h  coverage 500m 66%  1km 87%  unpaved 2.1 km  ferries 0  unverified 0.0 km
+  [   8.3 s] route coastal_gravel_ferry
+coastal_gravel_ferry     32.2 km   0.7 h  coverage 500m 66%  1km 87%  unpaved 2.1 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [   8.7 s] route exploration
+exploration              31.6 km   1.1 h  coverage 500m 83%  1km 100%  unpaved 8.4 km  ferries 0  unverified 5.2 km
+ok: window 16
+	Command being timed: "python engine/build_region.py window regions/sicily/config.json work/sicily 16"
+	User time (seconds): 9.96
+	System time (seconds): 0.22
+	Percent of CPU this job got: 107%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:09.50
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 521276
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 132643
+	Voluntary context switches: 97
+	Involuntary context switches: 346
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2312
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/sicily/17/out/log.txt
+== window 17: Mazara del Vallo to Marinella di Selinunte
+  [   0.0 s] loaded 26160 ways
+  0 km² of estuaries and tidal water count as sea
+  [   0.6 s] shoreline
+  ferry 198579894: not for motor vehicles
+  ferry Marsala-Favignana: motor vehicles, 12 boarding points
+  ferry Mazara - Pantelleria: not for motor vehicles
+  [   5.1 s] graph 144414 nodes, 289815 edges
+  [   7.2 s] 35 possible stops
+  [   8.0 s] route standard
+standard                 35.0 km   0.4 h  coverage 500m 2%  1km 7%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  11.6 s] route coastal_paved_land
+coastal_paved_land       43.2 km   0.8 h  coverage 500m 84%  1km 95%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  13.2 s] route coastal_paved_ferry
+coastal_paved_ferry      43.2 km   0.8 h  coverage 500m 84%  1km 95%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  14.5 s] route coastal_gravel_land
+coastal_gravel_land      43.2 km   0.8 h  coverage 500m 84%  1km 95%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  15.8 s] route coastal_gravel_ferry
+coastal_gravel_ferry     43.2 km   0.8 h  coverage 500m 84%  1km 95%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  16.5 s] route exploration
+exploration              36.0 km   1.5 h  coverage 500m 92%  1km 98%  unpaved 9.1 km  ferries 0  unverified 8.5 km
+ok: window 17
+	Command being timed: "python engine/build_region.py window regions/sicily/config.json work/sicily 17"
+	User time (seconds): 18.08
+	System time (seconds): 0.51
+	Percent of CPU this job got: 104%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:17.87
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 705512
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 231173
+	Voluntary context switches: 215
+	Involuntary context switches: 319
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2512
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/sicily/18/out/log.txt
+== window 18: Marinella di Selinunte to Sciacca
+  [   0.0 s] loaded 24646 ways
+  0 km² of estuaries and tidal water count as sea
+  [   0.2 s] shoreline
+  [   5.3 s] graph 176560 nodes, 355070 edges
+  [   8.2 s] 29 possible stops
+  [   9.3 s] route standard
+standard                 34.2 km   0.5 h  coverage 500m 4%  1km 9%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  14.2 s] route coastal_paved_land
+coastal_paved_land       43.3 km   0.9 h  coverage 500m 28%  1km 74%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  16.6 s] route coastal_paved_ferry
+coastal_paved_ferry      43.3 km   0.9 h  coverage 500m 28%  1km 74%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  19.0 s] route coastal_gravel_land
+coastal_gravel_land      41.7 km   1.0 h  coverage 500m 32%  1km 81%  unpaved 1.0 km  ferries 0  unverified 0.0 km
+  [  21.2 s] route coastal_gravel_ferry
+coastal_gravel_ferry     41.7 km   1.0 h  coverage 500m 32%  1km 81%  unpaved 1.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  22.5 s] route exploration
+exploration              41.2 km   1.1 h  coverage 500m 35%  1km 83%  unpaved 2.8 km  ferries 0  unverified 2.1 km
+ok: window 18
+	Command being timed: "python engine/build_region.py window regions/sicily/config.json work/sicily 18"
+	User time (seconds): 24.11
+	System time (seconds): 0.48
+	Percent of CPU this job got: 103%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:23.81
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 809336
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 221491
+	Voluntary context switches: 139
+	Involuntary context switches: 426
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2344
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/sicily/19/out/log.txt
+== window 19: Sciacca to Porto Empedocle
+  [   0.0 s] loaded 53276 ways
+  0 km² of estuaries and tidal water count as sea
+  [   0.4 s] shoreline
+  ferry Porto Empedocle - Linosa - Lampedusa: not for motor vehicles
+  [  12.3 s] graph 392058 nodes, 789580 edges
+  [  16.7 s] 66 possible stops
+  [  20.0 s] route standard
+standard                 54.3 km   0.8 h  coverage 500m 10%  1km 38%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  30.9 s] route coastal_paved_land
+coastal_paved_land       63.4 km   1.2 h  coverage 500m 28%  1km 57%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  33.7 s] route coastal_paved_ferry
+coastal_paved_ferry      63.4 km   1.2 h  coverage 500m 28%  1km 57%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  36.5 s] route coastal_gravel_land
+coastal_gravel_land      63.3 km   1.2 h  coverage 500m 29%  1km 57%  unpaved 1.0 km  ferries 0  unverified 0.0 km
+  [  39.4 s] route coastal_gravel_ferry
+coastal_gravel_ferry     63.3 km   1.2 h  coverage 500m 29%  1km 57%  unpaved 1.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  41.5 s] route exploration
+exploration              74.4 km   3.9 h  coverage 500m 56%  1km 83%  unpaved 26.1 km  ferries 0  unverified 22.9 km
+ok: window 19
+	Command being timed: "python engine/build_region.py window regions/sicily/config.json work/sicily 19"
+	User time (seconds): 43.17
+	System time (seconds): 1.39
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:43.79
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1734992
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 688625
+	Voluntary context switches: 444
+	Involuntary context switches: 524
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 3520
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/sicily/20/out/log.txt
+== window 20: Porto Empedocle to San Leone
+  [   0.0 s] loaded 33295 ways
+  0 km² of estuaries and tidal water count as sea
+  [   0.1 s] shoreline
+  ferry Porto Empedocle - Linosa - Lampedusa: not for motor vehicles
+  [   4.3 s] graph 195316 nodes, 392326 edges
+  [   6.2 s] 38 possible stops
+  [   6.8 s] route standard
+standard                  9.3 km   0.2 h  coverage 500m 38%  1km 69%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  10.4 s] route coastal_paved_land
+coastal_paved_land        9.5 km   0.2 h  coverage 500m 52%  1km 91%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  11.0 s] route coastal_paved_ferry
+coastal_paved_ferry       9.5 km   0.2 h  coverage 500m 52%  1km 91%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  11.6 s] route coastal_gravel_land
+coastal_gravel_land       8.1 km   0.2 h  coverage 500m 60%  1km 91%  unpaved 1.2 km  ferries 0  unverified 0.0 km
+  [  12.2 s] route coastal_gravel_ferry
+coastal_gravel_ferry      8.1 km   0.2 h  coverage 500m 60%  1km 91%  unpaved 1.2 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  12.6 s] route exploration
+exploration               8.2 km   0.2 h  coverage 500m 60%  1km 91%  unpaved 1.3 km  ferries 0  unverified 0.4 km
+ok: window 20
+	Command being timed: "python engine/build_region.py window regions/sicily/config.json work/sicily 20"
+	User time (seconds): 13.92
+	System time (seconds): 0.30
+	Percent of CPU this job got: 103%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:13.73
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 846620
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 225633
+	Voluntary context switches: 109
+	Involuntary context switches: 230
+	Swaps: 0
+	File system inputs: 3328
+	File system outputs: 1736
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/sicily/21/out/log.txt
+== window 21: San Leone to Licata
+  [   0.0 s] loaded 48175 ways
+  0 km² of estuaries and tidal water count as sea
+  [   0.3 s] shoreline
+  ferry Porto Empedocle - Linosa - Lampedusa: not for motor vehicles
+  [   9.2 s] graph 298891 nodes, 602786 edges
+  [  13.6 s] 47 possible stops
+  [  15.6 s] route standard
+standard                 43.7 km   0.6 h  coverage 500m 3%  1km 11%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  23.0 s] route coastal_paved_land
+coastal_paved_land       53.2 km   1.1 h  coverage 500m 42%  1km 66%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  24.9 s] route coastal_paved_ferry
+coastal_paved_ferry      53.2 km   1.1 h  coverage 500m 42%  1km 66%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  26.8 s] route coastal_gravel_land
+coastal_gravel_land      51.8 km   1.2 h  coverage 500m 43%  1km 68%  unpaved 0.8 km  ferries 0  unverified 0.0 km
+  [  28.7 s] route coastal_gravel_ferry
+coastal_gravel_ferry     51.8 km   1.2 h  coverage 500m 43%  1km 68%  unpaved 0.8 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  30.2 s] route exploration
+exploration              52.1 km   2.4 h  coverage 500m 67%  1km 90%  unpaved 13.3 km  ferries 0  unverified 13.9 km
+ok: window 21
+	Command being timed: "python engine/build_region.py window regions/sicily/config.json work/sicily 21"
+	User time (seconds): 32.28
+	System time (seconds): 0.68
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:32.10
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1296404
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 379069
+	Voluntary context switches: 217
+	Involuntary context switches: 389
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 3032
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/sicily/22/out/log.txt
+== window 22: Licata to Gela
+  [   0.0 s] loaded 24410 ways
+  0 km² of estuaries and tidal water count as sea
+  [   0.2 s] shoreline
+  [   3.8 s] graph 177456 nodes, 359947 edges
+  [   5.4 s] 15 possible stops
+  [   6.0 s] route standard
+standard                 33.7 km   0.5 h  coverage 500m 33%  1km 70%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   9.5 s] route coastal_paved_land
+coastal_paved_land       37.1 km   0.6 h  coverage 500m 67%  1km 90%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  10.3 s] route coastal_paved_ferry
+coastal_paved_ferry      37.1 km   0.6 h  coverage 500m 67%  1km 90%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  11.0 s] route coastal_gravel_land
+coastal_gravel_land      36.8 km   0.6 h  coverage 500m 63%  1km 90%  unpaved 0.6 km  ferries 0  unverified 0.0 km
+  [  11.7 s] route coastal_gravel_ferry
+coastal_gravel_ferry     36.8 km   0.6 h  coverage 500m 63%  1km 90%  unpaved 0.6 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  12.3 s] route exploration
+exploration              34.2 km   1.0 h  coverage 500m 82%  1km 92%  unpaved 4.2 km  ferries 0  unverified 3.6 km
+ok: window 22
+	Command being timed: "python engine/build_region.py window regions/sicily/config.json work/sicily 22"
+	User time (seconds): 13.14
+	System time (seconds): 0.31
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:13.42
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 748696
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 201754
+	Voluntary context switches: 116
+	Involuntary context switches: 317
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2440
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/sicily/23/out/log.txt
+== window 23: Gela to Scoglitti
+  [   0.0 s] loaded 26611 ways
+  0 km² of estuaries and tidal water count as sea
+  [   0.2 s] shoreline
+  ferry Malta - Marina di Ragusa: motor vehicles, 9 boarding points
+  [   4.7 s] graph 192924 nodes, 382138 edges
+  [   7.2 s] 25 possible stops
+  [   8.0 s] route standard
+standard                 29.9 km   0.5 h  coverage 500m 10%  1km 24%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  10.8 s] route coastal_paved_land
+coastal_paved_land       36.2 km   0.7 h  coverage 500m 45%  1km 85%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  11.7 s] route coastal_paved_ferry
+coastal_paved_ferry      36.2 km   0.7 h  coverage 500m 45%  1km 85%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  12.5 s] route coastal_gravel_land
+coastal_gravel_land      36.2 km   0.7 h  coverage 500m 45%  1km 85%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  13.4 s] route coastal_gravel_ferry
+coastal_gravel_ferry     36.2 km   0.7 h  coverage 500m 45%  1km 85%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  14.2 s] route exploration
+exploration              38.0 km   1.1 h  coverage 500m 55%  1km 88%  unpaved 3.8 km  ferries 0  unverified 3.7 km
+ok: window 23
+	Command being timed: "python engine/build_region.py window regions/sicily/config.json work/sicily 23"
+	User time (seconds): 15.65
+	System time (seconds): 0.43
+	Percent of CPU this job got: 105%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:15.29
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 834624
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 227937
+	Voluntary context switches: 99
+	Involuntary context switches: 431
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2272
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/sicily/24/out/log.txt
+== window 24: Scoglitti to Marina di Ragusa
+  [   0.0 s] loaded 31325 ways
+  0 km² of estuaries and tidal water count as sea
+  [   0.2 s] shoreline
+  ferry Malta - Marina di Ragusa: motor vehicles, 9 boarding points
+  [   4.5 s] graph 174750 nodes, 342988 edges
+  [   6.7 s] 34 possible stops
+  [   7.4 s] route standard
+standard                 21.9 km   0.4 h  coverage 500m 11%  1km 29%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  10.0 s] route coastal_paved_land
+coastal_paved_land       23.5 km   0.4 h  coverage 500m 48%  1km 78%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  10.8 s] route coastal_paved_ferry
+coastal_paved_ferry      23.5 km   0.4 h  coverage 500m 48%  1km 78%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  11.9 s] route coastal_gravel_land
+coastal_gravel_land      23.5 km   0.4 h  coverage 500m 48%  1km 78%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  12.7 s] route coastal_gravel_ferry
+coastal_gravel_ferry     23.5 km   0.4 h  coverage 500m 48%  1km 78%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  13.2 s] route exploration
+exploration              26.0 km   0.9 h  coverage 500m 62%  1km 91%  unpaved 3.7 km  ferries 0  unverified 4.4 km
+ok: window 24
+	Command being timed: "python engine/build_region.py window regions/sicily/config.json work/sicily 24"
+	User time (seconds): 14.88
+	System time (seconds): 0.36
+	Percent of CPU this job got: 106%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:14.38
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 752992
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 203441
+	Voluntary context switches: 186
+	Involuntary context switches: 322
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2128
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/sicily/25/out/log.txt
+== window 25: Marina di Ragusa to Pozzallo
+  [   0.0 s] loaded 40868 ways
+  0 km² of estuaries and tidal water count as sea
+  [   0.5 s] shoreline
+  ferry Malta - Pozzallo: motor vehicles, 12 boarding points
+  ferry Malta - Marina di Ragusa: motor vehicles, 9 boarding points
+  [   7.4 s] graph 230433 nodes, 452968 edges
+  [  11.6 s] 33 possible stops
+  [  13.5 s] route standard
+standard                 32.2 km   0.5 h  coverage 500m 57%  1km 87%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  19.2 s] route coastal_paved_land
+coastal_paved_land       35.2 km   0.6 h  coverage 500m 72%  1km 95%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  20.9 s] route coastal_paved_ferry
+coastal_paved_ferry      35.2 km   0.6 h  coverage 500m 72%  1km 95%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  22.6 s] route coastal_gravel_land
+coastal_gravel_land      35.2 km   0.6 h  coverage 500m 72%  1km 95%  unpaved 0.2 km  ferries 0  unverified 0.0 km
+  [  24.3 s] route coastal_gravel_ferry
+coastal_gravel_ferry     35.2 km   0.6 h  coverage 500m 72%  1km 95%  unpaved 0.2 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  25.6 s] route exploration
+exploration              35.2 km   0.6 h  coverage 500m 72%  1km 95%  unpaved 0.2 km  ferries 0  unverified 0.0 km
+ok: window 25
+	Command being timed: "python engine/build_region.py window regions/sicily/config.json work/sicily 25"
+	User time (seconds): 27.42
+	System time (seconds): 0.69
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:27.33
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1011224
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 299199
+	Voluntary context switches: 98
+	Involuntary context switches: 469
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2832
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/sicily/26/out/log.txt
+== window 26: Pozzallo to Portopalo di Capo Passero
+  [   0.0 s] loaded 35665 ways
+  0 km² of estuaries and tidal water count as sea
+  [   0.5 s] shoreline
+  ferry Malta - Pozzallo: motor vehicles, 12 boarding points
+  [   6.0 s] graph 185257 nodes, 363541 edges
+  [   9.2 s] 25 possible stops
+  [   9.7 s] waypoint Rione Canalazzo (356 m from the road)
+  [  11.4 s] route standard
+standard                 37.0 km   0.6 h  coverage 500m 10%  1km 15%  unpaved 0.1 km  ferries 0  unverified 0.0 km
+  [  15.8 s] route coastal_paved_land
+coastal_paved_land       39.3 km   0.8 h  coverage 500m 76%  1km 93%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  17.1 s] route coastal_paved_ferry
+coastal_paved_ferry      39.3 km   0.8 h  coverage 500m 76%  1km 93%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: smoothed 1 short detours off the road
+  [  18.5 s] route coastal_gravel_land
+coastal_gravel_land      41.1 km   1.0 h  coverage 500m 86%  1km 99%  unpaved 6.1 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: smoothed 1 short detours off the road
+  [  19.9 s] route coastal_gravel_ferry
+coastal_gravel_ferry     41.1 km   1.0 h  coverage 500m 86%  1km 99%  unpaved 6.1 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  21.0 s] route exploration
+exploration              41.1 km   1.0 h  coverage 500m 86%  1km 99%  unpaved 6.2 km  ferries 0  unverified 0.0 km
+ok: window 26
+	Command being timed: "python engine/build_region.py window regions/sicily/config.json work/sicily 26"
+	User time (seconds): 23.07
+	System time (seconds): 0.40
+	Percent of CPU this job got: 104%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:22.49
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 828228
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 227026
+	Voluntary context switches: 96
+	Involuntary context switches: 347
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2488
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/sicily/27/out/log.txt
+== window 27: Portopalo di Capo Passero to Marzamemi
+  [   0.0 s] loaded 14003 ways
+  0 km² of estuaries and tidal water count as sea
+  [   0.4 s] shoreline
+  [   2.8 s] graph 85011 nodes, 170429 edges
+  [   4.3 s] 10 possible stops
+  [   4.8 s] route standard
+standard                  9.0 km   0.2 h  coverage 500m 72%  1km 85%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   7.1 s] route coastal_paved_land
+coastal_paved_land        9.0 km   0.2 h  coverage 500m 72%  1km 85%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   7.7 s] route coastal_paved_ferry
+coastal_paved_ferry       9.0 km   0.2 h  coverage 500m 72%  1km 85%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [   8.2 s] route coastal_gravel_land
+coastal_gravel_land       9.0 km   0.2 h  coverage 500m 72%  1km 85%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   8.8 s] route coastal_gravel_ferry
+coastal_gravel_ferry      9.0 km   0.2 h  coverage 500m 72%  1km 85%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [   9.2 s] route exploration
+exploration               9.0 km   0.2 h  coverage 500m 72%  1km 85%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 27
+	Command being timed: "python engine/build_region.py window regions/sicily/config.json work/sicily 27"
+	User time (seconds): 10.77
+	System time (seconds): 0.27
+	Percent of CPU this job got: 109%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:10.14
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 408220
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 111844
+	Voluntary context switches: 97
+	Involuntary context switches: 396
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 1616
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/sicily/28/out/log.txt
+== window 28: Marzamemi to Lido di Noto
+  [   0.0 s] loaded 19777 ways
+  7 km² of estuaries and tidal water count as sea
+  [   1.1 s] shoreline
+  [   4.2 s] graph 124996 nodes, 248001 edges
+  [   6.2 s] 22 possible stops
+  [   7.0 s] route standard
+standard                 22.0 km   0.4 h  coverage 500m 33%  1km 44%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  10.0 s] route coastal_paved_land
+coastal_paved_land       22.1 km   0.5 h  coverage 500m 36%  1km 58%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  11.0 s] route coastal_paved_ferry
+coastal_paved_ferry      22.1 km   0.5 h  coverage 500m 36%  1km 58%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  12.0 s] route coastal_gravel_land
+coastal_gravel_land      22.1 km   0.5 h  coverage 500m 36%  1km 58%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  13.1 s] route coastal_gravel_ferry
+coastal_gravel_ferry     22.1 km   0.5 h  coverage 500m 36%  1km 58%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  14.1 s] route exploration
+exploration              22.1 km   0.5 h  coverage 500m 36%  1km 58%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 28
+	Command being timed: "python engine/build_region.py window regions/sicily/config.json work/sicily 28"
+	User time (seconds): 15.46
+	System time (seconds): 0.51
+	Percent of CPU this job got: 105%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:15.17
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 672152
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 218136
+	Voluntary context switches: 103
+	Involuntary context switches: 273
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2008
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/sicily/29/out/log.txt
+== window 29: Lido di Noto to Siracusa
+  [   0.0 s] loaded 36098 ways
+  8 km² of estuaries and tidal water count as sea
+  [   1.6 s] shoreline
+  [   7.4 s] graph 218230 nodes, 422835 edges
+  [  10.6 s] 35 possible stops
+  [  12.3 s] route standard
+standard                 32.2 km   0.4 h  coverage 500m 5%  1km 25%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  17.8 s] route coastal_paved_land
+coastal_paved_land       38.5 km   0.7 h  coverage 500m 46%  1km 72%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  19.0 s] route coastal_paved_ferry
+coastal_paved_ferry      38.5 km   0.7 h  coverage 500m 46%  1km 72%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  20.3 s] route coastal_gravel_land
+coastal_gravel_land      39.0 km   0.8 h  coverage 500m 51%  1km 73%  unpaved 0.7 km  ferries 0  unverified 0.0 km
+  [  21.6 s] route coastal_gravel_ferry
+coastal_gravel_ferry     39.0 km   0.8 h  coverage 500m 51%  1km 73%  unpaved 0.7 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  22.5 s] route exploration
+exploration              39.0 km   0.8 h  coverage 500m 51%  1km 73%  unpaved 0.7 km  ferries 0  unverified 0.0 km
+ok: window 29
+	Command being timed: "python engine/build_region.py window regions/sicily/config.json work/sicily 29"
+	User time (seconds): 23.26
+	System time (seconds): 0.59
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:23.94
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 975004
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 310852
+	Voluntary context switches: 204
+	Involuntary context switches: 318
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2848
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/sicily/30/out/log.txt
+== window 30: Siracusa to Augusta
+  [   0.0 s] loaded 27866 ways
+  8 km² of estuaries and tidal water count as sea
+  [   1.9 s] shoreline
+  ferry 1209705710: not for motor vehicles
+  [   6.9 s] graph 157199 nodes, 297393 edges
+  [   9.6 s] 29 possible stops
+  [  10.8 s] route standard
+standard                 36.8 km   0.5 h  coverage 500m 7%  1km 14%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  16.9 s] route coastal_paved_land
+coastal_paved_land       39.4 km   0.8 h  coverage 500m 44%  1km 73%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  18.1 s] route coastal_paved_ferry
+coastal_paved_ferry      39.4 km   0.8 h  coverage 500m 44%  1km 73%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  19.3 s] route coastal_gravel_land
+coastal_gravel_land      39.4 km   0.8 h  coverage 500m 45%  1km 74%  unpaved 0.9 km  ferries 0  unverified 0.0 km
+  [  20.5 s] route coastal_gravel_ferry
+coastal_gravel_ferry     39.4 km   0.8 h  coverage 500m 45%  1km 74%  unpaved 0.9 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  21.5 s] route exploration
+exploration              40.2 km   0.9 h  coverage 500m 51%  1km 80%  unpaved 0.9 km  ferries 0  unverified 0.1 km
+ok: window 30
+	Command being timed: "python engine/build_region.py window regions/sicily/config.json work/sicily 30"
+	User time (seconds): 22.44
+	System time (seconds): 0.47
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:22.85
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 777484
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 216700
+	Voluntary context switches: 112
+	Involuntary context switches: 340
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2952
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/sicily/31/out/log.txt
+== window 31: Augusta to Catania
+  [   0.0 s] loaded 68546 ways
+  8 km² of estuaries and tidal water count as sea
+  [   2.6 s] shoreline
+  ferry Catania - Napoli: not for motor vehicles
+  ferry 1209705710: not for motor vehicles
+  [  13.0 s] graph 363357 nodes, 669187 edges
+  [  22.4 s] 105 possible stops
+  [  25.3 s] route standard
+standard                 46.1 km   0.5 h  coverage 500m 6%  1km 14%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  34.4 s] route coastal_paved_land
+coastal_paved_land       45.6 km   0.7 h  coverage 500m 20%  1km 54%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  38.3 s] route coastal_paved_ferry
+coastal_paved_ferry      45.6 km   0.7 h  coverage 500m 20%  1km 54%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  42.4 s] route coastal_gravel_land
+coastal_gravel_land      45.6 km   0.7 h  coverage 500m 20%  1km 54%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  46.5 s] route coastal_gravel_ferry
+coastal_gravel_ferry     45.6 km   0.7 h  coverage 500m 20%  1km 54%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  50.2 s] route exploration
+exploration              44.7 km   0.8 h  coverage 500m 20%  1km 54%  unpaved 1.0 km  ferries 0  unverified 0.1 km
+ok: window 31
+	Command being timed: "python engine/build_region.py window regions/sicily/config.json work/sicily 31"
+	User time (seconds): 51.38
+	System time (seconds): 2.24
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:53.10
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2247920
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 1114362
+	Voluntary context switches: 501
+	Involuntary context switches: 682
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 3080
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/sicily/32/out/log.txt
+== window 32: Catania to Acireale
+  [   0.0 s] loaded 48879 ways
+  1 km² of estuaries and tidal water count as sea
+  [   0.7 s] shoreline
+  ferry Catania - Napoli: not for motor vehicles
+  [   7.3 s] graph 253063 nodes, 460077 edges
+  [  13.7 s] 100 possible stops
+  [  15.6 s] route standard
+standard                 20.9 km   0.2 h  coverage 500m 7%  1km 19%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  20.7 s] route coastal_paved_land
+coastal_paved_land       17.1 km   0.2 h  coverage 500m 66%  1km 89%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  22.4 s] route coastal_paved_ferry
+coastal_paved_ferry      17.1 km   0.2 h  coverage 500m 66%  1km 89%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  24.0 s] route coastal_gravel_land
+coastal_gravel_land      17.1 km   0.2 h  coverage 500m 66%  1km 89%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  25.7 s] route coastal_gravel_ferry
+coastal_gravel_ferry     17.1 km   0.2 h  coverage 500m 66%  1km 89%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  26.9 s] route exploration
+exploration              17.1 km   0.2 h  coverage 500m 66%  1km 89%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 32
+	Command being timed: "python engine/build_region.py window regions/sicily/config.json work/sicily 32"
+	User time (seconds): 28.92
+	System time (seconds): 0.85
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:29.07
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1347344
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 385898
+	Voluntary context switches: 158
+	Involuntary context switches: 284
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2504
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/sicily/33/out/log.txt
+== window 33: Acireale to Giardini-Naxos
+  [   0.0 s] loaded 56588 ways
+  [   0.7 s] shoreline
+  ferry Catania - Napoli: not for motor vehicles
+  [   9.8 s] graph 400054 nodes, 754948 edges
+  [  17.1 s] 144 possible stops
+  [  18.9 s] route standard
+standard                 33.1 km   0.4 h  coverage 500m 8%  1km 17%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  31.6 s] route coastal_paved_land
+coastal_paved_land       33.5 km   0.6 h  coverage 500m 71%  1km 91%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  39.9 s] route coastal_paved_ferry
+coastal_paved_ferry      33.5 km   0.6 h  coverage 500m 71%  1km 91%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  42.0 s] route coastal_gravel_land
+coastal_gravel_land      31.7 km   0.7 h  coverage 500m 78%  1km 99%  unpaved 1.5 km  ferries 0  unverified 0.0 km
+  [  44.0 s] route coastal_gravel_ferry
+coastal_gravel_ferry     31.7 km   0.7 h  coverage 500m 78%  1km 99%  unpaved 1.5 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  45.9 s] route exploration
+exploration              32.6 km   0.8 h  coverage 500m 81%  1km 100%  unpaved 2.2 km  ferries 0  unverified 0.9 km
+ok: window 33
+	Command being timed: "python engine/build_region.py window regions/sicily/config.json work/sicily 33"
+	User time (seconds): 47.32
+	System time (seconds): 1.02
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:48.17
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2360268
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 776970
+	Voluntary context switches: 197
+	Involuntary context switches: 464
+	Swaps: 0
+	File system inputs: 3328
+	File system outputs: 2816
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/sicily/34/out/log.txt
+== window 34: Giardini-Naxos to Letojanni
+  [   0.0 s] loaded 24042 ways
+  [   0.4 s] shoreline
+  [   9.2 s] graph 298635 nodes, 589185 edges
+  [  13.4 s] 110 possible stops
+  [  14.5 s] route standard
+standard                 11.7 km   0.2 h  coverage 500m 39%  1km 77%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  22.5 s] route coastal_paved_land
+coastal_paved_land       10.5 km   0.2 h  coverage 500m 97%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  24.1 s] route coastal_paved_ferry
+coastal_paved_ferry      10.5 km   0.2 h  coverage 500m 97%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  25.7 s] route coastal_gravel_land
+coastal_gravel_land      10.5 km   0.2 h  coverage 500m 97%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  27.3 s] route coastal_gravel_ferry
+coastal_gravel_ferry     10.5 km   0.2 h  coverage 500m 97%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  28.2 s] route exploration
+exploration              10.5 km   0.2 h  coverage 500m 97%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 34
+	Command being timed: "python engine/build_region.py window regions/sicily/config.json work/sicily 34"
+	User time (seconds): 29.93
+	System time (seconds): 0.76
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:30.06
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1309568
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 341505
+	Voluntary context switches: 109
+	Involuntary context switches: 914
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2088
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/sicily/35/out/log.txt
+== window 35: Letojanni to Santa Teresa di Riva
+  [   0.0 s] loaded 23812 ways
+  [   0.2 s] shoreline
+  ferry Tremestieri- Villa San Giovanni: not for motor vehicles
+  ferry Tremestieri - Reggio di Calabria: motor vehicles, 12 boarding points
+  [   8.7 s] graph 322593 nodes, 637832 edges
+  [  12.6 s] 107 possible stops
+  [  13.7 s] route standard
+standard                 10.8 km   0.1 h  coverage 500m 100%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  20.0 s] route coastal_paved_land
+coastal_paved_land       10.8 km   0.1 h  coverage 500m 100%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  21.2 s] route coastal_paved_ferry
+coastal_paved_ferry      10.8 km   0.1 h  coverage 500m 100%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  22.5 s] route coastal_gravel_land
+coastal_gravel_land      10.8 km   0.1 h  coverage 500m 100%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  23.8 s] route coastal_gravel_ferry
+coastal_gravel_ferry     10.8 km   0.1 h  coverage 500m 100%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  24.7 s] route exploration
+exploration              10.8 km   0.1 h  coverage 500m 100%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 35
+	Command being timed: "python engine/build_region.py window regions/sicily/config.json work/sicily 35"
+	User time (seconds): 26.23
+	System time (seconds): 0.74
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:26.45
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1366652
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 358606
+	Voluntary context switches: 185
+	Involuntary context switches: 380
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2000
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/sicily/36/out/log.txt
+== window 36: Santa Teresa di Riva to Messina
+  [   0.0 s] loaded 32859 ways
+  0 km² of estuaries and tidal water count as sea
+  [   0.6 s] shoreline
+  ferry Messina - Villa San Giovanni: motor vehicles, 12 boarding points
+  ferry Milazzo - Stromboli: not for motor vehicles
+  ferry Tremestieri- Villa San Giovanni: not for motor vehicles
+  ferry Messina - Reggio di Calabria: not for motor vehicles
+  ferry Messina - Villa San Giovanni: not for motor vehicles
+  ferry Messina - Salerno: motor vehicles, 12 boarding points
+  ferry Tremestieri - Reggio di Calabria: motor vehicles, 12 boarding points
+  ferry Milazzo - Vulcano: motor vehicles, 12 boarding points
+  ferry Catania - Napoli: not for motor vehicles
+  ferry Messina - Stromboli: not for motor vehicles
+  ferry Lipari-Milazzo: not for motor vehicles
+  ferry Messina - Villa San Giovanni: not for motor vehicles
+  ferry Vulcano - Messina: not for motor vehicles
+  ferry Vulcano - Reggio Calabria: not for motor vehicles
+  [  12.1 s] graph 378291 nodes, 738588 edges
+  [  16.5 s] 150 possible stops
+  [  18.1 s] route standard
+standard                 37.3 km   0.4 h  coverage 500m 69%  1km 77%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  30.9 s] route coastal_paved_land
+coastal_paved_land       35.5 km   0.5 h  coverage 500m 80%  1km 95%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  32.7 s] route coastal_paved_ferry
+coastal_paved_ferry      35.5 km   0.5 h  coverage 500m 80%  1km 95%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  34.6 s] route coastal_gravel_land
+coastal_gravel_land      35.5 km   0.5 h  coverage 500m 80%  1km 95%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  37.1 s] route coastal_gravel_ferry
+coastal_gravel_ferry     35.5 km   0.5 h  coverage 500m 80%  1km 95%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  38.3 s] route exploration
+exploration              35.5 km   0.5 h  coverage 500m 80%  1km 95%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 36
+	Command being timed: "python engine/build_region.py window regions/sicily/config.json work/sicily 36"
+	User time (seconds): 39.90
+	System time (seconds): 0.69
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:40.09
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1699220
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 481658
+	Voluntary context switches: 178
+	Involuntary context switches: 514
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 3504
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+window 03: removed 0.5 km out and back at Patti
+window 03: removed 0.5 km out and back at Patti
+window 03: removed 0.5 km out and back at Patti
+window 03: removed 0.5 km out and back at Patti
+window 03: removed 0.5 km out and back at Patti
+window 04: removed 0.1 km out and back at Capo d'Orlando
+window 04: removed 4.7 km out and back at Capo d'Orlando
+window 04: removed 4.7 km out and back at Capo d'Orlando
+window 04: removed 4.7 km out and back at Capo d'Orlando
+window 04: removed 4.7 km out and back at Capo d'Orlando
+window 08: removed 1.5 km out and back at Termini Imerese
+window 08: removed 0.5 km out and back at Termini Imerese
+window 08: removed 0.5 km out and back at Termini Imerese
+window 08: removed 0.5 km out and back at Termini Imerese
+window 08: removed 0.5 km out and back at Termini Imerese
+window 10: removed 0.4 km out and back at Mondello
+window 10: removed 0.4 km out and back at Mondello
+window 10: removed 0.4 km out and back at Mondello
+window 10: removed 0.4 km out and back at Mondello
+window 10: removed 0.4 km out and back at Mondello
+window 11: removed 0.9 km out and back at Isola delle Femmine
+window 11: removed 0.9 km out and back at Isola delle Femmine
+window 11: removed 0.9 km out and back at Isola delle Femmine
+window 11: removed 0.9 km out and back at Isola delle Femmine
+window 11: removed 0.9 km out and back at Isola delle Femmine
+window 12: removed 0.2 km out and back at Terrasini
+window 12: removed 0.2 km out and back at Terrasini
+window 12: removed 0.2 km out and back at Terrasini
+window 12: removed 0.2 km out and back at Terrasini
+window 12: removed 0.2 km out and back at Terrasini
+window 14: removed 1.5 km out and back at Custonaci
+window 14: removed 1.5 km out and back at Custonaci
+window 14: removed 1.5 km out and back at Custonaci
+window 14: removed 1.5 km out and back at Custonaci
+window 14: removed 1.5 km out and back at Custonaci
+window 17: removed 0.6 km out and back at Mazara del Vallo
+window 19: removed 0.1 km out and back at Sciacca
+window 20: removed 1.1 km out and back at Porto Empedocle
+window 20: removed 1.1 km out and back at Porto Empedocle
+window 20: removed 1.1 km out and back at Porto Empedocle
+window 20: removed 1.1 km out and back at Porto Empedocle
+window 23: removed 0.3 km out and back at Gela
+window 23: removed 0.3 km out and back at Gela
+window 23: removed 0.3 km out and back at Gela
+window 23: removed 0.3 km out and back at Gela
+window 26: removed 0.2 km out and back at Pozzallo
+window 26: removed 0.2 km out and back at Pozzallo
+window 26: removed 0.2 km out and back at Pozzallo
+window 26: removed 0.2 km out and back at Pozzallo
+window 28: removed 0.5 km out and back at Marzamemi
+window 28: removed 0.5 km out and back at Marzamemi
+window 28: removed 0.5 km out and back at Marzamemi
+window 28: removed 0.5 km out and back at Marzamemi
+window 28: removed 0.5 km out and back at Marzamemi
+window 33: removed 2.5 km out and back at Acireale
+window 34: removed 0.4 km out and back at Giardini-Naxos
+window 34: removed 0.4 km out and back at Giardini-Naxos
+window 34: removed 0.4 km out and back at Giardini-Naxos
+window 34: removed 0.4 km out and back at Giardini-Naxos
+window 34: removed 0.4 km out and back at Giardini-Naxos
+window 35: removed 0.7 km out and back at Letojanni
+window 35: removed 0.7 km out and back at Letojanni
+window 35: removed 0.7 km out and back at Letojanni
+window 35: removed 0.7 km out and back at Letojanni
+window 35: removed 0.7 km out and back at Letojanni
+standard                1082.4 km   14.6 h  1km 42%  ferries 0  stops 208
+coastal_paved_land      1143.9 km   20.7 h  1km 79%  ferries 0  stops 288
+coastal_paved_ferry     1171.5 km   23.9 h  1km 79%  ferries 1  stops 280
+coastal_gravel_land     1141.9 km   21.4 h  1km 80%  ferries 0  stops 287
+coastal_gravel_ferry    1169.5 km   24.6 h  1km 80%  ferries 1  stops 279
+exploration             1145.9 km   29.4 h  1km 83%  ferries 0  stops -
+windows failed: []
+wrote outputs/sicily/map.html (4285 KB)
+wrote site/data/sicily.json (1529 KB)
