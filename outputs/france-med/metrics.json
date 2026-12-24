@@ -1,0 +1,356 @@
+{
+ "standard": {
+  "variant": "standard",
+  "length_km": 801.8,
+  "riding_time_h": 11.58,
+  "average_speed_kmh": 69.2,
+  "shoreline_coverage": {
+   "within_500m": 0.24,
+   "within_1km": 0.344,
+   "shore_points": 9136
+  },
+  "km_unpaved": 0.0,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 801.8
+  },
+  "stops": 134
+ },
+ "coastal_paved_land": {
+  "variant": "coastal_paved_land",
+  "length_km": 911.4,
+  "riding_time_h": 15.85,
+  "average_speed_kmh": 57.5,
+  "shoreline_coverage": {
+   "within_500m": 0.392,
+   "within_1km": 0.526,
+   "shore_points": 9136
+  },
+  "km_unpaved": 0.0,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 911.5
+  },
+  "stops": 140
+ },
+ "coastal_paved_ferry": {
+  "variant": "coastal_paved_ferry",
+  "length_km": 893.5,
+  "riding_time_h": 16.08,
+  "average_speed_kmh": 55.6,
+  "shoreline_coverage": {
+   "within_500m": 0.392,
+   "within_1km": 0.526,
+   "shore_points": 9136
+  },
+  "km_unpaved": 0.0,
+  "ferry_crossings": 1,
+  "km_by_access_status": {
+   "public": 893.6
+  },
+  "stops": 139
+ },
+ "coastal_gravel_land": {
+  "variant": "coastal_gravel_land",
+  "length_km": 912.0,
+  "riding_time_h": 15.96,
+  "average_speed_kmh": 57.1,
+  "shoreline_coverage": {
+   "within_500m": 0.395,
+   "within_1km": 0.528,
+   "shore_points": 9136
+  },
+  "km_unpaved": 2.2,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 912.1
+  },
+  "stops": 140,
+  "inland_stretches": [
+   {
+    "km": 85.8,
+    "max_distance_m": 26341,
+    "roads": [
+     "Aigues-Mortes to Port-Saint-Louis-du-Rhône",
+     "Avenue Sadi Carnot",
+     "Avenue de la Camargue",
+     "Boulevard Gambetta",
+     "C 108"
+    ]
+   },
+   {
+    "km": 42.2,
+    "max_distance_m": 12612,
+    "roads": [
+     "Port-la-Nouvelle to Gruissan",
+     "Avenue de Croix Sud",
+     "C 04",
+     "C 115",
+     "C 136"
+    ]
+   },
+   {
+    "km": 24.6,
+    "max_distance_m": 8268,
+    "roads": [
+     "Narbonne-Plage to Valras-Plage",
+     "D 14",
+     "D 37",
+     "D 37E10",
+     "D 37E9"
+    ]
+   },
+   {
+    "km": 17.8,
+    "max_distance_m": 4439,
+    "roads": [
+     "Marseille to Cassis",
+     "Avenue André Zénatti",
+     "Avenue Auguste Favier",
+     "Avenue de Mazargues",
+     "Chemin du Lancier"
+    ]
+   },
+   {
+    "km": 17.3,
+    "max_distance_m": 4210,
+    "roads": [
+     "Frontignan to Palavas-les-Flots",
+     "Avenue René Poitevin",
+     "Avenue de Palavas",
+     "Boulevard des Moures",
+     "Boulevard du Chapitre"
+    ]
+   },
+   {
+    "km": 15.5,
+    "max_distance_m": 5109,
+    "roads": [
+     "Port-Saint-Louis-du-Rhône to Fos-sur-Mer",
+     "D 268",
+     "P 536",
+     "P 537",
+     "P 538"
+    ]
+   },
+   {
+    "km": 14.3,
+    "max_distance_m": 5458,
+    "roads": [
+     "Martigues to Carry-le-Rouet",
+     "Avenue José Nobre",
+     "Avenue Louis Sammut",
+     "Avenue de la Paix",
+     "Chemin des Ferrauds"
+    ]
+   },
+   {
+    "km": 13.2,
+    "max_distance_m": 4267,
+    "roads": [
+     "Valras-Plage to Agde",
+     "Chemin de Portiragnes",
+     "Chemin de la Carrière du Grand Salan",
+     "Chemin des Salancs",
+     "D 19"
+    ]
+   },
+   {
+    "km": 12.3,
+    "max_distance_m": 4157,
+    "roads": [
+     "Leucate to Port-la-Nouvelle",
+     "C 2",
+     "C 3",
+     "Chemin de La Palme à Leucate",
+     "Chemin de la Perrière"
+    ]
+   },
+   {
+    "km": 9.6,
+    "max_distance_m": 3212,
+    "roads": [
+     "Carry-le-Rouet to L'Estaque",
+     "D 5",
+     "D 568"
+    ]
+   },
+   {
+    "km": 6.0,
+    "max_distance_m": 2166,
+    "roads": [
+     "La Ciotat to Bandol",
+     "Avenue Bellevue",
+     "Avenue Dei Reganeu",
+     "C 5",
+     "C 9"
+    ]
+   },
+   {
+    "km": 6.0,
+    "max_distance_m": 2647,
+    "roads": [
+     "Cavalaire-sur-Mer to Saint-Tropez",
+     "Chemin des Abois",
+     "D 93",
+     "Route de l'Escalet"
+    ]
+   },
+   {
+    "km": 5.7,
+    "max_distance_m": 1978,
+    "roads": [
+     "Hyères to Le Lavandou",
+     "D 12",
+     "D 42E",
+     "D 559A",
+     "Rond-Point Ducournau"
+    ]
+   },
+   {
+    "km": 5.6,
+    "max_distance_m": 3696,
+    "roads": [
+     "Valras-Plage to Agde",
+     "Boulevard Georges Pompidou",
+     "Boulevard Maurice Pacull",
+     "Chemin Neuf",
+     "Chemin de Janin"
+    ]
+   },
+   {
+    "km": 5.6,
+    "max_distance_m": 2297,
+    "roads": [
+     "Agde to Marseillan-Plage",
+     "Avenue François Mitterrand",
+     "Avenue de Belle-Isle",
+     "Chemin du Payrollet",
+     "D 612"
+    ]
+   },
+   {
+    "km": 5.4,
+    "max_distance_m": 1801,
+    "roads": [
+     "Canet-en-Roussillon to Le Barcarès",
+     "D 81",
+     "D 90",
+     "Route de Saint-Laurent"
+    ]
+   },
+   {
+    "km": 5.4,
+    "max_distance_m": 4889,
+    "roads": [
+     "Fos-sur-Mer to Martigues",
+     "Avenue Louis Sammut",
+     "Avenue Urdy Milou",
+     "Avenue de la Paix",
+     "Boulevard Maritime"
+    ]
+   },
+   {
+    "km": 5.2,
+    "max_distance_m": 5731,
+    "roads": [
+     "Le Grau-du-Roi to Aigues-Mortes",
+     "Boulevard Intérieur Sud",
+     "D 979",
+     "Rue Louis Blanc",
+     "Rue Théaulon"
+    ]
+   },
+   {
+    "km": 4.7,
+    "max_distance_m": 2678,
+    "roads": [
+     "Toulon to Hyères",
+     "Boulevard Jules Arpinetti",
+     "D 559",
+     "Rond point de l'Europe",
+     "Rond-Point de l'Europe"
+    ]
+   },
+   {
+    "km": 4.6,
+    "max_distance_m": 2449,
+    "roads": [
+     "Gruissan to Narbonne-Plage",
+     "Avenue Ayguades de Pech Rouge",
+     "Boulevard du Bois de l'Étang",
+     "Boulevard du Pech Maynaud",
+     "D 32"
+    ]
+   }
+  ]
+ },
+ "coastal_gravel_ferry": {
+  "variant": "coastal_gravel_ferry",
+  "length_km": 894.1,
+  "riding_time_h": 16.19,
+  "average_speed_kmh": 55.2,
+  "shoreline_coverage": {
+   "within_500m": 0.395,
+   "within_1km": 0.528,
+   "shore_points": 9136
+  },
+  "km_unpaved": 2.4,
+  "ferry_crossings": 1,
+  "km_by_access_status": {
+   "public": 894.2
+  },
+  "stops": 139
+ },
+ "exploration": {
+  "variant": "exploration",
+  "length_km": 951.9,
+  "riding_time_h": 28.75,
+  "average_speed_kmh": 33.1,
+  "shoreline_coverage": {
+   "within_500m": 0.406,
+   "within_1km": 0.553,
+   "shore_points": 9136
+  },
+  "km_unpaved": 126.0,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 826.0,
+   "confirmed": 5.4,
+   "unverified": 120.3
+  }
+ },
+ "settings": {
+  "shore_sample_spacing_m": 100
+ },
+ "windows": {
+  "total": 46,
+  "computed": 46,
+  "failed": []
+ },
+ "benchmark": {
+  "id": "france-med",
+  "name": "France Mediterranean coast: Portbou to Ventimiglia",
+  "start": {
+   "name": "Portbou",
+   "lat": 42.426,
+   "lon": 3.159,
+   "area": "Côte Vermeille",
+   "margin_deg": 0.2
+  },
+  "end": {
+   "name": "Ventimiglia",
+   "lat": 43.791,
+   "lon": 7.607,
+   "area": "Côte d'Azur",
+   "margin_deg": 0.2
+  },
+  "projected_crs": "EPSG:2154",
+  "bbox": {
+   "south": 42.026,
+   "north": 44.190999999999995,
+   "west": 2.4059999999999997,
+   "east": 8.207
+  }
+ }
+}

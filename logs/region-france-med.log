@@ -1,0 +1,2513 @@
+##### work/france-med/00/out/log.txt
+== window 00: Portbou to Cerbère
+  [   0.0 s] loaded 17220 ways
+  1 km² of estuaries and tidal water count as sea
+  [   1.6 s] shoreline
+  ferry 928813071: not for motor vehicles
+  ferry Navette: not for motor vehicles
+  [   3.2 s] graph 89662 nodes, 171926 edges
+  [   4.1 s] 22 possible stops
+  [   4.3 s] route standard
+standard                  6.9 km   0.1 h  coverage 500m 88%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   5.9 s] route coastal_paved_land
+coastal_paved_land        6.9 km   0.1 h  coverage 500m 88%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   6.3 s] route coastal_paved_ferry
+coastal_paved_ferry       6.9 km   0.1 h  coverage 500m 88%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [   6.7 s] route coastal_gravel_land
+coastal_gravel_land       6.9 km   0.1 h  coverage 500m 88%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   7.1 s] route coastal_gravel_ferry
+coastal_gravel_ferry      6.9 km   0.1 h  coverage 500m 88%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [   7.3 s] route exploration
+exploration               6.3 km   0.2 h  coverage 500m 88%  1km 100%  unpaved 0.7 km  ferries 0  unverified 0.3 km
+ok: window 00
+	Command being timed: "python engine/build_region.py window regions/france-med/config.json work/france-med 00"
+	User time (seconds): 8.67
+	System time (seconds): 0.23
+	Percent of CPU this job got: 110%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:08.04
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 514804
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 131990
+	Voluntary context switches: 182
+	Involuntary context switches: 238
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 1960
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/france-med/01/out/log.txt
+== window 01: Cerbère to Banyuls-sur-Mer
+  [   0.0 s] loaded 22751 ways
+  7 km² of estuaries and tidal water count as sea
+  [   2.2 s] shoreline
+  ferry 928813071: not for motor vehicles
+  ferry Navette: not for motor vehicles
+  [   4.3 s] graph 112508 nodes, 215599 edges
+  [   5.6 s] 31 possible stops
+  [   5.9 s] route standard
+standard                  9.7 km   0.1 h  coverage 500m 65%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   8.6 s] route coastal_paved_land
+coastal_paved_land        9.7 km   0.2 h  coverage 500m 80%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   9.2 s] route coastal_paved_ferry
+coastal_paved_ferry       9.7 km   0.2 h  coverage 500m 80%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [   9.9 s] route coastal_gravel_land
+coastal_gravel_land       9.7 km   0.2 h  coverage 500m 80%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  10.5 s] route coastal_gravel_ferry
+coastal_gravel_ferry      9.7 km   0.2 h  coverage 500m 80%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  10.8 s] route exploration
+exploration               9.6 km   0.2 h  coverage 500m 78%  1km 100%  unpaved 0.1 km  ferries 0  unverified 0.1 km
+ok: window 01
+	Command being timed: "python engine/build_region.py window regions/france-med/config.json work/france-med 01"
+	User time (seconds): 11.77
+	System time (seconds): 0.24
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:11.77
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 597208
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 155523
+	Voluntary context switches: 115
+	Involuntary context switches: 531
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2320
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/france-med/02/out/log.txt
+== window 02: Banyuls-sur-Mer to Port-Vendres
+  [   0.0 s] loaded 31061 ways
+  8 km² of estuaries and tidal water count as sea
+  [   2.8 s] shoreline
+  ferry 928813071: not for motor vehicles
+  ferry Navette Pass’Port: not for motor vehicles
+  ferry Navette: not for motor vehicles
+  [   6.2 s] graph 146627 nodes, 277745 edges
+  [   8.2 s] 36 possible stops
+  [   8.8 s] route standard
+standard                  7.6 km   0.1 h  coverage 500m 22%  1km 49%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  12.8 s] route coastal_paved_land
+coastal_paved_land        7.6 km   0.1 h  coverage 500m 22%  1km 49%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  14.3 s] route coastal_paved_ferry
+coastal_paved_ferry       7.6 km   0.1 h  coverage 500m 22%  1km 49%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  15.7 s] route coastal_gravel_land
+coastal_gravel_land       7.6 km   0.1 h  coverage 500m 22%  1km 49%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  17.0 s] route coastal_gravel_ferry
+coastal_gravel_ferry      7.6 km   0.1 h  coverage 500m 22%  1km 49%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  17.7 s] route exploration
+exploration               8.1 km   0.2 h  coverage 500m 26%  1km 53%  unpaved 1.2 km  ferries 0  unverified 1.2 km
+ok: window 02
+	Command being timed: "python engine/build_region.py window regions/france-med/config.json work/france-med 02"
+	User time (seconds): 19.29
+	System time (seconds): 0.50
+	Percent of CPU this job got: 104%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:18.94
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 778056
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 217664
+	Voluntary context switches: 140
+	Involuntary context switches: 380
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2136
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/france-med/03/out/log.txt
+== window 03: Port-Vendres to Collioure
+  [   0.0 s] loaded 38273 ways
+  9 km² of estuaries and tidal water count as sea
+  [   2.4 s] shoreline
+  ferry 928813071: not for motor vehicles
+  ferry Navette Pass’Port: not for motor vehicles
+  ferry Navette: not for motor vehicles
+  [   5.9 s] graph 172192 nodes, 324603 edges
+  [   8.1 s] 42 possible stops
+  [   8.7 s] route standard
+standard                  3.1 km   0.1 h  coverage 500m 92%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  11.9 s] route coastal_paved_land
+coastal_paved_land        3.1 km   0.1 h  coverage 500m 92%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  12.5 s] route coastal_paved_ferry
+coastal_paved_ferry       3.1 km   0.1 h  coverage 500m 92%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  13.1 s] route coastal_gravel_land
+coastal_gravel_land       3.1 km   0.1 h  coverage 500m 92%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  13.7 s] route coastal_gravel_ferry
+coastal_gravel_ferry      3.1 km   0.1 h  coverage 500m 92%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  14.2 s] route exploration
+exploration               3.1 km   0.1 h  coverage 500m 92%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 03
+	Command being timed: "python engine/build_region.py window regions/france-med/config.json work/france-med 03"
+	User time (seconds): 15.71
+	System time (seconds): 0.31
+	Percent of CPU this job got: 103%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:15.46
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 841564
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 244886
+	Voluntary context switches: 116
+	Involuntary context switches: 313
+	Swaps: 0
+	File system inputs: 3328
+	File system outputs: 1592
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/france-med/04/out/log.txt
+== window 04: Collioure to Argelès-sur-Mer
+  [   0.0 s] loaded 53943 ways
+  10 km² of estuaries and tidal water count as sea
+  [   3.0 s] shoreline
+  ferry 928813071: not for motor vehicles
+  ferry Navette Pass’Port: not for motor vehicles
+  ferry Navette: not for motor vehicles
+  [   8.6 s] graph 246090 nodes, 459775 edges
+  [  12.2 s] 63 possible stops
+  [  13.3 s] route standard
+standard                  7.0 km   0.1 h  coverage 500m 59%  1km 82%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  18.4 s] route coastal_paved_land
+coastal_paved_land        6.8 km   0.2 h  coverage 500m 75%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  19.6 s] route coastal_paved_ferry
+coastal_paved_ferry       6.8 km   0.2 h  coverage 500m 75%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  20.7 s] route coastal_gravel_land
+coastal_gravel_land       6.8 km   0.2 h  coverage 500m 75%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  21.9 s] route coastal_gravel_ferry
+coastal_gravel_ferry      6.8 km   0.2 h  coverage 500m 75%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  22.7 s] route exploration
+exploration               6.8 km   0.2 h  coverage 500m 75%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 04
+	Command being timed: "python engine/build_region.py window regions/france-med/config.json work/france-med 04"
+	User time (seconds): 24.65
+	System time (seconds): 0.72
+	Percent of CPU this job got: 103%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:24.53
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1156232
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 331820
+	Voluntary context switches: 118
+	Involuntary context switches: 407
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 1968
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/france-med/05/out/log.txt
+== window 05: Argelès-sur-Mer to Saint-Cyprien
+  [   0.0 s] loaded 67723 ways
+  10 km² of estuaries and tidal water count as sea
+  [   3.2 s] shoreline
+  ferry 928813071: not for motor vehicles
+  ferry Navette Pass’Port: not for motor vehicles
+  ferry 1545351781: not for motor vehicles
+  ferry Navette: not for motor vehicles
+  [  10.6 s] graph 307360 nodes, 577373 edges
+  [  15.2 s] 78 possible stops
+  [  16.6 s] route standard
+standard                 11.7 km   0.2 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  22.5 s] route coastal_paved_land
+coastal_paved_land       16.2 km   0.3 h  coverage 500m 23%  1km 83%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  24.2 s] route coastal_paved_ferry
+coastal_paved_ferry      16.2 km   0.3 h  coverage 500m 23%  1km 83%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  25.8 s] route coastal_gravel_land
+coastal_gravel_land      16.2 km   0.3 h  coverage 500m 23%  1km 83%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  27.5 s] route coastal_gravel_ferry
+coastal_gravel_ferry     16.2 km   0.3 h  coverage 500m 23%  1km 83%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  28.8 s] route exploration
+exploration              16.3 km   0.4 h  coverage 500m 30%  1km 90%  unpaved 1.0 km  ferries 0  unverified 1.0 km
+ok: window 05
+	Command being timed: "python engine/build_region.py window regions/france-med/config.json work/france-med 05"
+	User time (seconds): 30.94
+	System time (seconds): 0.81
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:30.90
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1385016
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 398515
+	Voluntary context switches: 126
+	Involuntary context switches: 370
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2640
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/france-med/06/out/log.txt
+== window 06: Saint-Cyprien to Canet-en-Roussillon
+  [   0.0 s] loaded 72346 ways
+  11 km² of estuaries and tidal water count as sea
+  [   1.6 s] shoreline
+  ferry 928813071: not for motor vehicles
+  ferry Navette Pass’Port: not for motor vehicles
+  ferry 1545351781: not for motor vehicles
+  ferry Navette: not for motor vehicles
+  [   8.8 s] graph 327694 nodes, 616849 edges
+  [  13.1 s] 82 possible stops
+  [  14.3 s] route standard
+standard                 12.2 km   0.2 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  19.5 s] route coastal_paved_land
+coastal_paved_land       14.8 km   0.3 h  coverage 500m 91%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  20.8 s] route coastal_paved_ferry
+coastal_paved_ferry      14.8 km   0.3 h  coverage 500m 91%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  22.0 s] route coastal_gravel_land
+coastal_gravel_land      14.8 km   0.3 h  coverage 500m 91%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  23.3 s] route coastal_gravel_ferry
+coastal_gravel_ferry     14.8 km   0.3 h  coverage 500m 91%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  24.2 s] route exploration
+exploration              14.8 km   0.3 h  coverage 500m 91%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 06
+	Command being timed: "python engine/build_region.py window regions/france-med/config.json work/france-med 06"
+	User time (seconds): 26.35
+	System time (seconds): 0.68
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:26.29
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1456712
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 409913
+	Voluntary context switches: 98
+	Involuntary context switches: 406
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2616
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/france-med/07/out/log.txt
+== window 07: Canet-en-Roussillon to Le Barcarès
+  [   0.0 s] loaded 70991 ways
+  70 km² of estuaries and tidal water count as sea
+  [   1.3 s] shoreline
+  ferry 928813071: not for motor vehicles
+  ferry Navette Pass’Port: not for motor vehicles
+  ferry 1545351781: not for motor vehicles
+  ferry Navette: not for motor vehicles
+  [  10.9 s] graph 310826 nodes, 584160 edges
+  [  16.1 s] 80 possible stops
+  [  17.6 s] route standard
+standard                 11.8 km   0.2 h  coverage 500m 9%  1km 47%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  25.7 s] route coastal_paved_land
+coastal_paved_land       12.1 km   0.2 h  coverage 500m 9%  1km 47%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  27.4 s] route coastal_paved_ferry
+coastal_paved_ferry      12.1 km   0.2 h  coverage 500m 9%  1km 47%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  29.0 s] route coastal_gravel_land
+coastal_gravel_land      12.1 km   0.2 h  coverage 500m 9%  1km 47%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  30.7 s] route coastal_gravel_ferry
+coastal_gravel_ferry     12.1 km   0.2 h  coverage 500m 9%  1km 47%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  32.1 s] route exploration
+exploration              12.1 km   0.2 h  coverage 500m 9%  1km 47%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 07
+	Command being timed: "python engine/build_region.py window regions/france-med/config.json work/france-med 07"
+	User time (seconds): 34.67
+	System time (seconds): 0.73
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:34.43
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1386680
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 415947
+	Voluntary context switches: 111
+	Involuntary context switches: 558
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2184
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/france-med/08/out/log.txt
+== window 08: Le Barcarès to Leucate
+  [   0.0 s] loaded 63322 ways
+  88 km² of estuaries and tidal water count as sea
+  [   0.7 s] shoreline
+  ferry Liaison Île de l'Aute: not for motor vehicles
+  ferry Navette Pass’Port: not for motor vehicles
+  ferry 1545351781: not for motor vehicles
+  ferry 1551304279: not for motor vehicles
+  ferry Navette: not for motor vehicles
+  [   9.7 s] graph 289938 nodes, 547717 edges
+  [  14.3 s] 59 possible stops
+  [  15.6 s] route standard
+standard                 16.5 km   0.2 h  coverage 500m 30%  1km 84%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  22.8 s] route coastal_paved_land
+coastal_paved_land       16.1 km   0.2 h  coverage 500m 60%  1km 84%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  24.1 s] route coastal_paved_ferry
+coastal_paved_ferry      16.1 km   0.2 h  coverage 500m 60%  1km 84%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  25.4 s] route coastal_gravel_land
+coastal_gravel_land      16.1 km   0.2 h  coverage 500m 60%  1km 84%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  26.7 s] route coastal_gravel_ferry
+coastal_gravel_ferry     16.1 km   0.2 h  coverage 500m 60%  1km 84%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  27.7 s] route exploration
+exploration              16.1 km   0.2 h  coverage 500m 60%  1km 84%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 08
+	Command being timed: "python engine/build_region.py window regions/france-med/config.json work/france-med 08"
+	User time (seconds): 30.21
+	System time (seconds): 0.62
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:30.13
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1259456
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 360480
+	Voluntary context switches: 140
+	Involuntary context switches: 509
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2312
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/france-med/09/out/log.txt
+== window 09: Leucate to Port-la-Nouvelle
+  [   0.0 s] loaded 49997 ways
+  90 km² of estuaries and tidal water count as sea
+  [   2.3 s] shoreline
+  ferry Liaison Île de l'Aute: not for motor vehicles
+  ferry 1545351781: not for motor vehicles
+  ferry 1551304279: not for motor vehicles
+  [  10.1 s] graph 270696 nodes, 525035 edges
+  [  13.2 s] 48 possible stops
+  [  14.2 s] route standard
+standard                 16.9 km   0.3 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  21.9 s] route coastal_paved_land
+coastal_paved_land       17.6 km   0.4 h  coverage 500m 8%  1km 24%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  23.5 s] route coastal_paved_ferry
+coastal_paved_ferry      17.6 km   0.4 h  coverage 500m 8%  1km 24%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  25.2 s] route coastal_gravel_land
+coastal_gravel_land      17.6 km   0.4 h  coverage 500m 8%  1km 24%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  26.8 s] route coastal_gravel_ferry
+coastal_gravel_ferry     17.6 km   0.4 h  coverage 500m 8%  1km 24%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  27.6 s] route exploration
+exploration              16.0 km   1.1 h  coverage 500m 61%  1km 71%  unpaved 8.1 km  ferries 0  unverified 7.6 km
+ok: window 09
+	Command being timed: "python engine/build_region.py window regions/france-med/config.json work/france-med 09"
+	User time (seconds): 29.93
+	System time (seconds): 0.59
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:29.77
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1266956
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 339205
+	Voluntary context switches: 116
+	Involuntary context switches: 577
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 1984
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/france-med/10/out/log.txt
+== window 10: Port-la-Nouvelle to Gruissan
+  [   0.0 s] loaded 42112 ways
+  57 km² of estuaries and tidal water count as sea
+  [   1.7 s] shoreline
+  ferry Liaison Île de l'Aute: not for motor vehicles
+  ferry 1551304279: not for motor vehicles
+  [   8.5 s] graph 256643 nodes, 504617 edges
+  [  10.9 s] 54 possible stops
+  [  12.0 s] route standard
+standard                 40.6 km   0.5 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  20.0 s] route coastal_paved_land
+coastal_paved_land       42.2 km   0.8 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  22.6 s] route coastal_paved_ferry
+coastal_paved_ferry      42.2 km   0.8 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  24.6 s] route coastal_gravel_land
+coastal_gravel_land      42.2 km   0.8 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  26.6 s] route coastal_gravel_ferry
+coastal_gravel_ferry     42.2 km   0.8 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  30.2 s] route exploration
+exploration              40.8 km   1.4 h  coverage 500m 0%  1km 0%  unpaved 6.4 km  ferries 0  unverified 6.5 km
+ok: window 10
+	Command being timed: "python engine/build_region.py window regions/france-med/config.json work/france-med 10"
+	User time (seconds): 31.38
+	System time (seconds): 1.27
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:31.85
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1967592
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 663198
+	Voluntary context switches: 191
+	Involuntary context switches: 380
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2952
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/france-med/11/out/log.txt
+== window 11: Gruissan to Narbonne-Plage
+  [   0.0 s] loaded 49593 ways
+  57 km² of estuaries and tidal water count as sea
+  [   1.9 s] shoreline
+  ferry Lily Passeur: not for motor vehicles
+  ferry Liaison Île de l'Aute: not for motor vehicles
+  ferry 1551304279: not for motor vehicles
+  [  11.4 s] graph 277357 nodes, 538719 edges
+  [  14.6 s] 55 possible stops
+  [  15.7 s] route standard
+standard                 10.7 km   0.2 h  coverage 500m 28%  1km 55%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  24.5 s] route coastal_paved_land
+coastal_paved_land       10.7 km   0.2 h  coverage 500m 28%  1km 55%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  25.7 s] route coastal_paved_ferry
+coastal_paved_ferry      10.7 km   0.2 h  coverage 500m 28%  1km 55%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  27.0 s] route coastal_gravel_land
+coastal_gravel_land      10.7 km   0.2 h  coverage 500m 28%  1km 55%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  28.2 s] route coastal_gravel_ferry
+coastal_gravel_ferry     10.7 km   0.2 h  coverage 500m 28%  1km 55%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  29.2 s] route exploration
+exploration              10.7 km   0.2 h  coverage 500m 28%  1km 55%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 11
+	Command being timed: "python engine/build_region.py window regions/france-med/config.json work/france-med 11"
+	User time (seconds): 31.18
+	System time (seconds): 0.78
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:31.25
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1273332
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 340913
+	Voluntary context switches: 102
+	Involuntary context switches: 446
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2120
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/france-med/12/out/log.txt
+== window 12: Narbonne-Plage to Valras-Plage
+  [   0.0 s] loaded 59787 ways
+  54 km² of estuaries and tidal water count as sea
+  [   1.6 s] shoreline
+  ferry Lily Passeur: not for motor vehicles
+  ferry Passeur Mimi: not for motor vehicles
+  ferry Passeur Paul: not for motor vehicles
+  ferry Liaison Île de l'Aute: not for motor vehicles
+  ferry 1551304279: not for motor vehicles
+  [   9.8 s] graph 329962 nodes, 641275 edges
+  [  13.2 s] 63 possible stops
+  [  14.4 s] route standard
+standard                 29.5 km   0.5 h  coverage 500m 20%  1km 31%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  20.2 s] route coastal_paved_land
+coastal_paved_land       32.8 km   0.7 h  coverage 500m 46%  1km 56%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  22.1 s] route coastal_paved_ferry
+coastal_paved_ferry      32.8 km   0.7 h  coverage 500m 46%  1km 56%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  23.5 s] route coastal_gravel_land
+coastal_gravel_land      32.8 km   0.7 h  coverage 500m 46%  1km 56%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  24.8 s] route coastal_gravel_ferry
+coastal_gravel_ferry     32.8 km   0.7 h  coverage 500m 46%  1km 56%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  26.4 s] route exploration
+exploration              32.3 km   1.0 h  coverage 500m 46%  1km 56%  unpaved 3.7 km  ferries 0  unverified 4.2 km
+ok: window 12
+	Command being timed: "python engine/build_region.py window regions/france-med/config.json work/france-med 12"
+	User time (seconds): 28.05
+	System time (seconds): 0.56
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:28.14
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1579380
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 434935
+	Voluntary context switches: 80
+	Involuntary context switches: 344
+	Swaps: 0
+	File system inputs: 3328
+	File system outputs: 2776
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/france-med/13/out/log.txt
+== window 13: Valras-Plage to Agde
+  [   0.0 s] loaded 65270 ways
+  27 km² of estuaries and tidal water count as sea
+  [   0.5 s] shoreline
+  ferry Lily Passeur: not for motor vehicles
+  ferry Passeur Mimi: not for motor vehicles
+  ferry Passeur Paul: not for motor vehicles
+  ferry Circuit Touristique: not for motor vehicles
+  [   9.7 s] graph 365531 nodes, 712467 edges
+  [  13.9 s] 72 possible stops
+  [  15.3 s] route standard
+standard                 25.3 km   0.3 h  coverage 500m 0%  1km 7%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  25.9 s] route coastal_paved_land
+coastal_paved_land       26.8 km   0.5 h  coverage 500m 10%  1km 30%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  32.2 s] route coastal_paved_ferry
+coastal_paved_ferry      26.8 km   0.5 h  coverage 500m 10%  1km 30%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  38.5 s] route coastal_gravel_land
+coastal_gravel_land      28.5 km   0.6 h  coverage 500m 17%  1km 34%  unpaved 0.3 km  ferries 0  unverified 0.0 km
+  [  45.0 s] route coastal_gravel_ferry
+coastal_gravel_ferry     28.5 km   0.6 h  coverage 500m 17%  1km 34%  unpaved 0.3 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  46.1 s] route exploration
+exploration              30.2 km   1.0 h  coverage 500m 17%  1km 37%  unpaved 4.1 km  ferries 0  unverified 4.5 km
+ok: window 13
+	Command being timed: "python engine/build_region.py window regions/france-med/config.json work/france-med 13"
+	User time (seconds): 48.00
+	System time (seconds): 0.86
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:48.14
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1533644
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 554453
+	Voluntary context switches: 123
+	Involuntary context switches: 627
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2912
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/france-med/14/out/log.txt
+== window 14: Agde to Marseillan-Plage
+  [   0.0 s] loaded 45518 ways
+  3 km² of estuaries and tidal water count as sea
+  [   0.4 s] shoreline
+  ferry Lily Passeur: not for motor vehicles
+  ferry Passeur Mimi: not for motor vehicles
+  ferry Sète – Tanger Med / طنجة – سيت: motor vehicles, 12 boarding points
+  ferry Sète – Nador: motor vehicles, 12 boarding points
+  ferry Barcelona – Sete: not for motor vehicles
+  ferry Passeur Paul: not for motor vehicles
+  ferry Circuit Touristique: not for motor vehicles
+  ferry 1423965928: not for motor vehicles
+  ferry Alcúdia – Sete: motor vehicles, 12 boarding points
+  [   6.2 s] graph 247379 nodes, 478869 edges
+  [   8.6 s] 51 possible stops
+  [   9.2 s] route standard
+standard                  7.2 km   0.1 h  coverage 500m 6%  1km 10%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  13.5 s] route coastal_paved_land
+coastal_paved_land       14.2 km   0.2 h  coverage 500m 17%  1km 40%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  15.4 s] route coastal_paved_ferry
+coastal_paved_ferry      14.2 km   0.2 h  coverage 500m 17%  1km 40%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  16.7 s] route coastal_gravel_land
+coastal_gravel_land      14.2 km   0.2 h  coverage 500m 17%  1km 40%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  18.2 s] route coastal_gravel_ferry
+coastal_gravel_ferry     14.2 km   0.2 h  coverage 500m 17%  1km 40%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  18.9 s] route exploration
+exploration              14.2 km   0.2 h  coverage 500m 17%  1km 40%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 14
+	Command being timed: "python engine/build_region.py window regions/france-med/config.json work/france-med 14"
+	User time (seconds): 20.42
+	System time (seconds): 0.42
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:20.40
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1068168
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 284730
+	Voluntary context switches: 76
+	Involuntary context switches: 443
+	Swaps: 0
+	File system inputs: 3328
+	File system outputs: 2248
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/france-med/15/out/log.txt
+== window 15: Marseillan-Plage to Sète
+  [   0.0 s] loaded 62288 ways
+  7 km² of estuaries and tidal water count as sea
+  [   0.6 s] shoreline
+  ferry Passeur Mimi: not for motor vehicles
+  ferry Sète – Tanger Med / طنجة – سيت: motor vehicles, 12 boarding points
+  ferry Sète – Nador: motor vehicles, 12 boarding points
+  ferry Barcelona – Sete: not for motor vehicles
+  ferry Passeur Paul: not for motor vehicles
+  ferry Circuit Touristique: not for motor vehicles
+  ferry 1423965928: not for motor vehicles
+  ferry Alcúdia – Sete: motor vehicles, 12 boarding points
+  [   9.0 s] graph 327580 nodes, 631296 edges
+  [  13.1 s] 69 possible stops
+  [  14.3 s] route standard
+standard                 17.4 km   0.3 h  coverage 500m 68%  1km 83%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  20.6 s] route coastal_paved_land
+coastal_paved_land       18.2 km   0.3 h  coverage 500m 91%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  21.7 s] route coastal_paved_ferry
+coastal_paved_ferry      18.2 km   0.3 h  coverage 500m 91%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  22.9 s] route coastal_gravel_land
+coastal_gravel_land      18.2 km   0.3 h  coverage 500m 91%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  24.1 s] route coastal_gravel_ferry
+coastal_gravel_ferry     18.2 km   0.3 h  coverage 500m 91%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  25.1 s] route exploration
+exploration              18.2 km   0.9 h  coverage 500m 91%  1km 100%  unpaved 6.0 km  ferries 0  unverified 6.0 km
+ok: window 15
+	Command being timed: "python engine/build_region.py window regions/france-med/config.json work/france-med 15"
+	User time (seconds): 26.86
+	System time (seconds): 0.55
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:27.08
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1393548
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 409180
+	Voluntary context switches: 109
+	Involuntary context switches: 294
+	Swaps: 0
+	File system inputs: 3328
+	File system outputs: 2264
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/france-med/16/out/log.txt
+== window 16: Sète to Frontignan
+  [   0.0 s] loaded 76949 ways
+  38 km² of estuaries and tidal water count as sea
+  [   0.8 s] shoreline
+  ferry Sète – Tanger Med / طنجة – سيت: motor vehicles, 12 boarding points
+  ferry Sète – Nador: motor vehicles, 12 boarding points
+  ferry Barcelona – Sete: not for motor vehicles
+  ferry Circuit Touristique: not for motor vehicles
+  ferry 1423965928: not for motor vehicles
+  ferry Alcúdia – Sete: motor vehicles, 12 boarding points
+  [  10.2 s] graph 308621 nodes, 572218 edges
+  [  14.9 s] 55 possible stops
+  [  16.3 s] route standard
+standard                  8.4 km   0.1 h  coverage 500m 0%  1km 20%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  22.0 s] route coastal_paved_land
+coastal_paved_land       11.9 km   0.2 h  coverage 500m 23%  1km 54%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  23.5 s] route coastal_paved_ferry
+coastal_paved_ferry      11.9 km   0.2 h  coverage 500m 23%  1km 54%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  24.9 s] route coastal_gravel_land
+coastal_gravel_land      11.9 km   0.2 h  coverage 500m 23%  1km 54%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  26.4 s] route coastal_gravel_ferry
+coastal_gravel_ferry     11.9 km   0.2 h  coverage 500m 23%  1km 54%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  27.5 s] route exploration
+exploration              12.4 km   0.2 h  coverage 500m 38%  1km 78%  unpaved 0.0 km  ferries 0  unverified 0.1 km
+ok: window 16
+	Command being timed: "python engine/build_region.py window regions/france-med/config.json work/france-med 16"
+	User time (seconds): 30.33
+	System time (seconds): 0.69
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:30.27
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1384892
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 424157
+	Voluntary context switches: 174
+	Involuntary context switches: 637
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2256
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/france-med/17/out/log.txt
+== window 17: Frontignan to Palavas-les-Flots
+  [   0.0 s] loaded 101616 ways
+  116 km² of estuaries and tidal water count as sea
+  [   0.9 s] shoreline
+  ferry Sète – Tanger Med / طنجة – سيت: motor vehicles, 12 boarding points
+  ferry Sète – Nador: motor vehicles, 12 boarding points
+  ferry Barcelona – Sete: not for motor vehicles
+  ferry Liaison Carnon Est/Ouest: not for motor vehicles
+  ferry 1423965928: not for motor vehicles
+  ferry Alcúdia – Sete: motor vehicles, 12 boarding points
+  [  13.7 s] graph 417582 nodes, 773692 edges
+  [  21.5 s] 83 possible stops
+  [  23.7 s] route standard
+standard                 23.0 km   0.3 h  coverage 500m 1%  1km 10%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_land: smoothed 1 short detours off the road
+  [  31.5 s] route coastal_paved_land
+coastal_paved_land       27.3 km   0.5 h  coverage 500m 30%  1km 50%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: smoothed 1 short detours off the road
+  [  34.0 s] route coastal_paved_ferry
+coastal_paved_ferry      27.3 km   0.5 h  coverage 500m 30%  1km 50%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: smoothed 1 short detours off the road
+  [  36.6 s] route coastal_gravel_land
+coastal_gravel_land      27.3 km   0.5 h  coverage 500m 30%  1km 50%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: smoothed 1 short detours off the road
+  [  39.2 s] route coastal_gravel_ferry
+coastal_gravel_ferry     27.3 km   0.5 h  coverage 500m 30%  1km 50%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  41.3 s] route exploration
+exploration              29.9 km   1.1 h  coverage 500m 30%  1km 50%  unpaved 6.6 km  ferries 0  unverified 4.2 km
+ok: window 17
+	Command being timed: "python engine/build_region.py window regions/france-med/config.json work/france-med 17"
+	User time (seconds): 43.78
+	System time (seconds): 1.35
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:44.42
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1973980
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 785989
+	Voluntary context switches: 260
+	Involuntary context switches: 545
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2896
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/france-med/18/out/log.txt
+== window 18: Palavas-les-Flots to La Grande-Motte
+  [   0.0 s] loaded 103613 ways
+  115 km² of estuaries and tidal water count as sea
+  [   0.7 s] shoreline
+  ferry Sète – Tanger Med / طنجة – سيت: motor vehicles, 0 boarding points
+  ferry Sète – Nador: motor vehicles, 0 boarding points
+  ferry Barcelona – Sete: not for motor vehicles
+  ferry Liaison Carnon Est/Ouest: not for motor vehicles
+  ferry Alcúdia – Sete: motor vehicles, 0 boarding points
+  [  13.0 s] graph 386515 nodes, 712313 edges
+  [  20.3 s] 86 possible stops
+  [  22.1 s] route standard
+standard                 15.0 km   0.2 h  coverage 500m 48%  1km 89%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  30.4 s] route coastal_paved_land
+coastal_paved_land       14.8 km   0.2 h  coverage 500m 81%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  32.3 s] route coastal_paved_ferry
+coastal_paved_ferry      14.8 km   0.2 h  coverage 500m 81%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  34.1 s] route coastal_gravel_land
+coastal_gravel_land      14.8 km   0.2 h  coverage 500m 81%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  36.1 s] route coastal_gravel_ferry
+coastal_gravel_ferry     14.8 km   0.2 h  coverage 500m 81%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  37.6 s] route exploration
+exploration              14.8 km   0.2 h  coverage 500m 81%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 18
+	Command being timed: "python engine/build_region.py window regions/france-med/config.json work/france-med 18"
+	User time (seconds): 40.18
+	System time (seconds): 0.85
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:40.78
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1851720
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 545412
+	Voluntary context switches: 123
+	Involuntary context switches: 508
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2488
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/france-med/19/out/log.txt
+== window 19: La Grande-Motte to Le Grau-du-Roi
+  [   0.0 s] loaded 61748 ways
+  92 km² of estuaries and tidal water count as sea
+  [   0.4 s] shoreline
+  ferry Liaison Carnon Est/Ouest: not for motor vehicles
+  [   6.6 s] graph 240118 nodes, 446386 edges
+  [  11.0 s] 62 possible stops
+  [  11.8 s] route standard
+standard                  7.8 km   0.1 h  coverage 500m 64%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  15.5 s] route coastal_paved_land
+coastal_paved_land        7.7 km   0.2 h  coverage 500m 73%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  16.4 s] route coastal_paved_ferry
+coastal_paved_ferry       7.7 km   0.2 h  coverage 500m 73%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  17.4 s] route coastal_gravel_land
+coastal_gravel_land       7.7 km   0.2 h  coverage 500m 73%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  18.4 s] route coastal_gravel_ferry
+coastal_gravel_ferry      7.7 km   0.2 h  coverage 500m 73%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  19.1 s] route exploration
+exploration               6.0 km   0.1 h  coverage 500m 82%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 19
+	Command being timed: "python engine/build_region.py window regions/france-med/config.json work/france-med 19"
+	User time (seconds): 21.15
+	System time (seconds): 0.56
+	Percent of CPU this job got: 103%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:20.97
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1145364
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 306853
+	Voluntary context switches: 233
+	Involuntary context switches: 885
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 1976
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/france-med/20/out/log.txt
+== window 20: Le Grau-du-Roi to Aigues-Mortes
+  [   0.0 s] loaded 46338 ways
+  0 km² of estuaries and tidal water count as sea
+  [   0.3 s] shoreline
+  ferry Bac du Sauvage: motor vehicles, 24 boarding points
+  ferry Liaison Carnon Est/Ouest: not for motor vehicles
+  [   6.3 s] graph 206904 nodes, 394584 edges
+  [   9.4 s] 56 possible stops
+  [  10.2 s] route standard
+standard                  6.3 km   0.1 h  coverage 500m 3%  1km 5%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  16.6 s] route coastal_paved_land
+coastal_paved_land        6.3 km   0.1 h  coverage 500m 3%  1km 5%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  20.3 s] route coastal_paved_ferry
+coastal_paved_ferry       6.3 km   0.1 h  coverage 500m 3%  1km 5%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  23.6 s] route coastal_gravel_land
+coastal_gravel_land       6.3 km   0.1 h  coverage 500m 3%  1km 5%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  27.2 s] route coastal_gravel_ferry
+coastal_gravel_ferry      6.3 km   0.1 h  coverage 500m 3%  1km 5%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  27.9 s] route exploration
+exploration               6.3 km   0.1 h  coverage 500m 3%  1km 5%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 20
+	Command being timed: "python engine/build_region.py window regions/france-med/config.json work/france-med 20"
+	User time (seconds): 29.94
+	System time (seconds): 0.44
+	Percent of CPU this job got: 103%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:29.40
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 967360
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 256700
+	Voluntary context switches: 106
+	Involuntary context switches: 687
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 1768
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/france-med/21/out/log.txt
+== window 21: Aigues-Mortes to Port-Saint-Louis-du-Rhône
+  [   0.0 s] loaded 130257 ways
+  142 km² of estuaries and tidal water count as sea
+  [   1.9 s] shoreline
+  ferry Bac du Sauvage: motor vehicles, 24 boarding points
+  ferry Bac de Barcarin: motor vehicles, 24 boarding points
+  [  19.5 s] graph 670328 nodes, 1306198 edges
+  [  27.9 s] 139 possible stops
+  [  32.8 s] route standard
+standard                 93.7 km   1.2 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  64.6 s] route coastal_paved_land
+coastal_paved_land       95.3 km   1.6 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  69.3 s] route coastal_paved_ferry
+coastal_paved_ferry      77.4 km   1.8 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 1  unverified 0.0 km
+  [  89.9 s] route coastal_gravel_land
+coastal_gravel_land      95.3 km   1.6 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  94.7 s] route coastal_gravel_ferry
+coastal_gravel_ferry     77.4 km   1.8 h  coverage 500m 0%  1km 0%  unpaved 0.2 km  ferries 1  unverified 0.0 km
+  [ 103.3 s] route exploration
+exploration             135.0 km   7.9 h  coverage 500m 4%  1km 8%  unpaved 58.2 km  ferries 0  unverified 55.9 km
+ok: window 21
+	Command being timed: "python engine/build_region.py window regions/france-med/config.json work/france-med 21"
+	User time (seconds): 104.25
+	System time (seconds): 3.16
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:47.35
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 4491788
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 1667103
+	Voluntary context switches: 1113
+	Involuntary context switches: 802
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 5232
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/france-med/22/out/log.txt
+== window 22: Port-Saint-Louis-du-Rhône to Fos-sur-Mer
+  [   0.0 s] loaded 40161 ways
+  139 km² of estuaries and tidal water count as sea
+  [   0.7 s] shoreline
+  ferry Bac de Barcarin: motor vehicles, 24 boarding points
+  ferry Navette Maritime: not for motor vehicles
+  [   5.0 s] graph 188905 nodes, 360370 edges
+  [   6.6 s] 20 possible stops
+  [   7.2 s] route standard
+standard                 23.5 km   0.3 h  coverage 500m 2%  1km 7%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  10.2 s] route coastal_paved_land
+coastal_paved_land       28.6 km   0.6 h  coverage 500m 9%  1km 27%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  11.0 s] route coastal_paved_ferry
+coastal_paved_ferry      28.6 km   0.6 h  coverage 500m 9%  1km 27%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  11.9 s] route coastal_gravel_land
+coastal_gravel_land      28.6 km   0.6 h  coverage 500m 9%  1km 27%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  13.0 s] route coastal_gravel_ferry
+coastal_gravel_ferry     28.6 km   0.6 h  coverage 500m 9%  1km 27%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  13.6 s] route exploration
+exploration              28.6 km   0.6 h  coverage 500m 9%  1km 27%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 22
+	Command being timed: "python engine/build_region.py window regions/france-med/config.json work/france-med 22"
+	User time (seconds): 15.13
+	System time (seconds): 0.33
+	Percent of CPU this job got: 104%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:14.86
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 830704
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 230449
+	Voluntary context switches: 155
+	Involuntary context switches: 245
+	Swaps: 0
+	File system inputs: 3328
+	File system outputs: 2368
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/france-med/23/out/log.txt
+== window 23: Fos-sur-Mer to Martigues
+  [   0.0 s] loaded 58785 ways
+  139 km² of estuaries and tidal water count as sea
+  [   1.3 s] shoreline
+  ferry Bac de Barcarin: motor vehicles, 13 boarding points
+  ferry Navette Maritime: not for motor vehicles
+  [   8.6 s] graph 244364 nodes, 458055 edges
+  [  12.2 s] 29 possible stops
+  [  13.4 s] route standard
+standard                 12.5 km   0.1 h  coverage 500m 40%  1km 61%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  33.9 s] route coastal_paved_land
+coastal_paved_land       13.8 km   0.2 h  coverage 500m 51%  1km 78%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  51.0 s] route coastal_paved_ferry
+coastal_paved_ferry      13.8 km   0.2 h  coverage 500m 51%  1km 78%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  67.2 s] route coastal_gravel_land
+coastal_gravel_land      13.8 km   0.2 h  coverage 500m 51%  1km 78%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  83.7 s] route coastal_gravel_ferry
+coastal_gravel_ferry     13.8 km   0.2 h  coverage 500m 51%  1km 78%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  84.6 s] route exploration
+exploration              13.8 km   0.2 h  coverage 500m 51%  1km 78%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 23
+	Command being timed: "python engine/build_region.py window regions/france-med/config.json work/france-med 23"
+	User time (seconds): 86.75
+	System time (seconds): 0.73
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:26.72
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1179512
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 335646
+	Voluntary context switches: 103
+	Involuntary context switches: 784
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2320
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/france-med/24/out/log.txt
+  ferry Navette 1: not for motor vehicles
+  ferry lebateau Frioul If: not for motor vehicles
+  ferry lebateau Frioul If: not for motor vehicles
+  ferry lebateau Frioul If: not for motor vehicles
+  ferry Marseille - Porto Vecchio: motor vehicles, 1 boarding points
+  ferry Marseille - Bastia: motor vehicles, 1 boarding points
+  ferry Navette 2: not for motor vehicles
+  ferry Marseille - Propriano: not for motor vehicles
+  ferry Marseille - L'Île-Rousse: not for motor vehicles
+  ferry Navette Maritime: not for motor vehicles
+  ferry الجزائر - Marseille: not for motor vehicles
+  ferry عنابة - Marseille: not for motor vehicles
+  ferry Marseille - Béjaïa: not for motor vehicles
+  ferry Marseille - Porto Torres: not for motor vehicles
+  ferry Marseille - سكيكدة: not for motor vehicles
+  ferry Marseille - وهران: not for motor vehicles
+  ferry Navette 3: not for motor vehicles
+  ferry Marseille - تونس: motor vehicles, 1 boarding points
+  ferry Marseille - Ajaccio: motor vehicles, 1 boarding points
+  ferry 1054176932: not for motor vehicles
+  ferry Marseille - Tánger Med: motor vehicles, 12 boarding points
+  [   9.1 s] graph 298424 nodes, 561215 edges
+  [  12.9 s] 31 possible stops
+  [  14.1 s] route standard
+standard                 22.3 km   0.2 h  coverage 500m 1%  1km 6%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  28.5 s] route coastal_paved_land
+coastal_paved_land       25.4 km   0.4 h  coverage 500m 43%  1km 46%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  39.8 s] route coastal_paved_ferry
+coastal_paved_ferry      25.4 km   0.4 h  coverage 500m 43%  1km 46%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  51.0 s] route coastal_gravel_land
+coastal_gravel_land      25.4 km   0.4 h  coverage 500m 43%  1km 46%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  62.5 s] route coastal_gravel_ferry
+coastal_gravel_ferry     25.4 km   0.4 h  coverage 500m 43%  1km 46%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  63.8 s] route exploration
+exploration              31.9 km   1.0 h  coverage 500m 71%  1km 96%  unpaved 4.2 km  ferries 0  unverified 4.2 km
+ok: window 24
+	Command being timed: "python engine/build_region.py window regions/france-med/config.json work/france-med 24"
+	User time (seconds): 64.10
+	System time (seconds): 2.35
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:05.71
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1795196
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 1717131
+	Voluntary context switches: 575
+	Involuntary context switches: 700
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2936
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/france-med/25/out/log.txt
+  ferry lebateau Frioul If: not for motor vehicles
+  ferry Ferry Boat: not for motor vehicles
+  ferry lebateau Frioul If: not for motor vehicles
+  ferry Marseille - Porto Vecchio: motor vehicles, 12 boarding points
+  ferry Marseille - Bastia: motor vehicles, 12 boarding points
+  ferry Navette 2: not for motor vehicles
+  ferry Marseille - Propriano: not for motor vehicles
+  ferry Marseille - L'Île-Rousse: not for motor vehicles
+  ferry Navette Maritime: not for motor vehicles
+  ferry الجزائر - Marseille: not for motor vehicles
+  ferry عنابة - Marseille: not for motor vehicles
+  ferry Marseille - Béjaïa: not for motor vehicles
+  ferry Marseille - Porto Torres: not for motor vehicles
+  ferry Marseille - سكيكدة: not for motor vehicles
+  ferry Marseille - وهران: not for motor vehicles
+  ferry Navette 3: not for motor vehicles
+  ferry Marseille - تونس: motor vehicles, 12 boarding points
+  ferry Marseille - Ajaccio: motor vehicles, 12 boarding points
+  ferry Les Trois Calanques: not for motor vehicles
+  ferry 1054176932: not for motor vehicles
+  ferry Marseille - Tánger Med: motor vehicles, 12 boarding points
+  [  15.6 s] graph 483540 nodes, 889565 edges
+  [  22.9 s] 43 possible stops
+  [  24.8 s] route standard
+standard                 19.3 km   0.2 h  coverage 500m 23%  1km 34%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  32.7 s] route coastal_paved_land
+coastal_paved_land       17.5 km   0.3 h  coverage 500m 37%  1km 46%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  38.0 s] route coastal_paved_ferry
+coastal_paved_ferry      17.5 km   0.3 h  coverage 500m 37%  1km 46%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  41.9 s] route coastal_gravel_land
+coastal_gravel_land      17.5 km   0.3 h  coverage 500m 37%  1km 46%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  45.8 s] route coastal_gravel_ferry
+coastal_gravel_ferry     17.5 km   0.3 h  coverage 500m 37%  1km 46%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  48.1 s] route exploration
+exploration              25.8 km   1.5 h  coverage 500m 54%  1km 71%  unpaved 11.0 km  ferries 0  unverified 11.0 km
+ok: window 25
+	Command being timed: "python engine/build_region.py window regions/france-med/config.json work/france-med 25"
+	User time (seconds): 50.29
+	System time (seconds): 1.59
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:51.32
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2381752
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 1013500
+	Voluntary context switches: 463
+	Involuntary context switches: 609
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2648
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/france-med/26/out/log.txt
+  ferry Navette 1: not for motor vehicles
+  ferry lebateau Frioul If: not for motor vehicles
+  ferry lebateau Frioul If: not for motor vehicles
+  ferry Ferry Boat: not for motor vehicles
+  ferry lebateau Frioul If: not for motor vehicles
+  ferry Marseille - Porto Vecchio: motor vehicles, 12 boarding points
+  ferry Marseille - Bastia: motor vehicles, 12 boarding points
+  ferry Navette 2: not for motor vehicles
+  ferry Marseille - Propriano: not for motor vehicles
+  ferry Marseille - L'Île-Rousse: not for motor vehicles
+  ferry الجزائر - Marseille: not for motor vehicles
+  ferry عنابة - Marseille: not for motor vehicles
+  ferry Marseille - Béjaïa: not for motor vehicles
+  ferry Marseille - Porto Torres: not for motor vehicles
+  ferry Marseille - سكيكدة: not for motor vehicles
+  ferry Marseille - وهران: not for motor vehicles
+  ferry Navette 3: not for motor vehicles
+  ferry Marseille - تونس: motor vehicles, 12 boarding points
+  ferry Marseille - Ajaccio: motor vehicles, 12 boarding points
+  ferry 1054176932: not for motor vehicles
+  ferry Marseille - Tánger Med: motor vehicles, 12 boarding points
+  [   9.2 s] graph 264667 nodes, 479877 edges
+  [  12.9 s] 19 possible stops
+  [  13.9 s] route standard
+standard                 10.7 km   0.1 h  coverage 500m 27%  1km 77%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  17.4 s] route coastal_paved_land
+coastal_paved_land       10.9 km   0.2 h  coverage 500m 27%  1km 77%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  18.4 s] route coastal_paved_ferry
+coastal_paved_ferry      10.9 km   0.2 h  coverage 500m 27%  1km 77%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  19.4 s] route coastal_gravel_land
+coastal_gravel_land      10.9 km   0.2 h  coverage 500m 27%  1km 77%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  20.5 s] route coastal_gravel_ferry
+coastal_gravel_ferry     10.9 km   0.2 h  coverage 500m 27%  1km 77%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  21.2 s] route exploration
+exploration              10.9 km   0.2 h  coverage 500m 27%  1km 77%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 26
+	Command being timed: "python engine/build_region.py window regions/france-med/config.json work/france-med 26"
+	User time (seconds): 23.58
+	System time (seconds): 0.61
+	Percent of CPU this job got: 103%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:23.31
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1239092
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 360289
+	Voluntary context switches: 137
+	Involuntary context switches: 408
+	Swaps: 0
+	File system inputs: 3080
+	File system outputs: 2160
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/france-med/27/out/log.txt
+  ferry lebateau Frioul If: not for motor vehicles
+  ferry lebateau Frioul If: not for motor vehicles
+  ferry Ferry Boat: not for motor vehicles
+  ferry lebateau Frioul If: not for motor vehicles
+  ferry Marseille - Porto Vecchio: motor vehicles, 12 boarding points
+  ferry Marseille - Bastia: motor vehicles, 12 boarding points
+  ferry Navette 2: not for motor vehicles
+  ferry Marseille - Propriano: not for motor vehicles
+  ferry Marseille - L'Île-Rousse: not for motor vehicles
+  ferry الجزائر - Marseille: not for motor vehicles
+  ferry عنابة - Marseille: not for motor vehicles
+  ferry Marseille - Béjaïa: not for motor vehicles
+  ferry Marseille - Porto Torres: not for motor vehicles
+  ferry Marseille - سكيكدة: not for motor vehicles
+  ferry Marseille - وهران: not for motor vehicles
+  ferry Navette 3: not for motor vehicles
+  ferry Marseille - تونس: motor vehicles, 12 boarding points
+  ferry Marseille - Ajaccio: motor vehicles, 12 boarding points
+  ferry Les Trois Calanques: not for motor vehicles
+  ferry 1054176932: not for motor vehicles
+  ferry Marseille - Tánger Med: motor vehicles, 12 boarding points
+  [  22.9 s] graph 517676 nodes, 964456 edges
+  [  31.2 s] 54 possible stops
+  [  35.1 s] route standard
+standard                 25.1 km   0.4 h  coverage 500m 1%  1km 5%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  49.5 s] route coastal_paved_land
+coastal_paved_land       30.4 km   0.5 h  coverage 500m 22%  1km 29%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  55.9 s] route coastal_paved_ferry
+coastal_paved_ferry      30.4 km   0.5 h  coverage 500m 22%  1km 29%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  62.2 s] route coastal_gravel_land
+coastal_gravel_land      30.4 km   0.5 h  coverage 500m 22%  1km 29%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  68.6 s] route coastal_gravel_ferry
+coastal_gravel_ferry     30.4 km   0.5 h  coverage 500m 22%  1km 29%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  73.3 s] route exploration
+exploration              30.3 km   0.6 h  coverage 500m 22%  1km 29%  unpaved 1.5 km  ferries 0  unverified 1.6 km
+ok: window 27
+	Command being timed: "python engine/build_region.py window regions/france-med/config.json work/france-med 27"
+	User time (seconds): 74.67
+	System time (seconds): 3.04
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:17.58
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2945060
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 1493058
+	Voluntary context switches: 900
+	Involuntary context switches: 887
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 3768
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/france-med/28/out/log.txt
+  ferry Marseille - Porto Vecchio: motor vehicles, 12 boarding points
+  ferry Marseille - Bastia: motor vehicles, 12 boarding points
+  ferry 176435867: motor vehicles, 13 boarding points
+  ferry Navette 2: not for motor vehicles
+  ferry Marseille - Propriano: not for motor vehicles
+  ferry Marseille - L'Île-Rousse: not for motor vehicles
+  ferry Liaison Le Brusc-Les Embiez: motor vehicles, 24 boarding points
+  ferry Liaison Sanary-Les Embiez: not for motor vehicles
+  ferry Sanary - Porquerolles: not for motor vehicles
+  ferry الجزائر - Marseille: not for motor vehicles
+  ferry عنابة - Marseille: not for motor vehicles
+  ferry Marseille - Béjaïa: not for motor vehicles
+  ferry Marseille - Porto Torres: not for motor vehicles
+  ferry Marseille - سكيكدة: not for motor vehicles
+  ferry Marseille - وهران: not for motor vehicles
+  ferry Navette 3: not for motor vehicles
+  ferry Marseille - تونس: motor vehicles, 12 boarding points
+  ferry Marseille - Ajaccio: motor vehicles, 12 boarding points
+  ferry Les Trois Calanques: not for motor vehicles
+  ferry 1054176932: not for motor vehicles
+  ferry Marseille - Tánger Med: motor vehicles, 12 boarding points
+  [  12.5 s] graph 343712 nodes, 641265 edges
+  [  17.9 s] 38 possible stops
+  [  19.6 s] route standard
+standard                 11.1 km   0.2 h  coverage 500m 4%  1km 18%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  25.3 s] route coastal_paved_land
+coastal_paved_land       14.6 km   0.3 h  coverage 500m 38%  1km 64%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  27.2 s] route coastal_paved_ferry
+coastal_paved_ferry      14.6 km   0.3 h  coverage 500m 38%  1km 64%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  29.2 s] route coastal_gravel_land
+coastal_gravel_land      14.6 km   0.3 h  coverage 500m 38%  1km 64%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  31.1 s] route coastal_gravel_ferry
+coastal_gravel_ferry     14.6 km   0.3 h  coverage 500m 38%  1km 64%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  32.5 s] route exploration
+exploration              14.6 km   0.3 h  coverage 500m 38%  1km 64%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 28
+	Command being timed: "python engine/build_region.py window regions/france-med/config.json work/france-med 28"
+	User time (seconds): 34.95
+	System time (seconds): 0.99
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:35.16
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1542216
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 488665
+	Voluntary context switches: 140
+	Involuntary context switches: 834
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2568
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/france-med/29/out/log.txt
+  ferry Sanary - Porquerolles: not for motor vehicles
+  ferry Ligne 28M: not for motor vehicles
+  ferry Toulon - Alcúdia: motor vehicles, 12 boarding points
+  ferry Les Trois Calanques: not for motor vehicles
+  ferry Ligne 18M: not for motor vehicles
+  ferry Ligne 18M: not for motor vehicles
+  ferry Ligne 18M: not for motor vehicles
+  ferry Ligne 28M: not for motor vehicles
+  ferry Ligne 28M: not for motor vehicles
+  ferry Ligne 28M: not for motor vehicles
+  ferry Ligne 28M: not for motor vehicles
+  ferry Porto Vecchio - Toulon: motor vehicles, 12 boarding points
+  ferry 1054176932: not for motor vehicles
+  ferry Toulon - Porquerolles: not for motor vehicles
+  ferry 1169950336: not for motor vehicles
+  ferry Ligne 8M: not for motor vehicles
+  ferry Ligne 8M: not for motor vehicles
+  ferry Toulon - Porto Torres: motor vehicles, 12 boarding points
+  ferry 1289363333: not for motor vehicles
+  ferry Ligne 18M: not for motor vehicles
+  ferry Ligne 8M: not for motor vehicles
+  [  14.2 s] graph 350407 nodes, 660863 edges
+  [  20.4 s] 41 possible stops
+  [  22.5 s] route standard
+standard                 18.6 km   0.3 h  coverage 500m 38%  1km 53%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  31.4 s] route coastal_paved_land
+coastal_paved_land       19.5 km   0.3 h  coverage 500m 47%  1km 60%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  34.6 s] route coastal_paved_ferry
+coastal_paved_ferry      19.5 km   0.3 h  coverage 500m 47%  1km 60%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  37.8 s] route coastal_gravel_land
+coastal_gravel_land      19.5 km   0.3 h  coverage 500m 47%  1km 60%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  41.0 s] route coastal_gravel_ferry
+coastal_gravel_ferry     19.5 km   0.3 h  coverage 500m 47%  1km 60%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  43.2 s] route exploration
+exploration              20.8 km   0.5 h  coverage 500m 52%  1km 76%  unpaved 2.6 km  ferries 0  unverified 2.0 km
+ok: window 29
+	Command being timed: "python engine/build_region.py window regions/france-med/config.json work/france-med 29"
+	User time (seconds): 45.24
+	System time (seconds): 1.44
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:46.18
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1732912
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 695840
+	Voluntary context switches: 279
+	Involuntary context switches: 544
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2912
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/france-med/30/out/log.txt
+  ferry Ligne 28M: not for motor vehicles
+  ferry Ligne 28M: not for motor vehicles
+  ferry Sanary - Porquerolles: not for motor vehicles
+  ferry Ligne 28M: not for motor vehicles
+  ferry Toulon - Alcúdia: motor vehicles, 12 boarding points
+  ferry Ligne 18M: not for motor vehicles
+  ferry Ligne 18M: not for motor vehicles
+  ferry Ligne 18M: not for motor vehicles
+  ferry Ligne 28M: not for motor vehicles
+  ferry Ligne 28M: not for motor vehicles
+  ferry Ligne 28M: not for motor vehicles
+  ferry Ligne 28M: not for motor vehicles
+  ferry Porto Vecchio - Toulon: motor vehicles, 12 boarding points
+  ferry Toulon - Porquerolles: not for motor vehicles
+  ferry 1169950336: not for motor vehicles
+  ferry Ligne 8M: not for motor vehicles
+  ferry Ligne 8M: not for motor vehicles
+  ferry Toulon - Porto Torres: motor vehicles, 12 boarding points
+  ferry 1289363333: not for motor vehicles
+  ferry Ligne 18M: not for motor vehicles
+  ferry Ligne 8M: not for motor vehicles
+  [  10.2 s] graph 261266 nodes, 493161 edges
+  [  15.2 s] 36 possible stops
+  [  16.6 s] route standard
+standard                  7.1 km   0.1 h  coverage 500m 41%  1km 68%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  21.9 s] route coastal_paved_land
+coastal_paved_land        8.8 km   0.2 h  coverage 500m 85%  1km 97%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  23.4 s] route coastal_paved_ferry
+coastal_paved_ferry       8.8 km   0.2 h  coverage 500m 85%  1km 97%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  24.8 s] route coastal_gravel_land
+coastal_gravel_land       8.8 km   0.2 h  coverage 500m 85%  1km 97%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  26.3 s] route coastal_gravel_ferry
+coastal_gravel_ferry      8.8 km   0.2 h  coverage 500m 85%  1km 97%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  27.4 s] route exploration
+exploration               8.8 km   0.2 h  coverage 500m 85%  1km 97%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 30
+	Command being timed: "python engine/build_region.py window regions/france-med/config.json work/france-med 30"
+	User time (seconds): 29.46
+	System time (seconds): 0.89
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:29.63
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1202844
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 330648
+	Voluntary context switches: 102
+	Involuntary context switches: 340
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2032
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/france-med/31/out/log.txt
+  ferry Ligne 28M: not for motor vehicles
+  ferry Ligne 28M: not for motor vehicles
+  ferry Sanary - Porquerolles: not for motor vehicles
+  ferry Ligne 28M: not for motor vehicles
+  ferry Toulon - Alcúdia: motor vehicles, 12 boarding points
+  ferry Ligne 18M: not for motor vehicles
+  ferry Ligne 18M: not for motor vehicles
+  ferry Ligne 18M: not for motor vehicles
+  ferry Ligne 28M: not for motor vehicles
+  ferry Ligne 28M: not for motor vehicles
+  ferry Ligne 28M: not for motor vehicles
+  ferry Ligne 28M: not for motor vehicles
+  ferry Porto Vecchio - Toulon: motor vehicles, 12 boarding points
+  ferry Toulon - Porquerolles: not for motor vehicles
+  ferry 1169950336: not for motor vehicles
+  ferry Ligne 8M: not for motor vehicles
+  ferry Ligne 8M: not for motor vehicles
+  ferry Toulon - Porto Torres: motor vehicles, 12 boarding points
+  ferry 1289363333: not for motor vehicles
+  ferry Ligne 18M: not for motor vehicles
+  ferry Ligne 8M: not for motor vehicles
+  [  10.6 s] graph 319944 nodes, 602908 edges
+  [  16.0 s] 44 possible stops
+  [  17.5 s] route standard
+standard                 12.2 km   0.1 h  coverage 500m 0%  1km 4%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  25.0 s] route coastal_paved_land
+coastal_paved_land       31.8 km   0.6 h  coverage 500m 34%  1km 56%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  28.8 s] route coastal_paved_ferry
+coastal_paved_ferry      31.8 km   0.6 h  coverage 500m 34%  1km 56%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  33.3 s] route coastal_gravel_land
+coastal_gravel_land      31.8 km   0.6 h  coverage 500m 34%  1km 56%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  37.1 s] route coastal_gravel_ferry
+coastal_gravel_ferry     31.8 km   0.6 h  coverage 500m 34%  1km 56%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  38.9 s] route exploration
+exploration              32.3 km   0.6 h  coverage 500m 34%  1km 56%  unpaved 0.0 km  ferries 0  unverified 0.4 km
+ok: window 31
+	Command being timed: "python engine/build_region.py window regions/france-med/config.json work/france-med 31"
+	User time (seconds): 40.81
+	System time (seconds): 1.03
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:41.05
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1599220
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 536125
+	Voluntary context switches: 262
+	Involuntary context switches: 415
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 3640
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/france-med/32/out/log.txt
+  ferry Ligne 28M: not for motor vehicles
+  ferry Port Hyeres - Port Cros (TLV): not for motor vehicles
+  ferry Toulon - Alcúdia: motor vehicles, 12 boarding points
+  ferry Ligne 18M: not for motor vehicles
+  ferry Ligne 18M: not for motor vehicles
+  ferry Ligne 18M: not for motor vehicles
+  ferry Ligne 28M: not for motor vehicles
+  ferry Ligne 28M: not for motor vehicles
+  ferry Ligne 28M: not for motor vehicles
+  ferry Ligne 28M: not for motor vehicles
+  ferry Porto Vecchio - Toulon: motor vehicles, 12 boarding points
+  ferry La Londe - Porquerolles: not for motor vehicles
+  ferry Toulon - Porquerolles: not for motor vehicles
+  ferry 1169950336: not for motor vehicles
+  ferry Ligne 8M: not for motor vehicles
+  ferry Ligne 8M: not for motor vehicles
+  ferry Toulon - Porto Torres: motor vehicles, 12 boarding points
+  ferry 1289363333: not for motor vehicles
+  ferry Ligne 18M: not for motor vehicles
+  ferry Ligne 8M: not for motor vehicles
+  ferry hyeres-porquerolles: not for motor vehicles
+  [  10.3 s] graph 351051 nodes, 666062 edges
+  [  15.7 s] 51 possible stops
+  [  17.2 s] route standard
+standard                 19.0 km   0.2 h  coverage 500m 0%  1km 1%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  38.7 s] route coastal_paved_land
+coastal_paved_land       29.5 km   0.5 h  coverage 500m 27%  1km 38%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  55.3 s] route coastal_paved_ferry
+coastal_paved_ferry      29.5 km   0.5 h  coverage 500m 27%  1km 38%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  71.0 s] route coastal_gravel_land
+coastal_gravel_land      29.5 km   0.5 h  coverage 500m 27%  1km 38%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  86.9 s] route coastal_gravel_ferry
+coastal_gravel_ferry     29.5 km   0.5 h  coverage 500m 27%  1km 38%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  88.3 s] route exploration
+exploration              29.3 km   0.7 h  coverage 500m 27%  1km 38%  unpaved 1.8 km  ferries 0  unverified 1.8 km
+ok: window 32
+	Command being timed: "python engine/build_region.py window regions/france-med/config.json work/france-med 32"
+	User time (seconds): 89.29
+	System time (seconds): 1.78
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:30.57
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1867572
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 1163741
+	Voluntary context switches: 581
+	Involuntary context switches: 1297
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 3600
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/france-med/33/out/log.txt
+  ferry Ligne 28M: not for motor vehicles
+  ferry Port Hyeres - Port Cros (TLV): not for motor vehicles
+  ferry Seascope: not for motor vehicles
+  ferry Toulon - Alcúdia: motor vehicles, 12 boarding points
+  ferry Ligne 28M: not for motor vehicles
+  ferry Porto Vecchio - Toulon: motor vehicles, 12 boarding points
+  ferry Port de la Favière - Port-Cros: not for motor vehicles
+  ferry La Londe - Porquerolles: not for motor vehicles
+  ferry Toulon - Porquerolles: not for motor vehicles
+  ferry Ligne 8M: not for motor vehicles
+  ferry Toulon - Porto Torres: motor vehicles, 12 boarding points
+  ferry hyeres-porquerolles: not for motor vehicles
+  [   9.4 s] graph 318512 nodes, 613053 edges
+  [  13.7 s] 42 possible stops
+  [  14.2 s] waypoint Giens (5 m from the road)
+  [  15.5 s] route standard
+standard                 41.9 km   0.8 h  coverage 500m 14%  1km 18%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_land: rode the main road instead of town streets in 1 places
+  coastal_paved_land: smoothed 3 short detours off the road
+  [  21.3 s] route coastal_paved_land
+coastal_paved_land       48.1 km   1.0 h  coverage 500m 16%  1km 41%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: rode the main road instead of town streets in 1 places
+  coastal_paved_ferry: smoothed 3 short detours off the road
+  [  23.7 s] route coastal_paved_ferry
+coastal_paved_ferry      48.1 km   1.0 h  coverage 500m 16%  1km 41%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: rode the main road instead of town streets in 1 places
+  coastal_gravel_land: smoothed 3 short detours off the road
+  [  26.1 s] route coastal_gravel_land
+coastal_gravel_land      48.1 km   1.0 h  coverage 500m 16%  1km 41%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: rode the main road instead of town streets in 1 places
+  coastal_gravel_ferry: smoothed 3 short detours off the road
+  [  29.3 s] route coastal_gravel_ferry
+coastal_gravel_ferry     48.1 km   1.0 h  coverage 500m 16%  1km 41%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  31.8 s] route exploration
+exploration              47.9 km   1.3 h  coverage 500m 16%  1km 44%  unpaved 2.9 km  ferries 0  unverified 2.9 km
+ok: window 33
+	Command being timed: "python engine/build_region.py window regions/france-med/config.json work/france-med 33"
+	User time (seconds): 33.37
+	System time (seconds): 0.96
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:33.80
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1623948
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 726352
+	Voluntary context switches: 268
+	Involuntary context switches: 416
+	Swaps: 0
+	File system inputs: 3328
+	File system outputs: 4032
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/france-med/34/out/log.txt
+  ferry Le Lavandou - Île de Port-Cros: not for motor vehicles
+  ferry 55130422: not for motor vehicles
+  ferry 70972797: not for motor vehicles
+  ferry 117384707: not for motor vehicles
+  ferry 117384708: not for motor vehicles
+  ferry 117384710: not for motor vehicles
+  ferry 117384713: not for motor vehicles
+  ferry Marseille - Bastia: motor vehicles, 0 boarding points
+  ferry Toulon - Bastia: motor vehicles, 0 boarding points
+  ferry Ajaccio - Toulon: motor vehicles, 0 boarding points
+  ferry Île de Port-Cros - Île du Levant (TLVTVM): not for motor vehicles
+  ferry Le Lavandou - Île du Levant: not for motor vehicles
+  ferry Sanary - Porquerolles: not for motor vehicles
+  ferry Port Hyeres - Port Cros (TLV): not for motor vehicles
+  ferry Seascope: not for motor vehicles
+  ferry 625335160: not for motor vehicles
+  ferry 625335162: not for motor vehicles
+  ferry Port de la Favière - Port-Cros: not for motor vehicles
+  ferry La Londe - Porquerolles: not for motor vehicles
+  ferry Toulon - Porquerolles: not for motor vehicles
+  ferry hyeres-porquerolles: not for motor vehicles
+  [   6.7 s] graph 223780 nodes, 440206 edges
+  [   8.9 s] 42 possible stops
+  [   9.5 s] route standard
+standard                 19.3 km   0.3 h  coverage 500m 73%  1km 98%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  13.6 s] route coastal_paved_land
+coastal_paved_land       19.3 km   0.3 h  coverage 500m 73%  1km 99%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  14.4 s] route coastal_paved_ferry
+coastal_paved_ferry      19.3 km   0.3 h  coverage 500m 73%  1km 99%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  15.2 s] route coastal_gravel_land
+coastal_gravel_land      19.3 km   0.3 h  coverage 500m 73%  1km 99%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  16.0 s] route coastal_gravel_ferry
+coastal_gravel_ferry     19.3 km   0.3 h  coverage 500m 73%  1km 99%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  16.5 s] route exploration
+exploration              19.3 km   0.3 h  coverage 500m 73%  1km 99%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 34
+	Command being timed: "python engine/build_region.py window regions/france-med/config.json work/france-med 34"
+	User time (seconds): 18.10
+	System time (seconds): 0.36
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:17.95
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 994152
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 263974
+	Voluntary context switches: 77
+	Involuntary context switches: 379
+	Swaps: 0
+	File system inputs: 3328
+	File system outputs: 2560
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/france-med/35/out/log.txt
+== window 35: Cavalaire-sur-Mer to Saint-Tropez
+  [   0.0 s] loaded 42761 ways
+  1 km² of estuaries and tidal water count as sea
+  [   1.7 s] shoreline
+  ferry Le Lavandou - Île de Port-Cros: not for motor vehicles
+  ferry 70972797: not for motor vehicles
+  ferry 117384707: not for motor vehicles
+  ferry 117384708: not for motor vehicles
+  ferry 117384710: not for motor vehicles
+  ferry 117384713: not for motor vehicles
+  ferry Île de Port-Cros - Île du Levant (TLVTVM): not for motor vehicles
+  ferry Le Lavandou - Île du Levant: not for motor vehicles
+  ferry Port Hyeres - Port Cros (TLV): not for motor vehicles
+  ferry Seascope: not for motor vehicles
+  ferry 625335160: not for motor vehicles
+  ferry 625335162: not for motor vehicles
+  ferry Port de la Favière - Port-Cros: not for motor vehicles
+  ferry Saint-Raphaël - Calvi: not for motor vehicles
+  [   6.8 s] graph 253847 nodes, 489364 edges
+  [   9.4 s] 42 possible stops
+  [  10.7 s] route standard
+standard                 17.7 km   0.3 h  coverage 500m 8%  1km 13%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  16.3 s] route coastal_paved_land
+coastal_paved_land       26.3 km   0.5 h  coverage 500m 14%  1km 29%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  18.0 s] route coastal_paved_ferry
+coastal_paved_ferry      26.3 km   0.5 h  coverage 500m 14%  1km 29%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  19.6 s] route coastal_gravel_land
+coastal_gravel_land      25.2 km   0.5 h  coverage 500m 18%  1km 32%  unpaved 1.9 km  ferries 0  unverified 0.0 km
+  [  21.3 s] route coastal_gravel_ferry
+coastal_gravel_ferry     25.2 km   0.5 h  coverage 500m 18%  1km 32%  unpaved 1.9 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  23.1 s] route exploration
+exploration              23.0 km   0.9 h  coverage 500m 19%  1km 32%  unpaved 5.4 km  ferries 0  unverified 4.5 km
+ok: window 35
+	Command being timed: "python engine/build_region.py window regions/france-med/config.json work/france-med 35"
+	User time (seconds): 24.40
+	System time (seconds): 0.54
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:24.61
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1331944
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 355005
+	Voluntary context switches: 116
+	Involuntary context switches: 312
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2552
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/france-med/36/out/log.txt
+== window 36: Saint-Tropez to Sainte-Maxime
+  [   0.0 s] loaded 38277 ways
+  2 km² of estuaries and tidal water count as sea
+  [   1.9 s] shoreline
+  ferry 70972797: not for motor vehicles
+  ferry 117384707: not for motor vehicles
+  ferry 117384708: not for motor vehicles
+  ferry 117384710: not for motor vehicles
+  ferry 117384713: not for motor vehicles
+  ferry 625335160: not for motor vehicles
+  ferry 625335162: not for motor vehicles
+  ferry Saint-Raphaël - Calvi: not for motor vehicles
+  [   8.0 s] graph 227003 nodes, 435817 edges
+  [  11.4 s] 39 possible stops
+  [  12.4 s] route standard
+standard                 13.9 km   0.2 h  coverage 500m 87%  1km 98%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  19.2 s] route coastal_paved_land
+coastal_paved_land       13.9 km   0.2 h  coverage 500m 87%  1km 98%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  20.7 s] route coastal_paved_ferry
+coastal_paved_ferry      13.9 km   0.2 h  coverage 500m 87%  1km 98%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  21.9 s] route coastal_gravel_land
+coastal_gravel_land      13.9 km   0.2 h  coverage 500m 87%  1km 98%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  23.0 s] route coastal_gravel_ferry
+coastal_gravel_ferry     13.9 km   0.2 h  coverage 500m 87%  1km 98%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  23.8 s] route exploration
+exploration              13.9 km   0.2 h  coverage 500m 87%  1km 98%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 36
+	Command being timed: "python engine/build_region.py window regions/france-med/config.json work/france-med 36"
+	User time (seconds): 25.79
+	System time (seconds): 0.54
+	Percent of CPU this job got: 103%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:25.56
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1002788
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 285280
+	Voluntary context switches: 201
+	Involuntary context switches: 414
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2288
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/france-med/37/out/log.txt
+== window 37: Sainte-Maxime to Saint-Raphaël
+  [   0.0 s] loaded 62112 ways
+  2 km² of estuaries and tidal water count as sea
+  [   4.7 s] shoreline
+  ferry Bac du Golf (usage privé): not for motor vehicles
+  ferry 70972797: not for motor vehicles
+  ferry 117384707: not for motor vehicles
+  ferry 117384708: not for motor vehicles
+  ferry 117384710: not for motor vehicles
+  ferry 117384713: not for motor vehicles
+  ferry 625335160: not for motor vehicles
+  ferry 625335162: not for motor vehicles
+  ferry Saint-Raphaël - Calvi: not for motor vehicles
+  [  15.8 s] graph 374917 nodes, 722938 edges
+  [  21.9 s] 74 possible stops
+  [  24.0 s] route standard
+standard                 24.3 km   0.3 h  coverage 500m 89%  1km 95%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  32.8 s] route coastal_paved_land
+coastal_paved_land       24.4 km   0.4 h  coverage 500m 94%  1km 99%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  35.1 s] route coastal_paved_ferry
+coastal_paved_ferry      24.4 km   0.4 h  coverage 500m 94%  1km 99%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  37.4 s] route coastal_gravel_land
+coastal_gravel_land      24.4 km   0.4 h  coverage 500m 94%  1km 99%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  39.8 s] route coastal_gravel_ferry
+coastal_gravel_ferry     24.4 km   0.4 h  coverage 500m 94%  1km 99%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  41.4 s] route exploration
+exploration              24.5 km   0.4 h  coverage 500m 94%  1km 99%  unpaved 0.5 km  ferries 0  unverified 0.5 km
+ok: window 37
+	Command being timed: "python engine/build_region.py window regions/france-med/config.json work/france-med 37"
+	User time (seconds): 43.78
+	System time (seconds): 1.13
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:44.00
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1643872
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 659055
+	Voluntary context switches: 272
+	Involuntary context switches: 621
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 3096
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/france-med/38/out/log.txt
+  ferry Juan les Pins - Golfe-Juan - Île Sainte-Marguerite: not for motor vehicles
+  ferry 24222821: not for motor vehicles
+  ferry Bac du Golf (usage privé): not for motor vehicles
+  ferry Cannes-Îles de Lerins: not for motor vehicles
+  ferry 70972797: not for motor vehicles
+  ferry 117384707: not for motor vehicles
+  ferry 117384708: not for motor vehicles
+  ferry 117384710: not for motor vehicles
+  ferry 117384713: not for motor vehicles
+  ferry Cannes-Île Saint-Honorat: not for motor vehicles
+  ferry Cannes-Île Sainte-Marguerite: not for motor vehicles
+  ferry Cannes-Île Sainte-Marguerite: not for motor vehicles
+  ferry 239441378: not for motor vehicles
+  ferry 239441379: not for motor vehicles
+  ferry 625335160: not for motor vehicles
+  ferry 625335162: not for motor vehicles
+  ferry Saint-Raphaël - Calvi: not for motor vehicles
+  [  16.9 s] graph 427418 nodes, 805181 edges
+  [  24.6 s] 76 possible stops
+  [  27.4 s] route standard
+standard                 29.6 km   0.4 h  coverage 500m 93%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_land: smoothed 1 short detours off the road
+  [  35.9 s] route coastal_paved_land
+coastal_paved_land       29.0 km   0.4 h  coverage 500m 93%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: smoothed 1 short detours off the road
+  [  38.6 s] route coastal_paved_ferry
+coastal_paved_ferry      29.0 km   0.4 h  coverage 500m 93%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: smoothed 1 short detours off the road
+  [  41.2 s] route coastal_gravel_land
+coastal_gravel_land      29.0 km   0.4 h  coverage 500m 93%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: smoothed 1 short detours off the road
+  [  43.8 s] route coastal_gravel_ferry
+coastal_gravel_ferry     29.0 km   0.4 h  coverage 500m 93%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  45.5 s] route exploration
+exploration              29.3 km   0.4 h  coverage 500m 92%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 38
+	Command being timed: "python engine/build_region.py window regions/france-med/config.json work/france-med 38"
+	User time (seconds): 48.08
+	System time (seconds): 1.07
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:48.47
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2167012
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 716314
+	Voluntary context switches: 224
+	Involuntary context switches: 546
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 3488
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/france-med/39/out/log.txt
+== window 39: Théoule-sur-Mer to Cannes
+  [   0.0 s] loaded 85480 ways
+  2 km² of estuaries and tidal water count as sea
+  [   3.9 s] shoreline
+  ferry 24222813: not for motor vehicles
+  ferry Juan les Pins - Golfe-Juan - Île Sainte-Marguerite: not for motor vehicles
+  ferry 24222821: not for motor vehicles
+  ferry Bac du Golf (usage privé): not for motor vehicles
+  ferry Cannes-Îles de Lerins: not for motor vehicles
+  ferry 70972797: not for motor vehicles
+  ferry Cannes-Île Saint-Honorat: not for motor vehicles
+  ferry Cannes-Île Sainte-Marguerite: not for motor vehicles
+  ferry Cannes-Île Sainte-Marguerite: not for motor vehicles
+  ferry 239441378: not for motor vehicles
+  ferry 239441379: not for motor vehicles
+  ferry 625335160: not for motor vehicles
+  ferry Saint-Raphaël - Calvi: not for motor vehicles
+  [  14.5 s] graph 349969 nodes, 648140 edges
+  [  22.0 s] 69 possible stops
+  [  23.8 s] route standard
+standard                 10.1 km   0.1 h  coverage 500m 99%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  30.9 s] route coastal_paved_land
+coastal_paved_land       10.1 km   0.1 h  coverage 500m 99%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  33.0 s] route coastal_paved_ferry
+coastal_paved_ferry      10.1 km   0.1 h  coverage 500m 99%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  35.0 s] route coastal_gravel_land
+coastal_gravel_land      10.1 km   0.1 h  coverage 500m 99%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  37.0 s] route coastal_gravel_ferry
+coastal_gravel_ferry     10.1 km   0.1 h  coverage 500m 99%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  38.5 s] route exploration
+exploration              10.1 km   0.1 h  coverage 500m 99%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 39
+	Command being timed: "python engine/build_region.py window regions/france-med/config.json work/france-med 39"
+	User time (seconds): 40.91
+	System time (seconds): 1.15
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:41.51
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1739460
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 492691
+	Voluntary context switches: 197
+	Involuntary context switches: 621
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2312
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/france-med/40/out/log.txt
+  [   4.7 s] shoreline
+  ferry 24222813: not for motor vehicles
+  ferry Juan les Pins - Golfe-Juan - Île Sainte-Marguerite: not for motor vehicles
+  ferry 24222821: not for motor vehicles
+  ferry Bac du Golf (usage privé): not for motor vehicles
+  ferry Cannes-Îles de Lerins: not for motor vehicles
+  ferry Nice - Bastia: motor vehicles, 12 boarding points
+  ferry Nice - L'Île-Rousse: motor vehicles, 12 boarding points
+  ferry Cannes-Île Saint-Honorat: not for motor vehicles
+  ferry Cannes-Île Sainte-Marguerite: not for motor vehicles
+  ferry Lou Passagin: not for motor vehicles
+  ferry Cannes-Île Sainte-Marguerite: not for motor vehicles
+  ferry 239441378: not for motor vehicles
+  ferry 239441379: not for motor vehicles
+  ferry Nice - Ajaccio: motor vehicles, 9 boarding points
+  ferry 625335160: not for motor vehicles
+  ferry Nizza - Porto Vecchio: motor vehicles, 12 boarding points
+  [  16.4 s] graph 370201 nodes, 683504 edges
+  [  24.0 s] 67 possible stops
+  [  26.1 s] route standard
+standard                 11.4 km   0.1 h  coverage 500m 30%  1km 49%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_land: took in a stretch by the sea near (43.549091600000004, 7.122944599999999) (+6.2 km, 6.2 km more by the sea)
+  [  35.7 s] route coastal_paved_land
+coastal_paved_land       17.9 km   0.3 h  coverage 500m 76%  1km 97%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: took in a stretch by the sea near (43.549091600000004, 7.122944599999999) (+6.2 km, 6.2 km more by the sea)
+  [  38.6 s] route coastal_paved_ferry
+coastal_paved_ferry      17.9 km   0.3 h  coverage 500m 76%  1km 97%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: took in a stretch by the sea near (43.549091600000004, 7.122944599999999) (+6.2 km, 6.2 km more by the sea)
+  [  41.4 s] route coastal_gravel_land
+coastal_gravel_land      17.9 km   0.3 h  coverage 500m 76%  1km 97%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: took in a stretch by the sea near (43.549091600000004, 7.122944599999999) (+6.2 km, 6.2 km more by the sea)
+  [  44.3 s] route coastal_gravel_ferry
+coastal_gravel_ferry     17.9 km   0.3 h  coverage 500m 76%  1km 97%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  45.9 s] route exploration
+exploration              11.7 km   0.2 h  coverage 500m 46%  1km 60%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 40
+	Command being timed: "python engine/build_region.py window regions/france-med/config.json work/france-med 40"
+	User time (seconds): 48.35
+	System time (seconds): 1.20
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:49.10
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1859016
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 594633
+	Voluntary context switches: 177
+	Involuntary context switches: 555
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2688
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/france-med/41/out/log.txt
+== window 41: Antibes to Nice
+  [   0.0 s] loaded 104675 ways
+  116 km² of estuaries and tidal water count as sea
+  [   5.3 s] shoreline
+  ferry 24222813: not for motor vehicles
+  ferry Juan les Pins - Golfe-Juan - Île Sainte-Marguerite: not for motor vehicles
+  ferry 24222821: not for motor vehicles
+  ferry Bac du Golf (usage privé): not for motor vehicles
+  ferry Cannes-Îles de Lerins: not for motor vehicles
+  ferry Bateau Bus: not for motor vehicles
+  ferry Nice - Bastia: motor vehicles, 12 boarding points
+  ferry Nice - L'Île-Rousse: motor vehicles, 12 boarding points
+  ferry Cannes-Île Saint-Honorat: not for motor vehicles
+  ferry Cannes-Île Sainte-Marguerite: not for motor vehicles
+  ferry Lou Passagin: not for motor vehicles
+  ferry Cannes-Île Sainte-Marguerite: not for motor vehicles
+  ferry 239441378: not for motor vehicles
+  ferry 239441379: not for motor vehicles
+  ferry Nice - Ajaccio: motor vehicles, 9 boarding points
+  ferry 625335160: not for motor vehicles
+  ferry Nizza - Porto Vecchio: motor vehicles, 12 boarding points
+  [  18.5 s] graph 435316 nodes, 805992 edges
+  [  28.3 s] 107 possible stops
+  [  31.4 s] route standard
+standard                 21.6 km   0.3 h  coverage 500m 42%  1km 72%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  42.5 s] route coastal_paved_land
+coastal_paved_land       20.6 km   0.3 h  coverage 500m 71%  1km 83%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  45.9 s] route coastal_paved_ferry
+coastal_paved_ferry      20.6 km   0.3 h  coverage 500m 71%  1km 83%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  50.3 s] route coastal_gravel_land
+coastal_gravel_land      20.6 km   0.3 h  coverage 500m 71%  1km 83%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  53.6 s] route coastal_gravel_ferry
+coastal_gravel_ferry     20.6 km   0.3 h  coverage 500m 71%  1km 83%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  56.3 s] route exploration
+exploration              20.6 km   0.3 h  coverage 500m 71%  1km 83%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 41
+	Command being timed: "python engine/build_region.py window regions/france-med/config.json work/france-med 41"
+	User time (seconds): 58.85
+	System time (seconds): 1.62
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:59.72
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2278468
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 758030
+	Voluntary context switches: 315
+	Involuntary context switches: 626
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 3008
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/france-med/42/out/log.txt
+== window 42: Nice to Villefranche-sur-Mer
+  [   0.0 s] loaded 71682 ways
+  118 km² of estuaries and tidal water count as sea
+  [   2.4 s] shoreline
+  ferry Juan les Pins - Golfe-Juan - Île Sainte-Marguerite: not for motor vehicles
+  ferry 24222821: not for motor vehicles
+  ferry Bateau Bus: not for motor vehicles
+  ferry Nice - Bastia: motor vehicles, 12 boarding points
+  ferry Nice - L'Île-Rousse: motor vehicles, 12 boarding points
+  ferry Lou Passagin: not for motor vehicles
+  ferry 239441378: not for motor vehicles
+  ferry 239441379: not for motor vehicles
+  ferry Nice - Ajaccio: motor vehicles, 9 boarding points
+  ferry Nizza - Porto Vecchio: motor vehicles, 12 boarding points
+  [   9.0 s] graph 307772 nodes, 571400 edges
+  [  13.7 s] 68 possible stops
+  [  14.7 s] route standard
+standard                  7.1 km   0.1 h  coverage 500m 85%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  20.7 s] route coastal_paved_land
+coastal_paved_land        7.6 km   0.1 h  coverage 500m 100%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  21.8 s] route coastal_paved_ferry
+coastal_paved_ferry       7.6 km   0.1 h  coverage 500m 100%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  22.9 s] route coastal_gravel_land
+coastal_gravel_land       7.6 km   0.1 h  coverage 500m 100%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  23.9 s] route coastal_gravel_ferry
+coastal_gravel_ferry      7.6 km   0.1 h  coverage 500m 100%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  24.7 s] route exploration
+exploration               7.6 km   0.1 h  coverage 500m 100%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 42
+	Command being timed: "python engine/build_region.py window regions/france-med/config.json work/france-med 42"
+	User time (seconds): 26.58
+	System time (seconds): 0.59
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:26.55
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1444852
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 442567
+	Voluntary context switches: 127
+	Involuntary context switches: 347
+	Swaps: 0
+	File system inputs: 3328
+	File system outputs: 2216
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/france-med/43/out/log.txt
+== window 43: Villefranche-sur-Mer to Monaco
+  [   0.0 s] loaded 67981 ways
+  119 km² of estuaries and tidal water count as sea
+  [   3.0 s] shoreline
+  ferry Juan les Pins - Golfe-Juan - Île Sainte-Marguerite: not for motor vehicles
+  ferry Bateau Bus: not for motor vehicles
+  ferry Nice - Bastia: motor vehicles, 12 boarding points
+  ferry Nice - L'Île-Rousse: motor vehicles, 12 boarding points
+  ferry Lou Passagin: not for motor vehicles
+  ferry Nice - Ajaccio: motor vehicles, 9 boarding points
+  ferry Nizza - Porto Vecchio: motor vehicles, 12 boarding points
+  [  10.9 s] graph 321189 nodes, 601028 edges
+  [  16.4 s] 83 possible stops
+  [  18.0 s] route standard
+standard                 15.0 km   0.2 h  coverage 500m 54%  1km 69%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_land: took in a stretch by the sea near (43.68825790000002, 7.3308876000000005) (+7.4 km, 5.4 km more by the sea)
+  [  26.3 s] route coastal_paved_land
+coastal_paved_land       22.8 km   0.4 h  coverage 500m 90%  1km 97%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: took in a stretch by the sea near (43.68825790000002, 7.3308876000000005) (+7.4 km, 5.4 km more by the sea)
+  [  28.9 s] route coastal_paved_ferry
+coastal_paved_ferry      22.8 km   0.4 h  coverage 500m 90%  1km 97%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: took in a stretch by the sea near (43.68825790000002, 7.3308876000000005) (+7.4 km, 5.4 km more by the sea)
+  [  31.4 s] route coastal_gravel_land
+coastal_gravel_land      22.8 km   0.4 h  coverage 500m 90%  1km 97%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: took in a stretch by the sea near (43.68825790000002, 7.3308876000000005) (+7.4 km, 5.4 km more by the sea)
+  [  33.9 s] route coastal_gravel_ferry
+coastal_gravel_ferry     22.8 km   0.4 h  coverage 500m 90%  1km 97%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  35.1 s] route exploration
+exploration              15.4 km   0.3 h  coverage 500m 62%  1km 69%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 43
+	Command being timed: "python engine/build_region.py window regions/france-med/config.json work/france-med 43"
+	User time (seconds): 37.66
+	System time (seconds): 0.71
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:37.62
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1483364
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 470737
+	Voluntary context switches: 104
+	Involuntary context switches: 436
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 3408
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/france-med/44/out/log.txt
+== window 44: Monaco to Menton
+  [   0.0 s] loaded 42351 ways
+  8 km² of estuaries and tidal water count as sea
+  [   2.0 s] shoreline
+  ferry Bateau Bus: not for motor vehicles
+  ferry Nice - Bastia: motor vehicles, 12 boarding points
+  ferry Nice - L'Île-Rousse: motor vehicles, 12 boarding points
+  ferry Lou Passagin: not for motor vehicles
+  ferry Nice - Ajaccio: motor vehicles, 9 boarding points
+  ferry Nizza - Porto Vecchio: motor vehicles, 12 boarding points
+  [   8.1 s] graph 229997 nodes, 436868 edges
+  [  12.0 s] 65 possible stops
+  [  13.1 s] route standard
+standard                  9.9 km   0.1 h  coverage 500m 72%  1km 87%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  18.5 s] route coastal_paved_land
+coastal_paved_land       10.8 km   0.2 h  coverage 500m 93%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  19.8 s] route coastal_paved_ferry
+coastal_paved_ferry      10.8 km   0.2 h  coverage 500m 93%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  21.0 s] route coastal_gravel_land
+coastal_gravel_land      10.8 km   0.2 h  coverage 500m 93%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  22.3 s] route coastal_gravel_ferry
+coastal_gravel_ferry     10.8 km   0.2 h  coverage 500m 93%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  23.1 s] route exploration
+exploration              10.8 km   0.2 h  coverage 500m 93%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 44
+	Command being timed: "python engine/build_region.py window regions/france-med/config.json work/france-med 44"
+	User time (seconds): 25.30
+	System time (seconds): 0.57
+	Percent of CPU this job got: 103%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:25.10
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1097148
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 302706
+	Voluntary context switches: 101
+	Involuntary context switches: 435
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2344
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/france-med/45/out/log.txt
+== window 45: Menton to Ventimiglia
+  [   0.0 s] loaded 25799 ways
+  8 km² of estuaries and tidal water count as sea
+  [   1.2 s] shoreline
+  ferry Bateau Bus: not for motor vehicles
+  ferry Nice - Bastia: motor vehicles, 0 boarding points
+  ferry Nice - L'Île-Rousse: motor vehicles, 0 boarding points
+  ferry Nizza - Porto Vecchio: motor vehicles, 0 boarding points
+  [   4.6 s] graph 168071 nodes, 321902 edges
+  [   6.7 s] 51 possible stops
+  [   7.6 s] route standard
+standard                 10.3 km   0.1 h  coverage 500m 91%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  10.4 s] route coastal_paved_land
+coastal_paved_land       10.7 km   0.2 h  coverage 500m 100%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  11.0 s] route coastal_paved_ferry
+coastal_paved_ferry      10.7 km   0.2 h  coverage 500m 100%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  11.7 s] route coastal_gravel_land
+coastal_gravel_land      10.7 km   0.2 h  coverage 500m 100%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  12.3 s] route coastal_gravel_ferry
+coastal_gravel_ferry     10.7 km   0.2 h  coverage 500m 100%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  12.8 s] route exploration
+exploration              10.7 km   0.2 h  coverage 500m 100%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 45
+	Command being timed: "python engine/build_region.py window regions/france-med/config.json work/france-med 45"
+	User time (seconds): 14.24
+	System time (seconds): 0.38
+	Percent of CPU this job got: 104%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:14.03
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 790436
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 228324
+	Voluntary context switches: 165
+	Involuntary context switches: 502
+	Swaps: 0
+	File system inputs: 3128
+	File system outputs: 2176
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+window 04: removed 0.4 km out and back at Collioure
+window 06: removed 0.3 km out and back at Saint-Cyprien
+window 07: removed 0.3 km out and back at Canet-en-Roussillon
+window 07: removed 0.3 km out and back at Canet-en-Roussillon
+window 07: removed 0.3 km out and back at Canet-en-Roussillon
+window 07: removed 0.3 km out and back at Canet-en-Roussillon
+window 09: removed 0.2 km out and back at Leucate
+window 09: removed 0.2 km out and back at Leucate
+window 09: removed 0.2 km out and back at Leucate
+window 09: removed 0.2 km out and back at Leucate
+window 09: removed 0.2 km out and back at Leucate
+window 11: removed 1.8 km out and back at Gruissan
+window 13: removed 0.4 km out and back at Valras-Plage
+window 13: removed 0.4 km out and back at Valras-Plage
+window 13: removed 0.8 km out and back at Valras-Plage
+window 13: removed 0.8 km out and back at Valras-Plage
+window 14: removed 0.3 km out and back at Agde
+window 14: removed 0.4 km out and back at Agde
+window 14: removed 0.4 km out and back at Agde
+window 14: removed 0.4 km out and back at Agde
+window 14: removed 0.4 km out and back at Agde
+window 15: removed 0.2 km out and back at Marseillan-Plage
+window 15: removed 0.2 km out and back at Marseillan-Plage
+window 15: removed 0.2 km out and back at Marseillan-Plage
+window 15: removed 0.2 km out and back at Marseillan-Plage
+window 15: removed 0.2 km out and back at Marseillan-Plage
+window 19: removed 0.6 km out and back at La Grande-Motte
+window 22: removed 9.8 km out and back at Port-Saint-Louis-du-Rhône
+window 22: removed 2.5 km out and back at Port-Saint-Louis-du-Rhône
+window 22: removed 0.2 km out and back at Port-Saint-Louis-du-Rhône
+window 22: removed 2.5 km out and back at Port-Saint-Louis-du-Rhône
+window 22: removed 0.2 km out and back at Port-Saint-Louis-du-Rhône
+window 23: removed 0.4 km out and back at Fos-sur-Mer
+window 23: removed 0.3 km out and back at Fos-sur-Mer
+window 23: removed 0.3 km out and back at Fos-sur-Mer
+window 23: removed 0.3 km out and back at Fos-sur-Mer
+window 23: removed 0.3 km out and back at Fos-sur-Mer
+window 24: removed 1.8 km out and back at Martigues
+window 24: removed 0.2 km out and back at Martigues
+window 24: removed 0.2 km out and back at Martigues
+window 24: removed 0.2 km out and back at Martigues
+window 24: removed 0.2 km out and back at Martigues
+window 26: removed 0.5 km out and back at L'Estaque
+window 26: removed 0.5 km out and back at L'Estaque
+window 26: removed 0.5 km out and back at L'Estaque
+window 26: removed 0.5 km out and back at L'Estaque
+window 26: removed 0.5 km out and back at L'Estaque
+window 27: removed 0.7 km out and back at Marseille
+window 28: removed 0.2 km out and back at Cassis
+window 28: removed 0.5 km out and back at Cassis
+window 28: removed 0.5 km out and back at Cassis
+window 28: removed 0.5 km out and back at Cassis
+window 28: removed 0.5 km out and back at Cassis
+window 31: removed 0.1 km out and back at Sanary-sur-Mer
+window 31: removed 0.1 km out and back at Sanary-sur-Mer
+window 31: removed 0.1 km out and back at Sanary-sur-Mer
+window 31: removed 0.1 km out and back at Sanary-sur-Mer
+window 31: removed 0.1 km out and back at Sanary-sur-Mer
+window 37: removed 0.2 km out and back at Sainte-Maxime
+window 37: removed 0.2 km out and back at Sainte-Maxime
+window 37: removed 0.2 km out and back at Sainte-Maxime
+window 37: removed 0.2 km out and back at Sainte-Maxime
+window 37: removed 0.2 km out and back at Sainte-Maxime
+window 43: removed 1.5 km out and back at Villefranche-sur-Mer
+window 43: removed 1.5 km out and back at Villefranche-sur-Mer
+window 43: removed 1.5 km out and back at Villefranche-sur-Mer
+window 43: removed 1.5 km out and back at Villefranche-sur-Mer
+window 43: removed 1.5 km out and back at Villefranche-sur-Mer
+window 44: removed 0.2 km out and back at Monaco
+window 44: removed 0.5 km out and back at Monaco
+window 44: removed 0.5 km out and back at Monaco
+window 44: removed 0.5 km out and back at Monaco
+window 44: removed 0.5 km out and back at Monaco
+standard                 801.8 km   11.6 h  1km 34%  ferries 0  stops 134
+coastal_paved_land       911.4 km   15.8 h  1km 53%  ferries 0  stops 140
+coastal_paved_ferry      893.5 km   16.1 h  1km 53%  ferries 1  stops 139
+coastal_gravel_land      912.0 km   16.0 h  1km 53%  ferries 0  stops 140
+coastal_gravel_ferry     894.1 km   16.2 h  1km 53%  ferries 1  stops 139
+exploration              951.9 km   28.8 h  1km 55%  ferries 0  stops -
+windows failed: []
+wrote outputs/france-med/map.html (7343 KB)
+wrote site/data/france-med.json (1351 KB)

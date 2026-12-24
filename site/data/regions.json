@@ -1,5 +1,14 @@
 [
  {
+  "id": "france-med",
+  "name": "France Mediterranean coast",
+  "file": "france-med.json",
+  "km": 904,
+  "stops": 140,
+  "updated": "2026-12-24",
+  "island": false
+ },
+ {
   "id": "portugal",
   "name": "Portugal",
   "file": "portugal.json",

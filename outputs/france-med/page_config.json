@@ -1,0 +1,25 @@
+{
+ "id": "france-med",
+ "name": "France Mediterranean coast: Portbou to Ventimiglia",
+ "start": {
+  "name": "Portbou",
+  "lat": 42.426,
+  "lon": 3.159,
+  "area": "Côte Vermeille",
+  "margin_deg": 0.2
+ },
+ "end": {
+  "name": "Ventimiglia",
+  "lat": 43.791,
+  "lon": 7.607,
+  "area": "Côte d'Azur",
+  "margin_deg": 0.2
+ },
+ "projected_crs": "EPSG:2154",
+ "bbox": {
+  "south": 42.026,
+  "north": 44.190999999999995,
+  "west": 2.4059999999999997,
+  "east": 8.207
+ }
+}
