@@ -1,5 +1,14 @@
 [
  {
+  "id": "france-atlantic",
+  "name": "France Atlantic and Channel coast",
+  "file": "france-atlantic.json",
+  "km": 3542,
+  "stops": 1830,
+  "updated": "2026-12-24",
+  "island": false
+ },
+ {
   "id": "france-med",
   "name": "France Mediterranean coast",
   "file": "france-med.json",

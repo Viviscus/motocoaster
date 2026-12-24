@@ -1,0 +1,361 @@
+{
+ "standard": {
+  "variant": "standard",
+  "length_km": 2710.5,
+  "riding_time_h": 38.8,
+  "average_speed_kmh": 69.9,
+  "shoreline_coverage": {
+   "within_500m": 0.069,
+   "within_1km": 0.157,
+   "shore_points": 35658
+  },
+  "km_unpaved": 0.2,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 2710.2
+  },
+  "stops": 1547
+ },
+ "coastal_paved_land": {
+  "variant": "coastal_paved_land",
+  "length_km": 3577.6,
+  "riding_time_h": 68.8,
+  "average_speed_kmh": 52.0,
+  "shoreline_coverage": {
+   "within_500m": 0.352,
+   "within_1km": 0.587,
+   "shore_points": 35658
+  },
+  "km_unpaved": 0.2,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 3577.3,
+   "confirmed": 0.2
+  },
+  "stops": 1827
+ },
+ "coastal_paved_ferry": {
+  "variant": "coastal_paved_ferry",
+  "length_km": 3322.9,
+  "riding_time_h": 64.61,
+  "average_speed_kmh": 51.4,
+  "shoreline_coverage": {
+   "within_500m": 0.322,
+   "within_1km": 0.542,
+   "shore_points": 35658
+  },
+  "km_unpaved": 0.2,
+  "ferry_crossings": 1,
+  "km_by_access_status": {
+   "public": 3322.6,
+   "confirmed": 0.2
+  },
+  "stops": 1750
+ },
+ "coastal_gravel_land": {
+  "variant": "coastal_gravel_land",
+  "length_km": 3593.1,
+  "riding_time_h": 69.44,
+  "average_speed_kmh": 51.7,
+  "shoreline_coverage": {
+   "within_500m": 0.355,
+   "within_1km": 0.592,
+   "shore_points": 35658
+  },
+  "km_unpaved": 9.7,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 3591.4,
+   "confirmed": 1.6
+  },
+  "stops": 1830,
+  "inland_stretches": [
+   {
+    "km": 42.5,
+    "max_distance_m": 11368,
+    "roads": [
+     "Lacanau to Hourtin",
+     "Avenue de Maubuisson",
+     "Chemin de Touate",
+     "D 207",
+     "D 3"
+    ]
+   },
+   {
+    "km": 42.2,
+    "max_distance_m": 10915,
+    "roads": [
+     "Marans to L'Aiguillon-sur-Mer",
+     "Chemin Sud du Canal",
+     "D 105",
+     "D 10A",
+     "D 114"
+    ]
+   },
+   {
+    "km": 40.1,
+    "max_distance_m": 7786,
+    "roads": [
+     "Lit-et-Mixe to Mimizan",
+     "Avenue de la Plage",
+     "Avenue du Courant",
+     "D 340",
+     "D 41"
+    ]
+   },
+   {
+    "km": 39.0,
+    "max_distance_m": 10049,
+    "roads": [
+     "Andernos-les-Bains to Lacanau",
+     "Avenue du Docteur Pierre Arnou-Laujeac",
+     "Chemin de la Procession",
+     "Chemin du Mineur",
+     "D 107"
+    ]
+   },
+   {
+    "km": 34.1,
+    "max_distance_m": 15722,
+    "roads": [
+     "Mimizan to Biscarrosse",
+     "Avenue Alphonse Daudet",
+     "Avenue Claude Monet",
+     "D 329",
+     "D 44"
+    ]
+   },
+   {
+    "km": 31.8,
+    "max_distance_m": 7034,
+    "roads": [
+     "Léon to Lit-et-Mixe",
+     "Avenue de l'Océan",
+     "Avenue des Lacs",
+     "Avenue du Marensin",
+     "D 117"
+    ]
+   },
+   {
+    "km": 27.9,
+    "max_distance_m": 21080,
+    "roads": [
+     "Saint-Jean-de-Monts to Bourgneuf-en-Retz",
+     "Boulevard de la Procession Saint-Marc",
+     "C 11",
+     "D 118",
+     "D 21"
+    ]
+   },
+   {
+    "km": 26.6,
+    "max_distance_m": 5776,
+    "roads": [
+     "Guidel to Concarneau",
+     "C 10",
+     "C 12",
+     "C 13",
+     "C 14"
+    ]
+   },
+   {
+    "km": 24.4,
+    "max_distance_m": 7326,
+    "roads": [
+     "Carentan to Grandcamp-Maisy",
+     "D 199A",
+     "D 200",
+     "D 444",
+     "D 613"
+    ]
+   },
+   {
+    "km": 23.6,
+    "max_distance_m": 9500,
+    "roads": [
+     "Hourtin to Vendays-Montalivet",
+     "D 101",
+     "D 101E7",
+     "D 3",
+     "D 4"
+    ]
+   },
+   {
+    "km": 23.6,
+    "max_distance_m": 3990,
+    "roads": [
+     "Soulac-sur-Mer to Royan",
+     "D 1E4",
+     "D 1E6",
+     "D 2",
+     "Passe de la Castillonnaise"
+    ]
+   },
+   {
+    "km": 23.5,
+    "max_distance_m": 21483,
+    "roads": [
+     "La Rochelle to Marans",
+     "Avenue des Cordeliers",
+     "D 107",
+     "D 112",
+     "D 114"
+    ]
+   },
+   {
+    "km": 20.4,
+    "max_distance_m": 3413,
+    "roads": [
+     "Soulac-sur-Mer to Royan",
+     "Chemin de Lynch",
+     "Chemin de Monplaisir",
+     "Chemin du Moulin Rose",
+     "Chemin du Petit Castérà"
+    ]
+   },
+   {
+    "km": 17.9,
+    "max_distance_m": 3944,
+    "roads": [
+     "Le Touquet-Paris-Plage to Boulogne-sur-Mer",
+     "D 119",
+     "D 940",
+     "Rond-Point du Vieux Clairon"
+    ]
+   },
+   {
+    "km": 17.0,
+    "max_distance_m": 7255,
+    "roads": [
+     "Cancale to Pontorson",
+     "C 101",
+     "C 102",
+     "C 109",
+     "C 11"
+    ]
+   },
+   {
+    "km": 15.5,
+    "max_distance_m": 3684,
+    "roads": [
+     "Soulac-sur-Mer to Royan",
+     "Chemin de la Boibelaube",
+     "Chemin de la Parisienne",
+     "D 148",
+     "D 247"
+    ]
+   },
+   {
+    "km": 15.0,
+    "max_distance_m": 3877,
+    "roads": [
+     "Biarritz to Capbreton",
+     "Avenue Georges Clemenceau",
+     "Avenue Jean Lartigau",
+     "CD652",
+     "Chemin de la Bidassoa"
+    ]
+   },
+   {
+    "km": 14.9,
+    "max_distance_m": 5051,
+    "roads": [
+     "Soulac-sur-Mer to Royan",
+     "D 136",
+     "D 255"
+    ]
+   },
+   {
+    "km": 14.7,
+    "max_distance_m": 4583,
+    "roads": [
+     "Le Crotoy to Fort-Mahon-Plage",
+     "D 204",
+     "D 32d",
+     "D 4",
+     "D204"
+    ]
+   },
+   {
+    "km": 14.5,
+    "max_distance_m": 3001,
+    "roads": [
+     "Gravelines to Dunkerque",
+     "Chaussée des Darses",
+     "D 1",
+     "D 625",
+     "Route de l'Ouvrage Ouest"
+    ]
+   }
+  ]
+ },
+ "coastal_gravel_ferry": {
+  "variant": "coastal_gravel_ferry",
+  "length_km": 3337.7,
+  "riding_time_h": 65.23,
+  "average_speed_kmh": 51.2,
+  "shoreline_coverage": {
+   "within_500m": 0.324,
+   "within_1km": 0.547,
+   "shore_points": 35658
+  },
+  "km_unpaved": 9.3,
+  "ferry_crossings": 1,
+  "km_by_access_status": {
+   "public": 3336.0,
+   "confirmed": 1.6
+  },
+  "stops": 1753
+ },
+ "exploration": {
+  "variant": "exploration",
+  "length_km": 3669.8,
+  "riding_time_h": 121.37,
+  "average_speed_kmh": 30.2,
+  "shoreline_coverage": {
+   "within_500m": 0.418,
+   "within_1km": 0.652,
+   "shore_points": 35658
+  },
+  "km_unpaved": 535.9,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 3136.0,
+   "unverified": 528.1,
+   "confirmed": 6.1
+  }
+ },
+ "settings": {
+  "shore_sample_spacing_m": 100
+ },
+ "windows": {
+  "total": 111,
+  "computed": 111,
+  "failed": []
+ },
+ "benchmark": {
+  "id": "france-atlantic",
+  "name": "France Atlantic and Channel coast: Hondarribia to De Panne",
+  "start": {
+   "name": "Hondarribia",
+   "lat": 43.368,
+   "lon": -1.793,
+   "area": "Basque Coast",
+   "margin_deg": 0.2
+  },
+  "end": {
+   "name": "De Panne",
+   "lat": 51.1,
+   "lon": 2.592,
+   "area": "Flemish Coast",
+   "margin_deg": 0.2
+  },
+  "projected_crs": "EPSG:2154",
+  "bbox": {
+   "south": 42.96,
+   "north": 51.5,
+   "west": -5.369999999999999,
+   "east": 3.192
+  }
+ }
+}

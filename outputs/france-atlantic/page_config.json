@@ -1,0 +1,25 @@
+{
+ "id": "france-atlantic",
+ "name": "France Atlantic and Channel coast: Hondarribia to De Panne",
+ "start": {
+  "name": "Hondarribia",
+  "lat": 43.368,
+  "lon": -1.793,
+  "area": "Basque Coast",
+  "margin_deg": 0.2
+ },
+ "end": {
+  "name": "De Panne",
+  "lat": 51.1,
+  "lon": 2.592,
+  "area": "Flemish Coast",
+  "margin_deg": 0.2
+ },
+ "projected_crs": "EPSG:2154",
+ "bbox": {
+  "south": 42.96,
+  "north": 51.5,
+  "west": -5.369999999999999,
+  "east": 3.192
+ }
+}
