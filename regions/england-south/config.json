@@ -1,0 +1,311 @@
+{
+ "country": "GB",
+ "country_name": "Great Britain",
+ "projected_crs": "EPSG:27700",
+ "default_margin_deg": 0.2,
+ "day_ride_hours": 5,
+ "id": "england-south",
+ "name": "England south coast: Dover to Penzance",
+ "pbf_url": "https://download.geofabrik.de/europe/united-kingdom/england-latest.osm.pbf",
+ "extreme_directions": [
+  "southern"
+ ],
+ "notes": "Great Britain's coast is split into five stretches that join up: this is the south coast of England from Dover to Penzance. Only Great Britain's southernmost point is marked here (the Lizard). Where an estuary has no bridge near the sea (the Dart), the window reaches the first bridge inland through window_include, so the ferry version can still take the car ferries. Each anchor's area names the stretch of coast from it to the next.",
+ "anchors": [
+  {
+   "name": "Dover",
+   "lat": 51.125,
+   "lon": 1.315,
+   "area": "Kent and Romney Marsh"
+  },
+  {
+   "name": "Folkestone",
+   "lat": 51.08,
+   "lon": 1.17,
+   "area": "Kent and Romney Marsh"
+  },
+  {
+   "name": "Hythe",
+   "lat": 51.07,
+   "lon": 1.08,
+   "area": "Kent and Romney Marsh"
+  },
+  {
+   "name": "Dymchurch",
+   "lat": 51.026,
+   "lon": 0.995,
+   "area": "Kent and Romney Marsh"
+  },
+  {
+   "name": "New Romney",
+   "lat": 50.985,
+   "lon": 0.94,
+   "area": "Kent and Romney Marsh"
+  },
+  {
+   "name": "Rye",
+   "lat": 50.95,
+   "lon": 0.73,
+   "area": "Sussex Coast"
+  },
+  {
+   "name": "Hastings",
+   "lat": 50.855,
+   "lon": 0.575,
+   "area": "Sussex Coast"
+  },
+  {
+   "name": "Bexhill",
+   "lat": 50.84,
+   "lon": 0.47,
+   "area": "Sussex Coast"
+  },
+  {
+   "name": "Eastbourne",
+   "lat": 50.77,
+   "lon": 0.28,
+   "area": "Sussex Coast"
+  },
+  {
+   "name": "Seaford",
+   "lat": 50.77,
+   "lon": 0.1,
+   "area": "Sussex Coast"
+  },
+  {
+   "name": "Newhaven",
+   "lat": 50.79,
+   "lon": 0.05,
+   "area": "Sussex Coast"
+  },
+  {
+   "name": "Brighton",
+   "lat": 50.82,
+   "lon": -0.14,
+   "area": "Sussex Coast",
+   "margin_deg": 0.12
+  },
+  {
+   "name": "Worthing",
+   "lat": 50.81,
+   "lon": -0.37,
+   "area": "Sussex Coast"
+  },
+  {
+   "name": "Littlehampton",
+   "lat": 50.81,
+   "lon": -0.54,
+   "area": "Sussex Coast"
+  },
+  {
+   "name": "Bognor Regis",
+   "lat": 50.78,
+   "lon": -0.68,
+   "area": "Sussex Coast"
+  },
+  {
+   "name": "Chichester",
+   "lat": 50.835,
+   "lon": -0.78,
+   "area": "Solent"
+  },
+  {
+   "name": "Emsworth",
+   "lat": 50.85,
+   "lon": -0.94,
+   "area": "Solent"
+  },
+  {
+   "name": "Portsmouth",
+   "lat": 50.8,
+   "lon": -1.09,
+   "area": "Solent",
+   "margin_deg": 0.12
+  },
+  {
+   "name": "Fareham",
+   "lat": 50.85,
+   "lon": -1.18,
+   "area": "Solent"
+  },
+  {
+   "name": "Southampton",
+   "lat": 50.905,
+   "lon": -1.4,
+   "area": "Solent",
+   "margin_deg": 0.15
+  },
+  {
+   "name": "Lymington",
+   "lat": 50.76,
+   "lon": -1.545,
+   "area": "Solent"
+  },
+  {
+   "name": "Milford on Sea",
+   "lat": 50.725,
+   "lon": -1.59,
+   "area": "Solent"
+  },
+  {
+   "name": "Christchurch",
+   "lat": 50.735,
+   "lon": -1.78,
+   "area": "Dorset Coast"
+  },
+  {
+   "name": "Bournemouth",
+   "lat": 50.72,
+   "lon": -1.88,
+   "area": "Dorset Coast",
+   "margin_deg": 0.12
+  },
+  {
+   "name": "Poole",
+   "lat": 50.715,
+   "lon": -1.985,
+   "area": "Dorset Coast"
+  },
+  {
+   "name": "Wareham",
+   "lat": 50.685,
+   "lon": -2.11,
+   "area": "Dorset Coast"
+  },
+  {
+   "name": "Weymouth",
+   "lat": 50.61,
+   "lon": -2.455,
+   "area": "Dorset Coast"
+  },
+  {
+   "name": "Abbotsbury",
+   "lat": 50.665,
+   "lon": -2.6,
+   "area": "Dorset Coast"
+  },
+  {
+   "name": "Bridport",
+   "lat": 50.735,
+   "lon": -2.76,
+   "area": "Dorset Coast"
+  },
+  {
+   "name": "Lyme Regis",
+   "lat": 50.725,
+   "lon": -2.935,
+   "area": "Dorset Coast"
+  },
+  {
+   "name": "Seaton",
+   "lat": 50.705,
+   "lon": -3.07,
+   "area": "South Devon"
+  },
+  {
+   "name": "Sidmouth",
+   "lat": 50.68,
+   "lon": -3.24,
+   "area": "South Devon"
+  },
+  {
+   "name": "Exmouth",
+   "lat": 50.62,
+   "lon": -3.41,
+   "area": "South Devon"
+  },
+  {
+   "name": "Dawlish",
+   "lat": 50.58,
+   "lon": -3.465,
+   "area": "South Devon"
+  },
+  {
+   "name": "Teignmouth",
+   "lat": 50.545,
+   "lon": -3.495,
+   "area": "South Devon"
+  },
+  {
+   "name": "Torquay",
+   "lat": 50.46,
+   "lon": -3.525,
+   "area": "South Devon",
+   "margin_deg": 0.12
+  },
+  {
+   "name": "Brixham",
+   "lat": 50.395,
+   "lon": -3.515,
+   "area": "South Devon",
+   "window_include": [
+    {
+     "lat": 50.43,
+     "lon": -3.685
+    }
+   ]
+  },
+  {
+   "name": "Dartmouth",
+   "lat": 50.35,
+   "lon": -3.58,
+   "area": "South Devon"
+  },
+  {
+   "name": "Kingsbridge",
+   "lat": 50.285,
+   "lon": -3.775,
+   "area": "South Devon"
+  },
+  {
+   "name": "Plymouth",
+   "lat": 50.37,
+   "lon": -4.14,
+   "area": "South Cornwall",
+   "margin_deg": 0.15
+  },
+  {
+   "name": "Looe",
+   "lat": 50.355,
+   "lon": -4.455,
+   "area": "South Cornwall"
+  },
+  {
+   "name": "Fowey",
+   "lat": 50.335,
+   "lon": -4.635,
+   "area": "South Cornwall"
+  },
+  {
+   "name": "Mevagissey",
+   "lat": 50.27,
+   "lon": -4.79,
+   "area": "South Cornwall"
+  },
+  {
+   "name": "Truro",
+   "lat": 50.263,
+   "lon": -5.05,
+   "area": "South Cornwall"
+  },
+  {
+   "name": "Falmouth",
+   "lat": 50.15,
+   "lon": -5.07,
+   "area": "South Cornwall"
+  },
+  {
+   "name": "Helston",
+   "lat": 50.1,
+   "lon": -5.27,
+   "area": "South Cornwall"
+  },
+  {
+   "name": "Penzance",
+   "lat": 50.12,
+   "lon": -5.535,
+   "area": "South Cornwall",
+   "margin_deg": 0.15
+  }
+ ]
+}

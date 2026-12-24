@@ -1,0 +1,89 @@
+{
+ "id": "belgium",
+ "name": "Belgium: Bray-Dunes to Retranchement",
+ "country": "BE",
+ "country_name": "Belgium",
+ "pbf_url": "https://download.geofabrik.de/europe/belgium-latest.osm.pbf",
+ "extra_pbf_urls": [
+  "https://download.geofabrik.de/europe/france/nord-pas-de-calais-latest.osm.pbf",
+  "https://download.geofabrik.de/europe/netherlands/zeeland-latest.osm.pbf"
+ ],
+ "projected_crs": "EPSG:3035",
+ "default_margin_deg": 0.2,
+ "day_ride_hours": 5,
+ "extreme_points": false,
+ "notes": "Belgium's coast, from the last French town at Bray-Dunes to the first Dutch town at Retranchement, with both neighbours' map data merged in for the border windows (same anchors and margins as the France Atlantic and Netherlands regions). The coast is short and straight, so no extreme points are marked.",
+ "anchors": [
+  {
+   "name": "Bray-Dunes",
+   "lat": 51.078,
+   "lon": 2.517,
+   "area": "Flemish Coast",
+   "margin_deg": 0.2
+  },
+  {
+   "name": "De Panne",
+   "lat": 51.1,
+   "lon": 2.592,
+   "area": "Flemish Coast",
+   "margin_deg": 0.2
+  },
+  {
+   "name": "Koksijde",
+   "lat": 51.115,
+   "lon": 2.64,
+   "area": "Flemish Coast"
+  },
+  {
+   "name": "Nieuwpoort",
+   "lat": 51.13,
+   "lon": 2.75,
+   "area": "Flemish Coast"
+  },
+  {
+   "name": "Middelkerke",
+   "lat": 51.185,
+   "lon": 2.82,
+   "area": "Flemish Coast"
+  },
+  {
+   "name": "Oostende",
+   "lat": 51.23,
+   "lon": 2.92,
+   "area": "Flemish Coast",
+   "margin_deg": 0.12
+  },
+  {
+   "name": "De Haan",
+   "lat": 51.27,
+   "lon": 3.03,
+   "area": "Flemish Coast"
+  },
+  {
+   "name": "Blankenberge",
+   "lat": 51.31,
+   "lon": 3.13,
+   "area": "Flemish Coast"
+  },
+  {
+   "name": "Zeebrugge",
+   "lat": 51.33,
+   "lon": 3.205,
+   "area": "Flemish Coast"
+  },
+  {
+   "name": "Knokke-Heist",
+   "lat": 51.35,
+   "lon": 3.285,
+   "area": "Flemish Coast",
+   "margin_deg": 0.2
+  },
+  {
+   "name": "Retranchement",
+   "lat": 51.37,
+   "lon": 3.375,
+   "area": "Flemish Coast",
+   "margin_deg": 0.2
+  }
+ ]
+}

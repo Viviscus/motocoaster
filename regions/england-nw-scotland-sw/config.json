@@ -1,0 +1,297 @@
+{
+ "country": "GB",
+ "country_name": "Great Britain",
+ "projected_crs": "EPSG:27700",
+ "default_margin_deg": 0.2,
+ "day_ride_hours": 5,
+ "id": "england-nw-scotland-sw",
+ "name": "North-west England and south-west Scotland: Liverpool to Dumbarton",
+ "pbf_url": "https://download.geofabrik.de/europe/united-kingdom/england-latest.osm.pbf",
+ "extra_pbf_urls": [
+  "https://download.geofabrik.de/europe/united-kingdom/scotland-latest.osm.pbf"
+ ],
+ "extreme_points": false,
+ "notes": "Great Britain's coast, third stretch: from Liverpool round Morecambe Bay and Cumbria, round the Solway Firth into Scotland, round Galloway and up the Ayrshire coast to the Clyde at Dumbarton (over the Erskine Bridge). The Ribble has no bridge below Preston, so that window reaches it through window_include. None of Great Britain's extreme points lie on this stretch.",
+ "anchors": [
+  {
+   "name": "Liverpool",
+   "lat": 53.405,
+   "lon": -2.995,
+   "area": "Sefton and Lancashire Coast",
+   "margin_deg": 0.12
+  },
+  {
+   "name": "Crosby",
+   "lat": 53.49,
+   "lon": -3.03,
+   "area": "Sefton and Lancashire Coast"
+  },
+  {
+   "name": "Formby",
+   "lat": 53.56,
+   "lon": -3.07,
+   "area": "Sefton and Lancashire Coast"
+  },
+  {
+   "name": "Southport",
+   "lat": 53.645,
+   "lon": -3.005,
+   "area": "Sefton and Lancashire Coast",
+   "window_include": [
+    {
+     "lat": 53.755,
+     "lon": -2.7
+    }
+   ]
+  },
+  {
+   "name": "Lytham St Annes",
+   "lat": 53.74,
+   "lon": -2.96,
+   "area": "Sefton and Lancashire Coast"
+  },
+  {
+   "name": "Blackpool",
+   "lat": 53.815,
+   "lon": -3.05,
+   "area": "Sefton and Lancashire Coast",
+   "margin_deg": 0.12
+  },
+  {
+   "name": "Fleetwood",
+   "lat": 53.925,
+   "lon": -3.01,
+   "area": "Sefton and Lancashire Coast"
+  },
+  {
+   "name": "Knott End-on-Sea",
+   "lat": 53.93,
+   "lon": -2.99,
+   "area": "Morecambe Bay"
+  },
+  {
+   "name": "Morecambe",
+   "lat": 54.07,
+   "lon": -2.86,
+   "area": "Morecambe Bay"
+  },
+  {
+   "name": "Arnside",
+   "lat": 54.2,
+   "lon": -2.83,
+   "area": "Morecambe Bay"
+  },
+  {
+   "name": "Grange-over-Sands",
+   "lat": 54.19,
+   "lon": -2.91,
+   "area": "Morecambe Bay"
+  },
+  {
+   "name": "Ulverston",
+   "lat": 54.195,
+   "lon": -3.09,
+   "area": "Morecambe Bay"
+  },
+  {
+   "name": "Barrow-in-Furness",
+   "lat": 54.11,
+   "lon": -3.23,
+   "area": "Morecambe Bay"
+  },
+  {
+   "name": "Millom",
+   "lat": 54.21,
+   "lon": -3.27,
+   "area": "West Cumbria"
+  },
+  {
+   "name": "Ravenglass",
+   "lat": 54.355,
+   "lon": -3.41,
+   "area": "West Cumbria"
+  },
+  {
+   "name": "Whitehaven",
+   "lat": 54.55,
+   "lon": -3.59,
+   "area": "West Cumbria"
+  },
+  {
+   "name": "Workington",
+   "lat": 54.645,
+   "lon": -3.55,
+   "area": "West Cumbria"
+  },
+  {
+   "name": "Maryport",
+   "lat": 54.715,
+   "lon": -3.495,
+   "area": "West Cumbria"
+  },
+  {
+   "name": "Silloth",
+   "lat": 54.87,
+   "lon": -3.39,
+   "area": "Solway Firth"
+  },
+  {
+   "name": "Carlisle",
+   "lat": 54.89,
+   "lon": -2.935,
+   "area": "Solway Firth",
+   "margin_deg": 0.15
+  },
+  {
+   "name": "Gretna",
+   "lat": 54.995,
+   "lon": -3.065,
+   "area": "Solway Firth"
+  },
+  {
+   "name": "Annan",
+   "lat": 54.99,
+   "lon": -3.26,
+   "area": "Solway Firth"
+  },
+  {
+   "name": "Dumfries",
+   "lat": 55.07,
+   "lon": -3.61,
+   "area": "Solway Firth"
+  },
+  {
+   "name": "Kirkcudbright",
+   "lat": 54.835,
+   "lon": -4.05,
+   "area": "Galloway"
+  },
+  {
+   "name": "Gatehouse of Fleet",
+   "lat": 54.88,
+   "lon": -4.185,
+   "area": "Galloway"
+  },
+  {
+   "name": "Newton Stewart",
+   "lat": 54.955,
+   "lon": -4.485,
+   "area": "Galloway"
+  },
+  {
+   "name": "Wigtown",
+   "lat": 54.865,
+   "lon": -4.445,
+   "area": "Galloway"
+  },
+  {
+   "name": "Isle of Whithorn",
+   "lat": 54.7,
+   "lon": -4.365,
+   "area": "Galloway"
+  },
+  {
+   "name": "Glenluce",
+   "lat": 54.88,
+   "lon": -4.81,
+   "area": "Galloway"
+  },
+  {
+   "name": "Drummore",
+   "lat": 54.69,
+   "lon": -4.905,
+   "area": "Galloway",
+   "via": true
+  },
+  {
+   "name": "Portpatrick",
+   "lat": 54.84,
+   "lon": -5.115,
+   "area": "Galloway"
+  },
+  {
+   "name": "Stranraer",
+   "lat": 54.905,
+   "lon": -5.025,
+   "area": "Galloway"
+  },
+  {
+   "name": "Cairnryan",
+   "lat": 54.97,
+   "lon": -5.02,
+   "area": "Ayrshire Coast"
+  },
+  {
+   "name": "Ballantrae",
+   "lat": 55.1,
+   "lon": -5.0,
+   "area": "Ayrshire Coast"
+  },
+  {
+   "name": "Girvan",
+   "lat": 55.24,
+   "lon": -4.855,
+   "area": "Ayrshire Coast"
+  },
+  {
+   "name": "Turnberry",
+   "lat": 55.31,
+   "lon": -4.83,
+   "area": "Ayrshire Coast"
+  },
+  {
+   "name": "Ayr",
+   "lat": 55.46,
+   "lon": -4.63,
+   "area": "Ayrshire Coast"
+  },
+  {
+   "name": "Troon",
+   "lat": 55.54,
+   "lon": -4.66,
+   "area": "Ayrshire Coast"
+  },
+  {
+   "name": "Irvine",
+   "lat": 55.615,
+   "lon": -4.67,
+   "area": "Ayrshire Coast"
+  },
+  {
+   "name": "Ardrossan",
+   "lat": 55.64,
+   "lon": -4.81,
+   "area": "Ayrshire Coast"
+  },
+  {
+   "name": "Largs",
+   "lat": 55.795,
+   "lon": -4.865,
+   "area": "Firth of Clyde"
+  },
+  {
+   "name": "Wemyss Bay",
+   "lat": 55.875,
+   "lon": -4.89,
+   "area": "Firth of Clyde"
+  },
+  {
+   "name": "Gourock",
+   "lat": 55.96,
+   "lon": -4.815,
+   "area": "Firth of Clyde"
+  },
+  {
+   "name": "Greenock",
+   "lat": 55.945,
+   "lon": -4.76,
+   "area": "Firth of Clyde"
+  },
+  {
+   "name": "Dumbarton",
+   "lat": 55.945,
+   "lon": -4.57,
+   "area": "Firth of Clyde"
+  }
+ ]
+}

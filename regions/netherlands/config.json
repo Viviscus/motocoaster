@@ -1,0 +1,239 @@
+{
+ "id": "netherlands",
+ "name": "Netherlands: Knokke-Heist to Bunde",
+ "country": "NL",
+ "country_name": "the Netherlands",
+ "pbf_url": "https://download.geofabrik.de/europe/netherlands/zeeland-latest.osm.pbf",
+ "extra_pbf_urls": [
+  "https://download.geofabrik.de/europe/netherlands/zuid-holland-latest.osm.pbf",
+  "https://download.geofabrik.de/europe/netherlands/noord-holland-latest.osm.pbf",
+  "https://download.geofabrik.de/europe/netherlands/friesland-latest.osm.pbf",
+  "https://download.geofabrik.de/europe/netherlands/groningen-latest.osm.pbf",
+  "https://download.geofabrik.de/europe/belgium-latest.osm.pbf",
+  "https://download.geofabrik.de/europe/germany/niedersachsen-latest.osm.pbf"
+ ],
+ "projected_crs": "EPSG:28992",
+ "default_margin_deg": 0.2,
+ "day_ride_hours": 5,
+ "extreme_directions": [
+  "northern",
+  "north-western"
+ ],
+ "clip": {
+  "west": 3.27,
+  "east": 7.3
+ },
+ "notes": "The Dutch coast, from the last Belgian town at Knokke-Heist to the first German town at Bunde, over the Delta Works dams and the Afsluitdijk. The Westerschelde and the Nieuwe Waterweg have no bridge near the sea: the land version takes the Westerschelde tunnel and the Rotterdam crossings (window_include), the ferry version can use the car ferries. Windows are clipped at 3.27° E and 7.30° E so that no Belgian or German point counts as one of the Netherlands' extremes.",
+ "anchors": [
+  {
+   "name": "Knokke-Heist",
+   "lat": 51.35,
+   "lon": 3.285,
+   "area": "Zeeuws-Vlaanderen",
+   "margin_deg": 0.2
+  },
+  {
+   "name": "Retranchement",
+   "lat": 51.37,
+   "lon": 3.375,
+   "area": "Zeeuws-Vlaanderen",
+   "margin_deg": 0.2
+  },
+  {
+   "name": "Cadzand",
+   "lat": 51.37,
+   "lon": 3.4,
+   "area": "Zeeuws-Vlaanderen"
+  },
+  {
+   "name": "Breskens",
+   "lat": 51.395,
+   "lon": 3.555,
+   "area": "Zeeuws-Vlaanderen",
+   "window_include": [
+    {
+     "lat": 51.37,
+     "lon": 3.87
+    }
+   ]
+  },
+  {
+   "name": "Vlissingen",
+   "lat": 51.445,
+   "lon": 3.575,
+   "area": "Walcheren"
+  },
+  {
+   "name": "Westkapelle",
+   "lat": 51.53,
+   "lon": 3.44,
+   "area": "Walcheren"
+  },
+  {
+   "name": "Domburg",
+   "lat": 51.565,
+   "lon": 3.5,
+   "area": "Walcheren"
+  },
+  {
+   "name": "Vrouwenpolder",
+   "lat": 51.585,
+   "lon": 3.615,
+   "area": "Walcheren"
+  },
+  {
+   "name": "Burgh-Haamstede",
+   "lat": 51.7,
+   "lon": 3.73,
+   "area": "Delta Works"
+  },
+  {
+   "name": "Renesse",
+   "lat": 51.73,
+   "lon": 3.775,
+   "area": "Delta Works"
+  },
+  {
+   "name": "Ouddorp",
+   "lat": 51.81,
+   "lon": 3.935,
+   "area": "Delta Works"
+  },
+  {
+   "name": "Rockanje",
+   "lat": 51.87,
+   "lon": 4.07,
+   "area": "Delta Works"
+  },
+  {
+   "name": "Oostvoorne",
+   "lat": 51.91,
+   "lon": 4.1,
+   "area": "Delta Works",
+   "window_include": [
+    {
+     "lat": 51.89,
+     "lon": 4.4
+    }
+   ]
+  },
+  {
+   "name": "Hoek van Holland",
+   "lat": 51.98,
+   "lon": 4.13,
+   "area": "Holland Coast"
+  },
+  {
+   "name": "Scheveningen",
+   "lat": 52.105,
+   "lon": 4.27,
+   "area": "Holland Coast",
+   "margin_deg": 0.12
+  },
+  {
+   "name": "Katwijk",
+   "lat": 52.2,
+   "lon": 4.4,
+   "area": "Holland Coast"
+  },
+  {
+   "name": "Noordwijk",
+   "lat": 52.24,
+   "lon": 4.43,
+   "area": "Holland Coast"
+  },
+  {
+   "name": "Zandvoort",
+   "lat": 52.37,
+   "lon": 4.53,
+   "area": "Holland Coast"
+  },
+  {
+   "name": "IJmuiden",
+   "lat": 52.46,
+   "lon": 4.61,
+   "area": "Holland Coast",
+   "margin_deg": 0.12
+  },
+  {
+   "name": "Egmond aan Zee",
+   "lat": 52.62,
+   "lon": 4.625,
+   "area": "Holland Coast"
+  },
+  {
+   "name": "Callantsoog",
+   "lat": 52.84,
+   "lon": 4.7,
+   "area": "Holland Coast"
+  },
+  {
+   "name": "Den Helder",
+   "lat": 52.955,
+   "lon": 4.76,
+   "area": "Afsluitdijk and Friesland"
+  },
+  {
+   "name": "Den Oever",
+   "lat": 52.93,
+   "lon": 5.04,
+   "area": "Afsluitdijk and Friesland"
+  },
+  {
+   "name": "Harlingen",
+   "lat": 53.175,
+   "lon": 5.42,
+   "area": "Afsluitdijk and Friesland"
+  },
+  {
+   "name": "Holwerd",
+   "lat": 53.37,
+   "lon": 5.9,
+   "area": "Afsluitdijk and Friesland"
+  },
+  {
+   "name": "Lauwersoog",
+   "lat": 53.405,
+   "lon": 6.21,
+   "area": "Groningen Coast"
+  },
+  {
+   "name": "Pieterburen",
+   "lat": 53.4,
+   "lon": 6.45,
+   "area": "Groningen Coast"
+  },
+  {
+   "name": "Uithuizen",
+   "lat": 53.41,
+   "lon": 6.67,
+   "area": "Groningen Coast"
+  },
+  {
+   "name": "Delfzijl",
+   "lat": 53.33,
+   "lon": 6.92,
+   "area": "Groningen Coast"
+  },
+  {
+   "name": "Termunten",
+   "lat": 53.3,
+   "lon": 7.04,
+   "area": "Groningen Coast"
+  },
+  {
+   "name": "Nieuweschans",
+   "lat": 53.185,
+   "lon": 7.205,
+   "area": "Groningen Coast",
+   "margin_deg": 0.2
+  },
+  {
+   "name": "Bunde",
+   "lat": 53.185,
+   "lon": 7.27,
+   "area": "Groningen Coast",
+   "margin_deg": 0.2
+  }
+ ]
+}

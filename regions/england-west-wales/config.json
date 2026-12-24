@@ -1,0 +1,408 @@
+{
+ "country": "GB",
+ "country_name": "Great Britain",
+ "projected_crs": "EPSG:27700",
+ "default_margin_deg": 0.2,
+ "day_ride_hours": 5,
+ "id": "england-west-wales",
+ "name": "South-west England and Wales: Penzance to Liverpool",
+ "pbf_url": "https://download.geofabrik.de/europe/united-kingdom/england-latest.osm.pbf",
+ "extra_pbf_urls": [
+  "https://download.geofabrik.de/europe/united-kingdom/wales-latest.osm.pbf"
+ ],
+ "extreme_directions": [
+  "south-western"
+ ],
+ "notes": "Great Britain's coast, second stretch: from Penzance round Land's End, along the north coast of Cornwall and Devon, over the Severn bridge and round Wales to Liverpool. Only Great Britain's south-westernmost point is marked here. Anglesey is an island and is left out. Each anchor's area names the stretch of coast from it to the next.",
+ "anchors": [
+  {
+   "name": "Penzance",
+   "lat": 50.12,
+   "lon": -5.535,
+   "area": "West Cornwall",
+   "margin_deg": 0.15
+  },
+  {
+   "name": "St Just",
+   "lat": 50.125,
+   "lon": -5.68,
+   "area": "West Cornwall"
+  },
+  {
+   "name": "St Ives",
+   "lat": 50.21,
+   "lon": -5.48,
+   "area": "West Cornwall"
+  },
+  {
+   "name": "Newquay",
+   "lat": 50.415,
+   "lon": -5.075,
+   "area": "North Cornwall"
+  },
+  {
+   "name": "Padstow",
+   "lat": 50.54,
+   "lon": -4.94,
+   "area": "North Cornwall"
+  },
+  {
+   "name": "Port Isaac",
+   "lat": 50.59,
+   "lon": -4.83,
+   "area": "North Cornwall"
+  },
+  {
+   "name": "Tintagel",
+   "lat": 50.665,
+   "lon": -4.75,
+   "area": "North Cornwall"
+  },
+  {
+   "name": "Bude",
+   "lat": 50.83,
+   "lon": -4.545,
+   "area": "North Devon"
+  },
+  {
+   "name": "Hartland",
+   "lat": 50.99,
+   "lon": -4.48,
+   "area": "North Devon"
+  },
+  {
+   "name": "Bideford",
+   "lat": 51.015,
+   "lon": -4.21,
+   "area": "North Devon"
+  },
+  {
+   "name": "Barnstaple",
+   "lat": 51.08,
+   "lon": -4.06,
+   "area": "North Devon"
+  },
+  {
+   "name": "Ilfracombe",
+   "lat": 51.21,
+   "lon": -4.12,
+   "area": "North Devon"
+  },
+  {
+   "name": "Lynton",
+   "lat": 51.23,
+   "lon": -3.835,
+   "area": "Exmoor and Somerset"
+  },
+  {
+   "name": "Porlock",
+   "lat": 51.21,
+   "lon": -3.595,
+   "area": "Exmoor and Somerset"
+  },
+  {
+   "name": "Minehead",
+   "lat": 51.205,
+   "lon": -3.475,
+   "area": "Exmoor and Somerset"
+  },
+  {
+   "name": "Watchet",
+   "lat": 51.18,
+   "lon": -3.33,
+   "area": "Exmoor and Somerset"
+  },
+  {
+   "name": "Bridgwater",
+   "lat": 51.13,
+   "lon": -3.0,
+   "area": "Exmoor and Somerset"
+  },
+  {
+   "name": "Burnham-on-Sea",
+   "lat": 51.24,
+   "lon": -3.0,
+   "area": "Exmoor and Somerset"
+  },
+  {
+   "name": "Weston-super-Mare",
+   "lat": 51.345,
+   "lon": -2.98,
+   "area": "Severn Estuary"
+  },
+  {
+   "name": "Clevedon",
+   "lat": 51.44,
+   "lon": -2.855,
+   "area": "Severn Estuary"
+  },
+  {
+   "name": "Portishead",
+   "lat": 51.485,
+   "lon": -2.77,
+   "area": "Severn Estuary"
+  },
+  {
+   "name": "Chepstow",
+   "lat": 51.64,
+   "lon": -2.675,
+   "area": "South Wales"
+  },
+  {
+   "name": "Newport",
+   "lat": 51.585,
+   "lon": -2.995,
+   "area": "South Wales"
+  },
+  {
+   "name": "Cardiff",
+   "lat": 51.465,
+   "lon": -3.165,
+   "area": "South Wales",
+   "margin_deg": 0.12
+  },
+  {
+   "name": "Barry",
+   "lat": 51.4,
+   "lon": -3.27,
+   "area": "South Wales"
+  },
+  {
+   "name": "Porthcawl",
+   "lat": 51.48,
+   "lon": -3.7,
+   "area": "South Wales"
+  },
+  {
+   "name": "Swansea",
+   "lat": 51.615,
+   "lon": -3.94,
+   "area": "Gower and Carmarthen Bay",
+   "margin_deg": 0.12
+  },
+  {
+   "name": "Llanelli",
+   "lat": 51.68,
+   "lon": -4.16,
+   "area": "Gower and Carmarthen Bay"
+  },
+  {
+   "name": "Kidwelly",
+   "lat": 51.735,
+   "lon": -4.31,
+   "area": "Gower and Carmarthen Bay"
+  },
+  {
+   "name": "Carmarthen",
+   "lat": 51.855,
+   "lon": -4.31,
+   "area": "Gower and Carmarthen Bay"
+  },
+  {
+   "name": "Pendine",
+   "lat": 51.745,
+   "lon": -4.555,
+   "area": "Gower and Carmarthen Bay"
+  },
+  {
+   "name": "Tenby",
+   "lat": 51.67,
+   "lon": -4.7,
+   "area": "Pembrokeshire"
+  },
+  {
+   "name": "Pembroke",
+   "lat": 51.675,
+   "lon": -4.915,
+   "area": "Pembrokeshire"
+  },
+  {
+   "name": "Milford Haven",
+   "lat": 51.71,
+   "lon": -5.035,
+   "area": "Pembrokeshire"
+  },
+  {
+   "name": "Broad Haven",
+   "lat": 51.78,
+   "lon": -5.1,
+   "area": "Pembrokeshire"
+  },
+  {
+   "name": "St Davids",
+   "lat": 51.88,
+   "lon": -5.265,
+   "area": "Pembrokeshire"
+  },
+  {
+   "name": "Fishguard",
+   "lat": 51.995,
+   "lon": -4.975,
+   "area": "Pembrokeshire"
+  },
+  {
+   "name": "Cardigan",
+   "lat": 52.085,
+   "lon": -4.66,
+   "area": "Cardigan Bay"
+  },
+  {
+   "name": "New Quay",
+   "lat": 52.215,
+   "lon": -4.36,
+   "area": "Cardigan Bay"
+  },
+  {
+   "name": "Aberaeron",
+   "lat": 52.24,
+   "lon": -4.26,
+   "area": "Cardigan Bay"
+  },
+  {
+   "name": "Aberystwyth",
+   "lat": 52.415,
+   "lon": -4.08,
+   "area": "Cardigan Bay"
+  },
+  {
+   "name": "Machynlleth",
+   "lat": 52.59,
+   "lon": -3.85,
+   "area": "Cardigan Bay"
+  },
+  {
+   "name": "Aberdyfi",
+   "lat": 52.545,
+   "lon": -4.045,
+   "area": "Cardigan Bay"
+  },
+  {
+   "name": "Tywyn",
+   "lat": 52.585,
+   "lon": -4.09,
+   "area": "Cardigan Bay"
+  },
+  {
+   "name": "Barmouth",
+   "lat": 52.72,
+   "lon": -4.055,
+   "area": "Cardigan Bay"
+  },
+  {
+   "name": "Harlech",
+   "lat": 52.86,
+   "lon": -4.11,
+   "area": "Cardigan Bay"
+  },
+  {
+   "name": "Porthmadog",
+   "lat": 52.925,
+   "lon": -4.13,
+   "area": "Llŷn Peninsula"
+  },
+  {
+   "name": "Criccieth",
+   "lat": 52.92,
+   "lon": -4.235,
+   "area": "Llŷn Peninsula"
+  },
+  {
+   "name": "Pwllheli",
+   "lat": 52.89,
+   "lon": -4.415,
+   "area": "Llŷn Peninsula"
+  },
+  {
+   "name": "Abersoch",
+   "lat": 52.825,
+   "lon": -4.505,
+   "area": "Llŷn Peninsula"
+  },
+  {
+   "name": "Aberdaron",
+   "lat": 52.805,
+   "lon": -4.71,
+   "area": "Llŷn Peninsula"
+  },
+  {
+   "name": "Nefyn",
+   "lat": 52.935,
+   "lon": -4.525,
+   "area": "Llŷn Peninsula"
+  },
+  {
+   "name": "Caernarfon",
+   "lat": 53.14,
+   "lon": -4.275,
+   "area": "North Wales"
+  },
+  {
+   "name": "Bangor",
+   "lat": 53.228,
+   "lon": -4.13,
+   "area": "North Wales"
+  },
+  {
+   "name": "Conwy",
+   "lat": 53.28,
+   "lon": -3.83,
+   "area": "North Wales"
+  },
+  {
+   "name": "Llandudno",
+   "lat": 53.325,
+   "lon": -3.825,
+   "area": "North Wales"
+  },
+  {
+   "name": "Colwyn Bay",
+   "lat": 53.295,
+   "lon": -3.725,
+   "area": "North Wales"
+  },
+  {
+   "name": "Rhyl",
+   "lat": 53.32,
+   "lon": -3.49,
+   "area": "North Wales"
+  },
+  {
+   "name": "Prestatyn",
+   "lat": 53.335,
+   "lon": -3.405,
+   "area": "North Wales"
+  },
+  {
+   "name": "Flint",
+   "lat": 53.245,
+   "lon": -3.13,
+   "area": "Wirral and Liverpool"
+  },
+  {
+   "name": "West Kirby",
+   "lat": 53.37,
+   "lon": -3.18,
+   "area": "Wirral and Liverpool"
+  },
+  {
+   "name": "New Brighton",
+   "lat": 53.435,
+   "lon": -3.05,
+   "area": "Wirral and Liverpool"
+  },
+  {
+   "name": "Birkenhead",
+   "lat": 53.39,
+   "lon": -3.02,
+   "area": "Wirral and Liverpool",
+   "margin_deg": 0.12
+  },
+  {
+   "name": "Liverpool",
+   "lat": 53.405,
+   "lon": -2.995,
+   "area": "Wirral and Liverpool",
+   "margin_deg": 0.12
+  }
+ ]
+}

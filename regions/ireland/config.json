@@ -1,0 +1,627 @@
+{
+ "id": "ireland",
+ "name": "Ireland and Northern Ireland: round trip from Dublin",
+ "country": "IE",
+ "country_name": "Ireland",
+ "island": true,
+ "pbf_url": "https://download.geofabrik.de/europe/ireland-and-northern-ireland-latest.osm.pbf",
+ "projected_crs": "EPSG:2157",
+ "default_margin_deg": 0.2,
+ "day_ride_hours": 5,
+ "extreme_scope": "the island of Ireland",
+ "notes": "A round trip around the island of Ireland, including Northern Ireland, from Dublin: south along the Wicklow and Wexford coasts, round the Cork and Kerry peninsulas, up the Wild Atlantic Way through Clare, Connemara, Mayo and Donegal, along the Causeway and Antrim coasts and back south through County Down and Louth. Where a big estuary has no bridge near the sea (Waterford Harbour, the Shannon), the window reaches the first bridge inland through window_include, so the ferry version can still take the car ferries. island: true keeps the island's own coast as the shoreline; extremes are those of the island.",
+ "anchors": [
+  {
+   "name": "Dublin",
+   "lat": 53.345,
+   "lon": -6.24,
+   "area": "Wicklow Coast",
+   "margin_deg": 0.12
+  },
+  {
+   "name": "Dún Laoghaire",
+   "lat": 53.29,
+   "lon": -6.135,
+   "area": "Wicklow Coast"
+  },
+  {
+   "name": "Bray",
+   "lat": 53.2,
+   "lon": -6.1,
+   "area": "Wicklow Coast"
+  },
+  {
+   "name": "Greystones",
+   "lat": 53.145,
+   "lon": -6.065,
+   "area": "Wicklow Coast"
+  },
+  {
+   "name": "Wicklow",
+   "lat": 52.98,
+   "lon": -6.04,
+   "area": "Wicklow Coast"
+  },
+  {
+   "name": "Arklow",
+   "lat": 52.795,
+   "lon": -6.155,
+   "area": "Wicklow Coast"
+  },
+  {
+   "name": "Courtown",
+   "lat": 52.645,
+   "lon": -6.23,
+   "area": "Wexford Coast"
+  },
+  {
+   "name": "Wexford",
+   "lat": 52.335,
+   "lon": -6.46,
+   "area": "Wexford Coast"
+  },
+  {
+   "name": "Rosslare",
+   "lat": 52.255,
+   "lon": -6.335,
+   "area": "Wexford Coast"
+  },
+  {
+   "name": "Kilmore Quay",
+   "lat": 52.175,
+   "lon": -6.59,
+   "area": "Wexford Coast"
+  },
+  {
+   "name": "Fethard-on-Sea",
+   "lat": 52.2,
+   "lon": -6.84,
+   "area": "Wexford Coast",
+   "window_include": [
+    {
+     "lat": 52.4,
+     "lon": -6.94
+    }
+   ]
+  },
+  {
+   "name": "Dunmore East",
+   "lat": 52.15,
+   "lon": -6.995,
+   "area": "Copper Coast"
+  },
+  {
+   "name": "Tramore",
+   "lat": 52.16,
+   "lon": -7.15,
+   "area": "Copper Coast"
+  },
+  {
+   "name": "Dungarvan",
+   "lat": 52.09,
+   "lon": -7.62,
+   "area": "Copper Coast"
+  },
+  {
+   "name": "Ardmore",
+   "lat": 51.95,
+   "lon": -7.725,
+   "area": "Copper Coast"
+  },
+  {
+   "name": "Youghal",
+   "lat": 51.955,
+   "lon": -7.85,
+   "area": "East Cork"
+  },
+  {
+   "name": "Cork",
+   "lat": 51.9,
+   "lon": -8.47,
+   "area": "East Cork",
+   "margin_deg": 0.15
+  },
+  {
+   "name": "Kinsale",
+   "lat": 51.705,
+   "lon": -8.52,
+   "area": "West Cork"
+  },
+  {
+   "name": "Clonakilty",
+   "lat": 51.62,
+   "lon": -8.885,
+   "area": "West Cork"
+  },
+  {
+   "name": "Rosscarbery",
+   "lat": 51.58,
+   "lon": -9.03,
+   "area": "West Cork"
+  },
+  {
+   "name": "Skibbereen",
+   "lat": 51.55,
+   "lon": -9.265,
+   "area": "West Cork"
+  },
+  {
+   "name": "Schull",
+   "lat": 51.525,
+   "lon": -9.545,
+   "area": "West Cork"
+  },
+  {
+   "name": "Bantry",
+   "lat": 51.68,
+   "lon": -9.455,
+   "area": "West Cork"
+  },
+  {
+   "name": "Glengarriff",
+   "lat": 51.75,
+   "lon": -9.55,
+   "area": "Beara"
+  },
+  {
+   "name": "Castletownbere",
+   "lat": 51.65,
+   "lon": -9.91,
+   "area": "Beara"
+  },
+  {
+   "name": "Kenmare",
+   "lat": 51.88,
+   "lon": -9.585,
+   "area": "Ring of Kerry"
+  },
+  {
+   "name": "Sneem",
+   "lat": 51.835,
+   "lon": -9.9,
+   "area": "Ring of Kerry"
+  },
+  {
+   "name": "Waterville",
+   "lat": 51.83,
+   "lon": -10.17,
+   "area": "Ring of Kerry"
+  },
+  {
+   "name": "Cahersiveen",
+   "lat": 51.95,
+   "lon": -10.22,
+   "area": "Ring of Kerry"
+  },
+  {
+   "name": "Glenbeigh",
+   "lat": 52.055,
+   "lon": -9.94,
+   "area": "Ring of Kerry"
+  },
+  {
+   "name": "Castlemaine",
+   "lat": 52.17,
+   "lon": -9.7,
+   "area": "Dingle Peninsula"
+  },
+  {
+   "name": "Dingle",
+   "lat": 52.14,
+   "lon": -10.27,
+   "area": "Dingle Peninsula"
+  },
+  {
+   "name": "Tralee",
+   "lat": 52.27,
+   "lon": -9.7,
+   "area": "North Kerry"
+  },
+  {
+   "name": "Ballyheigue",
+   "lat": 52.39,
+   "lon": -9.83,
+   "area": "North Kerry"
+  },
+  {
+   "name": "Ballybunion",
+   "lat": 52.51,
+   "lon": -9.67,
+   "area": "North Kerry"
+  },
+  {
+   "name": "Tarbert",
+   "lat": 52.57,
+   "lon": -9.375,
+   "area": "Shannon Estuary",
+   "window_include": [
+    {
+     "lat": 52.665,
+     "lon": -8.63
+    }
+   ]
+  },
+  {
+   "name": "Kilrush",
+   "lat": 52.64,
+   "lon": -9.485,
+   "area": "Clare Coast"
+  },
+  {
+   "name": "Kilkee",
+   "lat": 52.68,
+   "lon": -9.65,
+   "area": "Clare Coast"
+  },
+  {
+   "name": "Lahinch",
+   "lat": 52.935,
+   "lon": -9.345,
+   "area": "Clare Coast"
+  },
+  {
+   "name": "Doolin",
+   "lat": 53.015,
+   "lon": -9.38,
+   "area": "Clare Coast"
+  },
+  {
+   "name": "Ballyvaughan",
+   "lat": 53.115,
+   "lon": -9.15,
+   "area": "Galway Bay"
+  },
+  {
+   "name": "Kinvara",
+   "lat": 53.14,
+   "lon": -8.935,
+   "area": "Galway Bay"
+  },
+  {
+   "name": "Galway",
+   "lat": 53.27,
+   "lon": -9.05,
+   "area": "Galway Bay",
+   "margin_deg": 0.12
+  },
+  {
+   "name": "Spiddal",
+   "lat": 53.245,
+   "lon": -9.3,
+   "area": "Connemara"
+  },
+  {
+   "name": "Carraroe",
+   "lat": 53.26,
+   "lon": -9.59,
+   "area": "Connemara"
+  },
+  {
+   "name": "Roundstone",
+   "lat": 53.395,
+   "lon": -9.92,
+   "area": "Connemara"
+  },
+  {
+   "name": "Clifden",
+   "lat": 53.49,
+   "lon": -10.02,
+   "area": "Connemara"
+  },
+  {
+   "name": "Letterfrack",
+   "lat": 53.555,
+   "lon": -9.945,
+   "area": "Connemara"
+  },
+  {
+   "name": "Leenane",
+   "lat": 53.595,
+   "lon": -9.7,
+   "area": "Connemara"
+  },
+  {
+   "name": "Louisburgh",
+   "lat": 53.765,
+   "lon": -9.81,
+   "area": "Mayo Coast"
+  },
+  {
+   "name": "Westport",
+   "lat": 53.8,
+   "lon": -9.52,
+   "area": "Mayo Coast"
+  },
+  {
+   "name": "Newport",
+   "lat": 53.885,
+   "lon": -9.545,
+   "area": "Mayo Coast"
+  },
+  {
+   "name": "Mulranny",
+   "lat": 53.905,
+   "lon": -9.78,
+   "area": "Mayo Coast"
+  },
+  {
+   "name": "Bangor Erris",
+   "lat": 54.14,
+   "lon": -9.74,
+   "area": "Mayo Coast"
+  },
+  {
+   "name": "Belmullet",
+   "lat": 54.225,
+   "lon": -9.99,
+   "area": "Mayo Coast"
+  },
+  {
+   "name": "Ballycastle (Mayo)",
+   "lat": 54.28,
+   "lon": -9.37,
+   "area": "Mayo Coast"
+  },
+  {
+   "name": "Killala",
+   "lat": 54.21,
+   "lon": -9.215,
+   "area": "Mayo Coast"
+  },
+  {
+   "name": "Ballina",
+   "lat": 54.115,
+   "lon": -9.155,
+   "area": "Mayo Coast"
+  },
+  {
+   "name": "Enniscrone",
+   "lat": 54.215,
+   "lon": -9.095,
+   "area": "Sligo Coast"
+  },
+  {
+   "name": "Sligo",
+   "lat": 54.27,
+   "lon": -8.475,
+   "area": "Sligo Coast"
+  },
+  {
+   "name": "Bundoran",
+   "lat": 54.48,
+   "lon": -8.28,
+   "area": "South Donegal"
+  },
+  {
+   "name": "Donegal",
+   "lat": 54.655,
+   "lon": -8.11,
+   "area": "South Donegal"
+  },
+  {
+   "name": "Killybegs",
+   "lat": 54.635,
+   "lon": -8.45,
+   "area": "South Donegal"
+  },
+  {
+   "name": "Glencolumbkille",
+   "lat": 54.71,
+   "lon": -8.725,
+   "area": "South Donegal"
+  },
+  {
+   "name": "Ardara",
+   "lat": 54.765,
+   "lon": -8.41,
+   "area": "South Donegal"
+  },
+  {
+   "name": "Dungloe",
+   "lat": 54.95,
+   "lon": -8.36,
+   "area": "West Donegal"
+  },
+  {
+   "name": "Bunbeg",
+   "lat": 55.06,
+   "lon": -8.3,
+   "area": "West Donegal"
+  },
+  {
+   "name": "Dunfanaghy",
+   "lat": 55.18,
+   "lon": -7.97,
+   "area": "West Donegal"
+  },
+  {
+   "name": "Letterkenny",
+   "lat": 54.95,
+   "lon": -7.735,
+   "area": "Inishowen"
+  },
+  {
+   "name": "Rathmullan",
+   "lat": 55.095,
+   "lon": -7.54,
+   "area": "Inishowen"
+  },
+  {
+   "name": "Buncrana",
+   "lat": 55.135,
+   "lon": -7.455,
+   "area": "Inishowen"
+  },
+  {
+   "name": "Malin",
+   "lat": 55.29,
+   "lon": -7.26,
+   "area": "Inishowen"
+  },
+  {
+   "name": "Moville",
+   "lat": 55.19,
+   "lon": -7.04,
+   "area": "Inishowen"
+  },
+  {
+   "name": "Derry",
+   "lat": 54.995,
+   "lon": -7.32,
+   "area": "Causeway Coast",
+   "margin_deg": 0.12
+  },
+  {
+   "name": "Limavady",
+   "lat": 55.05,
+   "lon": -6.95,
+   "area": "Causeway Coast"
+  },
+  {
+   "name": "Coleraine",
+   "lat": 55.13,
+   "lon": -6.67,
+   "area": "Causeway Coast"
+  },
+  {
+   "name": "Portrush",
+   "lat": 55.205,
+   "lon": -6.65,
+   "area": "Causeway Coast"
+  },
+  {
+   "name": "Ballycastle",
+   "lat": 55.205,
+   "lon": -6.245,
+   "area": "Antrim Coast"
+  },
+  {
+   "name": "Cushendall",
+   "lat": 55.08,
+   "lon": -6.065,
+   "area": "Antrim Coast"
+  },
+  {
+   "name": "Carnlough",
+   "lat": 54.99,
+   "lon": -5.99,
+   "area": "Antrim Coast"
+  },
+  {
+   "name": "Larne",
+   "lat": 54.855,
+   "lon": -5.82,
+   "area": "Antrim Coast"
+  },
+  {
+   "name": "Carrickfergus",
+   "lat": 54.715,
+   "lon": -5.805,
+   "area": "Antrim Coast"
+  },
+  {
+   "name": "Belfast",
+   "lat": 54.6,
+   "lon": -5.92,
+   "area": "Ards and Down",
+   "margin_deg": 0.12
+  },
+  {
+   "name": "Bangor",
+   "lat": 54.66,
+   "lon": -5.67,
+   "area": "Ards and Down"
+  },
+  {
+   "name": "Donaghadee",
+   "lat": 54.64,
+   "lon": -5.535,
+   "area": "Ards and Down"
+  },
+  {
+   "name": "Portaferry",
+   "lat": 54.38,
+   "lon": -5.55,
+   "area": "Ards and Down"
+  },
+  {
+   "name": "Strangford",
+   "lat": 54.37,
+   "lon": -5.555,
+   "area": "Ards and Down"
+  },
+  {
+   "name": "Ardglass",
+   "lat": 54.26,
+   "lon": -5.61,
+   "area": "Ards and Down"
+  },
+  {
+   "name": "Newcastle",
+   "lat": 54.215,
+   "lon": -5.89,
+   "area": "Mourne Coast"
+  },
+  {
+   "name": "Kilkeel",
+   "lat": 54.06,
+   "lon": -6.0,
+   "area": "Mourne Coast"
+  },
+  {
+   "name": "Warrenpoint",
+   "lat": 54.1,
+   "lon": -6.25,
+   "area": "Mourne Coast"
+  },
+  {
+   "name": "Newry",
+   "lat": 54.175,
+   "lon": -6.34,
+   "area": "Mourne Coast"
+  },
+  {
+   "name": "Carlingford",
+   "lat": 54.04,
+   "lon": -6.19,
+   "area": "Cooley and Louth"
+  },
+  {
+   "name": "Dundalk",
+   "lat": 54.0,
+   "lon": -6.4,
+   "area": "Cooley and Louth"
+  },
+  {
+   "name": "Drogheda",
+   "lat": 53.715,
+   "lon": -6.35,
+   "area": "Fingal Coast"
+  },
+  {
+   "name": "Balbriggan",
+   "lat": 53.61,
+   "lon": -6.18,
+   "area": "Fingal Coast"
+  },
+  {
+   "name": "Skerries",
+   "lat": 53.58,
+   "lon": -6.11,
+   "area": "Fingal Coast"
+  },
+  {
+   "name": "Malahide",
+   "lat": 53.45,
+   "lon": -6.155,
+   "area": "Fingal Coast"
+  },
+  {
+   "name": "Dublin",
+   "lat": 53.345,
+   "lon": -6.24,
+   "area": "Fingal Coast",
+   "margin_deg": 0.12
+  }
+ ]
+}

@@ -1,0 +1,204 @@
+{
+ "country": "GB",
+ "country_name": "Great Britain",
+ "projected_crs": "EPSG:27700",
+ "default_margin_deg": 0.2,
+ "day_ride_hours": 5,
+ "id": "scotland-highlands",
+ "name": "Scottish west coast and Highlands: Dumbarton to John o' Groats",
+ "pbf_url": "https://download.geofabrik.de/europe/united-kingdom/scotland-latest.osm.pbf",
+ "extreme_directions": [
+  "western",
+  "northern"
+ ],
+ "notes": "Great Britain's coast, fourth stretch: from the Clyde round the sea lochs of Argyll, through Lochaber and Ardnamurchan (Great Britain's westernmost point), up Wester Ross and Sutherland and along the north coast to John o' Groats (Dunnet Head, the northernmost point, on the way). Long dead-end peninsulas such as Kintyre and the road to Mallaig are left out, as everywhere. Cape Wrath has no public road from the mainland, so north-west is not marked.",
+ "anchors": [
+  {
+   "name": "Dumbarton",
+   "lat": 55.945,
+   "lon": -4.57,
+   "area": "Clyde Sea Lochs"
+  },
+  {
+   "name": "Helensburgh",
+   "lat": 56.005,
+   "lon": -4.735,
+   "area": "Clyde Sea Lochs"
+  },
+  {
+   "name": "Garelochhead",
+   "lat": 56.08,
+   "lon": -4.83,
+   "area": "Clyde Sea Lochs"
+  },
+  {
+   "name": "Arrochar",
+   "lat": 56.2,
+   "lon": -4.745,
+   "area": "Clyde Sea Lochs"
+  },
+  {
+   "name": "Inveraray",
+   "lat": 56.23,
+   "lon": -5.075,
+   "area": "Argyll"
+  },
+  {
+   "name": "Lochgilphead",
+   "lat": 56.04,
+   "lon": -5.43,
+   "area": "Argyll"
+  },
+  {
+   "name": "Oban",
+   "lat": 56.415,
+   "lon": -5.47,
+   "area": "Argyll"
+  },
+  {
+   "name": "Ballachulish",
+   "lat": 56.68,
+   "lon": -5.14,
+   "area": "Lochaber"
+  },
+  {
+   "name": "Fort William",
+   "lat": 56.82,
+   "lon": -5.105,
+   "area": "Lochaber"
+  },
+  {
+   "name": "Strontian",
+   "lat": 56.695,
+   "lon": -5.555,
+   "area": "Ardnamurchan"
+  },
+  {
+   "name": "Salen",
+   "lat": 56.715,
+   "lon": -5.775,
+   "area": "Ardnamurchan"
+  },
+  {
+   "name": "Lochailort",
+   "lat": 56.88,
+   "lon": -5.66,
+   "area": "Ardnamurchan"
+  },
+  {
+   "name": "Invergarry",
+   "lat": 57.065,
+   "lon": -4.795,
+   "area": "Kintail and Lochalsh"
+  },
+  {
+   "name": "Shiel Bridge",
+   "lat": 57.21,
+   "lon": -5.42,
+   "area": "Kintail and Lochalsh"
+  },
+  {
+   "name": "Kyle of Lochalsh",
+   "lat": 57.28,
+   "lon": -5.715,
+   "area": "Kintail and Lochalsh"
+  },
+  {
+   "name": "Lochcarron",
+   "lat": 57.4,
+   "lon": -5.49,
+   "area": "Wester Ross"
+  },
+  {
+   "name": "Applecross",
+   "lat": 57.43,
+   "lon": -5.81,
+   "area": "Wester Ross"
+  },
+  {
+   "name": "Shieldaig",
+   "lat": 57.525,
+   "lon": -5.65,
+   "area": "Wester Ross"
+  },
+  {
+   "name": "Torridon",
+   "lat": 57.545,
+   "lon": -5.51,
+   "area": "Wester Ross"
+  },
+  {
+   "name": "Kinlochewe",
+   "lat": 57.605,
+   "lon": -5.3,
+   "area": "Wester Ross"
+  },
+  {
+   "name": "Gairloch",
+   "lat": 57.73,
+   "lon": -5.69,
+   "area": "Wester Ross"
+  },
+  {
+   "name": "Poolewe",
+   "lat": 57.765,
+   "lon": -5.6,
+   "area": "Wester Ross"
+  },
+  {
+   "name": "Ullapool",
+   "lat": 57.895,
+   "lon": -5.16,
+   "area": "Assynt and Sutherland"
+  },
+  {
+   "name": "Lochinver",
+   "lat": 58.15,
+   "lon": -5.245,
+   "area": "Assynt and Sutherland"
+  },
+  {
+   "name": "Kylesku",
+   "lat": 58.255,
+   "lon": -5.025,
+   "area": "Assynt and Sutherland"
+  },
+  {
+   "name": "Scourie",
+   "lat": 58.35,
+   "lon": -5.155,
+   "area": "Assynt and Sutherland"
+  },
+  {
+   "name": "Durness",
+   "lat": 58.565,
+   "lon": -4.745,
+   "area": "North Coast"
+  },
+  {
+   "name": "Tongue",
+   "lat": 58.48,
+   "lon": -4.42,
+   "area": "North Coast"
+  },
+  {
+   "name": "Bettyhill",
+   "lat": 58.53,
+   "lon": -4.235,
+   "area": "North Coast"
+  },
+  {
+   "name": "Thurso",
+   "lat": 58.595,
+   "lon": -3.525,
+   "area": "North Coast"
+  },
+  {
+   "name": "John o' Groats",
+   "lat": 58.64,
+   "lon": -3.07,
+   "area": "North Coast",
+   "margin_deg": 0.15
+  }
+ ]
+}

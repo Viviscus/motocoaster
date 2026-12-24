@@ -1,0 +1,491 @@
+{
+ "country": "GB",
+ "country_name": "Great Britain",
+ "projected_crs": "EPSG:27700",
+ "default_margin_deg": 0.2,
+ "day_ride_hours": 5,
+ "id": "east-scotland-england",
+ "name": "East coast of Scotland and England: John o' Groats to Dover",
+ "pbf_url": "https://download.geofabrik.de/europe/united-kingdom/scotland-latest.osm.pbf",
+ "extra_pbf_urls": [
+  "https://download.geofabrik.de/europe/united-kingdom/england-latest.osm.pbf"
+ ],
+ "extreme_directions": [
+  "north-eastern",
+  "eastern"
+ ],
+ "notes": "Great Britain's coast, fifth stretch: from John o' Groats down the east coast of Scotland (over the Dornoch, Cromarty, Moray, Tay and Forth crossings) and England (Humber Bridge, round the Wash, the Essex estuaries and the Thames at Dartford) back to Dover. Great Britain's north-easternmost and easternmost points are marked. Each anchor's area names the stretch of coast from it to the next.",
+ "anchors": [
+  {
+   "name": "John o' Groats",
+   "lat": 58.64,
+   "lon": -3.07,
+   "area": "Caithness and the Moray Firth",
+   "margin_deg": 0.15
+  },
+  {
+   "name": "Wick",
+   "lat": 58.44,
+   "lon": -3.09,
+   "area": "Caithness and the Moray Firth"
+  },
+  {
+   "name": "Helmsdale",
+   "lat": 58.115,
+   "lon": -3.65,
+   "area": "Caithness and the Moray Firth"
+  },
+  {
+   "name": "Brora",
+   "lat": 58.01,
+   "lon": -3.85,
+   "area": "Caithness and the Moray Firth"
+  },
+  {
+   "name": "Dornoch",
+   "lat": 57.88,
+   "lon": -4.03,
+   "area": "Caithness and the Moray Firth"
+  },
+  {
+   "name": "Tain",
+   "lat": 57.81,
+   "lon": -4.055,
+   "area": "Caithness and the Moray Firth"
+  },
+  {
+   "name": "Invergordon",
+   "lat": 57.69,
+   "lon": -4.17,
+   "area": "Caithness and the Moray Firth"
+  },
+  {
+   "name": "Inverness",
+   "lat": 57.48,
+   "lon": -4.225,
+   "area": "Caithness and the Moray Firth",
+   "margin_deg": 0.15
+  },
+  {
+   "name": "Nairn",
+   "lat": 57.585,
+   "lon": -3.87,
+   "area": "Moray Coast"
+  },
+  {
+   "name": "Lossiemouth",
+   "lat": 57.72,
+   "lon": -3.285,
+   "area": "Moray Coast"
+  },
+  {
+   "name": "Buckie",
+   "lat": 57.675,
+   "lon": -2.96,
+   "area": "Moray Coast"
+  },
+  {
+   "name": "Banff",
+   "lat": 57.665,
+   "lon": -2.525,
+   "area": "Moray Coast"
+  },
+  {
+   "name": "Fraserburgh",
+   "lat": 57.69,
+   "lon": -2.005,
+   "area": "Aberdeenshire Coast"
+  },
+  {
+   "name": "Peterhead",
+   "lat": 57.505,
+   "lon": -1.785,
+   "area": "Aberdeenshire Coast"
+  },
+  {
+   "name": "Newburgh",
+   "lat": 57.32,
+   "lon": -2.0,
+   "area": "Aberdeenshire Coast"
+  },
+  {
+   "name": "Aberdeen",
+   "lat": 57.15,
+   "lon": -2.095,
+   "area": "Aberdeenshire Coast",
+   "margin_deg": 0.12
+  },
+  {
+   "name": "Stonehaven",
+   "lat": 56.96,
+   "lon": -2.21,
+   "area": "Aberdeenshire Coast"
+  },
+  {
+   "name": "Montrose",
+   "lat": 56.71,
+   "lon": -2.47,
+   "area": "Angus and Fife"
+  },
+  {
+   "name": "Arbroath",
+   "lat": 56.56,
+   "lon": -2.585,
+   "area": "Angus and Fife"
+  },
+  {
+   "name": "Dundee",
+   "lat": 56.46,
+   "lon": -2.97,
+   "area": "Angus and Fife",
+   "margin_deg": 0.12
+  },
+  {
+   "name": "St Andrews",
+   "lat": 56.34,
+   "lon": -2.795,
+   "area": "Angus and Fife"
+  },
+  {
+   "name": "Anstruther",
+   "lat": 56.225,
+   "lon": -2.7,
+   "area": "Angus and Fife"
+  },
+  {
+   "name": "Kirkcaldy",
+   "lat": 56.11,
+   "lon": -3.16,
+   "area": "Angus and Fife"
+  },
+  {
+   "name": "South Queensferry",
+   "lat": 55.99,
+   "lon": -3.4,
+   "area": "Lothian Coast",
+   "margin_deg": 0.12
+  },
+  {
+   "name": "Edinburgh",
+   "lat": 55.95,
+   "lon": -3.11,
+   "area": "Lothian Coast",
+   "margin_deg": 0.12
+  },
+  {
+   "name": "North Berwick",
+   "lat": 56.06,
+   "lon": -2.72,
+   "area": "Lothian Coast"
+  },
+  {
+   "name": "Dunbar",
+   "lat": 56.0,
+   "lon": -2.52,
+   "area": "Lothian Coast"
+  },
+  {
+   "name": "Eyemouth",
+   "lat": 55.87,
+   "lon": -2.09,
+   "area": "Northumberland Coast"
+  },
+  {
+   "name": "Berwick-upon-Tweed",
+   "lat": 55.77,
+   "lon": -2.0,
+   "area": "Northumberland Coast"
+  },
+  {
+   "name": "Bamburgh",
+   "lat": 55.61,
+   "lon": -1.71,
+   "area": "Northumberland Coast"
+  },
+  {
+   "name": "Alnmouth",
+   "lat": 55.39,
+   "lon": -1.61,
+   "area": "Northumberland Coast"
+  },
+  {
+   "name": "Amble",
+   "lat": 55.335,
+   "lon": -1.585,
+   "area": "Northumberland Coast"
+  },
+  {
+   "name": "Blyth",
+   "lat": 55.125,
+   "lon": -1.51,
+   "area": "Northumberland Coast"
+  },
+  {
+   "name": "Tynemouth",
+   "lat": 55.02,
+   "lon": -1.42,
+   "area": "North East"
+  },
+  {
+   "name": "South Shields",
+   "lat": 55.0,
+   "lon": -1.43,
+   "area": "North East"
+  },
+  {
+   "name": "Sunderland",
+   "lat": 54.905,
+   "lon": -1.38,
+   "area": "North East"
+  },
+  {
+   "name": "Hartlepool",
+   "lat": 54.69,
+   "lon": -1.21,
+   "area": "North East"
+  },
+  {
+   "name": "Redcar",
+   "lat": 54.615,
+   "lon": -1.07,
+   "area": "North East"
+  },
+  {
+   "name": "Saltburn-by-the-Sea",
+   "lat": 54.585,
+   "lon": -0.97,
+   "area": "North East"
+  },
+  {
+   "name": "Whitby",
+   "lat": 54.485,
+   "lon": -0.615,
+   "area": "Yorkshire Coast"
+  },
+  {
+   "name": "Scarborough",
+   "lat": 54.28,
+   "lon": -0.4,
+   "area": "Yorkshire Coast"
+  },
+  {
+   "name": "Filey",
+   "lat": 54.21,
+   "lon": -0.29,
+   "area": "Yorkshire Coast"
+  },
+  {
+   "name": "Bridlington",
+   "lat": 54.085,
+   "lon": -0.19,
+   "area": "Yorkshire Coast"
+  },
+  {
+   "name": "Hornsea",
+   "lat": 53.91,
+   "lon": -0.165,
+   "area": "Yorkshire Coast"
+  },
+  {
+   "name": "Withernsea",
+   "lat": 53.73,
+   "lon": 0.03,
+   "area": "Yorkshire Coast"
+  },
+  {
+   "name": "Hull",
+   "lat": 53.74,
+   "lon": -0.33,
+   "area": "Yorkshire Coast",
+   "margin_deg": 0.15
+  },
+  {
+   "name": "Cleethorpes",
+   "lat": 53.56,
+   "lon": -0.03,
+   "area": "Lincolnshire Coast"
+  },
+  {
+   "name": "Mablethorpe",
+   "lat": 53.34,
+   "lon": 0.26,
+   "area": "Lincolnshire Coast"
+  },
+  {
+   "name": "Skegness",
+   "lat": 53.145,
+   "lon": 0.34,
+   "area": "Lincolnshire Coast"
+  },
+  {
+   "name": "Boston",
+   "lat": 52.975,
+   "lon": -0.025,
+   "area": "Lincolnshire Coast"
+  },
+  {
+   "name": "King's Lynn",
+   "lat": 52.755,
+   "lon": 0.4,
+   "area": "Norfolk Coast"
+  },
+  {
+   "name": "Hunstanton",
+   "lat": 52.94,
+   "lon": 0.49,
+   "area": "Norfolk Coast"
+  },
+  {
+   "name": "Wells-next-the-Sea",
+   "lat": 52.955,
+   "lon": 0.85,
+   "area": "Norfolk Coast"
+  },
+  {
+   "name": "Cromer",
+   "lat": 52.93,
+   "lon": 1.3,
+   "area": "Norfolk Coast"
+  },
+  {
+   "name": "Great Yarmouth",
+   "lat": 52.605,
+   "lon": 1.73,
+   "area": "Norfolk Coast"
+  },
+  {
+   "name": "Lowestoft",
+   "lat": 52.475,
+   "lon": 1.75,
+   "area": "Suffolk Coast"
+  },
+  {
+   "name": "Southwold",
+   "lat": 52.325,
+   "lon": 1.68,
+   "area": "Suffolk Coast"
+  },
+  {
+   "name": "Aldeburgh",
+   "lat": 52.155,
+   "lon": 1.6,
+   "area": "Suffolk Coast"
+  },
+  {
+   "name": "Woodbridge",
+   "lat": 52.095,
+   "lon": 1.32,
+   "area": "Suffolk Coast"
+  },
+  {
+   "name": "Ipswich",
+   "lat": 52.055,
+   "lon": 1.155,
+   "area": "Suffolk Coast",
+   "margin_deg": 0.15
+  },
+  {
+   "name": "Harwich",
+   "lat": 51.94,
+   "lon": 1.285,
+   "area": "Essex Coast"
+  },
+  {
+   "name": "Clacton-on-Sea",
+   "lat": 51.79,
+   "lon": 1.155,
+   "area": "Essex Coast"
+  },
+  {
+   "name": "Colchester",
+   "lat": 51.89,
+   "lon": 0.9,
+   "area": "Essex Coast"
+  },
+  {
+   "name": "Maldon",
+   "lat": 51.73,
+   "lon": 0.68,
+   "area": "Essex Coast"
+  },
+  {
+   "name": "Burnham-on-Crouch",
+   "lat": 51.63,
+   "lon": 0.815,
+   "area": "Essex Coast"
+  },
+  {
+   "name": "Southend-on-Sea",
+   "lat": 51.54,
+   "lon": 0.71,
+   "area": "Essex Coast",
+   "margin_deg": 0.12
+  },
+  {
+   "name": "Grays",
+   "lat": 51.475,
+   "lon": 0.325,
+   "area": "Thames Estuary"
+  },
+  {
+   "name": "Gravesend",
+   "lat": 51.44,
+   "lon": 0.37,
+   "area": "Thames Estuary"
+  },
+  {
+   "name": "Rochester",
+   "lat": 51.39,
+   "lon": 0.505,
+   "area": "Thames Estuary"
+  },
+  {
+   "name": "Faversham",
+   "lat": 51.315,
+   "lon": 0.89,
+   "area": "North Kent"
+  },
+  {
+   "name": "Whitstable",
+   "lat": 51.36,
+   "lon": 1.025,
+   "area": "North Kent"
+  },
+  {
+   "name": "Herne Bay",
+   "lat": 51.37,
+   "lon": 1.13,
+   "area": "North Kent"
+  },
+  {
+   "name": "Margate",
+   "lat": 51.39,
+   "lon": 1.38,
+   "area": "North Kent"
+  },
+  {
+   "name": "Ramsgate",
+   "lat": 51.335,
+   "lon": 1.42,
+   "area": "North Kent"
+  },
+  {
+   "name": "Sandwich",
+   "lat": 51.275,
+   "lon": 1.34,
+   "area": "North Kent"
+  },
+  {
+   "name": "Deal",
+   "lat": 51.225,
+   "lon": 1.4,
+   "area": "North Kent"
+  },
+  {
+   "name": "Dover",
+   "lat": 51.125,
+   "lon": 1.315,
+   "area": "North Kent"
+  }
+ ]
+}
