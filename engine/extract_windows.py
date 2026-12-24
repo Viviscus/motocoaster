@@ -222,10 +222,15 @@ def region_pbf(cfg, pbf_dir, out_dir):
     if len(cuts) == 1:
         os.replace(cuts[0], out)
     else:
-        subprocess.run(["osmium", "merge", *cuts, "-o", out, "--overwrite"], check=True)
+        # country files are cut on different days: an object can be in two of them in different versions.
+        # Merge them as a history file and keep, of each object, only the newest version.
+        hist = os.path.join(out_dir, "_region.osh.pbf")
+        subprocess.run(["osmium", "merge", "--with-history", *cuts, "-o", hist, "--overwrite"], check=True)
         for c in cuts:
             os.remove(c)
-        print("merged the country files", flush=True)
+        subprocess.run(["osmium", "time-filter", hist, "-o", out, "--overwrite"], check=True)
+        os.remove(hist)
+        print("merged the country files (newest version of each object)", flush=True)
     os.remove(poly)
     return out
 
