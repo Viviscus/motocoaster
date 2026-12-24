@@ -2,11 +2,11 @@
 .home { background: var(--paper); }
 
 /* ---------- hero: the project on the left, the whole road on the right */
-.hero { background: var(--ink); color: var(--mist); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); gap: clamp(24px, 4vw, 64px); align-items: center; min-height: 100vh; min-height: 100dvh; padding: clamp(24px, 4vw, 56px) max(5vw, 20px); }
+.hero { --h1: clamp(36px, 4.6vw, 62px); background: var(--ink); color: var(--mist); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); gap: clamp(24px, 4vw, 64px); align-items: center; min-height: 100vh; min-height: 100dvh; padding: clamp(24px, 4vw, 56px) max(5vw, 20px); }
 .hero-text { width: 100%; max-width: 34rem; container-type: inline-size; justify-self: end; display: flex; flex-direction: column; gap: 22px; }
-.hero .wordmark { margin-bottom: clamp(8px, 3vh, 32px); font-size: 13.3cqi; gap: .25em;  /* the wordmark spans the column, like the headline below it */ letter-spacing: -.02em; }
+.hero .wordmark { margin-bottom: clamp(8px, 3vh, 32px); font-size: calc(var(--h1) * 1.048); gap: .25em;  /* as wide as the headline's line "coast on the road" */ letter-spacing: -.02em; }
 .hero .wordmark .mark { width: 1.55em; height: 1.55em; }
-.hero h1 { color: var(--paper); font-weight: 800; font-size: clamp(36px, 4.6vw, 62px); line-height: 1.04; letter-spacing: -.02em; margin: 0; text-wrap: balance; }
+.hero h1 { color: var(--paper); font-weight: 800; font-size: var(--h1); line-height: 1.04; letter-spacing: -.02em; margin: 0; text-wrap: balance; }
 .lead { font-size: clamp(17px, 1.35vw, 20px); line-height: 1.55; margin: 0; max-width: 36em; }
 .cta { display: flex; flex-wrap: wrap; gap: 12px; margin: 6px 0 0; }
 .cta a { font: 800 17px/1 Overpass, system-ui, sans-serif; text-decoration: none; padding: 15px 22px 13px; border-radius: var(--radius-s); border: 2px solid var(--marking); }
