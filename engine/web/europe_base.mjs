@@ -6,9 +6,9 @@
 import fs from 'fs';
 import {feature, mesh} from 'topojson-client';
 const topo = JSON.parse(fs.readFileSync(new URL('./node_modules/world-atlas/countries-50m.json', import.meta.url)));
-// ISO 3166 numeric codes of the coasts on the planned tour (Atlantic, Channel, North Sea, Baltic, Mediterranean)
+// ISO 3166 numeric codes of the coasts on the planned tour (Atlantic, Channel, North Sea, Baltic, Mediterranean, Black Sea)
 const TOUR = new Set(['620', '724', '250', '380', '705', '191', '070', '499', '008', '300', '056', '528', '276', '208',
-  '616', '440', '428', '233', '246', '752', '578', '826', '372', '470', '492']);
+  '616', '440', '428', '233', '246', '752', '578', '826', '372', '470', '492', '642', '100']);
 const FRAME = [-11, 34.5, 31.5, 71.5];  // west, south, east, north: the coast drawn as "planned"
 const BG = [-25, 28, 45, 73];       // background land
 const CLIP = [-60, 22, 70, 78];     // land is cut to this box, well outside the drawn frame

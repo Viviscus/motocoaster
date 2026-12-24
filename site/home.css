@@ -3,8 +3,9 @@
 
 /* ---------- hero: the project on the left, the whole road on the right */
 .hero { background: var(--ink); color: var(--mist); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); gap: clamp(24px, 4vw, 64px); align-items: center; min-height: 100vh; min-height: 100dvh; padding: clamp(24px, 4vw, 56px) max(5vw, 20px); }
-.hero-text { max-width: 34rem; justify-self: end; display: flex; flex-direction: column; gap: 22px; }
-.hero .wordmark { margin-bottom: clamp(8px, 4vh, 40px); }
+.hero-text { width: 100%; max-width: 34rem; container-type: inline-size; justify-self: end; display: flex; flex-direction: column; gap: 22px; }
+.hero .wordmark { margin-bottom: clamp(8px, 3vh, 32px); font-size: 13.3cqi; gap: .25em;  /* the wordmark spans the column, like the headline below it */ letter-spacing: -.02em; }
+.hero .wordmark .mark { width: 1.55em; height: 1.55em; }
 .hero h1 { color: var(--paper); font-weight: 800; font-size: clamp(36px, 4.6vw, 62px); line-height: 1.04; letter-spacing: -.02em; margin: 0; text-wrap: balance; }
 .lead { font-size: clamp(17px, 1.35vw, 20px); line-height: 1.55; margin: 0; max-width: 36em; }
 .cta { display: flex; flex-wrap: wrap; gap: 12px; margin: 6px 0 0; }

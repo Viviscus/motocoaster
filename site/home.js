@@ -38,7 +38,7 @@ function drawMap(base, coasts) {
     x0 = Math.min(x0, x); x1 = Math.max(x1, x); y0 = Math.min(y0, y); y1 = Math.max(y1, y);
   }
   const pad = 2;
-  x0 -= pad; x1 += pad; y0 -= pad; y1 += pad;
+  x0 -= pad; x1 += pad + 3; y0 -= pad; y1 += pad;  // more room east, so the Black Sea shows before the edge fades
   // drawn in degrees, scaled up so strokes and labels work in pixel-like units
   const k = 20;
   svg.setAttribute('viewBox', `${x0 * k} ${y0 * k} ${(x1 - x0) * k} ${(y1 - y0) * k}`);
