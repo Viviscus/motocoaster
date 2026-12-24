@@ -1,10 +1,11 @@
 {
  "id": "spain-north",
- "name": "Spain north coast: Caminha to Hondarribia",
+ "name": "Spain north coast: Caminha to Hendaye",
  "country": "ES",
  "pbf_url": "https://download.geofabrik.de/europe/spain-latest.osm.pbf",
  "extra_pbf_urls": [
-  "https://download.geofabrik.de/europe/portugal-latest.osm.pbf"
+  "https://download.geofabrik.de/europe/portugal-latest.osm.pbf",
+  "https://download.geofabrik.de/europe/france/aquitaine-latest.osm.pbf"
  ],
  "projected_crs": "EPSG:25830",
  "default_margin_deg": 0.2,
@@ -16,7 +17,7 @@
   "north-eastern"
  ],
  "day_ride_hours": 5,
- "notes": "Spain's coast is split in two by Portugal: this is the north coast, from the end of the Portugal route at Caminha (the first window crosses the Minho with both countries' map data) to the French border at Hondarribia. Only the extremes that belong to this coast are marked (west, north-west, north, north-east). Anchors marked via are waypoints on peninsulas. Each anchor's area names the stretch of coast from it to the next.",
+ "notes": "Spain's coast is split in two by Portugal: this is the north coast, from the end of the Portugal route at Caminha (the first window crosses the Minho with both countries' map data) to the first French town at Hendaye (the last window crosses the Bidasoa with French map data, using the same anchors and margins as the France Atlantic region). Only the extremes that belong to this coast are marked (west, north-west, north, north-east). Anchors marked via are waypoints on peninsulas. Each anchor's area names the stretch of coast from it to the next. Windows are clipped at 1.74° W, so that no French point counts as this coast's north-eastern point.",
  "anchors": [
   {
    "name": "Caminha",
@@ -397,7 +398,18 @@
    "name": "Hondarribia",
    "lat": 43.368,
    "lon": -1.793,
-   "area": "Basque Coast"
+   "area": "Basque Coast",
+   "margin_deg": 0.2
+  },
+  {
+   "name": "Hendaye",
+   "lat": 43.36,
+   "lon": -1.775,
+   "area": "Basque Coast",
+   "margin_deg": 0.2
   }
- ]
+ ],
+ "clip": {
+  "east": -1.74
+ }
 }

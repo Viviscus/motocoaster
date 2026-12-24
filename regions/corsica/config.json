@@ -1,0 +1,168 @@
+{
+ "id": "corsica",
+ "name": "Corsica: round trip from Bastia",
+ "country": "FR",
+ "island": true,
+ "pbf_url": "https://download.geofabrik.de/europe/france/corse-latest.osm.pbf",
+ "projected_crs": "EPSG:2154",
+ "default_margin_deg": 0.2,
+ "country_name": "France",
+ "extreme_scope": "Corsica",
+ "day_ride_hours": 5,
+ "notes": "A round trip around Corsica from Bastia, where most ferries arrive: north around Cap Corse, down the west coast, round Bonifacio and back up the east coast. island: true keeps the island's own coast as the shoreline. Extremes are those of Corsica.",
+ "anchors": [
+  {
+   "name": "Bastia",
+   "lat": 42.697,
+   "lon": 9.45,
+   "area": "Cap Corse",
+   "margin_deg": 0.15
+  },
+  {
+   "name": "Erbalunga",
+   "lat": 42.773,
+   "lon": 9.474,
+   "area": "Cap Corse"
+  },
+  {
+   "name": "Macinaggio",
+   "lat": 42.962,
+   "lon": 9.452,
+   "area": "Cap Corse"
+  },
+  {
+   "name": "Centuri",
+   "lat": 42.96,
+   "lon": 9.355,
+   "area": "Cap Corse"
+  },
+  {
+   "name": "Pino",
+   "lat": 42.896,
+   "lon": 9.341,
+   "area": "Cap Corse"
+  },
+  {
+   "name": "Nonza",
+   "lat": 42.784,
+   "lon": 9.344,
+   "area": "Cap Corse"
+  },
+  {
+   "name": "Saint-Florent",
+   "lat": 42.681,
+   "lon": 9.301,
+   "area": "Balagne"
+  },
+  {
+   "name": "L'Île-Rousse",
+   "lat": 42.634,
+   "lon": 8.937,
+   "area": "Balagne"
+  },
+  {
+   "name": "Calvi",
+   "lat": 42.567,
+   "lon": 8.757,
+   "area": "Balagne"
+  },
+  {
+   "name": "Galéria",
+   "lat": 42.408,
+   "lon": 8.65,
+   "area": "West Coast"
+  },
+  {
+   "name": "Porto",
+   "lat": 42.267,
+   "lon": 8.695,
+   "area": "West Coast"
+  },
+  {
+   "name": "Piana",
+   "lat": 42.236,
+   "lon": 8.636,
+   "area": "West Coast"
+  },
+  {
+   "name": "Cargèse",
+   "lat": 42.135,
+   "lon": 8.596,
+   "area": "West Coast"
+  },
+  {
+   "name": "Sagone",
+   "lat": 42.114,
+   "lon": 8.695,
+   "area": "West Coast"
+  },
+  {
+   "name": "Ajaccio",
+   "lat": 41.919,
+   "lon": 8.738,
+   "area": "Gulf of Valinco",
+   "margin_deg": 0.15
+  },
+  {
+   "name": "Porticcio",
+   "lat": 41.886,
+   "lon": 8.784,
+   "area": "Gulf of Valinco"
+  },
+  {
+   "name": "Porto Pollo",
+   "lat": 41.708,
+   "lon": 8.795,
+   "area": "Gulf of Valinco"
+  },
+  {
+   "name": "Propriano",
+   "lat": 41.676,
+   "lon": 8.904,
+   "area": "South Coast"
+  },
+  {
+   "name": "Bonifacio",
+   "lat": 41.388,
+   "lon": 9.159,
+   "area": "South Coast"
+  },
+  {
+   "name": "Porto-Vecchio",
+   "lat": 41.591,
+   "lon": 9.28,
+   "area": "East Coast"
+  },
+  {
+   "name": "Solenzara",
+   "lat": 41.858,
+   "lon": 9.398,
+   "area": "East Coast"
+  },
+  {
+   "name": "Ghisonaccia",
+   "lat": 42.016,
+   "lon": 9.406,
+   "area": "East Coast"
+  },
+  {
+   "name": "Aléria",
+   "lat": 42.105,
+   "lon": 9.513,
+   "area": "East Coast"
+  },
+  {
+   "name": "Moriani-Plage",
+   "lat": 42.385,
+   "lon": 9.533,
+   "area": "East Coast"
+  },
+  {
+   "name": "Bastia",
+   "lat": 42.697,
+   "lon": 9.45,
+   "area": "East Coast",
+   "margin_deg": 0.15
+  }
+ ]
+}

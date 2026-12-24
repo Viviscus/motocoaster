@@ -1,0 +1,333 @@
+{
+ "id": "france-med",
+ "name": "France Mediterranean coast: Portbou to Ventimiglia",
+ "country": "FR",
+ "pbf_url": "https://download.geofabrik.de/europe/france/languedoc-roussillon-latest.osm.pbf",
+ "extra_pbf_urls": [
+  "https://download.geofabrik.de/europe/france/provence-alpes-cote-d-azur-latest.osm.pbf",
+  "https://download.geofabrik.de/europe/spain/cataluna-latest.osm.pbf",
+  "https://download.geofabrik.de/europe/monaco-latest.osm.pbf",
+  "https://download.geofabrik.de/europe/italy/nord-ovest-latest.osm.pbf"
+ ],
+ "projected_crs": "EPSG:2154",
+ "default_margin_deg": 0.2,
+ "country_name": "France",
+ "extreme_directions": [
+  "southern",
+  "south-eastern"
+ ],
+ "day_ride_hours": 5,
+ "clip": {
+  "south": 42.39,
+  "east": 7.63
+ },
+ "notes": "France's Mediterranean coast, from the first Spanish town at Portbou to the first Italian town at Ventimiglia, with the neighbours' map data merged in for the border windows (same anchors and margins as the Spanish and Italian regions). No road crosses the Rhône delta near the sea, so the Camargue window (from Aigues-Mortes) reaches the bridges at Arles through window_include, without making Arles a waypoint: the ferry version can still take the Barcarin ferry. Windows are clipped at 42.39° N so that Spain's Cap de Creus does not count as this coast's southernmost point. Anchors marked via are waypoints on peninsulas. Each anchor's area names the stretch of coast from it to the next. Windows are also clipped at 7.63° E, so that the Italian Riviera beyond Ventimiglia does not count as this coast's south-eastern point.",
+ "anchors": [
+  {
+   "name": "Portbou",
+   "lat": 42.426,
+   "lon": 3.159,
+   "area": "Côte Vermeille",
+   "margin_deg": 0.2
+  },
+  {
+   "name": "Cerbère",
+   "lat": 42.442,
+   "lon": 3.166,
+   "area": "Côte Vermeille",
+   "margin_deg": 0.2
+  },
+  {
+   "name": "Banyuls-sur-Mer",
+   "lat": 42.483,
+   "lon": 3.129,
+   "area": "Côte Vermeille"
+  },
+  {
+   "name": "Port-Vendres",
+   "lat": 42.518,
+   "lon": 3.106,
+   "area": "Côte Vermeille"
+  },
+  {
+   "name": "Collioure",
+   "lat": 42.526,
+   "lon": 3.083,
+   "area": "Côte Vermeille"
+  },
+  {
+   "name": "Argelès-sur-Mer",
+   "lat": 42.546,
+   "lon": 3.024,
+   "area": "Roussillon Coast"
+  },
+  {
+   "name": "Saint-Cyprien",
+   "lat": 42.618,
+   "lon": 3.006,
+   "area": "Roussillon Coast"
+  },
+  {
+   "name": "Canet-en-Roussillon",
+   "lat": 42.705,
+   "lon": 3.008,
+   "area": "Roussillon Coast"
+  },
+  {
+   "name": "Le Barcarès",
+   "lat": 42.788,
+   "lon": 3.035,
+   "area": "Roussillon Coast"
+  },
+  {
+   "name": "Leucate",
+   "lat": 42.91,
+   "lon": 3.028,
+   "area": "Narbonne Coast"
+  },
+  {
+   "name": "Port-la-Nouvelle",
+   "lat": 43.019,
+   "lon": 3.043,
+   "area": "Narbonne Coast"
+  },
+  {
+   "name": "Gruissan",
+   "lat": 43.107,
+   "lon": 3.087,
+   "area": "Narbonne Coast"
+  },
+  {
+   "name": "Narbonne-Plage",
+   "lat": 43.166,
+   "lon": 3.17,
+   "area": "Narbonne Coast"
+  },
+  {
+   "name": "Valras-Plage",
+   "lat": 43.248,
+   "lon": 3.29,
+   "area": "Hérault Coast"
+  },
+  {
+   "name": "Agde",
+   "lat": 43.311,
+   "lon": 3.475,
+   "area": "Hérault Coast"
+  },
+  {
+   "name": "Marseillan-Plage",
+   "lat": 43.317,
+   "lon": 3.555,
+   "area": "Hérault Coast"
+  },
+  {
+   "name": "Sète",
+   "lat": 43.404,
+   "lon": 3.693,
+   "area": "Hérault Coast",
+   "margin_deg": 0.15
+  },
+  {
+   "name": "Frontignan",
+   "lat": 43.448,
+   "lon": 3.756,
+   "area": "Hérault Coast"
+  },
+  {
+   "name": "Palavas-les-Flots",
+   "lat": 43.528,
+   "lon": 3.931,
+   "area": "Hérault Coast"
+  },
+  {
+   "name": "La Grande-Motte",
+   "lat": 43.561,
+   "lon": 4.085,
+   "area": "Camargue"
+  },
+  {
+   "name": "Le Grau-du-Roi",
+   "lat": 43.536,
+   "lon": 4.136,
+   "area": "Camargue"
+  },
+  {
+   "name": "Aigues-Mortes",
+   "lat": 43.567,
+   "lon": 4.192,
+   "area": "Camargue",
+   "window_include": [
+    {
+     "lat": 43.677,
+     "lon": 4.63
+    }
+   ]
+  },
+  {
+   "name": "Port-Saint-Louis-du-Rhône",
+   "lat": 43.387,
+   "lon": 4.805,
+   "area": "Côte Bleue"
+  },
+  {
+   "name": "Fos-sur-Mer",
+   "lat": 43.438,
+   "lon": 4.945,
+   "area": "Côte Bleue"
+  },
+  {
+   "name": "Martigues",
+   "lat": 43.405,
+   "lon": 5.048,
+   "area": "Côte Bleue"
+  },
+  {
+   "name": "Carry-le-Rouet",
+   "lat": 43.331,
+   "lon": 5.153,
+   "area": "Côte Bleue"
+  },
+  {
+   "name": "L'Estaque",
+   "lat": 43.362,
+   "lon": 5.316,
+   "area": "Marseille and the Calanques",
+   "margin_deg": 0.12
+  },
+  {
+   "name": "Marseille",
+   "lat": 43.295,
+   "lon": 5.369,
+   "area": "Marseille and the Calanques",
+   "margin_deg": 0.12
+  },
+  {
+   "name": "Cassis",
+   "lat": 43.215,
+   "lon": 5.538,
+   "area": "Marseille and the Calanques"
+  },
+  {
+   "name": "La Ciotat",
+   "lat": 43.175,
+   "lon": 5.605,
+   "area": "Var Coast"
+  },
+  {
+   "name": "Bandol",
+   "lat": 43.136,
+   "lon": 5.753,
+   "area": "Var Coast"
+  },
+  {
+   "name": "Sanary-sur-Mer",
+   "lat": 43.119,
+   "lon": 5.801,
+   "area": "Var Coast"
+  },
+  {
+   "name": "Toulon",
+   "lat": 43.118,
+   "lon": 5.93,
+   "area": "Var Coast",
+   "margin_deg": 0.12
+  },
+  {
+   "name": "Hyères",
+   "lat": 43.12,
+   "lon": 6.13,
+   "area": "Var Coast"
+  },
+  {
+   "name": "Giens",
+   "lat": 43.038,
+   "lon": 6.137,
+   "area": "Var Coast",
+   "via": true
+  },
+  {
+   "name": "Le Lavandou",
+   "lat": 43.138,
+   "lon": 6.369,
+   "area": "Var Coast"
+  },
+  {
+   "name": "Cavalaire-sur-Mer",
+   "lat": 43.173,
+   "lon": 6.531,
+   "area": "Gulf of Saint-Tropez"
+  },
+  {
+   "name": "Saint-Tropez",
+   "lat": 43.27,
+   "lon": 6.64,
+   "area": "Gulf of Saint-Tropez"
+  },
+  {
+   "name": "Sainte-Maxime",
+   "lat": 43.309,
+   "lon": 6.636,
+   "area": "Gulf of Saint-Tropez"
+  },
+  {
+   "name": "Saint-Raphaël",
+   "lat": 43.425,
+   "lon": 6.769,
+   "area": "Esterel"
+  },
+  {
+   "name": "Théoule-sur-Mer",
+   "lat": 43.508,
+   "lon": 6.94,
+   "area": "Esterel"
+  },
+  {
+   "name": "Cannes",
+   "lat": 43.551,
+   "lon": 7.017,
+   "area": "Côte d'Azur",
+   "margin_deg": 0.12
+  },
+  {
+   "name": "Antibes",
+   "lat": 43.581,
+   "lon": 7.125,
+   "area": "Côte d'Azur"
+  },
+  {
+   "name": "Nice",
+   "lat": 43.695,
+   "lon": 7.27,
+   "area": "Côte d'Azur",
+   "margin_deg": 0.12
+  },
+  {
+   "name": "Villefranche-sur-Mer",
+   "lat": 43.704,
+   "lon": 7.312,
+   "area": "Côte d'Azur"
+  },
+  {
+   "name": "Monaco",
+   "lat": 43.738,
+   "lon": 7.424,
+   "area": "Côte d'Azur",
+   "margin_deg": 0.1
+  },
+  {
+   "name": "Menton",
+   "lat": 43.776,
+   "lon": 7.502,
+   "area": "Côte d'Azur",
+   "margin_deg": 0.2
+  },
+  {
+   "name": "Ventimiglia",
+   "lat": 43.791,
+   "lon": 7.607,
+   "area": "Côte d'Azur",
+   "margin_deg": 0.2
+  }
+ ]
+}

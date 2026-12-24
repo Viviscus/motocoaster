@@ -1,0 +1,735 @@
+{
+ "id": "france-atlantic",
+ "name": "France Atlantic and Channel coast: Hondarribia to De Panne",
+ "country": "FR",
+ "pbf_url": "https://download.geofabrik.de/europe/france/aquitaine-latest.osm.pbf",
+ "extra_pbf_urls": [
+  "https://download.geofabrik.de/europe/france/poitou-charentes-latest.osm.pbf",
+  "https://download.geofabrik.de/europe/france/pays-de-la-loire-latest.osm.pbf",
+  "https://download.geofabrik.de/europe/france/bretagne-latest.osm.pbf",
+  "https://download.geofabrik.de/europe/france/basse-normandie-latest.osm.pbf",
+  "https://download.geofabrik.de/europe/france/haute-normandie-latest.osm.pbf",
+  "https://download.geofabrik.de/europe/france/picardie-latest.osm.pbf",
+  "https://download.geofabrik.de/europe/france/nord-pas-de-calais-latest.osm.pbf",
+  "https://download.geofabrik.de/europe/spain/pais-vasco-latest.osm.pbf",
+  "https://download.geofabrik.de/europe/belgium-latest.osm.pbf"
+ ],
+ "projected_crs": "EPSG:2154",
+ "default_margin_deg": 0.2,
+ "country_name": "France",
+ "extreme_directions": [
+  "western",
+  "north-western",
+  "northern"
+ ],
+ "day_ride_hours": 5,
+ "notes": "France's Atlantic and Channel coast, from the first Spanish town at Hondarribia to the first Belgian town at De Panne, with the neighbours' map data merged in for the border windows. No road crosses the Gironde below Bordeaux, so the window from Soulac-sur-Mer reaches the Bordeaux bridges through window_include, without making Bordeaux a waypoint: the ferry version can still take the Le Verdon to Royan ferry. On the Landes and Médoc coast the anchors are the towns on the road behind the dunes, because the beach villages are dead ends. Only France's own extremes are marked (west, north-west, north). Anchors marked via are waypoints on peninsulas. Each anchor's area names the stretch of coast from it to the next. Windows are clipped at 2.63° E, so that the Belgian coast beyond De Panne does not count as France's northernmost point.",
+ "anchors": [
+  {
+   "name": "Hondarribia",
+   "lat": 43.368,
+   "lon": -1.793,
+   "area": "Basque Coast",
+   "margin_deg": 0.2
+  },
+  {
+   "name": "Hendaye",
+   "lat": 43.36,
+   "lon": -1.775,
+   "area": "Basque Coast",
+   "margin_deg": 0.2
+  },
+  {
+   "name": "Saint-Jean-de-Luz",
+   "lat": 43.388,
+   "lon": -1.663,
+   "area": "Basque Coast"
+  },
+  {
+   "name": "Bidart",
+   "lat": 43.437,
+   "lon": -1.592,
+   "area": "Basque Coast"
+  },
+  {
+   "name": "Biarritz",
+   "lat": 43.483,
+   "lon": -1.559,
+   "area": "Basque Coast",
+   "margin_deg": 0.12
+  },
+  {
+   "name": "Capbreton",
+   "lat": 43.643,
+   "lon": -1.447,
+   "area": "Landes Coast"
+  },
+  {
+   "name": "Vieux-Boucau-les-Bains",
+   "lat": 43.788,
+   "lon": -1.4,
+   "area": "Landes Coast"
+  },
+  {
+   "name": "Léon",
+   "lat": 43.876,
+   "lon": -1.305,
+   "area": "Landes Coast"
+  },
+  {
+   "name": "Lit-et-Mixe",
+   "lat": 44.033,
+   "lon": -1.253,
+   "area": "Landes Coast"
+  },
+  {
+   "name": "Mimizan",
+   "lat": 44.2,
+   "lon": -1.229,
+   "area": "Landes Coast"
+  },
+  {
+   "name": "Biscarrosse",
+   "lat": 44.394,
+   "lon": -1.164,
+   "area": "Arcachon Bay"
+  },
+  {
+   "name": "Pyla-sur-Mer",
+   "lat": 44.63,
+   "lon": -1.198,
+   "area": "Arcachon Bay"
+  },
+  {
+   "name": "Arcachon",
+   "lat": 44.658,
+   "lon": -1.168,
+   "area": "Arcachon Bay",
+   "margin_deg": 0.15
+  },
+  {
+   "name": "Andernos-les-Bains",
+   "lat": 44.745,
+   "lon": -1.105,
+   "area": "Arcachon Bay"
+  },
+  {
+   "name": "Lacanau",
+   "lat": 44.977,
+   "lon": -1.077,
+   "area": "Médoc"
+  },
+  {
+   "name": "Hourtin",
+   "lat": 45.185,
+   "lon": -1.058,
+   "area": "Médoc"
+  },
+  {
+   "name": "Vendays-Montalivet",
+   "lat": 45.355,
+   "lon": -1.062,
+   "area": "Médoc"
+  },
+  {
+   "name": "Soulac-sur-Mer",
+   "lat": 45.511,
+   "lon": -1.124,
+   "area": "Gironde Estuary",
+   "window_include": [
+    {
+     "lat": 44.84,
+     "lon": -0.56
+    }
+   ]
+  },
+  {
+   "name": "Royan",
+   "lat": 45.624,
+   "lon": -1.029,
+   "area": "Charente Coast"
+  },
+  {
+   "name": "Marennes",
+   "lat": 45.823,
+   "lon": -1.106,
+   "area": "Charente Coast"
+  },
+  {
+   "name": "Rochefort",
+   "lat": 45.942,
+   "lon": -0.962,
+   "area": "Charente Coast"
+  },
+  {
+   "name": "Châtelaillon-Plage",
+   "lat": 46.075,
+   "lon": -1.09,
+   "area": "Charente Coast"
+  },
+  {
+   "name": "La Rochelle",
+   "lat": 46.16,
+   "lon": -1.152,
+   "area": "Charente Coast",
+   "margin_deg": 0.12
+  },
+  {
+   "name": "Marans",
+   "lat": 46.308,
+   "lon": -0.99,
+   "area": "Vendée Coast"
+  },
+  {
+   "name": "L'Aiguillon-sur-Mer",
+   "lat": 46.333,
+   "lon": -1.31,
+   "area": "Vendée Coast"
+  },
+  {
+   "name": "La Tranche-sur-Mer",
+   "lat": 46.345,
+   "lon": -1.433,
+   "area": "Vendée Coast"
+  },
+  {
+   "name": "Les Sables-d'Olonne",
+   "lat": 46.497,
+   "lon": -1.783,
+   "area": "Vendée Coast"
+  },
+  {
+   "name": "Saint-Gilles-Croix-de-Vie",
+   "lat": 46.695,
+   "lon": -1.94,
+   "area": "Vendée Coast"
+  },
+  {
+   "name": "Saint-Jean-de-Monts",
+   "lat": 46.79,
+   "lon": -2.062,
+   "area": "Vendée Coast"
+  },
+  {
+   "name": "Bourgneuf-en-Retz",
+   "lat": 47.041,
+   "lon": -1.951,
+   "area": "Pays de Retz"
+  },
+  {
+   "name": "Pornic",
+   "lat": 47.115,
+   "lon": -2.102,
+   "area": "Pays de Retz"
+  },
+  {
+   "name": "Saint-Brevin-les-Pins",
+   "lat": 47.247,
+   "lon": -2.168,
+   "area": "Pays de Retz"
+  },
+  {
+   "name": "Saint-Nazaire",
+   "lat": 47.273,
+   "lon": -2.214,
+   "area": "Guérande Peninsula",
+   "margin_deg": 0.15
+  },
+  {
+   "name": "Pornichet",
+   "lat": 47.263,
+   "lon": -2.34,
+   "area": "Guérande Peninsula"
+  },
+  {
+   "name": "La Baule",
+   "lat": 47.285,
+   "lon": -2.392,
+   "area": "Guérande Peninsula"
+  },
+  {
+   "name": "Le Croisic",
+   "lat": 47.292,
+   "lon": -2.511,
+   "area": "Guérande Peninsula",
+   "via": true
+  },
+  {
+   "name": "La Turballe",
+   "lat": 47.346,
+   "lon": -2.507,
+   "area": "Guérande Peninsula"
+  },
+  {
+   "name": "Piriac-sur-Mer",
+   "lat": 47.38,
+   "lon": -2.544,
+   "area": "South Brittany"
+  },
+  {
+   "name": "Pénestin",
+   "lat": 47.482,
+   "lon": -2.477,
+   "area": "South Brittany"
+  },
+  {
+   "name": "Damgan",
+   "lat": 47.519,
+   "lon": -2.578,
+   "area": "South Brittany"
+  },
+  {
+   "name": "Sarzeau",
+   "lat": 47.528,
+   "lon": -2.768,
+   "area": "Gulf of Morbihan"
+  },
+  {
+   "name": "Vannes",
+   "lat": 47.655,
+   "lon": -2.76,
+   "area": "Gulf of Morbihan",
+   "margin_deg": 0.12
+  },
+  {
+   "name": "Auray",
+   "lat": 47.667,
+   "lon": -2.982,
+   "area": "Gulf of Morbihan"
+  },
+  {
+   "name": "Carnac",
+   "lat": 47.584,
+   "lon": -3.078,
+   "area": "Morbihan Coast"
+  },
+  {
+   "name": "Étel",
+   "lat": 47.656,
+   "lon": -3.2,
+   "area": "Morbihan Coast"
+  },
+  {
+   "name": "Lorient",
+   "lat": 47.748,
+   "lon": -3.37,
+   "area": "Morbihan Coast",
+   "margin_deg": 0.15
+  },
+  {
+   "name": "Guidel",
+   "lat": 47.791,
+   "lon": -3.487,
+   "area": "Cornouaille"
+  },
+  {
+   "name": "Concarneau",
+   "lat": 47.875,
+   "lon": -3.918,
+   "area": "Cornouaille"
+  },
+  {
+   "name": "Bénodet",
+   "lat": 47.874,
+   "lon": -4.109,
+   "area": "Cornouaille"
+  },
+  {
+   "name": "Penmarc'h",
+   "lat": 47.812,
+   "lon": -4.339,
+   "area": "Cornouaille"
+  },
+  {
+   "name": "Audierne",
+   "lat": 48.022,
+   "lon": -4.54,
+   "area": "Cornouaille"
+  },
+  {
+   "name": "Douarnenez",
+   "lat": 48.093,
+   "lon": -4.33,
+   "area": "Crozon and Brest"
+  },
+  {
+   "name": "Crozon",
+   "lat": 48.246,
+   "lon": -4.49,
+   "area": "Crozon and Brest"
+  },
+  {
+   "name": "Le Faou",
+   "lat": 48.294,
+   "lon": -4.177,
+   "area": "Crozon and Brest"
+  },
+  {
+   "name": "Brest",
+   "lat": 48.39,
+   "lon": -4.486,
+   "area": "Crozon and Brest",
+   "margin_deg": 0.15
+  },
+  {
+   "name": "Le Conquet",
+   "lat": 48.36,
+   "lon": -4.77,
+   "area": "Iroise and the Abers"
+  },
+  {
+   "name": "Lanildut",
+   "lat": 48.474,
+   "lon": -4.75,
+   "area": "Iroise and the Abers"
+  },
+  {
+   "name": "Lannilis",
+   "lat": 48.57,
+   "lon": -4.52,
+   "area": "Iroise and the Abers"
+  },
+  {
+   "name": "Brignogan-Plages",
+   "lat": 48.672,
+   "lon": -4.329,
+   "area": "Iroise and the Abers"
+  },
+  {
+   "name": "Roscoff",
+   "lat": 48.726,
+   "lon": -3.985,
+   "area": "Bay of Morlaix"
+  },
+  {
+   "name": "Morlaix",
+   "lat": 48.577,
+   "lon": -3.828,
+   "area": "Bay of Morlaix"
+  },
+  {
+   "name": "Locquirec",
+   "lat": 48.692,
+   "lon": -3.645,
+   "area": "Bay of Morlaix"
+  },
+  {
+   "name": "Lannion",
+   "lat": 48.732,
+   "lon": -3.457,
+   "area": "Pink Granite Coast"
+  },
+  {
+   "name": "Trébeurden",
+   "lat": 48.77,
+   "lon": -3.567,
+   "area": "Pink Granite Coast"
+  },
+  {
+   "name": "Perros-Guirec",
+   "lat": 48.815,
+   "lon": -3.448,
+   "area": "Pink Granite Coast"
+  },
+  {
+   "name": "Tréguier",
+   "lat": 48.786,
+   "lon": -3.232,
+   "area": "Pink Granite Coast"
+  },
+  {
+   "name": "Paimpol",
+   "lat": 48.778,
+   "lon": -3.048,
+   "area": "Bay of Saint-Brieuc"
+  },
+  {
+   "name": "Saint-Quay-Portrieux",
+   "lat": 48.65,
+   "lon": -2.832,
+   "area": "Bay of Saint-Brieuc"
+  },
+  {
+   "name": "Saint-Brieuc",
+   "lat": 48.514,
+   "lon": -2.76,
+   "area": "Bay of Saint-Brieuc",
+   "margin_deg": 0.12
+  },
+  {
+   "name": "Erquy",
+   "lat": 48.632,
+   "lon": -2.464,
+   "area": "Emerald Coast"
+  },
+  {
+   "name": "Saint-Cast-le-Guildo",
+   "lat": 48.63,
+   "lon": -2.256,
+   "area": "Emerald Coast"
+  },
+  {
+   "name": "Dinard",
+   "lat": 48.632,
+   "lon": -2.062,
+   "area": "Emerald Coast"
+  },
+  {
+   "name": "Saint-Malo",
+   "lat": 48.649,
+   "lon": -2.003,
+   "area": "Emerald Coast",
+   "margin_deg": 0.12
+  },
+  {
+   "name": "Cancale",
+   "lat": 48.676,
+   "lon": -1.852,
+   "area": "Bay of Mont-Saint-Michel"
+  },
+  {
+   "name": "Pontorson",
+   "lat": 48.553,
+   "lon": -1.508,
+   "area": "Bay of Mont-Saint-Michel"
+  },
+  {
+   "name": "Avranches",
+   "lat": 48.685,
+   "lon": -1.357,
+   "area": "Bay of Mont-Saint-Michel"
+  },
+  {
+   "name": "Granville",
+   "lat": 48.838,
+   "lon": -1.597,
+   "area": "West Cotentin"
+  },
+  {
+   "name": "Agon-Coutainville",
+   "lat": 49.045,
+   "lon": -1.595,
+   "area": "West Cotentin"
+  },
+  {
+   "name": "Pirou",
+   "lat": 49.18,
+   "lon": -1.575,
+   "area": "West Cotentin"
+  },
+  {
+   "name": "Portbail",
+   "lat": 49.335,
+   "lon": -1.695,
+   "area": "West Cotentin"
+  },
+  {
+   "name": "Barneville-Carteret",
+   "lat": 49.38,
+   "lon": -1.78,
+   "area": "West Cotentin"
+  },
+  {
+   "name": "Les Pieux",
+   "lat": 49.513,
+   "lon": -1.806,
+   "area": "La Hague"
+  },
+  {
+   "name": "Auderville",
+   "lat": 49.716,
+   "lon": -1.928,
+   "area": "La Hague"
+  },
+  {
+   "name": "Cherbourg",
+   "lat": 49.64,
+   "lon": -1.622,
+   "area": "La Hague",
+   "margin_deg": 0.12
+  },
+  {
+   "name": "Barfleur",
+   "lat": 49.671,
+   "lon": -1.264,
+   "area": "East Cotentin"
+  },
+  {
+   "name": "Saint-Vaast-la-Hougue",
+   "lat": 49.588,
+   "lon": -1.268,
+   "area": "East Cotentin"
+  },
+  {
+   "name": "Carentan",
+   "lat": 49.303,
+   "lon": -1.248,
+   "area": "D-Day Beaches"
+  },
+  {
+   "name": "Grandcamp-Maisy",
+   "lat": 49.388,
+   "lon": -1.042,
+   "area": "D-Day Beaches"
+  },
+  {
+   "name": "Arromanches-les-Bains",
+   "lat": 49.339,
+   "lon": -0.621,
+   "area": "D-Day Beaches"
+  },
+  {
+   "name": "Ouistreham",
+   "lat": 49.28,
+   "lon": -0.25,
+   "area": "Côte Fleurie"
+  },
+  {
+   "name": "Cabourg",
+   "lat": 49.291,
+   "lon": -0.118,
+   "area": "Côte Fleurie"
+  },
+  {
+   "name": "Deauville",
+   "lat": 49.36,
+   "lon": 0.075,
+   "area": "Côte Fleurie"
+  },
+  {
+   "name": "Honfleur",
+   "lat": 49.418,
+   "lon": 0.233,
+   "area": "Côte Fleurie"
+  },
+  {
+   "name": "Le Havre",
+   "lat": 49.494,
+   "lon": 0.108,
+   "area": "Alabaster Coast",
+   "margin_deg": 0.15
+  },
+  {
+   "name": "Étretat",
+   "lat": 49.707,
+   "lon": 0.205,
+   "area": "Alabaster Coast"
+  },
+  {
+   "name": "Fécamp",
+   "lat": 49.757,
+   "lon": 0.375,
+   "area": "Alabaster Coast"
+  },
+  {
+   "name": "Saint-Valery-en-Caux",
+   "lat": 49.87,
+   "lon": 0.712,
+   "area": "Alabaster Coast"
+  },
+  {
+   "name": "Dieppe",
+   "lat": 49.924,
+   "lon": 1.078,
+   "area": "Alabaster Coast"
+  },
+  {
+   "name": "Le Tréport",
+   "lat": 50.059,
+   "lon": 1.374,
+   "area": "Bay of the Somme"
+  },
+  {
+   "name": "Cayeux-sur-Mer",
+   "lat": 50.181,
+   "lon": 1.493,
+   "area": "Bay of the Somme"
+  },
+  {
+   "name": "Saint-Valery-sur-Somme",
+   "lat": 50.186,
+   "lon": 1.633,
+   "area": "Bay of the Somme"
+  },
+  {
+   "name": "Le Crotoy",
+   "lat": 50.216,
+   "lon": 1.624,
+   "area": "Bay of the Somme"
+  },
+  {
+   "name": "Fort-Mahon-Plage",
+   "lat": 50.339,
+   "lon": 1.566,
+   "area": "Opal Coast"
+  },
+  {
+   "name": "Berck",
+   "lat": 50.408,
+   "lon": 1.592,
+   "area": "Opal Coast"
+  },
+  {
+   "name": "Le Touquet-Paris-Plage",
+   "lat": 50.522,
+   "lon": 1.589,
+   "area": "Opal Coast"
+  },
+  {
+   "name": "Boulogne-sur-Mer",
+   "lat": 50.726,
+   "lon": 1.607,
+   "area": "Opal Coast",
+   "margin_deg": 0.12
+  },
+  {
+   "name": "Wimereux",
+   "lat": 50.769,
+   "lon": 1.611,
+   "area": "Opal Coast"
+  },
+  {
+   "name": "Wissant",
+   "lat": 50.886,
+   "lon": 1.663,
+   "area": "Opal Coast"
+  },
+  {
+   "name": "Calais",
+   "lat": 50.955,
+   "lon": 1.856,
+   "area": "Flemish Coast",
+   "margin_deg": 0.12
+  },
+  {
+   "name": "Gravelines",
+   "lat": 50.986,
+   "lon": 2.127,
+   "area": "Flemish Coast"
+  },
+  {
+   "name": "Dunkerque",
+   "lat": 51.038,
+   "lon": 2.373,
+   "area": "Flemish Coast",
+   "margin_deg": 0.12
+  },
+  {
+   "name": "Bray-Dunes",
+   "lat": 51.078,
+   "lon": 2.517,
+   "area": "Flemish Coast",
+   "margin_deg": 0.2
+  },
+  {
+   "name": "De Panne",
+   "lat": 51.1,
+   "lon": 2.592,
+   "area": "Flemish Coast",
+   "margin_deg": 0.2
+  }
+ ],
+ "clip": {
+  "east": 2.63
+ }
+}

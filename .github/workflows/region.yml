@@ -24,7 +24,7 @@ env:
 jobs:
   prepare:
     runs-on: ubuntu-latest
-    timeout-minutes: 100
+    timeout-minutes: 240
     outputs:
       wids: ${{ steps.list.outputs.wids }}
       region: ${{ steps.which.outputs.region }}
@@ -67,7 +67,7 @@ jobs:
             f=/tmp/pbf/$(basename "$url")
             if [ ! -s "$f" ]; then
               bash .github/scripts/run_with_progress.sh progress/$REGION-prepare /tmp/download.log \
-                curl -SL --retry 5 --connect-timeout 30 --max-time 2400 -o "$f" "$url"
+                curl -fSL --retry 5 --connect-timeout 30 --max-time 2400 -o "$f" "$url"
             fi
             ls -lh "$f"
           done

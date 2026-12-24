@@ -54,5 +54,8 @@ def windows(cfg, extremes=()):
         w["via"].insert(pos - 1, dict(e))
     for w in out:
         roads = [x["road"] for x in (w["start"], w["end"]) if x.get("road")]
-        w["bbox"] = _bbox([w["start"], w["end"]] + roads + w["via"], w.pop("margin"), cfg.get("clip", {}))
+        # window_include on the window's first anchor: places the window must reach without visiting them
+        # (the bridges inland of an estuary with no crossing near the sea, so the ferry version stays free)
+        extra = w["start"].get("window_include", [])
+        w["bbox"] = _bbox([w["start"], w["end"]] + roads + w["via"] + extra, w.pop("margin"), cfg.get("clip", {}))
     return out
