@@ -1,6 +1,6 @@
 {
  "id": "spain-south",
- "name": "Spain south and Mediterranean coast: Vila Real de Santo António to Portbou",
+ "name": "Spain south and Mediterranean coast: Vila Real de Santo António to Cerbère",
  "start": {
   "name": "Vila Real de Santo António",
   "lat": 37.1946,
@@ -9,15 +9,16 @@
   "margin_deg": 0.2
  },
  "end": {
-  "name": "Portbou",
-  "lat": 42.426,
-  "lon": 3.159,
-  "area": "Costa Brava"
+  "name": "Cerbère",
+  "lat": 42.442,
+  "lon": 3.166,
+  "area": "Costa Brava",
+  "margin_deg": 0.2
  },
  "projected_crs": "EPSG:25830",
  "bbox": {
   "south": 35.614000000000004,
-  "north": 42.826,
+  "north": 42.842,
   "west": -8.0167,
   "east": 3.878
  }

@@ -1,74 +1,74 @@
 {
  "standard": {
   "variant": "standard",
-  "length_km": 2207.1,
-  "riding_time_h": 27.08,
-  "average_speed_kmh": 81.5,
+  "length_km": 2214.0,
+  "riding_time_h": 27.19,
+  "average_speed_kmh": 81.4,
   "shoreline_coverage": {
-   "within_500m": 0.133,
-   "within_1km": 0.271,
-   "shore_points": 23187
+   "within_500m": 0.126,
+   "within_1km": 0.261,
+   "shore_points": 22492
   },
   "km_unpaved": 0.3,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 2206.7
+   "public": 2213.6
   },
-  "stops": 339
+  "stops": 340
  },
  "coastal_paved_land": {
   "variant": "coastal_paved_land",
-  "length_km": 2329.7,
-  "riding_time_h": 43.29,
+  "length_km": 2336.5,
+  "riding_time_h": 43.4,
   "average_speed_kmh": 53.8,
   "shoreline_coverage": {
-   "within_500m": 0.452,
-   "within_1km": 0.617,
-   "shore_points": 23187
+   "within_500m": 0.455,
+   "within_1km": 0.618,
+   "shore_points": 22492
   },
   "km_unpaved": 0.0,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 2329.0,
+   "public": 2335.8,
    "confirmed": 0.3
   },
-  "stops": 350
+  "stops": 351
  },
  "coastal_paved_ferry": {
   "variant": "coastal_paved_ferry",
-  "length_km": 2306.0,
-  "riding_time_h": 44.69,
+  "length_km": 2312.8,
+  "riding_time_h": 44.8,
   "average_speed_kmh": 51.6,
   "shoreline_coverage": {
-   "within_500m": 0.452,
+   "within_500m": 0.454,
    "within_1km": 0.618,
-   "shore_points": 23187
+   "shore_points": 22492
   },
   "km_unpaved": 0.0,
   "ferry_crossings": 3,
   "km_by_access_status": {
-   "public": 2305.2,
+   "public": 2312.0,
    "confirmed": 0.3
   },
-  "stops": 343
+  "stops": 344
  },
  "coastal_gravel_land": {
   "variant": "coastal_gravel_land",
-  "length_km": 2345.1,
-  "riding_time_h": 45.16,
-  "average_speed_kmh": 51.9,
+  "length_km": 2351.9,
+  "riding_time_h": 45.27,
+  "average_speed_kmh": 52.0,
   "shoreline_coverage": {
-   "within_500m": 0.461,
+   "within_500m": 0.463,
    "within_1km": 0.63,
-   "shore_points": 23187
+   "shore_points": 22492
   },
   "km_unpaved": 44.3,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 2340.5,
+   "public": 2347.3,
    "confirmed": 4.0
   },
-  "stops": 349,
+  "stops": 350,
   "inland_stretches": [
    {
     "km": 164.7,
@@ -262,8 +262,8 @@
     ]
    },
    {
-    "km": 13.8,
-    "max_distance_m": 4547,
+    "km": 13.9,
+    "max_distance_m": 4817,
     "roads": [
      "Roses to El Port de la Selva",
      "Carretera de les Arenes",
@@ -285,51 +285,51 @@
  },
  "coastal_gravel_ferry": {
   "variant": "coastal_gravel_ferry",
-  "length_km": 2321.3,
-  "riding_time_h": 46.56,
+  "length_km": 2328.1,
+  "riding_time_h": 46.67,
   "average_speed_kmh": 49.9,
   "shoreline_coverage": {
-   "within_500m": 0.461,
-   "within_1km": 0.63,
-   "shore_points": 23187
+   "within_500m": 0.463,
+   "within_1km": 0.631,
+   "shore_points": 22492
   },
   "km_unpaved": 44.3,
   "ferry_crossings": 3,
   "km_by_access_status": {
-   "public": 2316.6,
+   "public": 2323.4,
    "confirmed": 4.0
   },
-  "stops": 342
+  "stops": 343
  },
  "exploration": {
   "variant": "exploration",
-  "length_km": 2351.7,
-  "riding_time_h": 87.99,
+  "length_km": 2358.0,
+  "riding_time_h": 88.15,
   "average_speed_kmh": 26.7,
   "shoreline_coverage": {
-   "within_500m": 0.539,
-   "within_1km": 0.699,
-   "shore_points": 23187
+   "within_500m": 0.541,
+   "within_1km": 0.701,
+   "shore_points": 22492
   },
-  "km_unpaved": 486.4,
+  "km_unpaved": 487.0,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 1893.6,
-   "unverified": 434.2,
-   "confirmed": 23.8
+   "public": 1899.3,
+   "unverified": 434.6,
+   "confirmed": 24.1
   }
  },
  "settings": {
   "shore_sample_spacing_m": 100
  },
  "windows": {
-  "total": 70,
-  "computed": 70,
+  "total": 71,
+  "computed": 71,
   "failed": []
  },
  "benchmark": {
   "id": "spain-south",
-  "name": "Spain south and Mediterranean coast: Vila Real de Santo António to Portbou",
+  "name": "Spain south and Mediterranean coast: Vila Real de Santo António to Cerbère",
   "start": {
    "name": "Vila Real de Santo António",
    "lat": 37.1946,
@@ -338,15 +338,16 @@
    "margin_deg": 0.2
   },
   "end": {
-   "name": "Portbou",
-   "lat": 42.426,
-   "lon": 3.159,
-   "area": "Costa Brava"
+   "name": "Cerbère",
+   "lat": 42.442,
+   "lon": 3.166,
+   "area": "Costa Brava",
+   "margin_deg": 0.2
   },
   "projected_crs": "EPSG:25830",
   "bbox": {
    "south": 35.614000000000004,
-   "north": 42.826,
+   "north": 42.842,
    "west": -8.0167,
    "east": 3.878
   }
