@@ -214,7 +214,7 @@ function writeHash() {
 }
 function readHash() {
   const p = location.hash.slice(1).split('/').map(decodeURIComponent);
-  if (p.length < 5) return null;
+  if (p.length < 5) return p[0] ? {region: p[0], surface: 'gravel', ferry: 'land', names: null} : null;
   return {region: p[0], surface: p[1] === 'paved' ? 'paved' : 'gravel', ferry: p[2] === 'ferry' ? 'ferry' : 'land', names: [p[3], p[4]]};
 }
 

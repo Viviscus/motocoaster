@@ -1,0 +1,70 @@
+/* Motocoaster landing page. Shares the tokens in style.css: ink panel, marking yellow for the road, paper for reading. */
+.home { background: var(--paper); }
+
+/* ---------- hero: the project on the left, the whole road on the right */
+.hero { background: var(--ink); color: var(--mist); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); gap: clamp(24px, 4vw, 64px); align-items: center; min-height: 100vh; min-height: 100dvh; padding: clamp(24px, 4vw, 56px) max(5vw, 20px); }
+.hero-text { max-width: 34rem; justify-self: end; display: flex; flex-direction: column; gap: 22px; }
+.hero .wordmark { margin-bottom: clamp(8px, 4vh, 40px); }
+.hero h1 { color: var(--paper); font-weight: 800; font-size: clamp(36px, 4.6vw, 62px); line-height: 1.04; letter-spacing: -.02em; margin: 0; text-wrap: balance; }
+.lead { font-size: clamp(17px, 1.35vw, 20px); line-height: 1.55; margin: 0; max-width: 36em; }
+.cta { display: flex; flex-wrap: wrap; gap: 12px; margin: 6px 0 0; }
+.cta a { font: 800 17px/1 Overpass, system-ui, sans-serif; text-decoration: none; padding: 15px 22px 13px; border-radius: var(--radius-s); border: 2px solid var(--marking); }
+.cta .primary { background: var(--marking); color: var(--ink); }
+.cta .primary:hover { background: #ffd83d; }
+.cta .ghost { color: var(--paper); border-color: var(--muted); }
+.cta .ghost:hover { border-color: var(--paper); }
+.progress { margin: 0; color: var(--muted); font-size: 15px; min-height: 1.5em; }
+
+.overview { margin: 0; justify-self: start; width: 100%; max-width: 760px; display: flex; flex-direction: column; gap: 12px; }
+#europe { display: block; width: 100%; height: auto; max-height: calc(100dvh - 120px);
+  /* the land fades into the sea at the edges of the frame instead of ending in a straight cut */
+  -webkit-mask-image: linear-gradient(to right, transparent, #000 7%, #000 93%, transparent), linear-gradient(to bottom, transparent, #000 6%, #000 94%, transparent);
+  -webkit-mask-composite: source-in;
+  mask-image: linear-gradient(to right, transparent, #000 7%, #000 93%, transparent), linear-gradient(to bottom, transparent, #000 6%, #000 94%, transparent);
+  mask-composite: intersect; }
+#europe .land { fill: #163e59; stroke: none; }
+#europe .next { fill: none; stroke: var(--muted); stroke-width: 1.6; stroke-dasharray: 1 4.5; stroke-linecap: round; stroke-linejoin: round; opacity: .9; }
+#europe .done { fill: none; stroke: var(--marking); stroke-width: 3.4; stroke-linecap: round; stroke-linejoin: round; }
+#europe a:hover .done, #europe a:focus-visible .done { stroke: var(--paper); }
+#europe a { outline: none; }
+#europe .hit { fill: none; stroke: transparent; stroke-width: 16; }
+#europe .start { fill: var(--paper); stroke: var(--ink); stroke-width: 2; }
+#europe .startlabel { fill: var(--paper); font: 800 13px Overpass, system-ui, sans-serif; paint-order: stroke; stroke: var(--ink); stroke-width: 4px; }
+.overview figcaption { display: flex; flex-wrap: wrap; gap: 6px 22px; font-size: 14px; color: var(--muted); padding-left: 4px; }
+.key { display: inline-flex; align-items: center; gap: 8px; }
+.key i { display: inline-block; width: 28px; height: 0; }
+.k-done { border-top: 4px solid var(--marking); border-radius: 2px; }
+.k-next { border-top: 2px dotted var(--muted); }
+
+/* ---------- reading sections on paper */
+.how, .coasts { padding: clamp(44px, 6vw, 88px) max(5vw, 20px); max-width: 1120px; margin: 0 auto; box-sizing: content-box; }
+.how { border-bottom: 1px solid var(--mist); }
+.home h2 { font-size: clamp(28px, 3.2vw, 40px); font-weight: 800; letter-spacing: -.015em; line-height: 1.1; margin: 0 0 28px; }
+.rules { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 34px clamp(28px, 5vw, 72px); }
+.rules h3 { font-size: 20px; font-weight: 800; margin: 0 0 6px; padding-top: 14px; border-top: 4px solid var(--marking); max-width: 32em; }
+.rules p { margin: 0; max-width: 34em; font-size: 17px; }
+.sub { margin: -14px 0 24px; font-size: 17px; max-width: 40em; }
+.coastlist + .sub { margin: 24px 0 0; color: #4d6a7c; }
+
+.coastlist { list-style: none; margin: 0; padding: 0; border-top: 2px solid var(--ink); }
+.coastlist a { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; gap: 24px; align-items: baseline; padding: 16px 4px 14px; border-bottom: 1px solid #c7d6de; text-decoration: none; }
+.coastlist a:hover { background: var(--mist); }
+.coastlist .name { font-size: 21px; font-weight: 800; }
+.coastlist .name small { display: block; font-size: 15px; font-weight: 400; color: #4d6a7c; }
+.coastlist .num { font-variant-numeric: tabular-nums; font-size: 17px; font-weight: 600; text-align: right; white-space: nowrap; }
+
+.foot { background: var(--ink); color: var(--muted); padding: 32px max(5vw, 20px) 40px; font-size: 14px; }
+.foot p { max-width: 1120px; margin: 0 auto 8px; }
+.foot a { color: var(--mist); }
+
+@media (max-width: 900px) {
+  .hero { grid-template-columns: minmax(0, 1fr); min-height: 0; gap: 28px; }
+  .hero-text, .overview { justify-self: stretch; max-width: none; }
+  .hero .wordmark { margin-bottom: 8px; }
+  #europe { max-height: 80vh; }
+  .rules { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 520px) {
+  .coastlist a { grid-template-columns: minmax(0, 1fr) auto; }
+  .coastlist .days { display: none; }
+}

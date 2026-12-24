@@ -1,0 +1,8 @@
+{
+  "name": "motocoaster-web-base",
+  "private": true,
+  "type": "module",
+  "description": "Builds site/data/europe.json, the rough outline for the landing page map",
+  "scripts": { "build": "node europe_base.mjs" },
+  "dependencies": { "topojson-client": "^3.1.0", "world-atlas": "^2.0.2" }
+}
