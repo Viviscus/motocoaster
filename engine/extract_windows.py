@@ -93,6 +93,10 @@ def find_extremes(cfg, pbf, work):
         a0 = cfg["anchors"][0]
         near = min(range(len(h.coast)), key=lambda k: min(km(a0, {"lat": la, "lon": lo}) for la, lo in h.coast[k][2][::10] or h.coast[k][2][:1]))
         open_comp = {root(near)}
+    for k0 in cfg.get("extreme_mainland_rings", []):
+        # a closed ring that is mainland all the same (Vendsyssel-Thy, north of the Limfjord): give a point on it
+        near = min(range(len(h.coast)), key=lambda k: min(km(k0, {"lat": la, "lon": lo}) for la, lo in h.coast[k][2][::10] or h.coast[k][2][:1]))
+        open_comp.add(root(near))
     lat0 = math.radians((area["south"] + area["north"]) / 2)
     kx, ky = 111320 * math.cos(lat0), 110540
 

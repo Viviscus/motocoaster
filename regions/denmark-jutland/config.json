@@ -15,7 +15,7 @@
   "northern",
   "eastern"
  ],
- "notes": "Jutland's coast, from the last German town at Rodenäs up the North Sea coast to Skagen and down the Kattegat coast to the first German town at Flensburg. Zealand and Funen are islands and have round trips of their own. The Limfjord has no bridge at either mouth: the land version rides round through Struer and Aalborg (window_include), the ferry version takes the Thyborøn–Agger and Hals–Egense ferries. Denmark's westernmost (Blåvandshuk), northernmost (Grenen) and easternmost points on the mainland are marked. Each anchor's area names the stretch of coast from it to the next.",
+ "notes": "Jutland's coast, from the last German town at Rodenäs up the North Sea coast to Skagen and down the Kattegat coast to the first German town at Flensburg. Zealand and Funen are islands and have round trips of their own. The Limfjord has no bridge at either mouth: the land version rides round through Struer and Aalborg (window_include), the ferry version takes the Thyborøn–Agger and Hals–Egense ferries. Denmark's westernmost (Blåvandshuk), northernmost (Grenen) and easternmost points on the mainland are marked. Each anchor's area names the stretch of coast from it to the next. North of the Limfjord, Vendsyssel-Thy is surrounded by water on the map, so it is named as mainland for the extreme-point search (extreme_mainland_rings); Læsø is excluded (extreme_exclude).",
  "anchors": [
   {
    "name": "Rodenäs",
@@ -251,5 +251,19 @@
    "area": "Flensburg Fjord",
    "margin_deg": 0.2
   }
+ ],
+ "extreme_mainland_rings": [
+  {
+   "lat": 57.72,
+   "lon": 10.59
+  }
+ ],
+ "extreme_exclude": [
+  [
+   10.7,
+   57.15,
+   11.3,
+   57.42
+  ]
  ]
 }
