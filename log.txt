@@ -1,0 +1,58 @@
+== window 00: Alta to Skaidi
+  [   0.0 s] loaded 15521 ways
+  21 km² of estuaries and tidal water count as sea
+  [   5.6 s] shoreline
+  ferry SørøysundXpressen: not for motor vehicles
+  ferry SørøysundXpressen: not for motor vehicles
+  ferry Kongshus - Mikkelsby: motor vehicles, 24 boarding points
+  ferry SørøysundXpressen: not for motor vehicles
+  ferry Nyvoll - Korsfjord: not for motor vehicles
+  ferry VargsundXpressen: not for motor vehicles
+  ferry SørøysundXpressen: not for motor vehicles
+  ferry Skoleruta i Rognsundet: not for motor vehicles
+  ferry Skoleruta i Rognsundet: not for motor vehicles
+  ferry Skoleruta i Rognsundet: not for motor vehicles
+  ferry Klokkarøya-Kjerringholmen: not for motor vehicles
+  [   8.6 s] graph 109399 nodes, 218746 edges
+  [   9.9 s] 16 possible stops
+  [  10.8 s] route standard
+standard                 85.6 km   1.2 h  coverage 500m 4%  1km 9%  unpaved 0.9 km  ferries 0  unverified 0.0 km
+  coastal_paved_land: smoothed 1 short detours off the road
+  [  16.9 s] route coastal_paved_land
+coastal_paved_land       85.6 km   1.2 h  coverage 500m 4%  1km 9%  unpaved 0.9 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: smoothed 1 short detours off the road
+  [  19.8 s] route coastal_paved_ferry
+coastal_paved_ferry      85.6 km   1.2 h  coverage 500m 4%  1km 9%  unpaved 0.9 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: smoothed 1 short detours off the road
+  [  22.7 s] route coastal_gravel_land
+coastal_gravel_land      85.6 km   1.2 h  coverage 500m 4%  1km 9%  unpaved 0.9 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: smoothed 1 short detours off the road
+  [  26.0 s] route coastal_gravel_ferry
+coastal_gravel_ferry     85.6 km   1.2 h  coverage 500m 4%  1km 9%  unpaved 0.9 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  27.6 s] route exploration
+exploration              92.9 km   4.4 h  coverage 500m 5%  1km 10%  unpaved 31.4 km  ferries 0  unverified 30.5 km
+ok: window 00
+	Command being timed: "python engine/build_region.py window regions/norway-finnmark/config.json work/norway-finnmark 00"
+	User time (seconds): 29.49
+	System time (seconds): 0.62
+	Percent of CPU this job got: 103%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:29.20
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 967432
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 291676
+	Voluntary context switches: 430
+	Involuntary context switches: 408
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 4248
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
