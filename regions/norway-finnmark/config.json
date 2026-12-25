@@ -81,7 +81,13 @@
    "name": "Vadsø",
    "lat": 70.07,
    "lon": 29.75,
-   "area": "Varanger"
+   "area": "Varanger",
+   "window_include": [
+    {
+     "lat": 70.17,
+     "lon": 28.56
+    }
+   ]
   },
   {
    "name": "Kirkenes",

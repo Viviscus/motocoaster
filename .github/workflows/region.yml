@@ -118,6 +118,11 @@ jobs:
       matrix:
         wid: ${{ fromJson(needs.prepare.outputs.wids) }}
     steps:
+      - name: Extra swap memory for the big fjord windows
+        run: |
+          sudo swapoff -a || true
+          sudo fallocate -l 10G /swapfile2 && sudo chmod 600 /swapfile2 && sudo mkswap /swapfile2 >/dev/null && sudo swapon /swapfile2
+          free -g
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
