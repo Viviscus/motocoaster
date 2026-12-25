@@ -1,0 +1,20 @@
+cut the region out of belgium-latest.osm.pbf
+cut the region out of nord-pas-de-calais-latest.osm.pbf
+cut the region out of zeeland-latest.osm.pbf
+merged the country files (newest version of each object)
+cut windows 00, 01 (7 s)
+cut windows 02, 03 (14 s)
+cut windows 04, 05 (22 s)
+cut windows 06, 07 (30 s)
+cut windows 08, 09 (38 s)
+window 00 Bray-Dunes -> De Panne: 36778 ways
+window 01 De Panne -> Koksijde: 28710 ways
+window 02 Koksijde -> Nieuwpoort: 34873 ways
+window 03 Nieuwpoort -> Middelkerke: 39203 ways
+window 04 Middelkerke -> Oostende: 44247 ways
+window 05 Oostende -> De Haan: 57685 ways
+window 06 De Haan -> Blankenberge: 62164 ways
+window 07 Blankenberge -> Zeebrugge: 55540 ways
+window 08 Zeebrugge -> Knokke-Heist: 52880 ways
+window 09 Knokke-Heist -> Retranchement: 58058 ways
+exit 0
