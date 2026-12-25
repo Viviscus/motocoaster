@@ -1,0 +1,53 @@
+== window 19: Clevedon to Portishead
+  [   0.0 s] loaded 109945 ways
+  370 km² of estuaries and tidal water count as sea
+  47 km² of water behind road bridges does not count as sea
+  [   2.2 s] shoreline
+  ferry Mardyke - The Cottage: not for motor vehicles
+  ferry SS Great Britain - Mardyke: not for motor vehicles
+  ferry 26426556: not for motor vehicles
+  ferry City Centre - Wapping Wharf: not for motor vehicles
+  ferry Castle Park - City Centre: not for motor vehicles
+  ferry Steep Holm Ferry: not for motor vehicles
+  ferry Netham Lock - Temple Quay: not for motor vehicles
+  ferry Temple Quay - Castle Park: not for motor vehicles
+  ferry Wapping Wharf - SS Great Britain: not for motor vehicles
+  [  10.7 s] graph 324502 nodes, 625494 edges
+  [  18.5 s] 167 possible stops
+  [  20.2 s] route standard
+standard                 10.1 km   0.2 h  coverage 500m 7%  1km 29%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  28.6 s] route coastal_paved_land
+coastal_paved_land       10.9 km   0.2 h  coverage 500m 86%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  30.3 s] route coastal_paved_ferry
+coastal_paved_ferry      10.9 km   0.2 h  coverage 500m 86%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  32.0 s] route coastal_gravel_land
+coastal_gravel_land      10.9 km   0.2 h  coverage 500m 86%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  33.9 s] route coastal_gravel_ferry
+coastal_gravel_ferry     10.9 km   0.2 h  coverage 500m 86%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  35.3 s] route exploration
+exploration              10.9 km   0.2 h  coverage 500m 86%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 19
+	Command being timed: "python engine/build_region.py window regions/england-west-wales/config.json work/england-west-wales 19"
+	User time (seconds): 37.54
+	System time (seconds): 0.73
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:37.86
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1822448
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 560269
+	Voluntary context switches: 128
+	Involuntary context switches: 435
+	Swaps: 0
+	File system inputs: 3328
+	File system outputs: 2200
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
