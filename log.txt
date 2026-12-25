@@ -1,0 +1,129 @@
+== window 03: Moss to Horten
+  [   0.0 s] loaded 293459 ways
+  7 km² of estuaries and tidal water count as sea
+  [  42.7 s] shoreline
+  ferry 27045532: not for motor vehicles
+  ferry 27045596: not for motor vehicles
+  ferry 27045619: not for motor vehicles
+  ferry 27045620: not for motor vehicles
+  ferry Drøbak - Oscarborg: not for motor vehicles
+  ferry 41768624: not for motor vehicles
+  ferry Drøbak - Oscarborg: not for motor vehicles
+  ferry Drøbak - Oscarborg: not for motor vehicles
+  ferry Gressholmen - Bleikøya: not for motor vehicles
+  ferry 60092932: not for motor vehicles
+  ferry 83636727: not for motor vehicles
+  ferry 113795344: not for motor vehicles
+  ferry 113795345: not for motor vehicles
+  ferry 113796419: not for motor vehicles
+  ferry Aker brygge - Hovedøya: not for motor vehicles
+  ferry Bleikøya - Nakkholmen: not for motor vehicles
+  ferry Horten - Moss: motor vehicles, 24 boarding points
+  ferry 290322042: not for motor vehicles
+  ferry 291514211: not for motor vehicles
+  ferry København (DK) – Oslo (N): not for motor vehicles
+  ferry Kiel (D) – Oslo (N): motor vehicles, 12 boarding points
+  ferry Hankøferga: not for motor vehicles
+  ferry 425733421: not for motor vehicles
+  ferry Nakkholmen - Lindøya vest: not for motor vehicles
+  ferry Lindøya øst - Gressholmen: not for motor vehicles
+  ferry Hovedøya - Lindøya øst: not for motor vehicles
+  ferry 425816241: not for motor vehicles
+  ferry 425816242: not for motor vehicles
+  ferry 425816253: not for motor vehicles
+  ferry 425816254: not for motor vehicles
+  ferry 425816255: not for motor vehicles
+  ferry 425816256: not for motor vehicles
+  ferry 425816257: not for motor vehicles
+  ferry 425816258: not for motor vehicles
+  ferry 425816260: not for motor vehicles
+  ferry 425816261: not for motor vehicles
+  ferry 425816262: not for motor vehicles
+  ferry 425816263: not for motor vehicles
+  ferry 425816264: not for motor vehicles
+  ferry 425816267: not for motor vehicles
+  ferry 425816268: not for motor vehicles
+  ferry 425816271: not for motor vehicles
+  ferry 425816273: not for motor vehicles
+  ferry 425816274: not for motor vehicles
+  ferry 425816275: not for motor vehicles
+  ferry 425816277: not for motor vehicles
+  ferry 425816278: not for motor vehicles
+  ferry 425829795: not for motor vehicles
+  ferry 425829796: not for motor vehicles
+  ferry Svelvik - Verket: motor vehicles, 24 boarding points
+  ferry Ole III: not for motor vehicles
+  ferry Hankøferga: not for motor vehicles
+  ferry Drøbak - Oscarborg: not for motor vehicles
+  ferry 601955852: not for motor vehicles
+  ferry 601955855: not for motor vehicles
+  ferry 601955858: not for motor vehicles
+  ferry 665284436: not for motor vehicles
+  ferry 665284437: not for motor vehicles
+  ferry MS «Thorbjørn»: not for motor vehicles
+  ferry 706654869: not for motor vehicles
+  ferry B21: not for motor vehicles
+  ferry B21: not for motor vehicles
+  ferry 816481119: not for motor vehicles
+  ferry 952327110: not for motor vehicles
+  ferry 952351905: not for motor vehicles
+  ferry Husvik-Bolærne-Arås: not for motor vehicles
+  ferry Lindøya vest - Hovedøya: not for motor vehicles
+  ferry Hovedøya - Gressholmen: not for motor vehicles
+  ferry Gressholmen - Langøyene: not for motor vehicles
+  ferry 1394179402: not for motor vehicles
+  ferry 1394179403: not for motor vehicles
+  ferry 1394179404: not for motor vehicles
+  ferry 1394179405: not for motor vehicles
+  ferry Oslofjord Harbour Sightseeing Cruise: not for motor vehicles
+  ferry Oslofjord Harbour Sightseeing Cruise: not for motor vehicles
+  ferry 1500800466: not for motor vehicles
+  ferry 1500800467: not for motor vehicles
+  ferry 1500800468: not for motor vehicles
+  ferry 1500800470: not for motor vehicles
+  ferry 1500866618: not for motor vehicles
+  ferry 1500866619: not for motor vehicles
+  ferry 1500866620: not for motor vehicles
+  ferry 1500866621: not for motor vehicles
+  ferry 1500972992: not for motor vehicles
+  [  68.4 s] graph 694350 nodes, 1332315 edges
+  [  80.9 s] 131 possible stops
+  [  93.9 s] route standard
+standard                135.2 km   1.6 h  coverage 500m 2%  1km 5%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_land: smoothed 2 short detours off the road
+  [ 815.8 s] route coastal_paved_land
+coastal_paved_land      152.2 km   2.9 h  coverage 500m 16%  1km 28%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [ 826.6 s] route coastal_paved_ferry
+coastal_paved_ferry      12.7 km   1.3 h  coverage 500m 0%  1km 1%  unpaved 0.0 km  ferries 1  unverified 0.0 km
+  coastal_gravel_land: smoothed 2 short detours off the road
+  [1782.8 s] route coastal_gravel_land
+coastal_gravel_land     152.6 km   2.9 h  coverage 500m 16%  1km 28%  unpaved 0.4 km  ferries 0  unverified 0.0 km
+  [1794.5 s] route coastal_gravel_ferry
+coastal_gravel_ferry     12.7 km   1.3 h  coverage 500m 0%  1km 1%  unpaved 0.0 km  ferries 1  unverified 0.0 km
+  [1807.1 s] route exploration
+exploration             154.5 km   3.3 h  coverage 500m 17%  1km 29%  unpaved 3.3 km  ferries 0  unverified 2.9 km
+ok: window 03
+	Command being timed: "python engine/build_region.py window regions/norway-south/config.json work/norway-south 03"
+	User time (seconds): 1752.18
+	System time (seconds): 46.35
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 30:13.43
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 9937228
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 32941754
+	Voluntary context switches: 21052
+	Involuntary context switches: 14303
+	Swaps: 0
+	File system inputs: 3080
+	File system outputs: 10104
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
