@@ -1,0 +1,105 @@
+== window 03: Greetsiel to Norden
+  [   0.0 s] loaded 35115 ways
+  347 km² of estuaries and tidal water count as sea
+  [   0.8 s] shoreline
+  ferry Kurbelfähre "Pünte" Marscher Tief: not for motor vehicles
+  ferry Kurbelpünt: not for motor vehicles
+  ferry Memmert: not for motor vehicles
+  ferry 38660401: motor vehicles, 24 boarding points
+  ferry Pünte (self service ferry): not for motor vehicles
+  ferry 42492593: not for motor vehicles
+  ferry 42492594: not for motor vehicles
+  ferry Busetief: not for motor vehicles
+  ferry 42492600: not for motor vehicles
+  ferry 42492601: not for motor vehicles
+  ferry Handfähre: not for motor vehicles
+  ferry Neßmersiel-Baltrum: not for motor vehicles
+  ferry 196094668: motor vehicles, 12 boarding points
+  ferry 196094671: not for motor vehicles
+  ferry Kurbelfähre (crank ferry) "Pünte" Heikeschloot: not for motor vehicles
+  ferry Busetief: not for motor vehicles
+  ferry Busetief: not for motor vehicles
+  ferry 242012424: not for motor vehicles
+  ferry 242012425: not for motor vehicles
+  ferry 242013884: not for motor vehicles
+  ferry 256280849: not for motor vehicles
+  ferry 256280856: not for motor vehicles
+  ferry Memmertbalje: not for motor vehicles
+  ferry 279225915: motor vehicles, 11 boarding points
+  ferry Nordland: not for motor vehicles
+  ferry 280845115: not for motor vehicles
+  ferry Emden-Borkum: not for motor vehicles
+  ferry Fähre Ditzum–Petkum: not for motor vehicles
+  ferry Busetief: not for motor vehicles
+  ferry Busetief: not for motor vehicles
+  ferry 496353295: motor vehicles, 0 boarding points
+  ferry 496353297: motor vehicles, 1 boarding points
+  ferry 496383415: motor vehicles, 22 boarding points
+  ferry Fähre Ditzum–Petkum: motor vehicles, 3 boarding points
+  ferry 496494364: not for motor vehicles
+  ferry 497214441: not for motor vehicles
+  ferry Fähre Ditzum–Petkum: motor vehicles, 24 boarding points
+  ferry 640417643: not for motor vehicles
+  ferry Emden-Borkum: motor vehicles, 12 boarding points
+  ferry Fähre Ditzum–Petkum: motor vehicles, 2 boarding points
+  ferry 1145579755: motor vehicles, 22 boarding points
+  ferry 1152677687: motor vehicles, 13 boarding points
+  ferry 1152677688: not for motor vehicles
+  ferry 1152681824: motor vehicles, 22 boarding points
+  ferry 1152687528: not for motor vehicles
+  ferry 1155420329: motor vehicles, 22 boarding points
+  ferry 1155423873: not for motor vehicles
+  ferry 1275280293: not for motor vehicles
+  ferry 1275291931: not for motor vehicles
+  ferry Juister Fahrwasser: not for motor vehicles
+  ferry Schnellfähre (bei Hochwasser): not for motor vehicles
+  ferry 1275502426: not for motor vehicles
+  ferry Schnellfähre (bei Hochwasser): not for motor vehicles
+  ferry Memmert Wattfahrwasser: not for motor vehicles
+  ferry 1275502429: motor vehicles, 24 boarding points
+  ferry Memmertbalje: not for motor vehicles
+  ferry Juister Balje: not for motor vehicles
+  ferry Memmert Wattfahrwasser: not for motor vehicles
+  ferry Fähre Ditzum–Petkum: motor vehicles, 14 boarding points
+  ferry Fähre Ditzum–Petkum: motor vehicles, 2 boarding points
+  ferry 1291359863: motor vehicles, 24 boarding points
+  ferry Kurbelfähre Fehntjer Tief: not for motor vehicles
+  [   4.3 s] graph 101425 nodes, 203581 edges
+  [   6.6 s] 82 possible stops
+  [   7.3 s] route standard
+standard                 16.4 km   0.3 h  coverage 500m 32%  1km 39%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  11.1 s] route coastal_paved_land
+coastal_paved_land       25.1 km   0.5 h  coverage 500m 92%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  11.9 s] route coastal_paved_ferry
+coastal_paved_ferry      25.1 km   0.5 h  coverage 500m 92%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  12.6 s] route coastal_gravel_land
+coastal_gravel_land      25.1 km   0.5 h  coverage 500m 92%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  13.3 s] route coastal_gravel_ferry
+coastal_gravel_ferry     25.1 km   0.5 h  coverage 500m 92%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  13.8 s] route exploration
+exploration              25.1 km   0.5 h  coverage 500m 92%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 03
+	Command being timed: "python engine/build_region.py window regions/germany-north-sea/config.json work/germany-north-sea 03"
+	User time (seconds): 15.62
+	System time (seconds): 0.42
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:15.93
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 595268
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 159963
+	Voluntary context switches: 108
+	Involuntary context switches: 344
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2160
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
