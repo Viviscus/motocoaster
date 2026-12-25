@@ -1,0 +1,25 @@
+{
+ "id": "ireland",
+ "name": "Ireland and Northern Ireland: round trip from Dublin",
+ "start": {
+  "name": "Dublin",
+  "lat": 53.345,
+  "lon": -6.24,
+  "area": "Wicklow Coast",
+  "margin_deg": 0.12
+ },
+ "end": {
+  "name": "Dublin",
+  "lat": 53.345,
+  "lon": -6.24,
+  "area": "Fingal Coast",
+  "margin_deg": 0.12
+ },
+ "projected_crs": "EPSG:2157",
+ "bbox": {
+  "south": 51.125,
+  "north": 55.69,
+  "west": -10.87,
+  "east": -4.9350000000000005
+ }
+}

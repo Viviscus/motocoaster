@@ -135,6 +135,15 @@
   "island": true
  },
  {
+  "id": "ireland",
+  "name": "Ireland and Northern Ireland",
+  "file": "ireland.json",
+  "km": 3829,
+  "stops": 424,
+  "updated": "2026-12-25",
+  "island": true
+ },
+ {
   "id": "mallorca",
   "name": "Mallorca",
   "file": "mallorca.json",

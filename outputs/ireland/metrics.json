@@ -1,0 +1,357 @@
+{
+ "standard": {
+  "variant": "standard",
+  "length_km": 2963.9,
+  "riding_time_h": 42.76,
+  "average_speed_kmh": 69.3,
+  "shoreline_coverage": {
+   "within_500m": 0.108,
+   "within_1km": 0.19,
+   "shore_points": 41022
+  },
+  "km_unpaved": 0.2,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 2964.0
+  },
+  "stops": 349
+ },
+ "coastal_paved_land": {
+  "variant": "coastal_paved_land",
+  "length_km": 3891.9,
+  "riding_time_h": 69.18,
+  "average_speed_kmh": 56.3,
+  "shoreline_coverage": {
+   "within_500m": 0.269,
+   "within_1km": 0.488,
+   "shore_points": 41022
+  },
+  "km_unpaved": 0.2,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 3892.5
+  },
+  "stops": 423
+ },
+ "coastal_paved_ferry": {
+  "variant": "coastal_paved_ferry",
+  "length_km": 3570.3,
+  "riding_time_h": 67.31,
+  "average_speed_kmh": 53.0,
+  "shoreline_coverage": {
+   "within_500m": 0.244,
+   "within_1km": 0.442,
+   "shore_points": 41022
+  },
+  "km_unpaved": 0.2,
+  "ferry_crossings": 6,
+  "km_by_access_status": {
+   "public": 3570.7
+  },
+  "stops": 387
+ },
+ "coastal_gravel_land": {
+  "variant": "coastal_gravel_land",
+  "length_km": 3893.5,
+  "riding_time_h": 69.59,
+  "average_speed_kmh": 55.9,
+  "shoreline_coverage": {
+   "within_500m": 0.27,
+   "within_1km": 0.489,
+   "shore_points": 41022
+  },
+  "km_unpaved": 4.9,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 3890.1,
+   "confirmed": 3.9
+  },
+  "stops": 423,
+  "inland_stretches": [
+   {
+    "km": 44.5,
+    "max_distance_m": 13734,
+    "roads": [
+     "Fethard-on-Sea to Dunmore East",
+     "L3411",
+     "L3414",
+     "L3429",
+     "L4026"
+    ]
+   },
+   {
+    "km": 35.8,
+    "max_distance_m": 11009,
+    "roads": [
+     "Youghal to Cork",
+     "Eastgate Way",
+     "L1001",
+     "L1003",
+     "L1051"
+    ]
+   },
+   {
+    "km": 33.3,
+    "max_distance_m": 13238,
+    "roads": [
+     "Leenane to Louisburgh",
+     "Carrownisky New Bridge",
+     "L1832",
+     "N59",
+     "R335"
+    ]
+   },
+   {
+    "km": 33.0,
+    "max_distance_m": 8680,
+    "roads": [
+     "Belmullet to Ballycastle (Mayo)",
+     "L1202",
+     "L1203",
+     "R314"
+    ]
+   },
+   {
+    "km": 31.9,
+    "max_distance_m": 26586,
+    "roads": [
+     "Mulranny to Bangor Erris",
+     "N59"
+    ]
+   },
+   {
+    "km": 29.8,
+    "max_distance_m": 22492,
+    "roads": [
+     "Dunfanaghy to Letterkenny",
+     "High Road",
+     "L1222",
+     "L5222",
+     "L5272"
+    ]
+   },
+   {
+    "km": 28.8,
+    "max_distance_m": 8413,
+    "roads": [
+     "Ballybunion to Tarbert",
+     "Kit Ahern Road",
+     "L1000",
+     "L1010",
+     "N67"
+    ]
+   },
+   {
+    "km": 26.0,
+    "max_distance_m": 14814,
+    "roads": [
+     "Castletownbere to Kenmare",
+     "L4927",
+     "L7548",
+     "L8976",
+     "Market Street"
+    ]
+   },
+   {
+    "km": 25.7,
+    "max_distance_m": 17594,
+    "roads": [
+     "Cork to Kinsale",
+     "7283",
+     "Dandy Bridge",
+     "East Douglas Street",
+     "Eastern Relief Road"
+    ]
+   },
+   {
+    "km": 25.4,
+    "max_distance_m": 5086,
+    "roads": [
+     "Tarbert to Kilrush",
+     "L1403",
+     "L3114",
+     "L3118",
+     "L7123"
+    ]
+   },
+   {
+    "km": 20.9,
+    "max_distance_m": 6872,
+    "roads": [
+     "Buncrana to Malin",
+     "L1111",
+     "L1211",
+     "L1551",
+     "L5311"
+    ]
+   },
+   {
+    "km": 20.7,
+    "max_distance_m": 14758,
+    "roads": [
+     "Sligo to Bundoran",
+     "Ballytivnan Road",
+     "Charles Street",
+     "Church Street",
+     "Harmony Hill"
+    ]
+   },
+   {
+    "km": 20.5,
+    "max_distance_m": 6160,
+    "roads": [
+     "Kilmore Quay to Fethard-on-Sea",
+     "Blackhall Road",
+     "L3069",
+     "L4043",
+     "L7082"
+    ]
+   },
+   {
+    "km": 19.4,
+    "max_distance_m": 5971,
+    "roads": [
+     "Glencolumbkille to Ardara",
+     "L1015",
+     "L5055",
+     "L5075",
+     "R230"
+    ]
+   },
+   {
+    "km": 18.8,
+    "max_distance_m": 5209,
+    "roads": [
+     "Skerries to Malahide",
+     "(Flood Road)",
+     "Ballymadrough Road",
+     "Barrack Bridge",
+     "Cobbe's Lane"
+    ]
+   },
+   {
+    "km": 18.4,
+    "max_distance_m": 14265,
+    "roads": [
+     "Schull to Bantry",
+     "Hospital Road",
+     "L4715",
+     "L4730",
+     "L4753"
+    ]
+   },
+   {
+    "km": 17.9,
+    "max_distance_m": 2331,
+    "roads": [
+     "Greystones to Wicklow",
+     "R750",
+     "R761",
+     "R772",
+     "R774"
+    ]
+   },
+   {
+    "km": 17.2,
+    "max_distance_m": 3321,
+    "roads": [
+     "Rosslare to Kilmore Quay",
+     "L3060",
+     "L3064",
+     "L3065",
+     "L7086"
+    ]
+   },
+   {
+    "km": 16.7,
+    "max_distance_m": 3065,
+    "roads": [
+     "Tarbert to Kilrush",
+     "L1201",
+     "L1234",
+     "N69"
+    ]
+   },
+   {
+    "km": 16.1,
+    "max_distance_m": 5765,
+    "roads": [
+     "Dungloe to Bunbeg",
+     "L",
+     "L5673",
+     "N56",
+     "R257"
+    ]
+   }
+  ]
+ },
+ "coastal_gravel_ferry": {
+  "variant": "coastal_gravel_ferry",
+  "length_km": 3571.9,
+  "riding_time_h": 67.72,
+  "average_speed_kmh": 52.7,
+  "shoreline_coverage": {
+   "within_500m": 0.245,
+   "within_1km": 0.443,
+   "shore_points": 41022
+  },
+  "km_unpaved": 4.9,
+  "ferry_crossings": 6,
+  "km_by_access_status": {
+   "public": 3568.4,
+   "confirmed": 3.9
+  },
+  "stops": 387
+ },
+ "exploration": {
+  "variant": "exploration",
+  "length_km": 3904.4,
+  "riding_time_h": 80.87,
+  "average_speed_kmh": 48.3,
+  "shoreline_coverage": {
+   "within_500m": 0.283,
+   "within_1km": 0.501,
+   "shore_points": 41022
+  },
+  "km_unpaved": 113.2,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 3796.2,
+   "unverified": 101.7,
+   "confirmed": 6.8
+  }
+ },
+ "settings": {
+  "shore_sample_spacing_m": 100
+ },
+ "windows": {
+  "total": 98,
+  "computed": 98,
+  "failed": []
+ },
+ "benchmark": {
+  "id": "ireland",
+  "name": "Ireland and Northern Ireland: round trip from Dublin",
+  "start": {
+   "name": "Dublin",
+   "lat": 53.345,
+   "lon": -6.24,
+   "area": "Wicklow Coast",
+   "margin_deg": 0.12
+  },
+  "end": {
+   "name": "Dublin",
+   "lat": 53.345,
+   "lon": -6.24,
+   "area": "Fingal Coast",
+   "margin_deg": 0.12
+  },
+  "projected_crs": "EPSG:2157",
+  "bbox": {
+   "south": 51.125,
+   "north": 55.69,
+   "west": -10.87,
+   "east": -4.9350000000000005
+  }
+ }
+}
