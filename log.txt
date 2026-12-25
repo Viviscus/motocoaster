@@ -1,0 +1,45 @@
+== window 06: Vieux-Boucau-les-Bains to Léon
+  [   0.0 s] loaded 30254 ways
+  1 km² of estuaries and tidal water count as sea
+  [   0.1 s] shoreline
+  ferry Bateau-Passeur « Lou Boucarot »: not for motor vehicles
+  ferry Bateau-Passeur « Lou Boucarot »: not for motor vehicles
+  [   4.5 s] graph 146529 nodes, 286983 edges
+  [   6.7 s] 77 possible stops
+  [   7.4 s] route standard
+standard                 14.0 km   0.2 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  10.6 s] route coastal_paved_land
+coastal_paved_land       14.0 km   0.2 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  11.8 s] route coastal_paved_ferry
+coastal_paved_ferry      14.0 km   0.2 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  12.7 s] route coastal_gravel_land
+coastal_gravel_land      14.0 km   0.2 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  13.6 s] route coastal_gravel_ferry
+coastal_gravel_ferry     14.0 km   0.2 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  14.3 s] route exploration
+exploration              20.8 km   1.4 h  coverage 500m 4%  1km 28%  unpaved 10.7 km  ferries 0  unverified 10.7 km
+ok: window 06
+	Command being timed: "python engine/build_region.py window regions/france-atlantic/config.json work/france-atlantic 06"
+	User time (seconds): 16.13
+	System time (seconds): 0.45
+	Percent of CPU this job got: 104%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:15.83
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 702000
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 189388
+	Voluntary context switches: 97
+	Involuntary context switches: 181
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 1936
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
