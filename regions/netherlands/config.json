@@ -235,5 +235,6 @@
    "area": "Groningen Coast",
    "margin_deg": 0.2
   }
- ]
+ ],
+ "cache_from": "belgium"
 }
