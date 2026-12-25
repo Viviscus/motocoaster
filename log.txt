@@ -1,0 +1,52 @@
+== window 57: Goro to Porto Viro
+  [   0.0 s] loaded 40603 ways
+  235 km² of estuaries and tidal water count as sea
+  [   6.3 s] shoreline
+  ferry Traghetto Porto Garibaldi-Lido degli Estensi: not for motor vehicles
+  ferry 194751715: not for motor vehicles
+  ferry Bragozzo Ulisse: not for motor vehicles
+  ferry Bragozzo Ulisse: not for motor vehicles
+  ferry Actv 11: motor vehicles, 20 boarding points
+  ferry Βενετία - Ηγουμενίτσα: motor vehicles, 0 boarding points
+  ferry Βενετία - Πάτρα: motor vehicles, 0 boarding points
+  ferry 892692912: not for motor vehicles
+  ferry Traghetto Bacucco - Isola dell'Amore: not for motor vehicles
+  [  11.1 s] graph 184137 nodes, 358831 edges
+  [  14.5 s] 134 possible stops
+  [  15.4 s] route standard
+standard                 27.2 km   0.4 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  28.3 s] route coastal_paved_land
+coastal_paved_land       79.8 km   1.8 h  coverage 500m 12%  1km 19%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  38.0 s] route coastal_paved_ferry
+coastal_paved_ferry      79.8 km   1.8 h  coverage 500m 12%  1km 19%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  51.3 s] route coastal_gravel_land
+coastal_gravel_land      79.8 km   1.8 h  coverage 500m 12%  1km 19%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  64.9 s] route coastal_gravel_ferry
+coastal_gravel_ferry     79.8 km   1.8 h  coverage 500m 12%  1km 19%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  66.3 s] route exploration
+exploration              77.3 km   3.5 h  coverage 500m 12%  1km 19%  unpaved 20.6 km  ferries 0  unverified 20.6 km
+ok: window 57
+	Command being timed: "python engine/build_region.py window regions/italy-east/config.json work/italy-east 57"
+	User time (seconds): 67.93
+	System time (seconds): 0.77
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:08.27
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1434724
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 382291
+	Voluntary context switches: 112
+	Involuntary context switches: 691
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 3496
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
