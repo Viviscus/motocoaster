@@ -1,0 +1,60 @@
+== window 10: Tallinn to Loksa
+  [   0.0 s] loaded 97300 ways
+  50 km² of estuaries and tidal water count as sea
+  [  18.0 s] shoreline
+  ferry Tallinn (Muuga) - Helsinki (Vuosaari): motor vehicles, 12 boarding points
+  ferry Helsinki (FIN) – Tallinn (EST): motor vehicles, 12 boarding points
+  ferry Helsinki (FIN) – Tallinn (EST): motor vehicles, 12 boarding points
+  ferry Helsinki (FIN) – Tallinn (EST): motor vehicles, 12 boarding points
+  ferry Kelnase - Leppneeme: motor vehicles, 24 boarding points
+  ferry Tallinn-Naissaar: not for motor vehicles
+  ferry 694006260: not for motor vehicles
+  ferry Tallinn-Aegna: not for motor vehicles
+  ferry Балтийск — Усть-Луга: motor vehicles, 0 boarding points
+  ferry Pirita - Naissaar: not for motor vehicles
+  ferry Tallinn - Naissaare: not for motor vehicles
+  ferry Tallinn (EST) - Helsinki (FIN): motor vehicles, 12 boarding points
+  ferry Tallinn (Muuga) - Helsinki (Vuosaari): motor vehicles, 7 boarding points
+  [  24.8 s] graph 221024 nodes, 429488 edges
+  [  27.7 s] 34 possible stops
+  [  29.4 s] route standard
+standard                 69.5 km   0.9 h  coverage 500m 1%  1km 2%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_land: rode the main road instead of town streets in 1 places
+  [  40.2 s] route coastal_paved_land
+coastal_paved_land      117.6 km   2.5 h  coverage 500m 28%  1km 52%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: rode the main road instead of town streets in 1 places
+  [  47.4 s] route coastal_paved_ferry
+coastal_paved_ferry     117.6 km   2.5 h  coverage 500m 28%  1km 52%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: rode the main road instead of town streets in 1 places
+  [  55.0 s] route coastal_gravel_land
+coastal_gravel_land     116.3 km   2.5 h  coverage 500m 28%  1km 50%  unpaved 2.6 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: rode the main road instead of town streets in 1 places
+  [  62.5 s] route coastal_gravel_ferry
+coastal_gravel_ferry    116.3 km   2.5 h  coverage 500m 28%  1km 50%  unpaved 2.6 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  64.3 s] route exploration
+exploration             132.2 km   4.7 h  coverage 500m 46%  1km 73%  unpaved 19.5 km  ferries 0  unverified 19.5 km
+ok: window 10
+	Command being timed: "python engine/build_region.py window regions/estonia/config.json work/estonia 10"
+	User time (seconds): 66.51
+	System time (seconds): 0.78
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:06.58
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1323476
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 395854
+	Voluntary context switches: 316
+	Involuntary context switches: 553
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 5088
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
