@@ -1,0 +1,51 @@
+== window 05: Oostende to De Haan
+  [   0.0 s] loaded 57685 ways
+  20 km² of estuaries and tidal water count as sea
+  [   0.2 s] shoreline
+  ferry Zeebrugge - Teesport: not for motor vehicles
+  ferry Veer Oostende: not for motor vehicles
+  ferry 247557499: not for motor vehicles
+  ferry 314316799: not for motor vehicles
+  ferry 558921462: not for motor vehicles
+  ferry Veer 'De Nieuwe Visie': not for motor vehicles
+  ferry Zeebrugge - Tilbury: not for motor vehicles
+  ferry 1426589461: not for motor vehicles
+  [   5.0 s] graph 157626 nodes, 298924 edges
+  [   8.2 s] 84 possible stops
+  [   9.1 s] route standard
+standard                 13.3 km   0.2 h  coverage 500m 59%  1km 87%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  13.1 s] route coastal_paved_land
+coastal_paved_land       15.1 km   0.3 h  coverage 500m 79%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  14.3 s] route coastal_paved_ferry
+coastal_paved_ferry      15.1 km   0.3 h  coverage 500m 79%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  15.5 s] route coastal_gravel_land
+coastal_gravel_land      15.1 km   0.3 h  coverage 500m 79%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  16.6 s] route coastal_gravel_ferry
+coastal_gravel_ferry     15.1 km   0.3 h  coverage 500m 79%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  17.6 s] route exploration
+exploration              15.1 km   0.3 h  coverage 500m 79%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 05
+	Command being timed: "python engine/build_region.py window regions/belgium/config.json work/belgium 05"
+	User time (seconds): 19.51
+	System time (seconds): 0.57
+	Percent of CPU this job got: 103%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:19.47
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 892456
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 246997
+	Voluntary context switches: 192
+	Involuntary context switches: 373
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2456
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
