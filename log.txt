@@ -1,0 +1,55 @@
+== window 06: Carolinensiel to Schillig
+  [   0.0 s] loaded 30356 ways
+  335 km² of estuaries and tidal water count as sea
+  [   0.5 s] shoreline
+  ferry Harlesiel - Wangerooge: not for motor vehicles
+  ferry Pers. u. Fahrradfähre Wilhelmshaven-Eckwarderhörne: not for motor vehicles
+  ferry Wangerooge - Spiekeroog: not for motor vehicles
+  ferry Langeoog - Spiekeroog: not for motor vehicles
+  ferry Neuharlingersiel - Spiekeroog: not for motor vehicles
+  ferry Wilhelmshaven-Hooksiel-Helgoland: not for motor vehicles
+  ferry Neuharlingersiel - Spiekeroog: not for motor vehicles
+  ferry Neuharlingersiel - Spiekeroog: not for motor vehicles
+  ferry Neuharlingersiel - Spiekeroog: not for motor vehicles
+  ferry Neuharlingersiel - Spiekeroog: not for motor vehicles
+  ferry Neuharlingersiel - Spiekeroog: not for motor vehicles
+  ferry Wangerooge - Spiekeroog: not for motor vehicles
+  [   2.9 s] graph 84438 nodes, 168246 edges
+  [   4.9 s] 76 possible stops
+  [   5.4 s] route standard
+standard                 17.6 km   0.3 h  coverage 500m 3%  1km 14%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   7.7 s] route coastal_paved_land
+coastal_paved_land       21.8 km   0.6 h  coverage 500m 13%  1km 63%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   8.4 s] route coastal_paved_ferry
+coastal_paved_ferry      21.8 km   0.6 h  coverage 500m 13%  1km 63%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [   9.1 s] route coastal_gravel_land
+coastal_gravel_land      21.6 km   0.6 h  coverage 500m 13%  1km 66%  unpaved 1.1 km  ferries 0  unverified 0.0 km
+  [   9.8 s] route coastal_gravel_ferry
+coastal_gravel_ferry     21.6 km   0.6 h  coverage 500m 13%  1km 66%  unpaved 1.1 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  10.3 s] route exploration
+exploration              20.5 km   0.8 h  coverage 500m 13%  1km 74%  unpaved 1.1 km  ferries 0  unverified 4.0 km
+ok: window 06
+	Command being timed: "python engine/build_region.py window regions/germany-north-sea/config.json work/germany-north-sea 06"
+	User time (seconds): 12.03
+	System time (seconds): 0.34
+	Percent of CPU this job got: 107%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:11.52
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 498648
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 132643
+	Voluntary context switches: 101
+	Involuntary context switches: 259
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2056
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
