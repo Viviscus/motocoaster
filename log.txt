@@ -1,0 +1,52 @@
+== window 43: Cullera to Valencia
+  [   0.0 s] loaded 161720 ways
+  4 km² of estuaries and tidal water count as sea
+  [   0.6 s] shoreline
+  ferry València – Eivissa: not for motor vehicles
+  ferry València – Palma: motor vehicles, 7 boarding points
+  ferry Gandia - Eivissa: motor vehicles, 7 boarding points
+  ferry مستغانم - València: not for motor vehicles
+  ferry Excursion en Catamarán: not for motor vehicles
+  ferry Valencia - Port Saplaya: not for motor vehicles
+  ferry 1364808616: not for motor vehicles
+  ferry 1364808617: not for motor vehicles
+  ferry 1364808618: not for motor vehicles
+  [  17.2 s] graph 611438 nodes, 1099428 edges
+  [  25.6 s] 129 possible stops
+  [  30.2 s] route standard
+standard                 47.4 km   0.6 h  coverage 500m 1%  1km 3%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  43.6 s] route coastal_paved_land
+coastal_paved_land       44.2 km   0.8 h  coverage 500m 35%  1km 62%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  47.0 s] route coastal_paved_ferry
+coastal_paved_ferry      45.3 km   1.4 h  coverage 500m 36%  1km 65%  unpaved 0.0 km  ferries 1  unverified 0.0 km
+  [  50.5 s] route coastal_gravel_land
+coastal_gravel_land      45.2 km   0.9 h  coverage 500m 38%  1km 62%  unpaved 0.4 km  ferries 0  unverified 0.0 km
+  [  53.8 s] route coastal_gravel_ferry
+coastal_gravel_ferry     46.2 km   1.4 h  coverage 500m 39%  1km 65%  unpaved 0.4 km  ferries 1  unverified 0.0 km
+  [  55.7 s] route exploration
+exploration              44.8 km   0.9 h  coverage 500m 39%  1km 65%  unpaved 1.0 km  ferries 0  unverified 0.3 km
+ok: window 43
+	Command being timed: "python engine/build_region.py window regions/spain-south/config.json work/spain-south 43"
+	User time (seconds): 58.73
+	System time (seconds): 1.11
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:59.32
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2934472
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 904283
+	Voluntary context switches: 319
+	Involuntary context switches: 402
+	Swaps: 0
+	File system inputs: 3328
+	File system outputs: 4832
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
