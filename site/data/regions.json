@@ -27,6 +27,15 @@
   "island": false
  },
  {
+  "id": "italy-west",
+  "name": "Italy Tyrrhenian coast",
+  "file": "italy-west.json",
+  "km": 1755,
+  "stops": 476,
+  "updated": "2026-12-25",
+  "island": false
+ },
+ {
   "id": "portugal",
   "name": "Portugal",
   "file": "portugal.json",

@@ -1,0 +1,25 @@
+{
+ "id": "italy-west",
+ "name": "Italy Tyrrhenian coast: Menton to Reggio Calabria",
+ "start": {
+  "name": "Menton",
+  "lat": 43.776,
+  "lon": 7.502,
+  "area": "Riviera di Ponente",
+  "margin_deg": 0.2
+ },
+ "end": {
+  "name": "Reggio Calabria",
+  "lat": 38.111,
+  "lon": 15.647,
+  "area": "Costa Viola",
+  "margin_deg": 0.12
+ },
+ "projected_crs": "EPSG:3035",
+ "bbox": {
+  "south": 37.711,
+  "north": 44.805,
+  "west": 6.902,
+  "east": 16.8
+ }
+}

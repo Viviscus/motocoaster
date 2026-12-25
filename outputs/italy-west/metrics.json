@@ -1,0 +1,358 @@
+{
+ "standard": {
+  "variant": "standard",
+  "length_km": 1690.4,
+  "riding_time_h": 23.57,
+  "average_speed_kmh": 71.7,
+  "shoreline_coverage": {
+   "within_500m": 0.368,
+   "within_1km": 0.501,
+   "shore_points": 16380
+  },
+  "km_unpaved": 0.5,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 1690.3,
+   "confirmed": 0.4
+  },
+  "stops": 431
+ },
+ "coastal_paved_land": {
+  "variant": "coastal_paved_land",
+  "length_km": 1789.3,
+  "riding_time_h": 30.97,
+  "average_speed_kmh": 57.8,
+  "shoreline_coverage": {
+   "within_500m": 0.596,
+   "within_1km": 0.747,
+   "shore_points": 16380
+  },
+  "km_unpaved": 0.4,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 1788.8,
+   "confirmed": 0.4
+  },
+  "stops": 477
+ },
+ "coastal_paved_ferry": {
+  "variant": "coastal_paved_ferry",
+  "length_km": 1789.3,
+  "riding_time_h": 30.97,
+  "average_speed_kmh": 57.8,
+  "shoreline_coverage": {
+   "within_500m": 0.596,
+   "within_1km": 0.747,
+   "shore_points": 16380
+  },
+  "km_unpaved": 0.4,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 1788.8,
+   "confirmed": 0.4
+  },
+  "same_as": "coastal_paved_land",
+  "stops": 477
+ },
+ "coastal_gravel_land": {
+  "variant": "coastal_gravel_land",
+  "length_km": 1790.6,
+  "riding_time_h": 31.34,
+  "average_speed_kmh": 57.1,
+  "shoreline_coverage": {
+   "within_500m": 0.597,
+   "within_1km": 0.75,
+   "shore_points": 16380
+  },
+  "km_unpaved": 7.8,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 1787.3,
+   "confirmed": 3.1
+  },
+  "stops": 476,
+  "inland_stretches": [
+   {
+    "km": 35.9,
+    "max_distance_m": 11920,
+    "roads": [
+     "Marina di Grosseto to Talamone",
+     "Piazza del Risorgimento",
+     "SP154",
+     "SP59",
+     "SS1"
+    ]
+   },
+   {
+    "km": 31.4,
+    "max_distance_m": 8295,
+    "roads": [
+     "Viareggio to Marina di Pisa",
+     "Largo Rita Casaroli",
+     "Lungarno Gabriele D'Annunzio",
+     "Piazzale Donatello",
+     "Ponte del CEP"
+    ]
+   },
+   {
+    "km": 25.5,
+    "max_distance_m": 7510,
+    "roads": [
+     "Maratea to Praia a Mare",
+     "SP1",
+     "SP3",
+     "SP3bis",
+     "SP44"
+    ]
+   },
+   {
+    "km": 24.4,
+    "max_distance_m": 4906,
+    "roads": [
+     "Sestri Levante to Levanto",
+     "SP1",
+     "SP40",
+     "SP41",
+     "SS1"
+    ]
+   },
+   {
+    "km": 21.4,
+    "max_distance_m": 2522,
+    "roads": [
+     "Marina di Cecina to San Vincenzo",
+     "SP39",
+     "Via Aurelia Nord",
+     "Via Aurelia Sud",
+     "Via Bianchi"
+    ]
+   },
+   {
+    "km": 19.9,
+    "max_distance_m": 3008,
+    "roads": [
+     "Montalto Marina to Lido di Tarquinia",
+     "SP44",
+     "SS1",
+     "Strada Bosco Cipolloni",
+     "Strada delle Murelle"
+    ]
+   },
+   {
+    "km": 16.7,
+    "max_distance_m": 4289,
+    "roads": [
+     "Orbetello to Montalto Marina",
+     "SS1",
+     "Strada Pian dei Gangani",
+     "Strada Quartaccio",
+     "Strada della Marina"
+    ]
+   },
+   {
+    "km": 15.3,
+    "max_distance_m": 3236,
+    "roads": [
+     "Marina di Camerota to Sapri",
+     "SR562/b",
+     "Via Carpine",
+     "Via Casino",
+     "Via Ravattolo"
+    ]
+   },
+   {
+    "km": 14.3,
+    "max_distance_m": 4617,
+    "roads": [
+     "Gizzeria Lido to Pizzo",
+     "SP110",
+     "SS18"
+    ]
+   },
+   {
+    "km": 13.9,
+    "max_distance_m": 3468,
+    "roads": [
+     "Acciaroli to Palinuro",
+     "SP257",
+     "Via Abate Sacco",
+     "Via Santa Sofia"
+    ]
+   },
+   {
+    "km": 12.1,
+    "max_distance_m": 4500,
+    "roads": [
+     "Follonica to Castiglione della Pescaia",
+     "Strada Provinciale 158 delle Collacchie",
+     "Via delle Collacchie"
+    ]
+   },
+   {
+    "km": 11.9,
+    "max_distance_m": 3088,
+    "roads": [
+     "San Vincenzo to Follonica",
+     "SP23",
+     "SP40",
+     "Strada Comunale 6 di Perelli",
+     "Via della Base Geodetica"
+    ]
+   },
+   {
+    "km": 10.0,
+    "max_distance_m": 3064,
+    "roads": [
+     "Levanto to La Spezia",
+     "SP36",
+     "SP38",
+     "SP43",
+     "SP51"
+    ]
+   },
+   {
+    "km": 9.6,
+    "max_distance_m": 1920,
+    "roads": [
+     "Santa Marinella to Ladispoli",
+     "Largo Heba",
+     "Largo Volsinia",
+     "SS1",
+     "Via Angelino Marini"
+    ]
+   },
+   {
+    "km": 8.6,
+    "max_distance_m": 3812,
+    "roads": [
+     "Agropoli to Acciaroli",
+     "SP359",
+     "Strada Provinciale di Alano - San Pietro di Castellabate",
+     "Via Piano della Corte",
+     "Via Torretta"
+    ]
+   },
+   {
+    "km": 8.5,
+    "max_distance_m": 2466,
+    "roads": [
+     "Anzio to Sabaudia",
+     "SP106b",
+     "SP39"
+    ]
+   },
+   {
+    "km": 8.0,
+    "max_distance_m": 3090,
+    "roads": [
+     "Orbetello to Montalto Marina",
+     "Lungolago Marinai d'Italia",
+     "Piazza Mario Cortesini",
+     "Piazza della Repubblica",
+     "SP161"
+    ]
+   },
+   {
+    "km": 7.8,
+    "max_distance_m": 2050,
+    "roads": [
+     "Nicotera Marina to Gioia Tauro",
+     "SP51",
+     "SS682dir",
+     "Via Agliastro"
+    ]
+   },
+   {
+    "km": 7.6,
+    "max_distance_m": 2152,
+    "roads": [
+     "Lido di Tarquinia to Civitavecchia",
+     "SP 1/b",
+     "SP40",
+     "SP45",
+     "Via Sparterro Melchiorri"
+    ]
+   },
+   {
+    "km": 7.2,
+    "max_distance_m": 3256,
+    "roads": [
+     "Ladispoli to Fiumicino",
+     "SS1",
+     "Via Aurelia",
+     "Via San Carlo a Palidoro"
+    ]
+   }
+  ]
+ },
+ "coastal_gravel_ferry": {
+  "variant": "coastal_gravel_ferry",
+  "length_km": 1790.6,
+  "riding_time_h": 31.34,
+  "average_speed_kmh": 57.1,
+  "shoreline_coverage": {
+   "within_500m": 0.597,
+   "within_1km": 0.75,
+   "shore_points": 16380
+  },
+  "km_unpaved": 7.8,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 1787.3,
+   "confirmed": 3.1
+  },
+  "same_as": "coastal_gravel_land",
+  "stops": 476
+ },
+ "exploration": {
+  "variant": "exploration",
+  "length_km": 1814.1,
+  "riding_time_h": 42.22,
+  "average_speed_kmh": 43.0,
+  "shoreline_coverage": {
+   "within_500m": 0.631,
+   "within_1km": 0.786,
+   "shore_points": 16380
+  },
+  "km_unpaved": 110.6,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 1705.6,
+   "unverified": 102.3,
+   "confirmed": 6.2
+  }
+ },
+ "settings": {
+  "shore_sample_spacing_m": 100
+ },
+ "windows": {
+  "total": 72,
+  "computed": 72,
+  "failed": []
+ },
+ "benchmark": {
+  "id": "italy-west",
+  "name": "Italy Tyrrhenian coast: Menton to Reggio Calabria",
+  "start": {
+   "name": "Menton",
+   "lat": 43.776,
+   "lon": 7.502,
+   "area": "Riviera di Ponente",
+   "margin_deg": 0.2
+  },
+  "end": {
+   "name": "Reggio Calabria",
+   "lat": 38.111,
+   "lon": 15.647,
+   "area": "Costa Viola",
+   "margin_deg": 0.12
+  },
+  "projected_crs": "EPSG:3035",
+  "bbox": {
+   "south": 37.711,
+   "north": 44.805,
+   "west": 6.902,
+   "east": 16.8
+  }
+ }
+}
