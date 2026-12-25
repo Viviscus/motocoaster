@@ -1,0 +1,46 @@
+== window 05: Dorgali to Tortolì
+  [   0.0 s] loaded 29165 ways
+  235 km² of estuaries and tidal water count as sea
+  [   0.8 s] shoreline
+  ferry Cagliari - Arbatax: not for motor vehicles
+  ferry Civitavecchia - Arbatax: not for motor vehicles
+  ferry Genova - Arbatax: not for motor vehicles
+  [   9.4 s] graph 348259 nodes, 700074 edges
+  [  11.3 s] 41 possible stops
+  [  12.9 s] route standard
+standard                 64.5 km   0.9 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  26.7 s] route coastal_paved_land
+coastal_paved_land       66.5 km   1.0 h  coverage 500m 3%  1km 5%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  33.4 s] route coastal_paved_ferry
+coastal_paved_ferry      66.5 km   1.0 h  coverage 500m 3%  1km 5%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  40.2 s] route coastal_gravel_land
+coastal_gravel_land      66.5 km   1.0 h  coverage 500m 3%  1km 5%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  46.7 s] route coastal_gravel_ferry
+coastal_gravel_ferry     66.5 km   1.0 h  coverage 500m 3%  1km 5%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  52.1 s] route exploration
+exploration              80.0 km   4.8 h  coverage 500m 6%  1km 14%  unpaved 36.7 km  ferries 0  unverified 36.1 km
+ok: window 05
+	Command being timed: "python engine/build_region.py window regions/sardinia/config.json work/sardinia 05"
+	User time (seconds): 53.31
+	System time (seconds): 1.26
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:53.85
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2487872
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 791892
+	Voluntary context switches: 511
+	Involuntary context switches: 766
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 4264
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
