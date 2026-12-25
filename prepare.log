@@ -1,0 +1,27 @@
+cut the region out of estonia-latest.osm.pbf
+cut the region out of latvia-latest.osm.pbf
+merged the country files (newest version of each object)
+cut windows 00, 01 (4 s)
+cut windows 02, 03 (9 s)
+cut windows 04, 05 (13 s)
+cut windows 06, 07 (18 s)
+cut windows 08, 09 (23 s)
+cut windows 10, 11 (29 s)
+cut windows 12, 13 (33 s)
+cut windows 14 (36 s)
+window 00 Ainaži -> Ikla: 3430 ways
+window 01 Ikla -> Häädemeeste: 5659 ways
+window 02 Häädemeeste -> Pärnu: 15482 ways
+window 03 Pärnu -> Tõstamaa: 16518 ways
+window 04 Tõstamaa -> Virtsu: 5603 ways
+window 05 Virtsu -> Lihula: 5061 ways
+window 06 Lihula -> Haapsalu: 9667 ways
+window 07 Haapsalu -> Nõva: 7528 ways
+window 08 Nõva -> Paldiski: 7067 ways
+window 09 Paldiski -> Tallinn: 97122 ways
+window 10 Tallinn -> Loksa: 97300 ways
+window 11 Loksa -> Võsu: 5683 ways
+window 12 Võsu -> Kunda: 12041 ways
+window 13 Kunda -> Toila: 19754 ways
+window 14 Toila -> Narva-Jõesuu: 15219 ways
+exit 0
