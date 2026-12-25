@@ -1,0 +1,53 @@
+cut the region out of schleswig-holstein-latest.osm.pbf
+cut the region out of mecklenburg-vorpommern-latest.osm.pbf
+cut the region out of denmark-latest.osm.pbf
+cut the region out of zachodniopomorskie-latest.osm.pbf
+merged the country files (newest version of each object)
+cut windows 00, 01 (6 s)
+cut windows 02, 03 (14 s)
+cut windows 04, 05 (21 s)
+cut windows 06, 07 (28 s)
+cut windows 08, 09 (34 s)
+cut windows 10, 11 (41 s)
+cut windows 12, 13 (48 s)
+cut windows 14, 15 (55 s)
+cut windows 16, 17 (62 s)
+cut windows 18, 19 (68 s)
+cut windows 20, 21 (75 s)
+cut windows 22, 23 (81 s)
+cut windows 24, 25 (87 s)
+cut windows 26, 27 (93 s)
+cut windows 28, 29 (99 s)
+cut windows 30 (104 s)
+window 00 Kollund -> Flensburg: 41970 ways
+window 01 Flensburg -> Glücksburg: 47189 ways
+window 02 Glücksburg -> Gelting: 64022 ways
+window 03 Gelting -> Kappeln: 27815 ways
+window 04 Kappeln -> Damp: 27073 ways
+window 05 Damp -> Eckernförde: 76140 ways
+window 06 Eckernförde -> Kiel: 92792 ways
+window 07 Kiel -> Laboe: 67087 ways
+window 08 Laboe -> Hohwacht: 75634 ways
+window 09 Hohwacht -> Heiligenhafen: 30792 ways
+window 10 Heiligenhafen -> Grömitz: 28254 ways
+window 11 Grömitz -> Neustadt in Holstein: 41080 ways
+window 12 Neustadt in Holstein -> Timmendorfer Strand: 65267 ways
+window 13 Timmendorfer Strand -> Travemünde: 60091 ways
+window 14 Travemünde -> Boltenhagen: 82997 ways
+window 15 Boltenhagen -> Wismar: 28151 ways
+window 16 Wismar -> Rerik: 27673 ways
+window 17 Rerik -> Kühlungsborn: 15123 ways
+window 18 Kühlungsborn -> Warnemünde: 62597 ways
+window 19 Warnemünde -> Graal-Müritz: 60840 ways
+window 20 Graal-Müritz -> Ahrenshoop: 56871 ways
+window 21 Ahrenshoop -> Prerow: 15659 ways
+window 22 Prerow -> Zingst: 12393 ways
+window 23 Zingst -> Barth: 10207 ways
+window 24 Barth -> Stralsund: 27333 ways
+window 25 Stralsund -> Greifswald: 43933 ways
+window 26 Greifswald -> Wolgast: 28988 ways
+window 27 Wolgast -> Zinnowitz: 14461 ways
+window 28 Zinnowitz -> Heringsdorf: 22155 ways
+window 29 Heringsdorf -> Ahlbeck: 13605 ways
+window 30 Ahlbeck -> Świnoujście: 16638 ways
+exit 0
