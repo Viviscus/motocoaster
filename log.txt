@@ -1,0 +1,45 @@
+== window 35: Vieste to Peschici
+  [   0.0 s] loaded 6303 ways
+  0 km² of estuaries and tidal water count as sea
+  [   0.2 s] shoreline
+  ferry Termoli-Rodi Garganico-Korcula: not for motor vehicles
+  ferry Rodi Garganico-San Domino: not for motor vehicles
+  [   2.3 s] graph 71956 nodes, 141668 edges
+  [   3.2 s] 14 possible stops
+  [   3.6 s] route standard
+standard                 24.1 km   0.3 h  coverage 500m 6%  1km 19%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   6.1 s] route coastal_paved_land
+coastal_paved_land       28.1 km   0.5 h  coverage 500m 78%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   7.0 s] route coastal_paved_ferry
+coastal_paved_ferry      28.1 km   0.5 h  coverage 500m 78%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [   8.0 s] route coastal_gravel_land
+coastal_gravel_land      28.1 km   0.5 h  coverage 500m 78%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   9.0 s] route coastal_gravel_ferry
+coastal_gravel_ferry     28.1 km   0.5 h  coverage 500m 78%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [   9.5 s] route exploration
+exploration              27.2 km   0.6 h  coverage 500m 82%  1km 100%  unpaved 0.8 km  ferries 0  unverified 0.8 km
+ok: window 35
+	Command being timed: "python engine/build_region.py window regions/italy-east/config.json work/italy-east 35"
+	User time (seconds): 10.97
+	System time (seconds): 0.28
+	Percent of CPU this job got: 107%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:10.45
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 422340
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 107801
+	Voluntary context switches: 97
+	Involuntary context switches: 404
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2872
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
