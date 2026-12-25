@@ -1,0 +1,47 @@
+== window 08: Lövånger to Umeå
+  [   0.0 s] loaded 26430 ways
+  8 km² of estuaries and tidal water count as sea
+  9 km² of water behind road bridges does not count as sea
+  [  25.8 s] shoreline
+  ferry Vaasa–Umeå: motor vehicles, 12 boarding points
+  ferry Holmöleden: not for motor vehicles
+  ferry 1094062743: motor vehicles, 24 boarding points
+  [  29.7 s] graph 139139 nodes, 276771 edges
+  [  31.5 s] 64 possible stops
+  [  33.0 s] route standard
+standard                 87.4 km   1.1 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  43.1 s] route coastal_paved_land
+coastal_paved_land      111.5 km   1.8 h  coverage 500m 0%  1km 3%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  50.7 s] route coastal_paved_ferry
+coastal_paved_ferry     111.5 km   1.8 h  coverage 500m 0%  1km 3%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  57.6 s] route coastal_gravel_land
+coastal_gravel_land     138.0 km   2.9 h  coverage 500m 3%  1km 12%  unpaved 21.1 km  ferries 0  unverified 0.0 km
+  [  64.7 s] route coastal_gravel_ferry
+coastal_gravel_ferry    138.0 km   2.9 h  coverage 500m 3%  1km 12%  unpaved 21.1 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  66.2 s] route exploration
+exploration             153.5 km   4.6 h  coverage 500m 6%  1km 17%  unpaved 40.0 km  ferries 0  unverified 14.1 km
+ok: window 08
+	Command being timed: "python engine/build_region.py window regions/sweden/config.json work/sweden 08"
+	User time (seconds): 67.78
+	System time (seconds): 0.60
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:07.81
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 871368
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 227776
+	Voluntary context switches: 168
+	Involuntary context switches: 769
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 4360
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
