@@ -1,0 +1,47 @@
+== window 19: Porto-Vecchio to Solenzara
+  [   0.0 s] loaded 16246 ways
+  10 km² of estuaries and tidal water count as sea
+  [   3.6 s] shoreline
+  ferry Marseille - Porto Vecchio: motor vehicles, 12 boarding points
+  ferry Porto Vecchio - Toulon: motor vehicles, 12 boarding points
+  ferry Golfo Aranci - Porto Vecchio: motor vehicles, 12 boarding points
+  ferry Nizza - Porto Vecchio: motor vehicles, 12 boarding points
+  [   7.3 s] graph 143586 nodes, 287353 edges
+  [   8.9 s] 106 possible stops
+  [   9.8 s] route standard
+standard                 38.4 km   0.6 h  coverage 500m 37%  1km 43%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  16.2 s] route coastal_paved_land
+coastal_paved_land       43.8 km   0.7 h  coverage 500m 49%  1km 59%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  19.6 s] route coastal_paved_ferry
+coastal_paved_ferry      43.8 km   0.7 h  coverage 500m 49%  1km 59%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  22.6 s] route coastal_gravel_land
+coastal_gravel_land      43.8 km   0.7 h  coverage 500m 49%  1km 59%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  25.9 s] route coastal_gravel_ferry
+coastal_gravel_ferry     43.8 km   0.7 h  coverage 500m 49%  1km 59%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  26.7 s] route exploration
+exploration              46.1 km   1.3 h  coverage 500m 53%  1km 66%  unpaved 5.2 km  ferries 0  unverified 5.2 km
+ok: window 19
+	Command being timed: "python engine/build_region.py window regions/corsica/config.json work/corsica 19"
+	User time (seconds): 28.29
+	System time (seconds): 0.54
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:28.20
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 787260
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 233929
+	Voluntary context switches: 101
+	Involuntary context switches: 237
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 3296
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
