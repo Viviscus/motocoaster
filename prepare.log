@@ -1,0 +1,59 @@
+cut the region out of zeeland-latest.osm.pbf
+cut the region out of zuid-holland-latest.osm.pbf
+cut the region out of noord-holland-latest.osm.pbf
+cut the region out of friesland-latest.osm.pbf
+cut the region out of groningen-latest.osm.pbf
+cut the region out of belgium-latest.osm.pbf
+cut the region out of niedersachsen-latest.osm.pbf
+merged the country files (newest version of each object)
+extreme points: 595 coastline ways, 111558 road points within 1 km of the sea
+  Northernmost point near Valom: Northernmost point of mainland the Netherlands you can ride to (53.465125, 6.75193)
+  Huisduinen: North-westernmost point of mainland the Netherlands you can ride to (52.961641, 4.731469)
+cut windows 00, 01 (13 s)
+cut windows 02, 03 (26 s)
+cut windows 04, 05 (39 s)
+cut windows 06, 07 (52 s)
+cut windows 08, 09 (65 s)
+cut windows 10, 11 (79 s)
+cut windows 12, 13 (97 s)
+cut windows 14, 15 (115 s)
+cut windows 16, 17 (132 s)
+cut windows 18, 19 (148 s)
+cut windows 20, 21 (161 s)
+cut windows 22, 23 (175 s)
+cut windows 24, 25 (189 s)
+cut windows 26, 27 (202 s)
+cut windows 28, 29 (215 s)
+cut windows 30 (226 s)
+window 00 Knokke-Heist -> Retranchement: 29050 ways
+window 01 Retranchement -> Cadzand: 32761 ways
+window 02 Cadzand -> Breskens: 52596 ways
+window 03 Breskens -> Vlissingen: 89271 ways
+window 04 Vlissingen -> Westkapelle: 47506 ways
+window 05 Westkapelle -> Domburg: 33227 ways
+window 06 Domburg -> Vrouwenpolder: 38574 ways
+window 07 Vrouwenpolder -> Burgh-Haamstede: 52834 ways
+window 08 Burgh-Haamstede -> Renesse: 27236 ways
+window 09 Renesse -> Ouddorp: 38730 ways
+window 10 Ouddorp -> Rockanje: 69434 ways
+window 11 Rockanje -> Oostvoorne: 76168 ways
+window 12 Oostvoorne -> Hoek van Holland: 321497 ways
+window 13 Hoek van Holland -> Scheveningen: 207168 ways
+window 14 Scheveningen -> Katwijk: 269259 ways
+window 15 Katwijk -> Noordwijk: 195653 ways
+window 16 Noordwijk -> Zandvoort: 236527 ways
+window 17 Zandvoort -> IJmuiden: 172651 ways
+window 18 IJmuiden -> Egmond aan Zee: 157614 ways
+window 19 Egmond aan Zee -> Callantsoog: 114588 ways
+window 20 Callantsoog -> Den Helder via Huisduinen: 60319 ways
+window 21 Den Helder -> Den Oever: 41464 ways
+window 22 Den Oever -> Harlingen: 42821 ways
+window 23 Harlingen -> Holwerd: 103152 ways
+window 24 Holwerd -> Lauwersoog: 66031 ways
+window 25 Lauwersoog -> Pieterburen: 45698 ways
+window 26 Pieterburen -> Uithuizen: 44977 ways
+window 27 Uithuizen -> Delfzijl via Northernmost point near Valom: 71586 ways
+window 28 Delfzijl -> Termunten: 50169 ways
+window 29 Termunten -> Nieuweschans: 53900 ways
+window 30 Nieuweschans -> Bunde: 29321 ways
+exit 0
