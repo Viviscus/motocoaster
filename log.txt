@@ -1,0 +1,74 @@
+== window 03: Breskens to Vlissingen
+  [   0.0 s] loaded 89271 ways
+  79 km² of estuaries and tidal water count as sea
+  [   1.4 s] shoreline
+  ferry Kobus: not for motor vehicles
+  ferry Veerpont Kortgene – Wolphaartsdijk: not for motor vehicles
+  ferry Fiets- voetveer Veere - Kamperland: not for motor vehicles
+  ferry Westerschelde Ferry: not for motor vehicles
+  ferry 136911580: not for motor vehicles
+  ferry Handveer: not for motor vehicles
+  ferry 144698211: not for motor vehicles
+  ferry 's-Gravenpolder - 's-Heer Abtskerke: not for motor vehicles
+  ferry 168907829: not for motor vehicles
+  ferry Veerpont Sint Annaland-Zierikzee (Ms Frisia): not for motor vehicles
+  ferry Veerpont Sophiahaven (Roompot) - Zierikzee (Ms Frisia): not for motor vehicles
+  ferry 272340664: not for motor vehicles
+  ferry Fiets-voetveer Wemeldinge - Gorishoek: not for motor vehicles
+  ferry 305890493: not for motor vehicles
+  ferry 309093454: not for motor vehicles
+  ferry Fiets-voetveer Yerseke - Gorishoek: not for motor vehicles
+  ferry 346318292: not for motor vehicles
+  ferry 369584911: not for motor vehicles
+  ferry 390494340: not for motor vehicles
+  ferry 424588423: not for motor vehicles
+  ferry 443641795: not for motor vehicles
+  ferry 446087123: not for motor vehicles
+  ferry 451251835: not for motor vehicles
+  ferry 452139645: not for motor vehicles
+  ferry 472887445: not for motor vehicles
+  ferry Westerschelde Ferry: not for motor vehicles
+  ferry Rijkswaterleiding: not for motor vehicles
+  ferry 611868474: not for motor vehicles
+  ferry Fiets-voetveer Yerseke - Wemeldinge: not for motor vehicles
+  ferry 1190645606: not for motor vehicles
+  ferry Fiets-voetveer Yerseke - Tholen: not for motor vehicles
+  [   7.7 s] graph 243842 nodes, 475244 edges
+  [  13.3 s] 149 possible stops
+  [  15.5 s] route standard
+standard                 63.3 km   0.8 h  coverage 500m 3%  1km 9%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  78.2 s] route coastal_paved_land
+coastal_paved_land       63.8 km   1.2 h  coverage 500m 8%  1km 18%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [ 138.7 s] route coastal_paved_ferry
+coastal_paved_ferry      63.8 km   1.2 h  coverage 500m 8%  1km 18%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [ 200.0 s] route coastal_gravel_land
+coastal_gravel_land      63.8 km   1.2 h  coverage 500m 8%  1km 18%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [ 260.6 s] route coastal_gravel_ferry
+coastal_gravel_ferry     63.8 km   1.2 h  coverage 500m 8%  1km 18%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [ 263.2 s] route exploration
+exploration              58.1 km   1.0 h  coverage 500m 8%  1km 18%  unpaved 0.0 km  ferries 0  unverified 0.2 km
+ok: window 03
+	Command being timed: "python engine/build_region.py window regions/netherlands/config.json work/netherlands 03"
+	User time (seconds): 264.60
+	System time (seconds): 1.50
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 4:25.43
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1556264
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 932767
+	Voluntary context switches: 857
+	Involuntary context switches: 2388
+	Swaps: 0
+	File system inputs: 3080
+	File system outputs: 3864
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
