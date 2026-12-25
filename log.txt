@@ -1,0 +1,52 @@
+== window 40: Ballyvaughan to Kinvara
+  [   0.0 s] loaded 32921 ways
+  287 km² of estuaries and tidal water count as sea
+  [   4.0 s] shoreline
+  ferry 1071027577: not for motor vehicles
+  [   8.7 s] graph 181182 nodes, 357361 edges
+  [  11.2 s] 27 possible stops
+  [  12.1 s] route standard
+standard                 18.5 km   0.3 h  coverage 500m 9%  1km 22%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_land: took in a stretch by the sea near (53.1493208, -9.081717000000001) (+7.8 km, 5.9 km more by the sea)
+  coastal_paved_land: smoothed 1 short detours off the road
+  [  31.4 s] route coastal_paved_land
+coastal_paved_land       30.7 km   0.5 h  coverage 500m 22%  1km 49%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: took in a stretch by the sea near (53.1493208, -9.081717000000001) (+7.8 km, 5.9 km more by the sea)
+  coastal_paved_ferry: smoothed 1 short detours off the road
+  [  47.8 s] route coastal_paved_ferry
+coastal_paved_ferry      30.7 km   0.5 h  coverage 500m 22%  1km 49%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: took in a stretch by the sea near (53.1493208, -9.081717000000001) (+7.8 km, 5.9 km more by the sea)
+  coastal_gravel_land: smoothed 1 short detours off the road
+  [  64.9 s] route coastal_gravel_land
+coastal_gravel_land      30.7 km   0.5 h  coverage 500m 22%  1km 49%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: took in a stretch by the sea near (53.1493208, -9.081717000000001) (+7.8 km, 5.9 km more by the sea)
+  coastal_gravel_ferry: smoothed 1 short detours off the road
+  [  81.4 s] route coastal_gravel_ferry
+coastal_gravel_ferry     30.7 km   0.5 h  coverage 500m 22%  1km 49%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  82.5 s] route exploration
+exploration              23.5 km   0.4 h  coverage 500m 9%  1km 30%  unpaved 0.5 km  ferries 0  unverified 0.5 km
+ok: window 40
+	Command being timed: "python engine/build_region.py window regions/ireland/config.json work/ireland 40"
+	User time (seconds): 82.91
+	System time (seconds): 1.81
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:23.98
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 874064
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 844925
+	Voluntary context switches: 743
+	Involuntary context switches: 941
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2592
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
