@@ -1,71 +1,71 @@
 {
  "standard": {
   "variant": "standard",
-  "length_km": 1137.7,
-  "riding_time_h": 14.83,
-  "average_speed_kmh": 76.7,
+  "length_km": 1091.9,
+  "riding_time_h": 14.19,
+  "average_speed_kmh": 76.9,
   "shoreline_coverage": {
-   "within_500m": 0.191,
-   "within_1km": 0.276,
-   "shore_points": 14864
+   "within_500m": 0.18,
+   "within_1km": 0.261,
+   "shore_points": 15724
   },
   "km_unpaved": 0.2,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 1137.6
+   "public": 1091.8
   },
-  "stops": 135
+  "stops": 127
  },
  "coastal_paved_land": {
   "variant": "coastal_paved_land",
-  "length_km": 1175.3,
-  "riding_time_h": 16.3,
+  "length_km": 1129.5,
+  "riding_time_h": 15.67,
   "average_speed_kmh": 72.1,
   "shoreline_coverage": {
-   "within_500m": 0.233,
-   "within_1km": 0.347,
-   "shore_points": 14864
+   "within_500m": 0.22,
+   "within_1km": 0.328,
+   "shore_points": 15724
   },
   "km_unpaved": 0.0,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 1175.3
+   "public": 1129.5
   },
-  "stops": 144
+  "stops": 136
  },
  "coastal_paved_ferry": {
   "variant": "coastal_paved_ferry",
-  "length_km": 1131.5,
-  "riding_time_h": 17.46,
-  "average_speed_kmh": 64.8,
+  "length_km": 1452.0,
+  "riding_time_h": 36.69,
+  "average_speed_kmh": 39.6,
   "shoreline_coverage": {
-   "within_500m": 0.219,
-   "within_1km": 0.331,
-   "shore_points": 14864
+   "within_500m": 0.225,
+   "within_1km": 0.338,
+   "shore_points": 15724
   },
   "km_unpaved": 0.0,
-  "ferry_crossings": 3,
+  "ferry_crossings": 5,
   "km_by_access_status": {
-   "public": 1131.5
+   "public": 1452.0
   },
-  "stops": 139
+  "stops": 143
  },
  "coastal_gravel_land": {
   "variant": "coastal_gravel_land",
-  "length_km": 1175.6,
-  "riding_time_h": 16.31,
+  "length_km": 1129.8,
+  "riding_time_h": 15.68,
   "average_speed_kmh": 72.1,
   "shoreline_coverage": {
-   "within_500m": 0.233,
-   "within_1km": 0.347,
-   "shore_points": 14864
+   "within_500m": 0.22,
+   "within_1km": 0.328,
+   "shore_points": 15724
   },
   "km_unpaved": 0.2,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 1175.6
+   "public": 1129.8
   },
-  "stops": 144,
+  "stops": 136,
   "inland_stretches": [
    {
     "km": 75.6,
@@ -98,17 +98,6 @@
      "A830",
      "A861",
      "Ardnevis Road"
-    ]
-   },
-   {
-    "km": 39.9,
-    "max_distance_m": 17827,
-    "roads": [
-     "Shiel Bridge to Kyle of Lochalsh",
-     "A87",
-     "B8083",
-     "Committee Road",
-     "Rathad a' Ghlinne"
     ]
    },
    {
@@ -160,8 +149,8 @@
     ]
    },
    {
-    "km": 21.2,
-    "max_distance_m": 7409,
+    "km": 20.7,
+    "max_distance_m": 6190,
     "roads": [
      "Salen to Lochailort",
      "A861"
@@ -255,41 +244,50 @@
      "B841",
      "C37"
     ]
+   },
+   {
+    "km": 8.6,
+    "max_distance_m": 7665,
+    "roads": [
+     "Ballachulish to Fort William",
+     "A82",
+     "Ballachulish Bridge"
+    ]
    }
   ]
  },
  "coastal_gravel_ferry": {
   "variant": "coastal_gravel_ferry",
-  "length_km": 1131.8,
-  "riding_time_h": 17.47,
-  "average_speed_kmh": 64.8,
+  "length_km": 1452.3,
+  "riding_time_h": 36.7,
+  "average_speed_kmh": 39.6,
   "shoreline_coverage": {
-   "within_500m": 0.219,
-   "within_1km": 0.331,
-   "shore_points": 14864
+   "within_500m": 0.225,
+   "within_1km": 0.338,
+   "shore_points": 15724
   },
   "km_unpaved": 0.2,
-  "ferry_crossings": 3,
+  "ferry_crossings": 5,
   "km_by_access_status": {
-   "public": 1131.8
+   "public": 1452.3
   },
-  "stops": 139
+  "stops": 143
  },
  "exploration": {
   "variant": "exploration",
-  "length_km": 1224.9,
-  "riding_time_h": 27.87,
-  "average_speed_kmh": 44.0,
+  "length_km": 1175.0,
+  "riding_time_h": 26.19,
+  "average_speed_kmh": 44.9,
   "shoreline_coverage": {
-   "within_500m": 0.261,
-   "within_1km": 0.377,
-   "shore_points": 14864
+   "within_500m": 0.247,
+   "within_1km": 0.357,
+   "shore_points": 15724
   },
-  "km_unpaved": 102.2,
+  "km_unpaved": 93.2,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 1119.5,
-   "unverified": 105.4
+   "public": 1079.4,
+   "unverified": 95.5
   }
  },
  "settings": {

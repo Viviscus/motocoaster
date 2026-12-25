@@ -66,8 +66,8 @@
   "id": "scotland-highlands",
   "name": "Scottish west coast and Highlands",
   "file": "scotland-highlands.json",
-  "km": 1161,
-  "stops": 144,
+  "km": 1115,
+  "stops": 136,
   "updated": "2026-12-25",
   "island": false
  },
