@@ -1,0 +1,50 @@
+== window 03: Bjerkvik to Gratangen
+  [   0.0 s] loaded 10580 ways
+  9 km² of estuaries and tidal water count as sea
+  267 km² of water behind road bridges does not count as sea
+  [   1.3 s] shoreline
+  ferry Hurtigruten: not for motor vehicles
+  ferry 1093182674: not for motor vehicles
+  ferry 1093182675: not for motor vehicles
+  ferry 1093182677: not for motor vehicles
+  ferry 1110257731: not for motor vehicles
+  ferry 1110257732: not for motor vehicles
+  [   2.6 s] graph 51018 nodes, 101534 edges
+  [   3.2 s] 21 possible stops
+  [   3.4 s] route standard
+standard                 24.4 km   0.3 h  coverage 500m 2%  1km 3%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   6.2 s] route coastal_paved_land
+coastal_paved_land       24.5 km   0.4 h  coverage 500m 2%  1km 3%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   7.8 s] route coastal_paved_ferry
+coastal_paved_ferry      24.5 km   0.4 h  coverage 500m 2%  1km 3%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [   9.4 s] route coastal_gravel_land
+coastal_gravel_land      24.5 km   0.4 h  coverage 500m 2%  1km 3%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  11.2 s] route coastal_gravel_ferry
+coastal_gravel_ferry     24.5 km   0.4 h  coverage 500m 2%  1km 3%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  11.4 s] route exploration
+exploration              24.5 km   0.4 h  coverage 500m 2%  1km 3%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 03
+	Command being timed: "python engine/build_region.py window regions/norway-north/config.json work/norway-north 03"
+	User time (seconds): 12.99
+	System time (seconds): 0.19
+	Percent of CPU this job got: 108%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:12.21
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 451368
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 117444
+	Voluntary context switches: 147
+	Involuntary context switches: 188
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2376
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
