@@ -1,0 +1,21 @@
+cut the region out of denmark-latest.osm.pbf
+extreme points: 567 coastline ways, 50394 road points within 1 km of the sea
+  Agernæs: Northernmost point of Funen you can ride to (55.622498, 10.302814)
+  Korsøre: North-easternmost point of Funen you can ride to (55.615547, 10.620775)
+  Easternmost point near Slipshavn: Easternmost point of Funen you can ride to (55.301933, 10.865656)
+  Vængemose: South-easternmost point of Funen you can ride to (55.070309, 10.743836)
+  Lehnskov Huse: Southernmost point of Funen you can ride to (55.026823, 10.51474)
+  Lindehoved: South-westernmost point of Funen you can ride to (55.133492, 9.979177)
+  Skansehage: Westernmost and north-westernmost point of Funen you can ride to (55.515366, 9.678245)
+cut windows 00, 01 (7 s)
+cut windows 02, 03 (14 s)
+cut windows 04, 05 (21 s)
+cut windows 06 (25 s)
+window 00 Nyborg -> Kerteminde: 31366 ways
+window 01 Kerteminde -> Bogense via Korsøre, Agernæs: 88959 ways
+window 02 Bogense -> Middelfart: 68170 ways
+window 03 Middelfart -> Assens via Skansehage: 72348 ways
+window 04 Assens -> Faaborg via Lindehoved: 77910 ways
+window 05 Faaborg -> Svendborg via Lehnskov Huse: 45634 ways
+window 06 Svendborg -> Nyborg via Vængemose, Easternmost point near Slipshavn: 59958 ways
+exit 0
