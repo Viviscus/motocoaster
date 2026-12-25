@@ -1,71 +1,71 @@
 {
  "standard": {
   "variant": "standard",
-  "length_km": 1091.9,
-  "riding_time_h": 14.19,
-  "average_speed_kmh": 76.9,
+  "length_km": 1174.3,
+  "riding_time_h": 15.6,
+  "average_speed_kmh": 75.3,
   "shoreline_coverage": {
-   "within_500m": 0.18,
-   "within_1km": 0.261,
+   "within_500m": 0.193,
+   "within_1km": 0.281,
    "shore_points": 15724
   },
-  "km_unpaved": 0.2,
+  "km_unpaved": 0.3,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 1091.8
+   "public": 1174.2
   },
-  "stops": 127
+  "stops": 130
  },
  "coastal_paved_land": {
   "variant": "coastal_paved_land",
-  "length_km": 1129.5,
-  "riding_time_h": 15.67,
-  "average_speed_kmh": 72.1,
+  "length_km": 1211.2,
+  "riding_time_h": 17.0,
+  "average_speed_kmh": 71.2,
   "shoreline_coverage": {
-   "within_500m": 0.22,
-   "within_1km": 0.328,
+   "within_500m": 0.233,
+   "within_1km": 0.348,
    "shore_points": 15724
   },
   "km_unpaved": 0.0,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 1129.5
+   "public": 1211.2
   },
-  "stops": 136
+  "stops": 139
  },
  "coastal_paved_ferry": {
   "variant": "coastal_paved_ferry",
-  "length_km": 1452.0,
-  "riding_time_h": 36.69,
-  "average_speed_kmh": 39.6,
+  "length_km": 1172.6,
+  "riding_time_h": 17.54,
+  "average_speed_kmh": 66.9,
   "shoreline_coverage": {
-   "within_500m": 0.225,
-   "within_1km": 0.338,
+   "within_500m": 0.233,
+   "within_1km": 0.348,
    "shore_points": 15724
   },
   "km_unpaved": 0.0,
-  "ferry_crossings": 5,
+  "ferry_crossings": 2,
   "km_by_access_status": {
-   "public": 1452.0
+   "public": 1172.6
   },
-  "stops": 143
+  "stops": 138
  },
  "coastal_gravel_land": {
   "variant": "coastal_gravel_land",
-  "length_km": 1129.8,
-  "riding_time_h": 15.68,
-  "average_speed_kmh": 72.1,
+  "length_km": 1211.5,
+  "riding_time_h": 17.01,
+  "average_speed_kmh": 71.2,
   "shoreline_coverage": {
-   "within_500m": 0.22,
-   "within_1km": 0.328,
+   "within_500m": 0.233,
+   "within_1km": 0.348,
    "shore_points": 15724
   },
-  "km_unpaved": 0.2,
+  "km_unpaved": 0.3,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 1129.8
+   "public": 1211.5
   },
-  "stops": 136,
+  "stops": 139,
   "inland_stretches": [
    {
     "km": 75.6,
@@ -246,48 +246,47 @@
     ]
    },
    {
-    "km": 8.6,
-    "max_distance_m": 7665,
+    "km": 9.5,
+    "max_distance_m": 4039,
     "roads": [
-     "Ballachulish to Fort William",
-     "A82",
-     "Ballachulish Bridge"
+     "Salen to Lochailort",
+     "B8007"
     ]
    }
   ]
  },
  "coastal_gravel_ferry": {
   "variant": "coastal_gravel_ferry",
-  "length_km": 1452.3,
-  "riding_time_h": 36.7,
-  "average_speed_kmh": 39.6,
+  "length_km": 1172.9,
+  "riding_time_h": 17.55,
+  "average_speed_kmh": 66.8,
   "shoreline_coverage": {
-   "within_500m": 0.225,
-   "within_1km": 0.338,
+   "within_500m": 0.233,
+   "within_1km": 0.348,
    "shore_points": 15724
   },
-  "km_unpaved": 0.2,
-  "ferry_crossings": 5,
+  "km_unpaved": 0.3,
+  "ferry_crossings": 2,
   "km_by_access_status": {
-   "public": 1452.3
+   "public": 1172.9
   },
-  "stops": 143
+  "stops": 138
  },
  "exploration": {
   "variant": "exploration",
-  "length_km": 1175.0,
-  "riding_time_h": 26.19,
-  "average_speed_kmh": 44.9,
+  "length_km": 1268.4,
+  "riding_time_h": 29.85,
+  "average_speed_kmh": 42.5,
   "shoreline_coverage": {
-   "within_500m": 0.247,
-   "within_1km": 0.357,
+   "within_500m": 0.262,
+   "within_1km": 0.382,
    "shore_points": 15724
   },
-  "km_unpaved": 93.2,
+  "km_unpaved": 114.6,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 1079.4,
-   "unverified": 95.5
+   "public": 1151.7,
+   "unverified": 116.7
   }
  },
  "settings": {
