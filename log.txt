@@ -1,0 +1,55 @@
+== window 46: Clifden to Letterfrack
+  [   0.0 s] loaded 7719 ways
+  11 km² of estuaries and tidal water count as sea
+  [   7.2 s] shoreline
+  ferry 244009549: not for motor vehicles
+  ferry Roonagh - Inishturk: not for motor vehicles
+  ferry Roonagh - Inishturk: not for motor vehicles
+  ferry Cleggan - Inishturk Mail Boat: not for motor vehicles
+  [   8.4 s] graph 55405 nodes, 110848 edges
+  [   9.0 s] 10 possible stops
+  [   9.2 s] route standard
+standard                 14.6 km   0.2 h  coverage 500m 1%  1km 4%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_land: took in a stretch by the sea near (53.55236409999999, -10.185559) (+6.6 km, 5.2 km more by the sea)
+  coastal_paved_land: smoothed 1 short detours off the road
+  [  12.7 s] route coastal_paved_land
+coastal_paved_land       48.3 km   0.9 h  coverage 500m 28%  1km 54%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: took in a stretch by the sea near (53.55236409999999, -10.185559) (+6.6 km, 5.2 km more by the sea)
+  coastal_paved_ferry: smoothed 1 short detours off the road
+  [  14.1 s] route coastal_paved_ferry
+coastal_paved_ferry      48.3 km   0.9 h  coverage 500m 28%  1km 54%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: took in a stretch by the sea near (53.55236409999999, -10.185559) (+6.6 km, 5.2 km more by the sea)
+  coastal_gravel_land: smoothed 1 short detours off the road
+  [  15.4 s] route coastal_gravel_land
+coastal_gravel_land      48.3 km   0.9 h  coverage 500m 28%  1km 54%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: took in a stretch by the sea near (53.55236409999999, -10.185559) (+6.6 km, 5.2 km more by the sea)
+  coastal_gravel_ferry: smoothed 1 short detours off the road
+  [  16.9 s] route coastal_gravel_ferry
+coastal_gravel_ferry     48.3 km   0.9 h  coverage 500m 28%  1km 54%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  17.3 s] route exploration
+exploration              42.7 km   0.8 h  coverage 500m 23%  1km 44%  unpaved 0.3 km  ferries 0  unverified 0.3 km
+ok: window 46
+	Command being timed: "python engine/build_region.py window regions/ireland/config.json work/ireland 46"
+	User time (seconds): 17.79
+	System time (seconds): 0.19
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:18.05
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 408684
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 101611
+	Voluntary context switches: 150
+	Involuntary context switches: 286
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 3280
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
