@@ -1,0 +1,59 @@
+== window 03: Faro to Albufeira
+  [   0.0 s] loaded 72656 ways
+  40 km² of estuaries and tidal water count as sea
+  [   3.1 s] shoreline
+  ferry Olhão - Armona: not for motor vehicles
+  ferry Silnido: not for motor vehicles
+  ferry Olhão - Farol: not for motor vehicles
+  ferry Silnido: not for motor vehicles
+  ferry Fuseta - Praia da Fuseta-Mar: not for motor vehicles
+  ferry Culatra - Farol: not for motor vehicles
+  ferry Olhão - Culatra: not for motor vehicles
+  ferry Faro - Praia de Faro: not for motor vehicles
+  ferry Faro - Ilha Deserta: not for motor vehicles
+  ferry Faro - Farol: not for motor vehicles
+  ferry Farol - Ilha Deserta: not for motor vehicles
+  [  18.3 s] graph 584215 nodes, 1140337 edges
+  [  23.4 s] 76 possible stops
+  [  24.5 s] waypoint Praia de Faro Nascente (0 m from the road)
+  [  28.5 s] route standard
+standard                 61.7 km   0.9 h  coverage 500m 18%  1km 30%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_land: smoothed 1 short detours off the road
+  [  42.5 s] route coastal_paved_land
+coastal_paved_land       64.6 km   1.4 h  coverage 500m 34%  1km 60%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: smoothed 1 short detours off the road
+  [  48.6 s] route coastal_paved_ferry
+coastal_paved_ferry      64.6 km   1.4 h  coverage 500m 34%  1km 60%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: smoothed 1 short detours off the road
+  [  65.2 s] route coastal_gravel_land
+coastal_gravel_land      64.0 km   1.4 h  coverage 500m 35%  1km 60%  unpaved 1.0 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: smoothed 1 short detours off the road
+  [  81.7 s] route coastal_gravel_ferry
+coastal_gravel_ferry     64.0 km   1.4 h  coverage 500m 35%  1km 60%  unpaved 1.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  87.0 s] route exploration
+exploration              52.9 km   1.5 h  coverage 500m 36%  1km 66%  unpaved 3.5 km  ferries 0  unverified 3.1 km
+ok: window 03
+	Command being timed: "python engine/build_region.py window regions/portugal/config.json work/portugal 03"
+	User time (seconds): 87.54
+	System time (seconds): 2.97
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:30.32
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2638548
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 1527306
+	Voluntary context switches: 726
+	Involuntary context switches: 842
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 5240
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
