@@ -1,0 +1,43 @@
+== window 63: Amantea to Gizzeria Lido
+  [   0.0 s] loaded 21165 ways
+  2 km² of estuaries and tidal water count as sea
+  [   0.2 s] shoreline
+  [   7.0 s] graph 255968 nodes, 504956 edges
+  [  11.0 s] 125 possible stops
+  [  12.5 s] route standard
+standard                 26.2 km   0.4 h  coverage 500m 94%  1km 97%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  17.5 s] route coastal_paved_land
+coastal_paved_land       26.5 km   0.5 h  coverage 500m 94%  1km 97%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  18.9 s] route coastal_paved_ferry
+coastal_paved_ferry      26.5 km   0.5 h  coverage 500m 94%  1km 97%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  20.3 s] route coastal_gravel_land
+coastal_gravel_land      26.5 km   0.5 h  coverage 500m 94%  1km 97%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  21.7 s] route coastal_gravel_ferry
+coastal_gravel_ferry     26.5 km   0.5 h  coverage 500m 94%  1km 97%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  22.7 s] route exploration
+exploration              26.8 km   0.5 h  coverage 500m 94%  1km 97%  unpaved 0.2 km  ferries 0  unverified 0.2 km
+ok: window 63
+	Command being timed: "python engine/build_region.py window regions/italy-west/config.json work/italy-west 63"
+	User time (seconds): 24.49
+	System time (seconds): 0.61
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:24.37
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1057240
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 285563
+	Voluntary context switches: 98
+	Involuntary context switches: 360
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2080
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
