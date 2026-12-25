@@ -1,0 +1,55 @@
+== window 36: Alicante to Villajoyosa
+  [   0.0 s] loaded 81180 ways
+  0 km² of estuaries and tidal water count as sea
+  [   0.9 s] shoreline
+  ferry Ferry Santa Pola-Isla de Tabarca: not for motor vehicles
+  ferry Ferry Torrevieja-Isla de Tabarca: not for motor vehicles
+  ferry Ferry Alicante-Isla de Tabarca: not for motor vehicles
+  ferry Alger (DZ) الجزائر - Alacant / Alicante (E): not for motor vehicles
+  ferry Alacant / Alicante (E) - Oran (DZ) وهران: not for motor vehicles
+  ferry Tabarka Water Taxi: not for motor vehicles
+  ferry Mostaganem (DZ) مستغانم - Alacant / Alicante (E): not for motor vehicles
+  ferry Catamaran Calpe - Altea: not for motor vehicles
+  [  15.6 s] graph 469667 nodes, 874679 edges
+  [  21.7 s] 45 possible stops
+  [  25.4 s] route standard
+standard                 35.1 km   0.4 h  coverage 500m 10%  1km 37%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_land: rode the main road instead of town streets in 1 places
+  [  36.8 s] route coastal_paved_land
+coastal_paved_land       34.9 km   0.7 h  coverage 500m 82%  1km 97%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: rode the main road instead of town streets in 1 places
+  [  39.1 s] route coastal_paved_ferry
+coastal_paved_ferry      34.9 km   0.7 h  coverage 500m 82%  1km 97%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: rode the main road instead of town streets in 1 places
+  [  41.3 s] route coastal_gravel_land
+coastal_gravel_land      34.9 km   0.7 h  coverage 500m 82%  1km 97%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: rode the main road instead of town streets in 1 places
+  [  43.7 s] route coastal_gravel_ferry
+coastal_gravel_ferry     34.9 km   0.7 h  coverage 500m 82%  1km 97%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  45.4 s] route exploration
+exploration              34.9 km   0.9 h  coverage 500m 88%  1km 97%  unpaved 2.1 km  ferries 0  unverified 2.2 km
+ok: window 36
+	Command being timed: "python engine/build_region.py window regions/spain-south/config.json work/spain-south 36"
+	User time (seconds): 47.74
+	System time (seconds): 1.45
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:48.62
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1900120
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 578182
+	Voluntary context switches: 311
+	Involuntary context switches: 490
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2960
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
