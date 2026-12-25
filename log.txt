@@ -1,0 +1,66 @@
+== window 03: Molde to Bud
+  [   0.0 s] loaded 29855 ways
+  10 km² of estuaries and tidal water count as sea
+  6 km² of water behind road bridges does not count as sea
+  [  19.3 s] shoreline
+  ferry Furneset - Molde: motor vehicles, 24 boarding points
+  ferry Sykkylven - Magerholm: motor vehicles, 13 boarding points
+  ferry Sølsnes - Åfarnes: motor vehicles, 24 boarding points
+  ferry Solholmen - Mordalsvågen: motor vehicles, 18 boarding points
+  ferry Aukra - Hollingsholmen: motor vehicles, 24 boarding points
+  ferry Molde - Sekken: motor vehicles, 24 boarding points
+  ferry Brattvåg - Dryna: motor vehicles, 12 boarding points
+  ferry Hjertøybåten: not for motor vehicles
+  ferry Småge - Orta: motor vehicles, 12 boarding points
+  ferry Finnøya - Sandøya: motor vehicles, 13 boarding points
+  ferry Orta - Sandøya: motor vehicles, 24 boarding points
+  ferry Orta - Finnøya: motor vehicles, 13 boarding points
+  ferry Småge - Ona: not for motor vehicles
+  ferry Sandøya - Ona: motor vehicles, 24 boarding points
+  ferry Småge - Ona: not for motor vehicles
+  ferry Småge - Orta: motor vehicles, 12 boarding points
+  ferry Sandøya - Ona: not for motor vehicles
+  ferry Småge - Ona: not for motor vehicles
+  [  25.4 s] graph 210709 nodes, 420342 edges
+  [  28.9 s] 49 possible stops
+  [  30.4 s] route standard
+standard                 41.2 km   0.7 h  coverage 500m 14%  1km 26%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_land: smoothed 2 short detours off the road
+  [  37.6 s] route coastal_paved_land
+coastal_paved_land       61.9 km   1.0 h  coverage 500m 40%  1km 64%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: smoothed 2 short detours off the road
+  [  39.6 s] route coastal_paved_ferry
+coastal_paved_ferry      61.9 km   1.0 h  coverage 500m 40%  1km 64%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: smoothed 2 short detours off the road
+  [  41.7 s] route coastal_gravel_land
+coastal_gravel_land      61.9 km   1.0 h  coverage 500m 40%  1km 64%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: smoothed 2 short detours off the road
+  [  43.8 s] route coastal_gravel_ferry
+coastal_gravel_ferry     61.9 km   1.0 h  coverage 500m 40%  1km 64%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  45.3 s] route exploration
+exploration              63.3 km   1.1 h  coverage 500m 41%  1km 65%  unpaved 1.2 km  ferries 0  unverified 0.4 km
+ok: window 03
+	Command being timed: "python engine/build_region.py window regions/norway-mid/config.json work/norway-mid 03"
+	User time (seconds): 47.45
+	System time (seconds): 0.93
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:47.53
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1622112
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 439122
+	Voluntary context switches: 148
+	Involuntary context switches: 644
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 4064
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
