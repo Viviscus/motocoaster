@@ -1,0 +1,55 @@
+== window 06: Sant Jordi de ses Salines to Eivissa
+  [   0.0 s] loaded 31550 ways
+  0 km² of estuaries and tidal water count as sea
+  [   1.7 s] shoreline
+  ferry Formentera - Eivissa: not for motor vehicles
+  ferry Dènia - Formentera: not for motor vehicles
+  ferry Dénia - Sant Antoni de Portmany: motor vehicles, 12 boarding points
+  ferry València – Eivissa: not for motor vehicles
+  ferry Palma - Eivissa: motor vehicles, 12 boarding points
+  ferry Barcelona – Eivissa: not for motor vehicles
+  ferry Dénia - Eivissa: not for motor vehicles
+  ferry Port d'Eivissa - Estació Marítima Botafoc: not for motor vehicles
+  ferry port d'Eivissa - marina Botafoc: not for motor vehicles
+  ferry Gandia - Eivissa: motor vehicles, 12 boarding points
+  ferry 1550361297: not for motor vehicles
+  ferry 1550361298: not for motor vehicles
+  [   5.7 s] graph 154483 nodes, 301125 edges
+  [   7.5 s] 39 possible stops
+  [   8.0 s] route standard
+standard                  5.8 km   0.1 h  coverage 500m 33%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  12.6 s] route coastal_paved_land
+coastal_paved_land        4.9 km   0.2 h  coverage 500m 68%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  13.1 s] route coastal_paved_ferry
+coastal_paved_ferry       4.9 km   0.2 h  coverage 500m 68%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  13.7 s] route coastal_gravel_land
+coastal_gravel_land       4.9 km   0.2 h  coverage 500m 68%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  14.2 s] route coastal_gravel_ferry
+coastal_gravel_ferry      4.9 km   0.2 h  coverage 500m 68%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  14.6 s] route exploration
+exploration               4.9 km   0.2 h  coverage 500m 68%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 06
+	Command being timed: "python engine/build_region.py window regions/ibiza/config.json work/ibiza 06"
+	User time (seconds): 15.97
+	System time (seconds): 0.27
+	Percent of CPU this job got: 103%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:15.74
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 731628
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 193659
+	Voluntary context switches: 78
+	Involuntary context switches: 331
+	Swaps: 0
+	File system inputs: 3328
+	File system outputs: 1792
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
