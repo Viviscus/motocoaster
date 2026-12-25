@@ -1,0 +1,1262 @@
+##### work/poland/00/out/log.txt
+== window 00: Ahlbeck to Świnoujście
+  [   0.0 s] loaded 16638 ways
+  20 km² of estuaries and tidal water count as sea
+  [   1.1 s] shoreline
+  ferry Świnoujście (PL) - Ystad (S): motor vehicles, 12 boarding points
+  ferry Ueckermünde-Kamminke: not for motor vehicles
+  ferry Świnoujście (PL) - Trelleborg (SE): motor vehicles, 12 boarding points
+  ferry Przeprawa karsiborska: motor vehicles, 24 boarding points
+  ferry Przeprawa karsiborska: motor vehicles, 24 boarding points
+  ferry Ferry Lütt-Matten: not for motor vehicles
+  ferry Przeprawa miejska: motor vehicles, 24 boarding points
+  ferry Przeprawa miejska: motor vehicles, 24 boarding points
+  ferry Międzyzdroje (PL) - Ahlbeck (D) - Heringsdorf (D) - Bansin (D) - Koserow (D): not for motor vehicles
+  ferry Świnoujście (PL) - Ystad (SE): motor vehicles, 12 boarding points
+  ferry Latarnia Morska: not for motor vehicles
+  ferry Świnoujście (PL) - Malmö (SE): motor vehicles, 1 boarding points
+  ferry Świnoujście (PL) - Ystad (S): motor vehicles, 11 boarding points
+  ferry Świnoujście Express: not for motor vehicles
+  ferry Tramwaj wodny (Trzebież - Nowe Warpno): not for motor vehicles
+  ferry Tramwaj wodny (Nowe Warpno - Świnoujście): not for motor vehicles
+  [   2.1 s] graph 41897 nodes, 82642 edges
+  [   2.8 s] 36 possible stops
+  [   2.9 s] route standard
+standard                  5.9 km   0.1 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   4.3 s] route coastal_paved_land
+coastal_paved_land        5.9 km   0.1 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   4.5 s] route coastal_paved_ferry
+coastal_paved_ferry       5.9 km   0.1 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [   4.6 s] route coastal_gravel_land
+coastal_gravel_land       5.9 km   0.1 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   4.8 s] route coastal_gravel_ferry
+coastal_gravel_ferry      5.9 km   0.1 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [   5.0 s] route exploration
+exploration               5.9 km   0.1 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 00
+	Command being timed: "python engine/build_region.py window regions/poland/config.json work/poland 00"
+	User time (seconds): 6.12
+	System time (seconds): 0.19
+	Percent of CPU this job got: 107%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:05.87
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 295948
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 74457
+	Voluntary context switches: 120
+	Involuntary context switches: 195
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 1704
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/poland/01/out/log.txt
+== window 01: Świnoujście to Międzyzdroje
+  [   0.0 s] loaded 17650 ways
+  24 km² of estuaries and tidal water count as sea
+  [   2.1 s] shoreline
+  ferry Świnoujście (PL) - Ystad (S): motor vehicles, 12 boarding points
+  ferry Ueckermünde-Kamminke: not for motor vehicles
+  ferry Świnoujście (PL) - Trelleborg (SE): motor vehicles, 12 boarding points
+  ferry Przeprawa karsiborska: motor vehicles, 24 boarding points
+  ferry Przeprawa karsiborska: motor vehicles, 24 boarding points
+  ferry Ferry Lütt-Matten: not for motor vehicles
+  ferry Przeprawa miejska: motor vehicles, 24 boarding points
+  ferry Przeprawa miejska: motor vehicles, 24 boarding points
+  ferry Międzyzdroje (PL) - Ahlbeck (D) - Heringsdorf (D) - Bansin (D) - Koserow (D): not for motor vehicles
+  ferry Świnoujście (PL) - Ystad (SE): motor vehicles, 12 boarding points
+  ferry Latarnia Morska: not for motor vehicles
+  ferry Świnoujście (PL) - Malmö (SE): motor vehicles, 1 boarding points
+  ferry Świnoujście (PL) - Ystad (S): motor vehicles, 11 boarding points
+  ferry Świnoujście Express: not for motor vehicles
+  ferry Tramwaj wodny (Trzebież - Nowe Warpno): not for motor vehicles
+  ferry Tramwaj wodny (Nowe Warpno - Świnoujście): not for motor vehicles
+  [   3.5 s] graph 48611 nodes, 95234 edges
+  [   4.2 s] 49 possible stops
+  [   4.4 s] route standard
+standard                 19.7 km   0.3 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   6.3 s] route coastal_paved_land
+coastal_paved_land       20.4 km   0.4 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   7.8 s] route coastal_paved_ferry
+coastal_paved_ferry      22.9 km   1.0 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 1  unverified 0.0 km
+  [   8.3 s] route coastal_gravel_land
+coastal_gravel_land      20.4 km   0.4 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   9.7 s] route coastal_gravel_ferry
+coastal_gravel_ferry     22.9 km   1.0 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 1  unverified 0.0 km
+  [  10.3 s] route exploration
+exploration              20.4 km   0.4 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 01
+	Command being timed: "python engine/build_region.py window regions/poland/config.json work/poland 01"
+	User time (seconds): 11.90
+	System time (seconds): 0.24
+	Percent of CPU this job got: 108%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:11.20
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 375116
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 94758
+	Voluntary context switches: 96
+	Involuntary context switches: 332
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2872
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/poland/02/out/log.txt
+== window 02: Międzyzdroje to Dziwnów
+  [   0.0 s] loaded 17881 ways
+  63 km² of estuaries and tidal water count as sea
+  [   1.4 s] shoreline
+  ferry Świnoujście (PL) - Ystad (S): motor vehicles, 12 boarding points
+  ferry Świnoujście (PL) - Trelleborg (SE): motor vehicles, 12 boarding points
+  ferry Przeprawa karsiborska: motor vehicles, 24 boarding points
+  ferry Przeprawa karsiborska: motor vehicles, 24 boarding points
+  ferry Ferry Lütt-Matten: not for motor vehicles
+  ferry Przeprawa miejska: motor vehicles, 24 boarding points
+  ferry Przeprawa miejska: motor vehicles, 24 boarding points
+  ferry 565139526: not for motor vehicles
+  ferry Międzyzdroje (PL) - Ahlbeck (D) - Heringsdorf (D) - Bansin (D) - Koserow (D): not for motor vehicles
+  ferry Świnoujście (PL) - Ystad (SE): motor vehicles, 12 boarding points
+  ferry Latarnia Morska: not for motor vehicles
+  ferry Świnoujście (PL) - Malmö (SE): motor vehicles, 1 boarding points
+  ferry Świnoujście (PL) - Ystad (S): motor vehicles, 11 boarding points
+  ferry Świnoujście Express: not for motor vehicles
+  ferry Tramwaj wodny (Trzebież - Nowe Warpno): not for motor vehicles
+  ferry Tramwaj wodny (Nowe Warpno - Świnoujście): not for motor vehicles
+  [   2.6 s] graph 59272 nodes, 115540 edges
+  [   3.3 s] 147 possible stops
+  [   3.8 s] route standard
+standard                 27.9 km   0.5 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   5.2 s] route coastal_paved_land
+coastal_paved_land       47.6 km   1.0 h  coverage 500m 2%  1km 30%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   5.8 s] route coastal_paved_ferry
+coastal_paved_ferry      47.6 km   1.0 h  coverage 500m 2%  1km 30%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [   6.3 s] route coastal_gravel_land
+coastal_gravel_land      47.6 km   1.0 h  coverage 500m 2%  1km 30%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   6.8 s] route coastal_gravel_ferry
+coastal_gravel_ferry     47.6 km   1.0 h  coverage 500m 2%  1km 30%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [   7.2 s] route exploration
+exploration              47.2 km   1.9 h  coverage 500m 17%  1km 35%  unpaved 12.6 km  ferries 0  unverified 9.0 km
+ok: window 02
+	Command being timed: "python engine/build_region.py window regions/poland/config.json work/poland 02"
+	User time (seconds): 8.53
+	System time (seconds): 0.21
+	Percent of CPU this job got: 110%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:07.90
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 401124
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 119418
+	Voluntary context switches: 96
+	Involuntary context switches: 289
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 3368
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/poland/03/out/log.txt
+== window 03: Dziwnów to Rewal
+  [   0.0 s] loaded 16293 ways
+  27 km² of estuaries and tidal water count as sea
+  [   0.6 s] shoreline
+  ferry 565139526: not for motor vehicles
+  [   2.0 s] graph 58030 nodes, 115403 edges
+  [   2.9 s] 180 possible stops
+  [   3.2 s] route standard
+standard                 19.4 km   0.3 h  coverage 500m 100%  1km 100%  unpaved 0.1 km  ferries 0  unverified 0.0 km
+  [   5.2 s] route coastal_paved_land
+coastal_paved_land       19.4 km   0.3 h  coverage 500m 100%  1km 100%  unpaved 0.1 km  ferries 0  unverified 0.0 km
+  [   5.6 s] route coastal_paved_ferry
+coastal_paved_ferry      19.4 km   0.3 h  coverage 500m 100%  1km 100%  unpaved 0.1 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [   6.1 s] route coastal_gravel_land
+coastal_gravel_land      19.4 km   0.3 h  coverage 500m 100%  1km 100%  unpaved 0.1 km  ferries 0  unverified 0.0 km
+  [   6.6 s] route coastal_gravel_ferry
+coastal_gravel_ferry     19.4 km   0.3 h  coverage 500m 100%  1km 100%  unpaved 0.1 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [   6.9 s] route exploration
+exploration              19.4 km   0.3 h  coverage 500m 100%  1km 100%  unpaved 0.1 km  ferries 0  unverified 0.0 km
+ok: window 03
+	Command being timed: "python engine/build_region.py window regions/poland/config.json work/poland 03"
+	User time (seconds): 8.40
+	System time (seconds): 0.25
+	Percent of CPU this job got: 109%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:07.89
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 374960
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 94026
+	Voluntary context switches: 97
+	Involuntary context switches: 301
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2392
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/poland/04/out/log.txt
+== window 04: Rewal to Mrzeżyno
+  [   0.0 s] loaded 16685 ways
+  1 km² of estuaries and tidal water count as sea
+  [   0.1 s] shoreline
+  [   1.4 s] graph 59204 nodes, 118535 edges
+  [   2.1 s] 164 possible stops
+  [   2.4 s] route standard
+standard                 27.6 km   0.5 h  coverage 500m 0%  1km 13%  unpaved 0.1 km  ferries 0  unverified 0.0 km
+  [   4.1 s] route coastal_paved_land
+coastal_paved_land       31.0 km   0.6 h  coverage 500m 37%  1km 45%  unpaved 0.1 km  ferries 0  unverified 0.0 km
+  [   4.5 s] route coastal_paved_ferry
+coastal_paved_ferry      31.0 km   0.6 h  coverage 500m 37%  1km 45%  unpaved 0.1 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [   4.9 s] route coastal_gravel_land
+coastal_gravel_land      31.0 km   0.6 h  coverage 500m 37%  1km 45%  unpaved 0.1 km  ferries 0  unverified 0.0 km
+  [   5.3 s] route coastal_gravel_ferry
+coastal_gravel_ferry     31.0 km   0.6 h  coverage 500m 37%  1km 45%  unpaved 0.1 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [   5.5 s] route exploration
+exploration              28.2 km   1.7 h  coverage 500m 62%  1km 86%  unpaved 9.5 km  ferries 0  unverified 11.7 km
+ok: window 04
+	Command being timed: "python engine/build_region.py window regions/poland/config.json work/poland 04"
+	User time (seconds): 6.62
+	System time (seconds): 0.14
+	Percent of CPU this job got: 107%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:06.28
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 376876
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 101031
+	Voluntary context switches: 75
+	Involuntary context switches: 299
+	Swaps: 0
+	File system inputs: 3328
+	File system outputs: 2880
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/poland/05/out/log.txt
+== window 05: Mrzeżyno to Kołobrzeg
+  [   0.0 s] loaded 28537 ways
+  1 km² of estuaries and tidal water count as sea
+  [   0.3 s] shoreline
+  [   2.6 s] graph 76141 nodes, 147392 edges
+  [   4.1 s] 156 possible stops
+  [   4.6 s] route standard
+standard                 21.0 km   0.5 h  coverage 500m 59%  1km 69%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   6.7 s] route coastal_paved_land
+coastal_paved_land       21.8 km   0.5 h  coverage 500m 59%  1km 92%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   7.5 s] route coastal_paved_ferry
+coastal_paved_ferry      21.8 km   0.5 h  coverage 500m 59%  1km 92%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [   8.1 s] route coastal_gravel_land
+coastal_gravel_land      21.8 km   0.5 h  coverage 500m 59%  1km 92%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   8.7 s] route coastal_gravel_ferry
+coastal_gravel_ferry     21.8 km   0.5 h  coverage 500m 59%  1km 92%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [   9.1 s] route exploration
+exploration              22.3 km   0.6 h  coverage 500m 67%  1km 94%  unpaved 0.6 km  ferries 0  unverified 0.6 km
+ok: window 05
+	Command being timed: "python engine/build_region.py window regions/poland/config.json work/poland 05"
+	User time (seconds): 10.65
+	System time (seconds): 0.36
+	Percent of CPU this job got: 106%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:10.30
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 469944
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 134347
+	Voluntary context switches: 135
+	Involuntary context switches: 447
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2616
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/poland/06/out/log.txt
+== window 06: Kołobrzeg to Mielno
+  [   0.0 s] loaded 48255 ways
+  0 km² of estuaries and tidal water count as sea
+  [   0.3 s] shoreline
+  ferry Julek linia 1M: not for motor vehicles
+  ferry Julek linia 1U: not for motor vehicles
+  [   4.9 s] graph 133175 nodes, 255355 edges
+  [   8.2 s] 250 possible stops
+  [   9.7 s] route standard
+standard                 43.1 km   0.5 h  coverage 500m 1%  1km 4%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  13.6 s] route coastal_paved_land
+coastal_paved_land       45.4 km   1.0 h  coverage 500m 36%  1km 64%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  15.0 s] route coastal_paved_ferry
+coastal_paved_ferry      45.4 km   1.0 h  coverage 500m 36%  1km 64%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  16.3 s] route coastal_gravel_land
+coastal_gravel_land      44.2 km   1.0 h  coverage 500m 38%  1km 67%  unpaved 2.1 km  ferries 0  unverified 0.0 km
+  [  17.7 s] route coastal_gravel_ferry
+coastal_gravel_ferry     44.2 km   1.0 h  coverage 500m 38%  1km 67%  unpaved 2.1 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  18.6 s] route exploration
+exploration              48.9 km   1.4 h  coverage 500m 49%  1km 87%  unpaved 3.2 km  ferries 0  unverified 2.8 km
+ok: window 06
+	Command being timed: "python engine/build_region.py window regions/poland/config.json work/poland 06"
+	User time (seconds): 20.49
+	System time (seconds): 0.57
+	Percent of CPU this job got: 103%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:20.30
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 847716
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 240346
+	Voluntary context switches: 101
+	Involuntary context switches: 342
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 3656
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/poland/07/out/log.txt
+== window 07: Mielno to Darłowo
+  [   0.0 s] loaded 31527 ways
+  1 km² of estuaries and tidal water count as sea
+  [   0.1 s] shoreline
+  ferry Julek linia 1M: not for motor vehicles
+  ferry Julek linia 1U: not for motor vehicles
+  [   3.4 s] graph 112805 nodes, 221837 edges
+  [   5.2 s] 240 possible stops
+  [   6.2 s] route standard
+standard                 58.4 km   0.8 h  coverage 500m 0%  1km 3%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   9.4 s] route coastal_paved_land
+coastal_paved_land       41.0 km   0.9 h  coverage 500m 36%  1km 48%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  10.5 s] route coastal_paved_ferry
+coastal_paved_ferry      41.0 km   0.9 h  coverage 500m 36%  1km 48%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  11.7 s] route coastal_gravel_land
+coastal_gravel_land      41.0 km   0.9 h  coverage 500m 36%  1km 48%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  12.9 s] route coastal_gravel_ferry
+coastal_gravel_ferry     41.0 km   0.9 h  coverage 500m 36%  1km 48%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  13.7 s] route exploration
+exploration              39.3 km   0.9 h  coverage 500m 36%  1km 48%  unpaved 0.0 km  ferries 0  unverified 1.4 km
+ok: window 07
+	Command being timed: "python engine/build_region.py window regions/poland/config.json work/poland 07"
+	User time (seconds): 15.01
+	System time (seconds): 0.57
+	Percent of CPU this job got: 103%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:15.01
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 693216
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 269127
+	Voluntary context switches: 118
+	Involuntary context switches: 288
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 3344
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/poland/08/out/log.txt
+== window 08: Darłowo to Ustka
+  [   0.0 s] loaded 48687 ways
+  2 km² of estuaries and tidal water count as sea
+  [   0.3 s] shoreline
+  [   4.2 s] graph 116200 nodes, 228565 edges
+  [   6.4 s] 260 possible stops
+  [   7.3 s] route standard
+standard                 38.4 km   0.7 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  10.7 s] route coastal_paved_land
+coastal_paved_land       54.2 km   1.1 h  coverage 500m 16%  1km 24%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  12.1 s] route coastal_paved_ferry
+coastal_paved_ferry      54.2 km   1.1 h  coverage 500m 16%  1km 24%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  13.1 s] route coastal_gravel_land
+coastal_gravel_land      59.6 km   1.3 h  coverage 500m 22%  1km 37%  unpaved 2.0 km  ferries 0  unverified 0.0 km
+  [  14.2 s] route coastal_gravel_ferry
+coastal_gravel_ferry     59.6 km   1.3 h  coverage 500m 22%  1km 37%  unpaved 2.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  15.2 s] route exploration
+exploration              56.3 km   1.9 h  coverage 500m 32%  1km 44%  unpaved 9.8 km  ferries 0  unverified 7.2 km
+ok: window 08
+	Command being timed: "python engine/build_region.py window regions/poland/config.json work/poland 08"
+	User time (seconds): 16.76
+	System time (seconds): 0.63
+	Percent of CPU this job got: 103%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:16.75
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 714548
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 262583
+	Voluntary context switches: 96
+	Involuntary context switches: 340
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 3160
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/poland/09/out/log.txt
+== window 09: Ustka to Rowy
+  [   0.0 s] loaded 42595 ways
+  1 km² of estuaries and tidal water count as sea
+  [   0.1 s] shoreline
+  [   1.9 s] graph 80019 nodes, 155979 edges
+  [   2.8 s] 153 possible stops
+  [   3.1 s] route standard
+standard                 23.0 km   0.5 h  coverage 500m 1%  1km 29%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   4.6 s] route coastal_paved_land
+coastal_paved_land       24.1 km   0.8 h  coverage 500m 20%  1km 55%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   4.9 s] route coastal_paved_ferry
+coastal_paved_ferry      24.1 km   0.8 h  coverage 500m 20%  1km 55%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [   5.2 s] route coastal_gravel_land
+coastal_gravel_land      24.1 km   0.8 h  coverage 500m 20%  1km 55%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   5.7 s] route coastal_gravel_ferry
+coastal_gravel_ferry     24.1 km   0.8 h  coverage 500m 20%  1km 55%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [   5.9 s] route exploration
+exploration              24.0 km   1.5 h  coverage 500m 37%  1km 64%  unpaved 9.0 km  ferries 0  unverified 9.3 km
+ok: window 09
+	Command being timed: "python engine/build_region.py window regions/poland/config.json work/poland 09"
+	User time (seconds): 7.23
+	System time (seconds): 0.19
+	Percent of CPU this job got: 108%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:06.85
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 503052
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 134376
+	Voluntary context switches: 73
+	Involuntary context switches: 294
+	Swaps: 0
+	File system inputs: 3328
+	File system outputs: 2144
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/poland/10/out/log.txt
+== window 10: Rowy to Łeba
+  [   0.0 s] loaded 32008 ways
+  0 km² of estuaries and tidal water count as sea
+  [   0.1 s] shoreline
+  [   2.1 s] graph 90068 nodes, 176885 edges
+  [   3.3 s] 210 possible stops
+  [   4.0 s] route standard
+standard                 72.2 km   1.3 h  coverage 500m 0%  1km 3%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   5.7 s] route coastal_paved_land
+coastal_paved_land       75.2 km   1.4 h  coverage 500m 0%  1km 3%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   6.2 s] route coastal_paved_ferry
+coastal_paved_ferry      75.2 km   1.4 h  coverage 500m 0%  1km 3%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [   6.8 s] route coastal_gravel_land
+coastal_gravel_land      69.8 km   1.4 h  coverage 500m 0%  1km 3%  unpaved 2.7 km  ferries 0  unverified 0.0 km
+  [   7.3 s] route coastal_gravel_ferry
+coastal_gravel_ferry     69.8 km   1.4 h  coverage 500m 0%  1km 3%  unpaved 2.7 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [   8.1 s] route exploration
+exploration              63.6 km   3.8 h  coverage 500m 0%  1km 3%  unpaved 23.6 km  ferries 0  unverified 28.5 km
+ok: window 10
+	Command being timed: "python engine/build_region.py window regions/poland/config.json work/poland 10"
+	User time (seconds): 9.52
+	System time (seconds): 0.34
+	Percent of CPU this job got: 109%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:09.02
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 630028
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 238385
+	Voluntary context switches: 140
+	Involuntary context switches: 203
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 3128
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/poland/11/out/log.txt
+== window 11: Łeba to Dębki
+  [   0.0 s] loaded 21971 ways
+  0 km² of estuaries and tidal water count as sea
+  [   0.1 s] shoreline
+  ferry Karlskrona (SE) - Gdynia (PL): motor vehicles, 0 boarding points
+  [   2.7 s] graph 92594 nodes, 188421 edges
+  [   4.2 s] 194 possible stops
+  [   5.1 s] route standard
+standard                 51.3 km   1.2 h  coverage 500m 0%  1km 3%  unpaved 4.0 km  ferries 0  unverified 0.0 km
+  [   7.4 s] route coastal_paved_land
+coastal_paved_land       60.2 km   1.4 h  coverage 500m 0%  1km 3%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   8.1 s] route coastal_paved_ferry
+coastal_paved_ferry      60.2 km   1.4 h  coverage 500m 0%  1km 3%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [   8.9 s] route coastal_gravel_land
+coastal_gravel_land      54.0 km   1.3 h  coverage 500m 0%  1km 3%  unpaved 4.1 km  ferries 0  unverified 0.0 km
+  [   9.7 s] route coastal_gravel_ferry
+coastal_gravel_ferry     54.0 km   1.3 h  coverage 500m 0%  1km 3%  unpaved 4.1 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  10.2 s] route exploration
+exploration              54.6 km   3.9 h  coverage 500m 0%  1km 8%  unpaved 35.8 km  ferries 0  unverified 23.8 km
+ok: window 11
+	Command being timed: "python engine/build_region.py window regions/poland/config.json work/poland 11"
+	User time (seconds): 11.92
+	System time (seconds): 0.39
+	Percent of CPU this job got: 105%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:11.64
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 493936
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 137251
+	Voluntary context switches: 138
+	Involuntary context switches: 220
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2680
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/poland/12/out/log.txt
+== window 12: Dębki to Karwia
+  [   0.0 s] loaded 14302 ways
+  0 km² of estuaries and tidal water count as sea
+  [   0.1 s] shoreline
+  ferry Karlskrona (SE) - Gdynia (PL): motor vehicles, 0 boarding points
+  ferry Puck - Swarzewo - Chałupy: not for motor vehicles
+  [   1.4 s] graph 59160 nodes, 122060 edges
+  [   2.3 s] 111 possible stops
+  [   2.6 s] route standard
+standard                 19.8 km   0.6 h  coverage 500m 36%  1km 48%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   4.1 s] route coastal_paved_land
+coastal_paved_land       23.7 km   0.6 h  coverage 500m 36%  1km 48%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   4.4 s] route coastal_paved_ferry
+coastal_paved_ferry      23.7 km   0.6 h  coverage 500m 36%  1km 48%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [   4.7 s] route coastal_gravel_land
+coastal_gravel_land      14.5 km   0.9 h  coverage 500m 79%  1km 91%  unpaved 8.8 km  ferries 0  unverified 0.0 km
+  [   5.0 s] route coastal_gravel_ferry
+coastal_gravel_ferry     14.5 km   0.9 h  coverage 500m 79%  1km 91%  unpaved 8.8 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [   5.3 s] route exploration
+exploration              14.5 km   0.9 h  coverage 500m 81%  1km 95%  unpaved 8.8 km  ferries 0  unverified 0.3 km
+ok: window 12
+	Command being timed: "python engine/build_region.py window regions/poland/config.json work/poland 12"
+	User time (seconds): 6.70
+	System time (seconds): 0.26
+	Percent of CPU this job got: 114%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:06.07
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 353752
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 88565
+	Voluntary context switches: 98
+	Involuntary context switches: 397
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 1680
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/poland/13/out/log.txt
+== window 13: Karwia to Władysławowo
+  [   0.0 s] loaded 28361 ways
+  104 km² of estuaries and tidal water count as sea
+  [   0.2 s] shoreline
+  ferry Karlskrona (SE) - Gdynia (PL): motor vehicles, 0 boarding points
+  ferry Gdańsk (PL) - Karlshamn (SE): motor vehicles, 0 boarding points
+  ferry Puck - Swarzewo - Chałupy: not for motor vehicles
+  [   1.7 s] graph 77039 nodes, 155645 edges
+  [   3.0 s] 95 possible stops
+  [   3.1 s] waypoint Jastrzębia Góra (0 m from the road)
+  [   3.4 s] route standard
+standard                 13.6 km   0.3 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   5.4 s] route coastal_paved_land
+coastal_paved_land       13.8 km   0.3 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   6.0 s] route coastal_paved_ferry
+coastal_paved_ferry      13.8 km   0.3 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [   6.7 s] route coastal_gravel_land
+coastal_gravel_land      13.8 km   0.3 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   7.3 s] route coastal_gravel_ferry
+coastal_gravel_ferry     13.8 km   0.3 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [   7.6 s] route exploration
+exploration              14.5 km   0.6 h  coverage 500m 0%  1km 0%  unpaved 3.3 km  ferries 0  unverified 3.3 km
+ok: window 13
+	Command being timed: "python engine/build_region.py window regions/poland/config.json work/poland 13"
+	User time (seconds): 8.46
+	System time (seconds): 0.23
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:08.56
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 460648
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 119789
+	Voluntary context switches: 118
+	Involuntary context switches: 288
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 1880
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/poland/14/out/log.txt
+== window 14: Władysławowo to Puck
+  [   0.0 s] loaded 49576 ways
+  104 km² of estuaries and tidal water count as sea
+  [   0.3 s] shoreline
+  ferry Karlskrona (SE) - Gdynia (PL): motor vehicles, 12 boarding points
+  ferry Zwiedzanie Portu Gdynia: not for motor vehicles
+  ferry Gdynia - Hel: not for motor vehicles
+  ferry Gdańsk (PL) - Karlshamn (SE): motor vehicles, 0 boarding points
+  ferry Puck - Swarzewo - Chałupy: not for motor vehicles
+  [   2.8 s] graph 96340 nodes, 190424 edges
+  [   4.4 s] 67 possible stops
+  [   4.9 s] route standard
+standard                 10.9 km   0.2 h  coverage 500m 39%  1km 95%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   7.1 s] route coastal_paved_land
+coastal_paved_land       11.7 km   0.2 h  coverage 500m 47%  1km 95%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   7.7 s] route coastal_paved_ferry
+coastal_paved_ferry      11.7 km   0.2 h  coverage 500m 47%  1km 95%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [   8.3 s] route coastal_gravel_land
+coastal_gravel_land      11.7 km   0.2 h  coverage 500m 47%  1km 95%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   8.9 s] route coastal_gravel_ferry
+coastal_gravel_ferry     11.7 km   0.2 h  coverage 500m 47%  1km 95%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [   9.2 s] route exploration
+exploration              12.0 km   0.3 h  coverage 500m 76%  1km 100%  unpaved 2.0 km  ferries 0  unverified 0.7 km
+ok: window 14
+	Command being timed: "python engine/build_region.py window regions/poland/config.json work/poland 14"
+	User time (seconds): 11.02
+	System time (seconds): 0.28
+	Percent of CPU this job got: 105%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:10.70
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 574476
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 156224
+	Voluntary context switches: 121
+	Involuntary context switches: 276
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2128
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/poland/15/out/log.txt
+  ferry Gdańsk - Hel: not for motor vehicles
+  ferry Karlskrona (SE) - Gdynia (PL): motor vehicles, 12 boarding points
+  ferry Zwiedzanie Portu Gdynia: not for motor vehicles
+  ferry Gdańsk - Hel; Gdańsk - Sopot; Gdańsk - Westerplatte: not for motor vehicles
+  ferry Gdańsk - Hel; Gdańsk - Sopot: not for motor vehicles
+  ferry Gdańsk - Hel;Gdańsk - Sopot;Gdańsk - Westerplatte: not for motor vehicles
+  ferry Gdańsk - Hel; Gdańsk - Sopot; Gdańsk - Westerplatte: not for motor vehicles
+  ferry Gdańsk - Hel; Gdańsk - Sopot; Gdańsk - Westerplatte: not for motor vehicles
+  ferry Gdańsk - Hel; Gdańsk - Sopot; Gdańsk - Westerplatte: not for motor vehicles
+  ferry Gdańsk - Hel; Gdańsk - Sopot; Gdańsk - Westerplatte: not for motor vehicles
+  ferry Gdańsk - Hel; Gdańsk - Sopot; Gdańsk - Westerplatte: not for motor vehicles
+  ferry Gdańsk - Hel; Gdańsk - Sopot: not for motor vehicles
+  ferry Gdańsk - Hel; Gdańsk - Sopot: not for motor vehicles
+  ferry 718893519: not for motor vehicles
+  ferry 718893520: not for motor vehicles
+  ferry Gdańsk - Hel; Gdańsk - Sopot: not for motor vehicles
+  ferry Gdynia - Przekop Mierzei Wiślanej: not for motor vehicles
+  ferry Gdynia - Hel: not for motor vehicles
+  ferry Gdańsk - Sopot: not for motor vehicles
+  ferry Gdańsk (PL) - Karlshamn (SE): motor vehicles, 12 boarding points
+  ferry Puck - Swarzewo - Chałupy: not for motor vehicles
+  [   8.2 s] graph 271535 nodes, 523784 edges
+  [  13.0 s] 128 possible stops
+  [  14.7 s] route standard
+standard                 29.5 km   0.6 h  coverage 500m 1%  1km 6%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  21.6 s] route coastal_paved_land
+coastal_paved_land       41.1 km   0.8 h  coverage 500m 10%  1km 38%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  25.0 s] route coastal_paved_ferry
+coastal_paved_ferry      41.1 km   0.8 h  coverage 500m 10%  1km 38%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  28.4 s] route coastal_gravel_land
+coastal_gravel_land      37.8 km   0.8 h  coverage 500m 14%  1km 41%  unpaved 3.2 km  ferries 0  unverified 0.0 km
+  [  32.7 s] route coastal_gravel_ferry
+coastal_gravel_ferry     37.8 km   0.8 h  coverage 500m 14%  1km 41%  unpaved 3.2 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  34.3 s] route exploration
+exploration              37.7 km   0.9 h  coverage 500m 13%  1km 41%  unpaved 3.0 km  ferries 0  unverified 0.8 km
+ok: window 15
+	Command being timed: "python engine/build_region.py window regions/poland/config.json work/poland 15"
+	User time (seconds): 37.23
+	System time (seconds): 0.87
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:37.38
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1642336
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 550741
+	Voluntary context switches: 296
+	Involuntary context switches: 594
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 3480
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/poland/16/out/log.txt
+  ferry Gdańsk - Westerplatte: not for motor vehicles
+  ferry Gdańsk - Hel: not for motor vehicles
+  ferry Karlskrona (SE) - Gdynia (PL): motor vehicles, 12 boarding points
+  ferry Zwiedzanie Portu Gdynia: not for motor vehicles
+  ferry Gdańsk - Hel; Gdańsk - Sopot; Gdańsk - Westerplatte: not for motor vehicles
+  ferry Gdańsk - Hel; Gdańsk - Sopot: not for motor vehicles
+  ferry Gdańsk - Hel;Gdańsk - Sopot;Gdańsk - Westerplatte: not for motor vehicles
+  ferry Gdańsk - Hel; Gdańsk - Sopot; Gdańsk - Westerplatte: not for motor vehicles
+  ferry Gdańsk - Hel; Gdańsk - Sopot; Gdańsk - Westerplatte: not for motor vehicles
+  ferry Gdańsk - Hel; Gdańsk - Sopot; Gdańsk - Westerplatte: not for motor vehicles
+  ferry Gdańsk - Hel; Gdańsk - Sopot; Gdańsk - Westerplatte: not for motor vehicles
+  ferry Gdańsk - Hel; Gdańsk - Sopot; Gdańsk - Westerplatte: not for motor vehicles
+  ferry Gdańsk - Hel; Gdańsk - Sopot: not for motor vehicles
+  ferry Gdańsk - Hel; Gdańsk - Sopot: not for motor vehicles
+  ferry 718893519: not for motor vehicles
+  ferry 718893520: not for motor vehicles
+  ferry Gdańsk - Hel; Gdańsk - Sopot: not for motor vehicles
+  ferry Gdynia - Przekop Mierzei Wiślanej: not for motor vehicles
+  ferry Gdynia - Hel: not for motor vehicles
+  ferry Gdańsk - Sopot: not for motor vehicles
+  ferry Gdańsk (PL) - Karlshamn (SE): motor vehicles, 12 boarding points
+  [   7.4 s] graph 243412 nodes, 464600 edges
+  [  11.7 s] 100 possible stops
+  [  12.7 s] route standard
+standard                 10.4 km   0.2 h  coverage 500m 5%  1km 62%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  16.2 s] route coastal_paved_land
+coastal_paved_land       13.4 km   0.4 h  coverage 500m 42%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  17.3 s] route coastal_paved_ferry
+coastal_paved_ferry      13.4 km   0.4 h  coverage 500m 42%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  18.4 s] route coastal_gravel_land
+coastal_gravel_land      13.4 km   0.4 h  coverage 500m 42%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  19.5 s] route coastal_gravel_ferry
+coastal_gravel_ferry     13.4 km   0.4 h  coverage 500m 42%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  20.4 s] route exploration
+exploration              13.4 km   0.4 h  coverage 500m 42%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 16
+	Command being timed: "python engine/build_region.py window regions/poland/config.json work/poland 16"
+	User time (seconds): 23.20
+	System time (seconds): 0.74
+	Percent of CPU this job got: 103%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:23.06
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1399648
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 440693
+	Voluntary context switches: 149
+	Involuntary context switches: 387
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2616
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/poland/17/out/log.txt
+  ferry Gdańsk - Westerplatte: not for motor vehicles
+  ferry Gdańsk - Hel: not for motor vehicles
+  ferry Karlskrona (SE) - Gdynia (PL): motor vehicles, 12 boarding points
+  ferry Zwiedzanie Portu Gdynia: not for motor vehicles
+  ferry Gdańsk - Hel; Gdańsk - Sopot; Gdańsk - Westerplatte: not for motor vehicles
+  ferry Gdańsk - Hel; Gdańsk - Sopot: not for motor vehicles
+  ferry Gdańsk - Hel;Gdańsk - Sopot;Gdańsk - Westerplatte: not for motor vehicles
+  ferry Gdańsk - Hel; Gdańsk - Sopot; Gdańsk - Westerplatte: not for motor vehicles
+  ferry Gdańsk - Hel; Gdańsk - Sopot; Gdańsk - Westerplatte: not for motor vehicles
+  ferry Gdańsk - Hel; Gdańsk - Sopot; Gdańsk - Westerplatte: not for motor vehicles
+  ferry Gdańsk - Hel; Gdańsk - Sopot; Gdańsk - Westerplatte: not for motor vehicles
+  ferry Gdańsk - Hel; Gdańsk - Sopot; Gdańsk - Westerplatte: not for motor vehicles
+  ferry Gdańsk - Hel; Gdańsk - Sopot: not for motor vehicles
+  ferry Gdańsk - Hel; Gdańsk - Sopot: not for motor vehicles
+  ferry 718893519: not for motor vehicles
+  ferry 718893520: not for motor vehicles
+  ferry Gdańsk - Hel; Gdańsk - Sopot: not for motor vehicles
+  ferry Gdynia - Przekop Mierzei Wiślanej: not for motor vehicles
+  ferry Gdynia - Hel: not for motor vehicles
+  ferry Gdańsk - Sopot: not for motor vehicles
+  ferry Gdańsk (PL) - Karlshamn (SE): motor vehicles, 12 boarding points
+  [   9.3 s] graph 253351 nodes, 484915 edges
+  [  14.3 s] 129 possible stops
+  [  16.9 s] route standard
+standard                 13.5 km   0.3 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  25.3 s] route coastal_paved_land
+coastal_paved_land       22.6 km   0.5 h  coverage 500m 27%  1km 36%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  30.2 s] route coastal_paved_ferry
+coastal_paved_ferry      22.6 km   0.5 h  coverage 500m 27%  1km 36%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  36.1 s] route coastal_gravel_land
+coastal_gravel_land      22.6 km   0.5 h  coverage 500m 27%  1km 36%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  41.0 s] route coastal_gravel_ferry
+coastal_gravel_ferry     22.6 km   0.5 h  coverage 500m 27%  1km 36%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  42.6 s] route exploration
+exploration              22.6 km   0.5 h  coverage 500m 27%  1km 36%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 17
+	Command being timed: "python engine/build_region.py window regions/poland/config.json work/poland 17"
+	User time (seconds): 45.52
+	System time (seconds): 1.40
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:46.09
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1452808
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 660506
+	Voluntary context switches: 293
+	Involuntary context switches: 553
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 3296
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/poland/18/out/log.txt
+  ferry Gdańsk - Hel: not for motor vehicles
+  ferry Karlskrona (SE) - Gdynia (PL): motor vehicles, 12 boarding points
+  ferry Zwiedzanie Portu Gdynia: not for motor vehicles
+  ferry Świbno - Mikoszewo: motor vehicles, 24 boarding points
+  ferry Gdańsk - Hel; Gdańsk - Sopot; Gdańsk - Westerplatte: not for motor vehicles
+  ferry Gdańsk - Hel; Gdańsk - Sopot: not for motor vehicles
+  ferry Gdańsk - Hel;Gdańsk - Sopot;Gdańsk - Westerplatte: not for motor vehicles
+  ferry Gdańsk - Hel; Gdańsk - Sopot; Gdańsk - Westerplatte: not for motor vehicles
+  ferry Gdańsk - Hel; Gdańsk - Sopot; Gdańsk - Westerplatte: not for motor vehicles
+  ferry Gdańsk - Hel; Gdańsk - Sopot; Gdańsk - Westerplatte: not for motor vehicles
+  ferry Gdańsk - Hel; Gdańsk - Sopot; Gdańsk - Westerplatte: not for motor vehicles
+  ferry Gdańsk - Hel; Gdańsk - Sopot; Gdańsk - Westerplatte: not for motor vehicles
+  ferry Gdańsk - Hel; Gdańsk - Sopot: not for motor vehicles
+  ferry Gdańsk - Hel; Gdańsk - Sopot: not for motor vehicles
+  ferry 718893519: not for motor vehicles
+  ferry 718893520: not for motor vehicles
+  ferry Gdańsk - Hel; Gdańsk - Sopot: not for motor vehicles
+  ferry Gdynia - Przekop Mierzei Wiślanej: not for motor vehicles
+  ferry Gdynia - Hel: not for motor vehicles
+  ferry Gdańsk - Sopot: not for motor vehicles
+  ferry Gdańsk (PL) - Karlshamn (SE): motor vehicles, 12 boarding points
+  [   7.1 s] graph 224035 nodes, 427573 edges
+  [  11.0 s] 189 possible stops
+  [  12.5 s] route standard
+standard                 46.8 km   0.6 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  20.1 s] route coastal_paved_land
+coastal_paved_land       56.5 km   1.0 h  coverage 500m 3%  1km 15%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  25.7 s] route coastal_paved_ferry
+coastal_paved_ferry      36.8 km   1.2 h  coverage 500m 5%  1km 15%  unpaved 0.0 km  ferries 1  unverified 0.0 km
+  [  30.2 s] route coastal_gravel_land
+coastal_gravel_land      56.5 km   1.0 h  coverage 500m 3%  1km 15%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  36.9 s] route coastal_gravel_ferry
+coastal_gravel_ferry     36.8 km   1.2 h  coverage 500m 5%  1km 15%  unpaved 0.0 km  ferries 1  unverified 0.0 km
+  [  38.4 s] route exploration
+exploration              63.2 km   3.5 h  coverage 500m 34%  1km 52%  unpaved 23.5 km  ferries 0  unverified 22.6 km
+ok: window 18
+	Command being timed: "python engine/build_region.py window regions/poland/config.json work/poland 18"
+	User time (seconds): 40.69
+	System time (seconds): 1.12
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:41.09
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1346404
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 572582
+	Voluntary context switches: 104
+	Involuntary context switches: 455
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 4048
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/poland/19/out/log.txt
+== window 19: Stegna to Elbląg
+  [   0.0 s] loaded 33605 ways
+  20 km² of estuaries and tidal water count as sea
+  [   1.0 s] shoreline
+  ferry Świbno - Mikoszewo: motor vehicles, 24 boarding points
+  ferry Statek "Monika" Krynica Morska - Frombork: not for motor vehicles
+  ferry tramwaj wodny: not for motor vehicles
+  ferry tramwaj wodny: not for motor vehicles
+  ferry tramwaj wodny: not for motor vehicles
+  ferry 360168395: not for motor vehicles
+  ferry Tramwaj wodny S3 "Zefir" Krynica Morska - Tolkmicko: not for motor vehicles
+  ferry Gdynia - Przekop Mierzei Wiślanej: not for motor vehicles
+  ferry Statek "Anita" Elbląg - Krynica Morska: not for motor vehicles
+  ferry Tramwaj wodny S2 "Gen. Kutrzeba" Frmbork - Piaski: not for motor vehicles
+  [   5.7 s] graph 176211 nodes, 351677 edges
+  [   8.3 s] 265 possible stops
+  [   9.3 s] route standard
+standard                 38.6 km   0.5 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  17.7 s] route coastal_paved_land
+coastal_paved_land       59.6 km   1.1 h  coverage 500m 4%  1km 9%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  21.9 s] route coastal_paved_ferry
+coastal_paved_ferry      59.6 km   1.1 h  coverage 500m 4%  1km 9%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  25.9 s] route coastal_gravel_land
+coastal_gravel_land      61.2 km   1.5 h  coverage 500m 4%  1km 9%  unpaved 3.2 km  ferries 0  unverified 0.0 km
+  [  30.3 s] route coastal_gravel_ferry
+coastal_gravel_ferry     61.2 km   1.5 h  coverage 500m 4%  1km 9%  unpaved 3.2 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  31.3 s] route exploration
+exploration              66.5 km   3.1 h  coverage 500m 23%  1km 32%  unpaved 18.4 km  ferries 0  unverified 14.5 km
+ok: window 19
+	Command being timed: "python engine/build_region.py window regions/poland/config.json work/poland 19"
+	User time (seconds): 33.11
+	System time (seconds): 0.54
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:32.78
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 862084
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 238479
+	Voluntary context switches: 123
+	Involuntary context switches: 374
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2960
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/poland/20/out/log.txt
+== window 20: Elbląg to Tolkmicko
+  [   0.0 s] loaded 27449 ways
+  9 km² of estuaries and tidal water count as sea
+  [   0.6 s] shoreline
+  ferry Statek "Monika" Krynica Morska - Frombork: not for motor vehicles
+  ferry tramwaj wodny: not for motor vehicles
+  ferry tramwaj wodny: not for motor vehicles
+  ferry tramwaj wodny: not for motor vehicles
+  ferry 360168395: not for motor vehicles
+  ferry Tramwaj wodny S3 "Zefir" Krynica Morska - Tolkmicko: not for motor vehicles
+  ferry Gdynia - Przekop Mierzei Wiślanej: not for motor vehicles
+  ferry Statek "Anita" Elbląg - Krynica Morska: not for motor vehicles
+  ferry Tramwaj wodny S2 "Gen. Kutrzeba" Frmbork - Piaski: not for motor vehicles
+  [   3.7 s] graph 156018 nodes, 310382 edges
+  [   5.1 s] 208 possible stops
+  [   6.0 s] route standard
+standard                 25.0 km   0.5 h  coverage 500m 35%  1km 74%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  10.0 s] route coastal_paved_land
+coastal_paved_land       25.5 km   0.5 h  coverage 500m 40%  1km 77%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  10.8 s] route coastal_paved_ferry
+coastal_paved_ferry      25.5 km   0.5 h  coverage 500m 40%  1km 77%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  11.5 s] route coastal_gravel_land
+coastal_gravel_land      25.5 km   0.6 h  coverage 500m 59%  1km 86%  unpaved 3.0 km  ferries 0  unverified 0.0 km
+  [  12.3 s] route coastal_gravel_ferry
+coastal_gravel_ferry     25.5 km   0.6 h  coverage 500m 59%  1km 86%  unpaved 3.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  12.8 s] route exploration
+exploration              26.8 km   1.0 h  coverage 500m 72%  1km 90%  unpaved 4.8 km  ferries 0  unverified 4.7 km
+ok: window 20
+	Command being timed: "python engine/build_region.py window regions/poland/config.json work/poland 20"
+	User time (seconds): 13.15
+	System time (seconds): 0.35
+	Percent of CPU this job got: 97%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:13.86
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 736288
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 193611
+	Voluntary context switches: 122
+	Involuntary context switches: 337
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2576
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/poland/21/out/log.txt
+== window 21: Tolkmicko to Frombork
+  [   0.0 s] loaded 22342 ways
+  note: incomplete coastline in this area, using raw coastline as shoreline
+  [   0.3 s] shoreline
+  ferry Statek "Monika" Krynica Morska - Frombork: not for motor vehicles
+  ferry tramwaj wodny: not for motor vehicles
+  ferry tramwaj wodny: not for motor vehicles
+  ferry tramwaj wodny: not for motor vehicles
+  ferry 360168395: not for motor vehicles
+  ferry Tramwaj wodny S3 "Zefir" Krynica Morska - Tolkmicko: not for motor vehicles
+  ferry Statek "Anita" Elbląg - Krynica Morska: not for motor vehicles
+  ferry Tramwaj wodny S2 "Gen. Kutrzeba" Frmbork - Piaski: not for motor vehicles
+  [   3.4 s] graph 111710 nodes, 221831 edges
+  [   4.9 s] 117 possible stops
+  [   5.4 s] route standard
+standard                 17.1 km   0.3 h  coverage 500m 18%  1km 41%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   6.4 s] route coastal_paved_land
+coastal_paved_land       18.4 km   0.3 h  coverage 500m 18%  1km 41%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   7.0 s] route coastal_paved_ferry
+coastal_paved_ferry      18.4 km   0.3 h  coverage 500m 18%  1km 41%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [   7.6 s] route coastal_gravel_land
+coastal_gravel_land      18.4 km   0.3 h  coverage 500m 18%  1km 41%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   8.3 s] route coastal_gravel_ferry
+coastal_gravel_ferry     18.4 km   0.3 h  coverage 500m 18%  1km 41%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [   8.7 s] route exploration
+exploration              13.6 km   0.9 h  coverage 500m 70%  1km 100%  unpaved 8.6 km  ferries 0  unverified 6.0 km
+ok: window 21
+	Command being timed: "python engine/build_region.py window regions/poland/config.json work/poland 21"
+	User time (seconds): 10.44
+	System time (seconds): 0.33
+	Percent of CPU this job got: 108%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:09.89
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 527580
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 137180
+	Voluntary context switches: 96
+	Involuntary context switches: 642
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 1984
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/poland/22/out/log.txt
+== window 22: Frombork to Braniewo
+  [   0.0 s] loaded 7010 ways
+  note: incomplete coastline in this area, using raw coastline as shoreline
+  [   0.1 s] shoreline
+  ferry Statek "Monika" Krynica Morska - Frombork: not for motor vehicles
+  ferry Tramwaj wodny S3 "Zefir" Krynica Morska - Tolkmicko: not for motor vehicles
+  ferry Tramwaj wodny S2 "Gen. Kutrzeba" Frmbork - Piaski: not for motor vehicles
+  [   1.1 s] graph 57735 nodes, 116634 edges
+  [   1.7 s] 117 possible stops
+  [   1.9 s] route standard
+standard                 10.1 km   0.2 h  coverage 500m 5%  1km 12%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   3.2 s] route coastal_paved_land
+coastal_paved_land       10.1 km   0.2 h  coverage 500m 5%  1km 12%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   3.8 s] route coastal_paved_ferry
+coastal_paved_ferry      10.1 km   0.2 h  coverage 500m 5%  1km 12%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [   4.0 s] route coastal_gravel_land
+coastal_gravel_land      16.9 km   0.4 h  coverage 500m 5%  1km 12%  unpaved 4.3 km  ferries 0  unverified 0.0 km
+  [   4.1 s] route coastal_gravel_ferry
+coastal_gravel_ferry     16.9 km   0.4 h  coverage 500m 5%  1km 12%  unpaved 4.3 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [   4.3 s] route exploration
+exploration              18.1 km   0.9 h  coverage 500m 72%  1km 95%  unpaved 2.0 km  ferries 0  unverified 9.1 km
+ok: window 22
+	Command being timed: "python engine/build_region.py window regions/poland/config.json work/poland 22"
+	User time (seconds): 5.39
+	System time (seconds): 0.17
+	Percent of CPU this job got: 110%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:05.05
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 333836
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 81365
+	Voluntary context switches: 148
+	Involuntary context switches: 284
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 1688
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+window 01: removed 1.0 km out and back at Świnoujście
+window 01: removed 1.0 km out and back at Świnoujście
+window 01: removed 1.0 km out and back at Świnoujście
+window 01: removed 1.0 km out and back at Świnoujście
+window 01: removed 1.0 km out and back at Świnoujście
+window 02: removed 0.4 km out and back at Międzyzdroje
+window 02: removed 5.0 km out and back at Międzyzdroje
+window 02: removed 5.0 km out and back at Międzyzdroje
+window 02: removed 5.0 km out and back at Międzyzdroje
+window 02: removed 5.0 km out and back at Międzyzdroje
+window 04: removed 0.4 km out and back at Rewal
+window 04: removed 0.2 km out and back at Rewal
+window 04: removed 0.2 km out and back at Rewal
+window 04: removed 0.2 km out and back at Rewal
+window 04: removed 0.2 km out and back at Rewal
+window 05: removed 0.2 km out and back at Mrzeżyno
+window 05: removed 0.2 km out and back at Mrzeżyno
+window 05: removed 0.2 km out and back at Mrzeżyno
+window 05: removed 0.2 km out and back at Mrzeżyno
+window 05: removed 0.2 km out and back at Mrzeżyno
+window 06: removed 0.1 km out and back at Kołobrzeg
+window 06: removed 3.3 km out and back at Kołobrzeg
+window 06: removed 3.3 km out and back at Kołobrzeg
+window 06: removed 3.3 km out and back at Kołobrzeg
+window 06: removed 3.3 km out and back at Kołobrzeg
+window 07: removed 10.0 km out and back at Mielno
+window 08: removed 1.0 km out and back at Darłowo
+window 08: removed 0.4 km out and back at Darłowo
+window 08: removed 0.4 km out and back at Darłowo
+window 08: removed 1.8 km out and back at Darłowo
+window 08: removed 1.8 km out and back at Darłowo
+window 10: removed 10.0 km out and back at Rowy
+window 10: removed 0.1 km out and back at Rowy
+window 10: removed 0.1 km out and back at Rowy
+window 10: removed 0.1 km out and back at Rowy
+window 10: removed 0.1 km out and back at Rowy
+window 11: removed 9.6 km out and back at Łeba
+window 11: removed 0.3 km out and back at Łeba
+window 11: removed 0.3 km out and back at Łeba
+window 11: removed 0.3 km out and back at Łeba
+window 11: removed 0.3 km out and back at Łeba
+window 12: removed 9.8 km out and back at Dębki
+window 12: removed 9.8 km out and back at Dębki
+window 14: removed 0.4 km out and back at Władysławowo
+window 14: removed 0.4 km out and back at Władysławowo
+window 14: removed 0.4 km out and back at Władysławowo
+window 14: removed 0.4 km out and back at Władysławowo
+window 14: removed 0.4 km out and back at Władysławowo
+window 15: removed 0.4 km out and back at Puck
+window 15: removed 0.4 km out and back at Puck
+window 15: removed 0.4 km out and back at Puck
+window 15: removed 0.4 km out and back at Puck
+window 15: removed 0.4 km out and back at Puck
+window 17: removed 1.7 km out and back at Sopot
+window 17: removed 1.7 km out and back at Sopot
+window 17: removed 1.7 km out and back at Sopot
+window 17: removed 1.7 km out and back at Sopot
+window 18: removed 0.3 km out and back at Gdańsk
+window 18: removed 0.4 km out and back at Gdańsk
+window 18: removed 0.4 km out and back at Gdańsk
+window 18: removed 0.4 km out and back at Gdańsk
+window 18: removed 0.4 km out and back at Gdańsk
+window 19: removed 0.2 km out and back at Stegna
+window 19: removed 0.2 km out and back at Stegna
+window 19: removed 0.2 km out and back at Stegna
+window 19: removed 0.2 km out and back at Stegna
+window 19: removed 0.2 km out and back at Stegna
+window 20: removed 0.1 km out and back at Elbląg
+window 20: removed 2.4 km out and back at Elbląg
+window 20: removed 2.4 km out and back at Elbląg
+window 20: removed 2.4 km out and back at Elbląg
+window 20: removed 2.4 km out and back at Elbląg
+window 21: removed 0.5 km out and back at Tolkmicko
+window 22: removed 0.2 km out and back at Frombork
+window 22: removed 0.2 km out and back at Frombork
+window 22: removed 0.2 km out and back at Frombork
+window 22: removed 0.2 km out and back at Frombork
+window 22: removed 0.2 km out and back at Frombork
+standard                 643.2 km   11.2 h  1km 14%  ferries 0  stops 285
+coastal_paved_land       742.6 km   15.5 h  1km 31%  ferries 0  stops 324
+coastal_paved_ferry      725.4 km   16.3 h  1km 31%  ferries 2  stops 314
+coastal_gravel_land      731.1 km   16.7 h  1km 34%  ferries 0  stops 317
+coastal_gravel_ferry     713.9 km   17.5 h  1km 34%  ferries 2  stops 307
+exploration              733.0 km   31.6 h  1km 46%  ferries 0  stops -
+windows failed: []
+wrote outputs/poland/map.html (2444 KB)
+wrote site/data/poland.json (866 KB)

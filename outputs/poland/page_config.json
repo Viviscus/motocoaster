@@ -1,0 +1,25 @@
+{
+ "id": "poland",
+ "name": "Poland: Ahlbeck to Braniewo",
+ "start": {
+  "name": "Ahlbeck",
+  "lat": 53.94,
+  "lon": 14.19,
+  "area": "Wolin and Western Pomerania",
+  "margin_deg": 0.2
+ },
+ "end": {
+  "name": "Braniewo",
+  "lat": 54.38,
+  "lon": 19.82,
+  "area": "Vistula Lagoon",
+  "margin_deg": 0.15
+ },
+ "projected_crs": "EPSG:2180",
+ "bbox": {
+  "south": 53.51,
+  "north": 55.23,
+  "west": 13.59,
+  "east": 20.42
+ }
+}

@@ -1,0 +1,359 @@
+{
+ "standard": {
+  "variant": "standard",
+  "length_km": 643.2,
+  "riding_time_h": 11.21,
+  "average_speed_kmh": 57.4,
+  "shoreline_coverage": {
+   "within_500m": 0.064,
+   "within_1km": 0.135,
+   "shore_points": 5180
+  },
+  "km_unpaved": 4.1,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 643.2
+  },
+  "stops": 285
+ },
+ "coastal_paved_land": {
+  "variant": "coastal_paved_land",
+  "length_km": 742.6,
+  "riding_time_h": 15.52,
+  "average_speed_kmh": 47.8,
+  "shoreline_coverage": {
+   "within_500m": 0.168,
+   "within_1km": 0.314,
+   "shore_points": 5180
+  },
+  "km_unpaved": 0.2,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 738.8,
+   "confirmed": 3.8
+  },
+  "stops": 324
+ },
+ "coastal_paved_ferry": {
+  "variant": "coastal_paved_ferry",
+  "length_km": 725.4,
+  "riding_time_h": 16.29,
+  "average_speed_kmh": 44.5,
+  "shoreline_coverage": {
+   "within_500m": 0.17,
+   "within_1km": 0.314,
+   "shore_points": 5180
+  },
+  "km_unpaved": 0.2,
+  "ferry_crossings": 2,
+  "km_by_access_status": {
+   "public": 721.6,
+   "confirmed": 3.8
+  },
+  "stops": 314
+ },
+ "coastal_gravel_land": {
+  "variant": "coastal_gravel_land",
+  "length_km": 731.1,
+  "riding_time_h": 16.72,
+  "average_speed_kmh": 43.7,
+  "shoreline_coverage": {
+   "within_500m": 0.193,
+   "within_1km": 0.339,
+   "shore_points": 5180
+  },
+  "km_unpaved": 33.6,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 719.7,
+   "confirmed": 11.2
+  },
+  "stops": 317,
+  "inland_stretches": [
+   {
+    "km": 64.8,
+    "max_distance_m": 15134,
+    "roads": [
+     "Rowy to Łeba",
+     "11 Listopada",
+     "213",
+     "214",
+     "Bałtycka"
+    ]
+   },
+   {
+    "km": 53.3,
+    "max_distance_m": 7485,
+    "roads": [
+     "Łeba to Dębki",
+     "10 Marca",
+     "213",
+     "Aleja Świętego Jakuba",
+     "Bursztynowa"
+    ]
+   },
+   {
+    "km": 40.8,
+    "max_distance_m": 8394,
+    "roads": [
+     "Stegna to Elbląg",
+     "01027959 (JNI)",
+     "01027960 (JNI)",
+     "502",
+     "Graniczna"
+    ]
+   },
+   {
+    "km": 30.2,
+    "max_distance_m": 8663,
+    "roads": [
+     "Gdańsk to Stegna",
+     "501",
+     "Akwenowa",
+     "Gdańska",
+     "Nadwiślańska"
+    ]
+   },
+   {
+    "km": 28.4,
+    "max_distance_m": 6125,
+    "roads": [
+     "Darłowo to Ustka",
+     "203",
+     "Koszarowa",
+     "Księdza Józefa Czerkiesa",
+     "Nadmorska"
+    ]
+   },
+   {
+    "km": 28.1,
+    "max_distance_m": 23828,
+    "roads": [
+     "Międzyzdroje to Dziwnów",
+     "102",
+     "Adama Mickiewicza",
+     "Kaprala Koniecznego",
+     "Kolejowa"
+    ]
+   },
+   {
+    "km": 22.2,
+    "max_distance_m": 7791,
+    "roads": [
+     "Rewal to Mrzeżyno",
+     "102",
+     "Półwiejska",
+     "Słoneczna",
+     "Trzebiatowska"
+    ]
+   },
+   {
+    "km": 20.4,
+    "max_distance_m": 6006,
+    "roads": [
+     "Świnoujście to Międzyzdroje",
+     "100",
+     "102",
+     "3",
+     "93"
+    ]
+   },
+   {
+    "km": 20.2,
+    "max_distance_m": 6162,
+    "roads": [
+     "Gdańsk to Stegna",
+     "100-lecia Związku Harcerstwa Polskiego",
+     "501",
+     "Benzynowa",
+     "Długie Ogrody"
+    ]
+   },
+   {
+    "km": 19.4,
+    "max_distance_m": 6344,
+    "roads": [
+     "Mielno to Darłowo",
+     "203",
+     "Bałtycka",
+     "Darłowska",
+     "Morska"
+    ]
+   },
+   {
+    "km": 16.0,
+    "max_distance_m": 15890,
+    "roads": [
+     "Dziwnów to Rewal",
+     "102",
+     "Modrzewiowa",
+     "Topolowa"
+    ]
+   },
+   {
+    "km": 15.5,
+    "max_distance_m": 6077,
+    "roads": [
+     "Frombork to Braniewo",
+     "504",
+     "Morska",
+     "Sądowa",
+     "Świętojańska"
+    ]
+   },
+   {
+    "km": 14.7,
+    "max_distance_m": 5733,
+    "roads": [
+     "Tolkmicko to Frombork",
+     "503",
+     "504"
+    ]
+   },
+   {
+    "km": 13.8,
+    "max_distance_m": 12643,
+    "roads": [
+     "Karwia to Władysławowo",
+     "215",
+     "Bałtycka",
+     "Klonowa",
+     "Marynarska"
+    ]
+   },
+   {
+    "km": 13.6,
+    "max_distance_m": 5624,
+    "roads": [
+     "Darłowo to Ustka",
+     "203",
+     "Morska"
+    ]
+   },
+   {
+    "km": 13.0,
+    "max_distance_m": 3629,
+    "roads": [
+     "Ustka to Rowy",
+     "45-lecia Gminy Ustka",
+     "Armii Krajowej",
+     "Feliksa Konarskiego",
+     "Jana Długosza"
+    ]
+   },
+   {
+    "km": 11.6,
+    "max_distance_m": 3475,
+    "roads": [
+     "Puck to Gdynia",
+     "Aleja Solidarności",
+     "Czechosłowacka",
+     "Energetyków",
+     "Eugeniusza Kwiatkowskiego"
+    ]
+   },
+   {
+    "km": 11.2,
+    "max_distance_m": 5978,
+    "roads": [
+     "Sopot to Gdańsk",
+     "501",
+     "89",
+     "91",
+     "Aleja Macieja Płażyńskiego"
+    ]
+   },
+   {
+    "km": 9.7,
+    "max_distance_m": 3252,
+    "roads": [
+     "Puck to Gdynia",
+     "Gdyńska",
+     "Morska",
+     "Ogrodowa",
+     "Rumska"
+    ]
+   },
+   {
+    "km": 9.1,
+    "max_distance_m": 7514,
+    "roads": [
+     "Stegna to Elbląg",
+     "501",
+     "Gdańska",
+     "Morska",
+     "Most Czterech Pancernych"
+    ]
+   }
+  ]
+ },
+ "coastal_gravel_ferry": {
+  "variant": "coastal_gravel_ferry",
+  "length_km": 713.9,
+  "riding_time_h": 17.49,
+  "average_speed_kmh": 40.8,
+  "shoreline_coverage": {
+   "within_500m": 0.195,
+   "within_1km": 0.34,
+   "shore_points": 5180
+  },
+  "km_unpaved": 33.6,
+  "ferry_crossings": 2,
+  "km_by_access_status": {
+   "public": 702.6,
+   "confirmed": 11.2
+  },
+  "stops": 307
+ },
+ "exploration": {
+  "variant": "exploration",
+  "length_km": 733.0,
+  "riding_time_h": 31.56,
+  "average_speed_kmh": 23.2,
+  "shoreline_coverage": {
+   "within_500m": 0.3,
+   "within_1km": 0.456,
+   "shore_points": 5180
+  },
+  "km_unpaved": 178.6,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 564.2,
+   "unverified": 156.2,
+   "confirmed": 12.5
+  }
+ },
+ "settings": {
+  "shore_sample_spacing_m": 100
+ },
+ "windows": {
+  "total": 23,
+  "computed": 23,
+  "failed": []
+ },
+ "benchmark": {
+  "id": "poland",
+  "name": "Poland: Ahlbeck to Braniewo",
+  "start": {
+   "name": "Ahlbeck",
+   "lat": 53.94,
+   "lon": 14.19,
+   "area": "Wolin and Western Pomerania",
+   "margin_deg": 0.2
+  },
+  "end": {
+   "name": "Braniewo",
+   "lat": 54.38,
+   "lon": 19.82,
+   "area": "Vistula Lagoon",
+   "margin_deg": 0.15
+  },
+  "projected_crs": "EPSG:2180",
+  "bbox": {
+   "south": 53.51,
+   "north": 55.23,
+   "west": 13.59,
+   "east": 20.42
+  }
+ }
+}
