@@ -1,0 +1,24 @@
+{
+ "id": "england-south",
+ "name": "England south coast: Dover to Penzance",
+ "start": {
+  "name": "Dover",
+  "lat": 51.125,
+  "lon": 1.315,
+  "area": "Kent and Romney Marsh"
+ },
+ "end": {
+  "name": "Penzance",
+  "lat": 50.12,
+  "lon": -5.535,
+  "area": "South Cornwall",
+  "margin_deg": 0.15
+ },
+ "projected_crs": "EPSG:27700",
+ "bbox": {
+  "south": 49.7,
+  "north": 51.525,
+  "west": -6.135,
+  "east": 1.915
+ }
+}

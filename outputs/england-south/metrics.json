@@ -1,0 +1,357 @@
+{
+ "standard": {
+  "variant": "standard",
+  "length_km": 847.1,
+  "riding_time_h": 11.66,
+  "average_speed_kmh": 72.7,
+  "shoreline_coverage": {
+   "within_500m": 0.108,
+   "within_1km": 0.215,
+   "shore_points": 10693
+  },
+  "km_unpaved": 0.1,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 846.7
+  },
+  "stops": 365
+ },
+ "coastal_paved_land": {
+  "variant": "coastal_paved_land",
+  "length_km": 1032.3,
+  "riding_time_h": 18.5,
+  "average_speed_kmh": 55.8,
+  "shoreline_coverage": {
+   "within_500m": 0.263,
+   "within_1km": 0.431,
+   "shore_points": 10693
+  },
+  "km_unpaved": 0.0,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 1032.4
+  },
+  "stops": 391
+ },
+ "coastal_paved_ferry": {
+  "variant": "coastal_paved_ferry",
+  "length_km": 992.6,
+  "riding_time_h": 20.93,
+  "average_speed_kmh": 47.4,
+  "shoreline_coverage": {
+   "within_500m": 0.289,
+   "within_1km": 0.469,
+   "shore_points": 10693
+  },
+  "km_unpaved": 0.0,
+  "ferry_crossings": 6,
+  "km_by_access_status": {
+   "public": 992.7
+  },
+  "stops": 388
+ },
+ "coastal_gravel_land": {
+  "variant": "coastal_gravel_land",
+  "length_km": 1026.0,
+  "riding_time_h": 19.02,
+  "average_speed_kmh": 53.9,
+  "shoreline_coverage": {
+   "within_500m": 0.264,
+   "within_1km": 0.432,
+   "shore_points": 10693
+  },
+  "km_unpaved": 6.5,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 1019.8,
+   "confirmed": 6.4
+  },
+  "stops": 392,
+  "inland_stretches": [
+   {
+    "km": 24.6,
+    "max_distance_m": 8927,
+    "roads": [
+     "Brixham to Dartmouth",
+     "A379",
+     "A380",
+     "A385",
+     "Abbey Road"
+    ]
+   },
+   {
+    "km": 24.3,
+    "max_distance_m": 5268,
+    "roads": [
+     "Kingsbridge to Plymouth",
+     "A379",
+     "Ashcombe Hill",
+     "Bovisand Road",
+     "Fordbrook Lane"
+    ]
+   },
+   {
+    "km": 19.0,
+    "max_distance_m": 4602,
+    "roads": [
+     "Wareham to Weymouth",
+     "Army By-pass",
+     "B3070",
+     "B3075",
+     "Furzebrook Road"
+    ]
+   },
+   {
+    "km": 18.7,
+    "max_distance_m": 6115,
+    "roads": [
+     "Truro to Falmouth",
+     "A39",
+     "A390",
+     "B3284",
+     "B3289"
+    ]
+   },
+   {
+    "km": 18.4,
+    "max_distance_m": 7145,
+    "roads": [
+     "Looe to Fowey",
+     "A390",
+     "B3268",
+     "B3269",
+     "Castle Hill"
+    ]
+   },
+   {
+    "km": 18.2,
+    "max_distance_m": 8356,
+    "roads": [
+     "Mevagissey to Truro",
+     "A3078",
+     "A390",
+     "B3284",
+     "Century Lane"
+    ]
+   },
+   {
+    "km": 17.3,
+    "max_distance_m": 6335,
+    "roads": [
+     "Falmouth to Helston",
+     "Gear Hill",
+     "Gweek Drive",
+     "Ponstantual Hill"
+    ]
+   },
+   {
+    "km": 16.1,
+    "max_distance_m": 4081,
+    "roads": [
+     "Wareham to Weymouth",
+     "A352",
+     "A353",
+     "Warmwell Cross"
+    ]
+   },
+   {
+    "km": 15.7,
+    "max_distance_m": 5370,
+    "roads": [
+     "Plymouth to Looe",
+     "A374",
+     "A38",
+     "B3249",
+     "Bag Lane"
+    ]
+   },
+   {
+    "km": 14.5,
+    "max_distance_m": 6769,
+    "roads": [
+     "Portsmouth to Fareham",
+     "A2030",
+     "A27",
+     "A3",
+     "A32"
+    ]
+   },
+   {
+    "km": 12.3,
+    "max_distance_m": 2475,
+    "roads": [
+     "Poole to Wareham",
+     "A351",
+     "B3067",
+     "B3068",
+     "B3075"
+    ]
+   },
+   {
+    "km": 12.2,
+    "max_distance_m": 6208,
+    "roads": [
+     "Dartmouth to Kingsbridge",
+     "A379",
+     "Derby Road",
+     "Ebrington Street",
+     "Saffron Park"
+    ]
+   },
+   {
+    "km": 12.1,
+    "max_distance_m": 2884,
+    "roads": [
+     "Weymouth to Abbotsbury",
+     "B3156",
+     "B3157",
+     "New Barn Road",
+     "Rodden Lane"
+    ]
+   },
+   {
+    "km": 11.8,
+    "max_distance_m": 6208,
+    "roads": [
+     "Kingsbridge to Plymouth",
+     "A379",
+     "A381",
+     "B3392",
+     "Bantham Cross"
+    ]
+   },
+   {
+    "km": 11.1,
+    "max_distance_m": 4807,
+    "roads": [
+     "Southampton to Lymington",
+     "B3054",
+     "Beaulieu Road",
+     "Bucklers Hard Road",
+     "Langdown Lawn"
+    ]
+   },
+   {
+    "km": 10.4,
+    "max_distance_m": 4634,
+    "roads": [
+     "Emsworth to Portsmouth",
+     "A2030",
+     "A27",
+     "A288",
+     "B2149"
+    ]
+   },
+   {
+    "km": 9.6,
+    "max_distance_m": 3817,
+    "roads": [
+     "New Romney to Rye",
+     "Dungeness Road",
+     "Jury's Gap Road",
+     "Robin Hood Lane",
+     "Tourney Road"
+    ]
+   },
+   {
+    "km": 9.6,
+    "max_distance_m": 4830,
+    "roads": [
+     "Bognor Regis to Chichester",
+     "A286",
+     "B2145",
+     "B2166",
+     "Basin Road"
+    ]
+   },
+   {
+    "km": 9.1,
+    "max_distance_m": 3819,
+    "roads": [
+     "Falmouth to Helston",
+     "B3293",
+     "B3294"
+    ]
+   },
+   {
+    "km": 9.0,
+    "max_distance_m": 13286,
+    "roads": [
+     "Christchurch to Bournemouth",
+     "A35",
+     "B3059",
+     "B3064",
+     "Beechwood Avenue"
+    ]
+   }
+  ]
+ },
+ "coastal_gravel_ferry": {
+  "variant": "coastal_gravel_ferry",
+  "length_km": 991.5,
+  "riding_time_h": 21.37,
+  "average_speed_kmh": 46.4,
+  "shoreline_coverage": {
+   "within_500m": 0.286,
+   "within_1km": 0.47,
+   "shore_points": 10693
+  },
+  "km_unpaved": 4.6,
+  "ferry_crossings": 6,
+  "km_by_access_status": {
+   "public": 987.3,
+   "confirmed": 4.3
+  },
+  "stops": 388
+ },
+ "exploration": {
+  "variant": "exploration",
+  "length_km": 1045.1,
+  "riding_time_h": 21.53,
+  "average_speed_kmh": 48.5,
+  "shoreline_coverage": {
+   "within_500m": 0.281,
+   "within_1km": 0.456,
+   "shore_points": 10693
+  },
+  "km_unpaved": 23.1,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 1019.2,
+   "unverified": 22.7,
+   "confirmed": 3.6
+  }
+ },
+ "settings": {
+  "shore_sample_spacing_m": 100
+ },
+ "windows": {
+  "total": 46,
+  "computed": 46,
+  "failed": []
+ },
+ "benchmark": {
+  "id": "england-south",
+  "name": "England south coast: Dover to Penzance",
+  "start": {
+   "name": "Dover",
+   "lat": 51.125,
+   "lon": 1.315,
+   "area": "Kent and Romney Marsh"
+  },
+  "end": {
+   "name": "Penzance",
+   "lat": 50.12,
+   "lon": -5.535,
+   "area": "South Cornwall",
+   "margin_deg": 0.15
+  },
+  "projected_crs": "EPSG:27700",
+  "bbox": {
+   "south": 49.7,
+   "north": 51.525,
+   "west": -6.135,
+   "east": 1.915
+  }
+ }
+}
