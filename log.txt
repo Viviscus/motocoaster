@@ -1,0 +1,47 @@
+== window 65: Paimpol to Saint-Quay-Portrieux
+  [   0.0 s] loaded 48376 ways
+  68 km² of estuaries and tidal water count as sea
+  [   5.0 s] shoreline
+  ferry L'Arcouest - Île-de-Bréhat: not for motor vehicles
+  ferry Tour de l'Île de Bréhat: not for motor vehicles
+  ferry L'Arcouest - Île-de-Bréhat: not for motor vehicles
+  ferry L'Arcouest - Île-de-Bréhat: not for motor vehicles
+  [  12.1 s] graph 280514 nodes, 553905 edges
+  [  19.2 s] 193 possible stops
+  [  21.1 s] route standard
+standard                 31.2 km   0.5 h  coverage 500m 0%  1km 5%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  26.5 s] route coastal_paved_land
+coastal_paved_land       35.0 km   0.9 h  coverage 500m 27%  1km 69%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  28.8 s] route coastal_paved_ferry
+coastal_paved_ferry      35.0 km   0.9 h  coverage 500m 27%  1km 69%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  31.0 s] route coastal_gravel_land
+coastal_gravel_land      35.0 km   0.9 h  coverage 500m 27%  1km 69%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  33.3 s] route coastal_gravel_ferry
+coastal_gravel_ferry     35.0 km   0.9 h  coverage 500m 27%  1km 69%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  34.9 s] route exploration
+exploration              36.9 km   1.1 h  coverage 500m 33%  1km 74%  unpaved 2.6 km  ferries 0  unverified 2.7 km
+ok: window 65
+	Command being timed: "python engine/build_region.py window regions/france-atlantic/config.json work/france-atlantic 65"
+	User time (seconds): 36.56
+	System time (seconds): 1.23
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:37.14
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1573048
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 563374
+	Voluntary context switches: 254
+	Involuntary context switches: 377
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 3496
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
