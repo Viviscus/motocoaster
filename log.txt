@@ -1,0 +1,46 @@
+== window 60: Mataró to Blanes
+  [   0.0 s] loaded 80602 ways
+  [   5.4 s] shoreline
+  ferry Calella – Tossa: not for motor vehicles
+  ferry Barcelona – Sete: not for motor vehicles
+  ferry Genova – Barcelona: not for motor vehicles
+  ferry 1207171435: not for motor vehicles
+  [  21.9 s] graph 589979 nodes, 1121538 edges
+  [  26.2 s] 92 possible stops
+  [  28.3 s] route standard
+standard                 39.8 km   0.5 h  coverage 500m 7%  1km 26%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  43.0 s] route coastal_paved_land
+coastal_paved_land       37.5 km   0.9 h  coverage 500m 91%  1km 97%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  45.1 s] route coastal_paved_ferry
+coastal_paved_ferry      37.5 km   0.9 h  coverage 500m 91%  1km 97%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  47.1 s] route coastal_gravel_land
+coastal_gravel_land      37.5 km   0.9 h  coverage 500m 91%  1km 97%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  50.1 s] route coastal_gravel_ferry
+coastal_gravel_ferry     37.5 km   0.9 h  coverage 500m 91%  1km 97%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  51.9 s] route exploration
+exploration              38.5 km   1.2 h  coverage 500m 95%  1km 100%  unpaved 3.2 km  ferries 0  unverified 2.7 km
+ok: window 60
+	Command being timed: "python engine/build_region.py window regions/spain-south/config.json work/spain-south 60"
+	User time (seconds): 53.99
+	System time (seconds): 1.32
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:54.91
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2396520
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 991601
+	Voluntary context switches: 230
+	Involuntary context switches: 603
+	Swaps: 0
+	File system inputs: 3328
+	File system outputs: 3968
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
