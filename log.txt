@@ -1,0 +1,44 @@
+== window 17: Nazaré to Figueira da Foz
+  [   0.0 s] loaded 118889 ways
+  13 km² of estuaries and tidal water count as sea
+  [   0.8 s] shoreline
+  ferry Figueira da Foz - Cabedelo: not for motor vehicles
+  [  30.9 s] graph 1076178 nodes, 2148997 edges
+  [  45.5 s] 270 possible stops
+  [  53.1 s] route standard
+standard                 82.4 km   0.9 h  coverage 500m 0%  1km 4%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  70.4 s] route coastal_paved_land
+coastal_paved_land       81.3 km   1.5 h  coverage 500m 26%  1km 56%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  75.3 s] route coastal_paved_ferry
+coastal_paved_ferry      81.3 km   1.5 h  coverage 500m 26%  1km 56%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  80.2 s] route coastal_gravel_land
+coastal_gravel_land      82.0 km   1.8 h  coverage 500m 29%  1km 58%  unpaved 5.6 km  ferries 0  unverified 0.0 km
+  [  85.1 s] route coastal_gravel_ferry
+coastal_gravel_ferry     82.0 km   1.8 h  coverage 500m 29%  1km 58%  unpaved 5.6 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  89.6 s] route exploration
+exploration              89.1 km   5.4 h  coverage 500m 50%  1km 82%  unpaved 39.7 km  ferries 0  unverified 37.8 km
+ok: window 17
+	Command being timed: "python engine/build_region.py window regions/portugal/config.json work/portugal 17"
+	User time (seconds): 91.50
+	System time (seconds): 3.16
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:34.59
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 4774912
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 1648869
+	Voluntary context switches: 937
+	Involuntary context switches: 698
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 4560
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
