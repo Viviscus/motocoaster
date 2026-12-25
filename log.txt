@@ -1,0 +1,59 @@
+== window 05: Bensersiel to Carolinensiel
+  [   0.0 s] loaded 27501 ways
+  246 km² of estuaries and tidal water count as sea
+  [   0.3 s] shoreline
+  ferry Harlesiel - Wangerooge: not for motor vehicles
+  ferry Bensersiel - Langeoog: not for motor vehicles
+  ferry Wangerooge - Spiekeroog: not for motor vehicles
+  ferry Langeoog - Spiekeroog: not for motor vehicles
+  ferry Neuharlingersiel - Spiekeroog: not for motor vehicles
+  ferry Wilhelmshaven-Hooksiel-Helgoland: not for motor vehicles
+  ferry Neuharlingersiel - Spiekeroog: not for motor vehicles
+  ferry Neuharlingersiel - Spiekeroog: not for motor vehicles
+  ferry Neuharlingersiel - Spiekeroog: not for motor vehicles
+  ferry Neuharlingersiel - Spiekeroog: not for motor vehicles
+  ferry Neuharlingersiel - Spiekeroog: not for motor vehicles
+  ferry Wangerooge - Spiekeroog: not for motor vehicles
+  [   2.8 s] graph 89683 nodes, 181692 edges
+  [   4.4 s] 93 possible stops
+  [   4.9 s] route standard
+standard                 16.5 km   0.3 h  coverage 500m 32%  1km 62%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_land: rode the main road instead of town streets in 1 places
+  [   7.0 s] route coastal_paved_land
+coastal_paved_land       17.1 km   0.3 h  coverage 500m 45%  1km 80%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: rode the main road instead of town streets in 1 places
+  [   7.6 s] route coastal_paved_ferry
+coastal_paved_ferry      17.1 km   0.3 h  coverage 500m 45%  1km 80%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: rode the main road instead of town streets in 1 places
+  [   8.2 s] route coastal_gravel_land
+coastal_gravel_land      17.1 km   0.3 h  coverage 500m 45%  1km 80%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: rode the main road instead of town streets in 1 places
+  [   8.8 s] route coastal_gravel_ferry
+coastal_gravel_ferry     17.1 km   0.3 h  coverage 500m 45%  1km 80%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [   9.3 s] route exploration
+exploration              18.6 km   0.6 h  coverage 500m 63%  1km 88%  unpaved 0.0 km  ferries 0  unverified 1.3 km
+ok: window 05
+	Command being timed: "python engine/build_region.py window regions/germany-north-sea/config.json work/germany-north-sea 05"
+	User time (seconds): 10.92
+	System time (seconds): 0.33
+	Percent of CPU this job got: 108%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:10.40
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 510368
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 135434
+	Voluntary context switches: 96
+	Involuntary context switches: 338
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2168
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
