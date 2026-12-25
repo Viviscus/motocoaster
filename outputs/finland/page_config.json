@@ -1,0 +1,24 @@
+{
+ "id": "finland",
+ "name": "Finland: Vaalimaa to Haparanda",
+ "start": {
+  "name": "Vaalimaa",
+  "lat": 60.57,
+  "lon": 27.85,
+  "area": "Kymenlaakso Coast"
+ },
+ "end": {
+  "name": "Haparanda",
+  "lat": 65.835,
+  "lon": 24.135,
+  "area": "Bothnian Bay",
+  "margin_deg": 0.2
+ },
+ "projected_crs": "EPSG:3067",
+ "bbox": {
+  "south": 59.575,
+  "north": 66.25,
+  "west": 20.619999999999997,
+  "east": 28.450000000000003
+ }
+}

@@ -45,6 +45,15 @@
   "island": false
  },
  {
+  "id": "finland",
+  "name": "Finland",
+  "file": "finland.json",
+  "km": 1765,
+  "stops": 251,
+  "updated": "2026-12-25",
+  "island": false
+ },
+ {
   "id": "france-atlantic",
   "name": "France Atlantic and Channel coast",
   "file": "france-atlantic.json",

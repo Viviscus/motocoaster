@@ -1,0 +1,361 @@
+{
+ "standard": {
+  "variant": "standard",
+  "length_km": 1380.6,
+  "riding_time_h": 18.19,
+  "average_speed_kmh": 75.9,
+  "shoreline_coverage": {
+   "within_500m": 0.006,
+   "within_1km": 0.022,
+   "shore_points": 41924
+  },
+  "km_unpaved": 19.6,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 1380.8
+  },
+  "stops": 208
+ },
+ "coastal_paved_land": {
+  "variant": "coastal_paved_land",
+  "length_km": 1704.1,
+  "riding_time_h": 31.3,
+  "average_speed_kmh": 54.4,
+  "shoreline_coverage": {
+   "within_500m": 0.023,
+   "within_1km": 0.072,
+   "shore_points": 41924
+  },
+  "km_unpaved": 6.2,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 1704.0
+  },
+  "stops": 262
+ },
+ "coastal_paved_ferry": {
+  "variant": "coastal_paved_ferry",
+  "length_km": 1692.8,
+  "riding_time_h": 32.98,
+  "average_speed_kmh": 51.3,
+  "shoreline_coverage": {
+   "within_500m": 0.023,
+   "within_1km": 0.071,
+   "shore_points": 41924
+  },
+  "km_unpaved": 6.2,
+  "ferry_crossings": 3,
+  "km_by_access_status": {
+   "public": 1692.6
+  },
+  "stops": 260
+ },
+ "coastal_gravel_land": {
+  "variant": "coastal_gravel_land",
+  "length_km": 1775.6,
+  "riding_time_h": 39.17,
+  "average_speed_kmh": 45.3,
+  "shoreline_coverage": {
+   "within_500m": 0.034,
+   "within_1km": 0.096,
+   "shore_points": 41924
+  },
+  "km_unpaved": 290.6,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 1774.4,
+   "confirmed": 1.1
+  },
+  "stops": 251,
+  "inland_stretches": [
+   {
+    "km": 52.6,
+    "max_distance_m": 7455,
+    "roads": [
+     "Porvoo to Helsinki",
+     "148",
+     "1533",
+     "1534",
+     "1543"
+    ]
+   },
+   {
+    "km": 52.1,
+    "max_distance_m": 10905,
+    "roads": [
+     "Ekenäs to Salo",
+     "1081",
+     "52",
+     "Finbygrändsvägen",
+     "Ingvalsbyvägen"
+    ]
+   },
+   {
+    "km": 48.8,
+    "max_distance_m": 28360,
+    "roads": [
+     "Naantali to Uusikaupunki",
+     "192",
+     "1955",
+     "196",
+     "Alinenkatu"
+    ]
+   },
+   {
+    "km": 45.2,
+    "max_distance_m": 12937,
+    "roads": [
+     "Vaasa to Nykarleby",
+     "7174",
+     "724",
+     "7251",
+     "7252"
+    ]
+   },
+   {
+    "km": 40.1,
+    "max_distance_m": 43631,
+    "roads": [
+     "Vaalimaa to Hamina",
+     "170",
+     "Cygnauksentie",
+     "Erottajankatu",
+     "Haruntie"
+    ]
+   },
+   {
+    "km": 36.1,
+    "max_distance_m": 10173,
+    "roads": [
+     "Inkoo to Ekenäs",
+     "1002",
+     "1050",
+     "Gustav Wasas Gata",
+     "Herrgårdsgatan"
+    ]
+   },
+   {
+    "km": 34.6,
+    "max_distance_m": 26618,
+    "roads": [
+     "Salo to Turku",
+     "110",
+     "2241",
+     "2351",
+     "Helsingintie"
+    ]
+   },
+   {
+    "km": 28.9,
+    "max_distance_m": 7393,
+    "roads": [
+     "Kaskinen to Vaasa",
+     "673",
+     "676",
+     "Bladängsvägen",
+     "Koulukatu"
+    ]
+   },
+   {
+    "km": 26.5,
+    "max_distance_m": 15097,
+    "roads": [
+     "Uusikaupunki to Rauma",
+     "196",
+     "1960",
+     "Alinenkatu",
+     "Elkkyistentie"
+    ]
+   },
+   {
+    "km": 26.3,
+    "max_distance_m": 9221,
+    "roads": [
+     "Loviisa to Porvoo",
+     "1571",
+     "1580",
+     "1581",
+     "170"
+    ]
+   },
+   {
+    "km": 26.3,
+    "max_distance_m": 3854,
+    "roads": [
+     "Kokkola to Kalajoki",
+     "7771",
+     "8",
+     "Alaviirteentie",
+     "Harmaalanperäntie"
+    ]
+   },
+   {
+    "km": 26.2,
+    "max_distance_m": 3139,
+    "roads": [
+     "Kalajoki to Raahe",
+     "8",
+     "Etelänkyläntie",
+     "Sunintie",
+     "Vanhatie"
+    ]
+   },
+   {
+    "km": 25.9,
+    "max_distance_m": 3803,
+    "roads": [
+     "Rauma to Pori",
+     "Ahtontie",
+     "Aspiskerintie",
+     "Auvintie",
+     "Etukämpäntie"
+    ]
+   },
+   {
+    "km": 25.7,
+    "max_distance_m": 5759,
+    "roads": [
+     "Raahe to Oulu",
+     "813",
+     "Liminganraitti",
+     "Lintulammentie",
+     "Poutalantie"
+    ]
+   },
+   {
+    "km": 25.6,
+    "max_distance_m": 5344,
+    "roads": [
+     "Kotka to Loviisa",
+     "170",
+     "3501",
+     "Alatie",
+     "Heinlahdentie"
+    ]
+   },
+   {
+    "km": 25.1,
+    "max_distance_m": 4769,
+    "roads": [
+     "Raahe to Oulu",
+     "813",
+     "Alapääntie",
+     "Kotirannantie",
+     "Kukkosentie"
+    ]
+   },
+   {
+    "km": 24.9,
+    "max_distance_m": 6555,
+    "roads": [
+     "Pori to Kristinestad",
+     "6600",
+     "8",
+     "Svidivägen",
+     "Svisskärsvägen"
+    ]
+   },
+   {
+    "km": 23.5,
+    "max_distance_m": 4565,
+    "roads": [
+     "Hamina to Kotka",
+     "170",
+     "Ahlströmintie",
+     "Helsingintie",
+     "Hiidenkirnuntie"
+    ]
+   },
+   {
+    "km": 23.1,
+    "max_distance_m": 15442,
+    "roads": [
+     "Salo to Turku",
+     "110",
+     "Aurakatu",
+     "Auransilta",
+     "Heernummentie"
+    ]
+   },
+   {
+    "km": 22.7,
+    "max_distance_m": 3534,
+    "roads": [
+     "Oulu to Ii",
+     "4",
+     "8460",
+     "847",
+     "Aatelantie"
+    ]
+   }
+  ]
+ },
+ "coastal_gravel_ferry": {
+  "variant": "coastal_gravel_ferry",
+  "length_km": 1772.8,
+  "riding_time_h": 40.39,
+  "average_speed_kmh": 43.9,
+  "shoreline_coverage": {
+   "within_500m": 0.034,
+   "within_1km": 0.095,
+   "shore_points": 41924
+  },
+  "km_unpaved": 284.5,
+  "ferry_crossings": 2,
+  "km_by_access_status": {
+   "public": 1771.6,
+   "confirmed": 1.1
+  },
+  "stops": 250
+ },
+ "exploration": {
+  "variant": "exploration",
+  "length_km": 1941.6,
+  "riding_time_h": 59.53,
+  "average_speed_kmh": 32.6,
+  "shoreline_coverage": {
+   "within_500m": 0.051,
+   "within_1km": 0.13,
+   "shore_points": 41924
+  },
+  "km_unpaved": 517.8,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 1774.2,
+   "unverified": 165.0,
+   "confirmed": 2.9
+  }
+ },
+ "settings": {
+  "shore_sample_spacing_m": 100
+ },
+ "windows": {
+  "total": 27,
+  "computed": 27,
+  "failed": []
+ },
+ "benchmark": {
+  "id": "finland",
+  "name": "Finland: Vaalimaa to Haparanda",
+  "start": {
+   "name": "Vaalimaa",
+   "lat": 60.57,
+   "lon": 27.85,
+   "area": "Kymenlaakso Coast"
+  },
+  "end": {
+   "name": "Haparanda",
+   "lat": 65.835,
+   "lon": 24.135,
+   "area": "Bothnian Bay",
+   "margin_deg": 0.2
+  },
+  "projected_crs": "EPSG:3067",
+  "bbox": {
+   "south": 59.575,
+   "north": 66.25,
+   "west": 20.619999999999997,
+   "east": 28.450000000000003
+  }
+ }
+}
