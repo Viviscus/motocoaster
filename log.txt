@@ -1,0 +1,50 @@
+== window 09: Villasimius to Cagliari
+  [   0.0 s] loaded 45136 ways
+  729 km² of estuaries and tidal water count as sea
+  [   1.3 s] shoreline
+  ferry Cagliari - Napoli: not for motor vehicles
+  ferry Civitavecchia - Cagliari: not for motor vehicles
+  ferry Cagliari - Arbatax: not for motor vehicles
+  ferry Cagliari - Palermo: motor vehicles, 9 boarding points
+  ferry عنابة - Civitavecchia: not for motor vehicles
+  [   8.7 s] graph 253537 nodes, 483246 edges
+  [  11.6 s] 46 possible stops
+  [  13.5 s] route standard
+standard                 62.3 km   0.9 h  coverage 500m 1%  1km 6%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  19.0 s] route coastal_paved_land
+coastal_paved_land       56.0 km   1.2 h  coverage 500m 57%  1km 77%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  20.6 s] route coastal_paved_ferry
+coastal_paved_ferry      56.0 km   1.2 h  coverage 500m 57%  1km 77%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: rode the main road instead of town streets in 1 places
+  [  23.0 s] route coastal_gravel_land
+coastal_gravel_land      55.7 km   1.2 h  coverage 500m 57%  1km 77%  unpaved 1.5 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: rode the main road instead of town streets in 1 places
+  [  24.9 s] route coastal_gravel_ferry
+coastal_gravel_ferry     55.7 km   1.2 h  coverage 500m 57%  1km 77%  unpaved 1.5 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  26.0 s] route exploration
+exploration              56.9 km   1.3 h  coverage 500m 59%  1km 77%  unpaved 2.6 km  ferries 0  unverified 0.6 km
+ok: window 09
+	Command being timed: "python engine/build_region.py window regions/sardinia/config.json work/sardinia 09"
+	User time (seconds): 28.05
+	System time (seconds): 0.84
+	Percent of CPU this job got: 103%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:27.95
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1184428
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 385108
+	Voluntary context switches: 202
+	Involuntary context switches: 301
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 4224
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
