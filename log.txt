@@ -1,0 +1,46 @@
+== window 08: Nõva to Paldiski
+  [   0.0 s] loaded 7067 ways
+  0 km² of estuaries and tidal water count as sea
+  [   1.2 s] shoreline
+  ferry Paldiski (EST) - Kapellskär (S): motor vehicles, 8 boarding points
+  ferry Kurkse - Väike-Pakri: not for motor vehicles
+  ferry Osmussaare Reisid: not for motor vehicles
+  [   2.0 s] graph 42335 nodes, 86192 edges
+  [   2.3 s] 7 possible stops
+  [   2.6 s] route standard
+standard                 53.0 km   1.0 h  coverage 500m 8%  1km 22%  unpaved 0.2 km  ferries 0  unverified 0.0 km
+  [   3.6 s] route coastal_paved_land
+coastal_paved_land       65.3 km   1.3 h  coverage 500m 17%  1km 48%  unpaved 0.2 km  ferries 0  unverified 0.0 km
+  [   3.9 s] route coastal_paved_ferry
+coastal_paved_ferry      65.3 km   1.3 h  coverage 500m 17%  1km 48%  unpaved 0.2 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [   4.2 s] route coastal_gravel_land
+coastal_gravel_land      65.5 km   1.5 h  coverage 500m 23%  1km 56%  unpaved 11.2 km  ferries 0  unverified 0.0 km
+  [   4.4 s] route coastal_gravel_ferry
+coastal_gravel_ferry     65.5 km   1.5 h  coverage 500m 23%  1km 56%  unpaved 11.2 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [   4.7 s] route exploration
+exploration              67.2 km   2.4 h  coverage 500m 31%  1km 66%  unpaved 20.3 km  ferries 0  unverified 9.1 km
+ok: window 08
+	Command being timed: "python engine/build_region.py window regions/estonia/config.json work/estonia 08"
+	User time (seconds): 5.93
+	System time (seconds): 0.15
+	Percent of CPU this job got: 114%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:05.29
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 294032
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 71070
+	Voluntary context switches: 96
+	Involuntary context switches: 199
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2576
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
