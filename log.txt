@@ -1,0 +1,50 @@
+== window 37: Redcar to Saltburn-by-the-Sea
+  [   0.0 s] loaded 38791 ways
+  10 km² of estuaries and tidal water count as sea
+  [   0.4 s] shoreline
+  ferry Tees Transporter Bridge: not for motor vehicles
+  ferry Zeebrugge - Teesport: not for motor vehicles
+  ferry Europoort - Teesport: not for motor vehicles
+  [   3.9 s] graph 121820 nodes, 240029 edges
+  [   6.5 s] 66 possible stops
+  [   7.3 s] route standard
+standard                  9.5 km   0.2 h  coverage 500m 16%  1km 51%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_land: smoothed 1 short detours off the road
+  [  10.3 s] route coastal_paved_land
+coastal_paved_land        9.3 km   0.2 h  coverage 500m 63%  1km 92%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: smoothed 1 short detours off the road
+  [  11.1 s] route coastal_paved_ferry
+coastal_paved_ferry       9.3 km   0.2 h  coverage 500m 63%  1km 92%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: smoothed 1 short detours off the road
+  [  11.8 s] route coastal_gravel_land
+coastal_gravel_land       9.3 km   0.2 h  coverage 500m 63%  1km 92%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: smoothed 1 short detours off the road
+  [  12.6 s] route coastal_gravel_ferry
+coastal_gravel_ferry      9.3 km   0.2 h  coverage 500m 63%  1km 92%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  13.2 s] route exploration
+exploration               9.6 km   0.2 h  coverage 500m 65%  1km 92%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 37
+	Command being timed: "python engine/build_region.py window regions/east-scotland-england/config.json work/east-scotland-england 37"
+	User time (seconds): 15.11
+	System time (seconds): 0.43
+	Percent of CPU this job got: 105%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:14.67
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 648448
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 174690
+	Voluntary context switches: 138
+	Involuntary context switches: 377
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 1768
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
