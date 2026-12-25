@@ -1,0 +1,52 @@
+== window 55: Lanildut to Lannilis
+  [   0.0 s] loaded 68906 ways
+  21 km² of estuaries and tidal water count as sea
+  4 km² of water behind road bridges does not count as sea
+  [   8.8 s] shoreline
+  ferry Le Conquet - Brest: not for motor vehicles
+  ferry Camaret - Molène: not for motor vehicles
+  ferry Le Conquet - Molène: not for motor vehicles
+  ferry Camaret - Île de Sein: not for motor vehicles
+  ferry Brest - Le Fret: not for motor vehicles
+  ferry Le Conquet - Ouessant: not for motor vehicles
+  ferry Bac an Treizh: not for motor vehicles
+  [  17.3 s] graph 265203 nodes, 517049 edges
+  [  25.8 s] 280 possible stops
+  [  26.4 s] waypoint Pointe de Landunvez (0 m from the road)
+  [  28.4 s] route standard
+standard                 30.7 km   0.6 h  coverage 500m 27%  1km 43%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [ 479.9 s] route coastal_paved_land
+coastal_paved_land       36.8 km   0.8 h  coverage 500m 46%  1km 72%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [ 926.2 s] route coastal_paved_ferry
+coastal_paved_ferry      36.8 km   0.8 h  coverage 500m 46%  1km 72%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [1352.5 s] route coastal_gravel_land
+coastal_gravel_land      36.9 km   0.8 h  coverage 500m 47%  1km 72%  unpaved 0.1 km  ferries 0  unverified 0.0 km
+  [1776.4 s] route coastal_gravel_ferry
+coastal_gravel_ferry     36.9 km   0.8 h  coverage 500m 47%  1km 72%  unpaved 0.1 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [1780.1 s] route exploration
+exploration              37.1 km   1.1 h  coverage 500m 49%  1km 72%  unpaved 3.7 km  ferries 0  unverified 3.3 km
+ok: window 55
+	Command being timed: "python engine/build_region.py window regions/france-atlantic/config.json work/france-atlantic 55"
+	User time (seconds): 1759.87
+	System time (seconds): 21.72
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 29:42.58
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 4047200
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 15310467
+	Voluntary context switches: 4081
+	Involuntary context switches: 14414
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 4472
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
