@@ -1,0 +1,56 @@
+== window 00: Palma to Port d'Andratx
+  [   0.0 s] loaded 45135 ways
+  0 km² of estuaries and tidal water count as sea
+  [   1.8 s] shoreline
+  ferry Port d’Andratx - Sa Dragonera: not for motor vehicles
+  ferry Dénia - Palma: motor vehicles, 12 boarding points
+  ferry Sant Elm - Sa Dragonera: not for motor vehicles
+  ferry Palma - Maó: motor vehicles, 1 boarding points
+  ferry València – Palma: motor vehicles, 12 boarding points
+  ferry Palma - Eivissa: motor vehicles, 12 boarding points
+  ferry Barcelona – Palma: motor vehicles, 12 boarding points
+  ferry Marseille - وهران: not for motor vehicles
+  [   7.2 s] graph 199928 nodes, 364247 edges
+  [  10.0 s] 75 possible stops
+  [  10.4 s] waypoint Far de la Mola (0 m from the road)
+  [  11.9 s] route standard
+standard                 39.0 km   0.7 h  coverage 500m 10%  1km 23%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_land: smoothed 1 short detours off the road
+  [  20.6 s] route coastal_paved_land
+coastal_paved_land       49.3 km   1.2 h  coverage 500m 38%  1km 63%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: smoothed 1 short detours off the road
+  [  25.2 s] route coastal_paved_ferry
+coastal_paved_ferry      49.3 km   1.2 h  coverage 500m 38%  1km 63%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: smoothed 1 short detours off the road
+  [  29.1 s] route coastal_gravel_land
+coastal_gravel_land      49.3 km   1.2 h  coverage 500m 38%  1km 63%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: smoothed 1 short detours off the road
+  [  32.6 s] route coastal_gravel_ferry
+coastal_gravel_ferry     49.3 km   1.2 h  coverage 500m 38%  1km 63%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  34.8 s] route exploration
+exploration              49.7 km   1.2 h  coverage 500m 38%  1km 63%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 00
+	Command being timed: "python engine/build_region.py window regions/mallorca/config.json work/mallorca 00"
+	User time (seconds): 36.53
+	System time (seconds): 0.57
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:36.62
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1060496
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 304110
+	Voluntary context switches: 144
+	Involuntary context switches: 443
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 4776
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
