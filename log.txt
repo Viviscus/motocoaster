@@ -1,0 +1,51 @@
+== window 07: Inkoo to Ekenäs
+  [   0.0 s] loaded 29371 ways
+  24 km² of estuaries and tidal water count as sea
+  [ 108.0 s] shoreline
+  ferry Skåldö: motor vehicles, 15 boarding points
+  ferry Barösund: motor vehicles, 24 boarding points
+  ferry 669438540: not for motor vehicles
+  ferry 975278265: not for motor vehicles
+  ferry 975448522: not for motor vehicles
+  ferry 975448523: not for motor vehicles
+  ferry 1416500862: not for motor vehicles
+  ferry 1416501841: not for motor vehicles
+  [ 112.6 s] graph 178950 nodes, 359182 edges
+  [ 114.5 s] 60 possible stops
+  [ 115.3 s] route standard
+standard                 38.7 km   0.5 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [ 119.8 s] route coastal_paved_land
+coastal_paved_land       45.3 km   0.9 h  coverage 500m 0%  1km 2%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [ 121.3 s] route coastal_paved_ferry
+coastal_paved_ferry      45.3 km   0.9 h  coverage 500m 0%  1km 2%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [ 123.4 s] route coastal_gravel_land
+coastal_gravel_land      44.7 km   1.0 h  coverage 500m 0%  1km 2%  unpaved 7.7 km  ferries 0  unverified 0.0 km
+  [ 125.9 s] route coastal_gravel_ferry
+coastal_gravel_ferry     44.7 km   1.0 h  coverage 500m 0%  1km 2%  unpaved 7.7 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [ 127.0 s] route exploration
+exploration              46.2 km   1.4 h  coverage 500m 0%  1km 2%  unpaved 13.4 km  ferries 0  unverified 5.0 km
+ok: window 07
+	Command being timed: "python engine/build_region.py window regions/finland/config.json work/finland 07"
+	User time (seconds): 129.63
+	System time (seconds): 1.85
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:11.54
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 3330764
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 980963
+	Voluntary context switches: 231
+	Involuntary context switches: 1009
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 4288
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
