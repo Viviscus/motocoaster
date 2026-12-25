@@ -1,0 +1,63 @@
+== window 34: Karlskrona to Ronneby
+  [   0.0 s] loaded 19931 ways
+  4 km² of estuaries and tidal water count as sea
+  5 km² of water behind road bridges does not count as sea
+  [  22.0 s] shoreline
+  ferry Karlshamn (S) - Klaipėda (LT): motor vehicles, 0 boarding points
+  ferry Aspöleden: motor vehicles, 24 boarding points
+  ferry Östra skärgården: not for motor vehicles
+  ferry Östra Skärgården: not for motor vehicles
+  ferry Östra Skärgården: not for motor vehicles
+  ferry Östra Skärgården: not for motor vehicles
+  ferry Östra Skärgården: not for motor vehicles
+  ferry Östra Skärgården: not for motor vehicles
+  ferry Ekenäs-Karön: not for motor vehicles
+  ferry Ytteröfärjan: motor vehicles, 24 boarding points
+  ferry Fisktorget - Nättraby: not for motor vehicles
+  ferry Karlskrona (SE) - Gdynia (PL): motor vehicles, 12 boarding points
+  ferry Aspöleden: motor vehicles, 16 boarding points
+  ferry Sturköpendeln: not for motor vehicles
+  ferry Hasslöpendeln: not for motor vehicles
+  ferry Ronneby-Tjärö (Blekingetrafiken): not for motor vehicles
+  ferry Ronneby-Ekenäs (Blekingetrafiken): not for motor vehicles
+  ferry Trummenäspendeln: not for motor vehicles
+  ferry Aspöleden: motor vehicles, 2 boarding points
+  [  25.6 s] graph 144825 nodes, 287240 edges
+  [  27.7 s] 37 possible stops
+  [  28.7 s] route standard
+standard                 28.5 km   0.4 h  coverage 500m 0%  1km 2%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  37.3 s] route coastal_paved_land
+coastal_paved_land       42.0 km   0.8 h  coverage 500m 1%  1km 5%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  43.8 s] route coastal_paved_ferry
+coastal_paved_ferry      42.0 km   0.8 h  coverage 500m 1%  1km 5%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  50.3 s] route coastal_gravel_land
+coastal_gravel_land      42.3 km   0.9 h  coverage 500m 1%  1km 5%  unpaved 4.0 km  ferries 0  unverified 0.0 km
+  [  57.1 s] route coastal_gravel_ferry
+coastal_gravel_ferry     42.3 km   0.9 h  coverage 500m 1%  1km 5%  unpaved 4.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  58.4 s] route exploration
+exploration              44.5 km   1.1 h  coverage 500m 2%  1km 8%  unpaved 4.3 km  ferries 0  unverified 1.7 km
+ok: window 34
+	Command being timed: "python engine/build_region.py window regions/sweden/config.json work/sweden 34"
+	User time (seconds): 59.98
+	System time (seconds): 0.56
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:59.93
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 905724
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 239096
+	Voluntary context switches: 155
+	Involuntary context switches: 523
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 3464
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
