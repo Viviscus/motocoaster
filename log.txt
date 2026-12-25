@@ -1,0 +1,47 @@
+== window 12: Cariati to Schiavonea
+  [   0.0 s] loaded 20889 ways
+  16 km² of estuaries and tidal water count as sea
+  [   0.2 s] shoreline
+  [   8.4 s] graph 287341 nodes, 577021 edges
+  [  11.9 s] 62 possible stops
+  [  14.0 s] route standard
+standard                 44.7 km   0.7 h  coverage 500m 45%  1km 57%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_land: smoothed 2 short detours off the road
+  [  20.3 s] route coastal_paved_land
+coastal_paved_land       53.0 km   1.0 h  coverage 500m 77%  1km 84%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: smoothed 2 short detours off the road
+  [  22.4 s] route coastal_paved_ferry
+coastal_paved_ferry      53.0 km   1.0 h  coverage 500m 77%  1km 84%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: smoothed 2 short detours off the road
+  [  24.3 s] route coastal_gravel_land
+coastal_gravel_land      53.0 km   1.0 h  coverage 500m 77%  1km 84%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: smoothed 2 short detours off the road
+  [  26.4 s] route coastal_gravel_ferry
+coastal_gravel_ferry     53.0 km   1.0 h  coverage 500m 77%  1km 84%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  27.7 s] route exploration
+exploration              53.5 km   1.4 h  coverage 500m 78%  1km 84%  unpaved 3.6 km  ferries 0  unverified 3.6 km
+ok: window 12
+	Command being timed: "python engine/build_region.py window regions/italy-east/config.json work/italy-east 12"
+	User time (seconds): 29.59
+	System time (seconds): 0.74
+	Percent of CPU this job got: 103%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:29.42
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1179708
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 327925
+	Voluntary context switches: 107
+	Involuntary context switches: 367
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 3200
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
