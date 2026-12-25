@@ -1,0 +1,67 @@
+== window 32: Exmouth to Dawlish
+  [   0.0 s] loaded 74144 ways
+  16 km² of estuaries and tidal water count as sea
+  [   1.3 s] shoreline
+  ferry Starcross-Exmouth Ferry: not for motor vehicles
+  ferry Dittisham Ferry: not for motor vehicles
+  ferry Teign Ferry: not for motor vehicles
+  ferry Topsham Ferry: not for motor vehicles
+  ferry Butts Ferry: not for motor vehicles
+  ferry Greenway Ferry: not for motor vehicles
+  ferry Trip around the bay: not for motor vehicles
+  ferry Totnes to Dartmouth Ferry: not for motor vehicles
+  ferry 82506782: not for motor vehicles
+  ferry Quay to Double Lock: not for motor vehicles
+  ferry 288505206: not for motor vehicles
+  ferry Dartmouth / Dittisham Ferry: not for motor vehicles
+  ferry 473584146: not for motor vehicles
+  ferry 975585537: not for motor vehicles
+  ferry Starcross-Exmouth Ferry: not for motor vehicles
+  ferry 1018527172: not for motor vehicles
+  ferry Double Locks to Turf Lock Ferry: not for motor vehicles
+  ferry 1018527175: not for motor vehicles
+  ferry 1018527176: not for motor vehicles
+  ferry 1018527177: not for motor vehicles
+  ferry 1018527178: not for motor vehicles
+  ferry 1018527179: not for motor vehicles
+  ferry 1018527180: not for motor vehicles
+  ferry Paignton to Torquay Ferry: not for motor vehicles
+  [   6.5 s] graph 245106 nodes, 483018 edges
+  [  11.3 s] 119 possible stops
+  [  12.8 s] route standard
+standard                 32.8 km   0.5 h  coverage 500m 25%  1km 49%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  17.6 s] route coastal_paved_land
+coastal_paved_land       32.0 km   0.7 h  coverage 500m 58%  1km 83%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  19.5 s] route coastal_paved_ferry
+coastal_paved_ferry      32.0 km   0.7 h  coverage 500m 58%  1km 83%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  21.4 s] route coastal_gravel_land
+coastal_gravel_land      32.0 km   0.7 h  coverage 500m 58%  1km 83%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  24.2 s] route coastal_gravel_ferry
+coastal_gravel_ferry     32.0 km   0.7 h  coverage 500m 58%  1km 83%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  25.9 s] route exploration
+exploration              32.0 km   0.7 h  coverage 500m 58%  1km 83%  unpaved 0.2 km  ferries 0  unverified 0.2 km
+ok: window 32
+	Command being timed: "python engine/build_region.py window regions/england-south/config.json work/england-south 32"
+	User time (seconds): 27.42
+	System time (seconds): 1.14
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:27.74
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1686332
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 755778
+	Voluntary context switches: 377
+	Involuntary context switches: 469
+	Swaps: 0
+	File system inputs: 3112
+	File system outputs: 3480
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
