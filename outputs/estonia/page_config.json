@@ -1,0 +1,25 @@
+{
+ "id": "estonia",
+ "name": "Estonia: Ainaži to Narva-Jõesuu",
+ "start": {
+  "name": "Ainaži",
+  "lat": 57.865,
+  "lon": 24.36,
+  "area": "Pärnu Bay",
+  "margin_deg": 0.2
+ },
+ "end": {
+  "name": "Narva-Jõesuu",
+  "lat": 59.46,
+  "lon": 28.04,
+  "area": "Ida-Viru Coast",
+  "margin_deg": 0.15
+ },
+ "projected_crs": "EPSG:3301",
+ "bbox": {
+  "south": 57.465,
+  "north": 59.98,
+  "west": 22.91,
+  "east": 28.64
+ }
+}

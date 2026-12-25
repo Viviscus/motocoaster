@@ -1,0 +1,337 @@
+{
+ "standard": {
+  "variant": "standard",
+  "length_km": 653.7,
+  "riding_time_h": 10.32,
+  "average_speed_kmh": 63.3,
+  "shoreline_coverage": {
+   "within_500m": 0.037,
+   "within_1km": 0.09,
+   "shore_points": 9852
+  },
+  "km_unpaved": 1.1,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 653.7
+  },
+  "stops": 38
+ },
+ "coastal_paved_land": {
+  "variant": "coastal_paved_land",
+  "length_km": 789.2,
+  "riding_time_h": 15.21,
+  "average_speed_kmh": 51.9,
+  "shoreline_coverage": {
+   "within_500m": 0.2,
+   "within_1km": 0.37,
+   "shore_points": 9852
+  },
+  "km_unpaved": 1.3,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 789.2
+  },
+  "stops": 35
+ },
+ "coastal_paved_ferry": {
+  "variant": "coastal_paved_ferry",
+  "length_km": 789.2,
+  "riding_time_h": 15.21,
+  "average_speed_kmh": 51.9,
+  "shoreline_coverage": {
+   "within_500m": 0.2,
+   "within_1km": 0.37,
+   "shore_points": 9852
+  },
+  "km_unpaved": 1.3,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 789.2
+  },
+  "same_as": "coastal_paved_land",
+  "stops": 35
+ },
+ "coastal_gravel_land": {
+  "variant": "coastal_gravel_land",
+  "length_km": 842.0,
+  "riding_time_h": 18.62,
+  "average_speed_kmh": 45.2,
+  "shoreline_coverage": {
+   "within_500m": 0.235,
+   "within_1km": 0.442,
+   "shore_points": 9852
+  },
+  "km_unpaved": 104.4,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 842.0
+  },
+  "stops": 34,
+  "inland_stretches": [
+   {
+    "km": 61.6,
+    "max_distance_m": 11419,
+    "roads": [
+     "Lihula to Haapsalu",
+     "10",
+     "16110",
+     "16111",
+     "16113"
+    ]
+   },
+   {
+    "km": 26.8,
+    "max_distance_m": 8971,
+    "roads": [
+     "Haapsalu to Nõva",
+     "11230",
+     "17",
+     "9"
+    ]
+   },
+   {
+    "km": 18.4,
+    "max_distance_m": 7677,
+    "roads": [
+     "Virtsu to Lihula",
+     "16191",
+     "60",
+     "Alaküla-Ääreküla",
+     "Lihula - Alaküla tee"
+    ]
+   },
+   {
+    "km": 17.2,
+    "max_distance_m": 3896,
+    "roads": [
+     "Pärnu to Tõstamaa",
+     "19101",
+     "Kõpu-Kavaru tee"
+    ]
+   },
+   {
+    "km": 16.5,
+    "max_distance_m": 3768,
+    "roads": [
+     "Tõstamaa to Virtsu",
+     "19101"
+    ]
+   },
+   {
+    "km": 16.5,
+    "max_distance_m": 4839,
+    "roads": [
+     "Tallinn to Loksa",
+     "11260",
+     "11263",
+     "Aianiidu sild",
+     "Kiriku tee"
+    ]
+   },
+   {
+    "km": 15.3,
+    "max_distance_m": 5874,
+    "roads": [
+     "Nõva to Paldiski",
+     "11174",
+     "11176",
+     "17"
+    ]
+   },
+   {
+    "km": 14.3,
+    "max_distance_m": 4149,
+    "roads": [
+     "Kunda to Toila",
+     "17159",
+     "17160",
+     "Aseriaru tee"
+    ]
+   },
+   {
+    "km": 11.4,
+    "max_distance_m": 3109,
+    "roads": [
+     "Tallinn to Loksa",
+     "11267",
+     "11270"
+    ]
+   },
+   {
+    "km": 11.4,
+    "max_distance_m": 5023,
+    "roads": [
+     "Võsu to Kunda",
+     "17170",
+     "17183"
+    ]
+   },
+   {
+    "km": 11.2,
+    "max_distance_m": 2381,
+    "roads": [
+     "Tõstamaa to Virtsu",
+     "19101",
+     "19101;19131",
+     "19131",
+     "Mere"
+    ]
+   },
+   {
+    "km": 10.9,
+    "max_distance_m": 4804,
+    "roads": [
+     "Tõstamaa to Virtsu",
+     "10",
+     "16185",
+     "Hanila tee"
+    ]
+   },
+   {
+    "km": 9.3,
+    "max_distance_m": 4557,
+    "roads": [
+     "Nõva to Paldiski",
+     "11176",
+     "Kruusiaugu",
+     "Meerika tee",
+     "Valgma tee"
+    ]
+   },
+   {
+    "km": 8.3,
+    "max_distance_m": 2493,
+    "roads": [
+     "Nõva to Paldiski",
+     "11230"
+    ]
+   },
+   {
+    "km": 8.3,
+    "max_distance_m": 3528,
+    "roads": [
+     "Kunda to Toila",
+     "1",
+     "13119",
+     "13191"
+    ]
+   },
+   {
+    "km": 7.8,
+    "max_distance_m": 1887,
+    "roads": [
+     "Häädemeeste to Pärnu",
+     "4"
+    ]
+   },
+   {
+    "km": 6.4,
+    "max_distance_m": 2606,
+    "roads": [
+     "Virtsu to Lihula",
+     "16187",
+     "16190"
+    ]
+   },
+   {
+    "km": 6.1,
+    "max_distance_m": 2371,
+    "roads": [
+     "Tallinn to Loksa",
+     "11101",
+     "Keemikute",
+     "Kella tee",
+     "Kellamäe"
+    ]
+   },
+   {
+    "km": 6.1,
+    "max_distance_m": 2600,
+    "roads": [
+     "Toila to Narva-Jõesuu",
+     "1",
+     "Lev Tolstoi",
+     "Päite tee"
+    ]
+   },
+   {
+    "km": 5.6,
+    "max_distance_m": 1942,
+    "roads": [
+     "Tõstamaa to Virtsu",
+     "16184",
+     "16185",
+     "19101"
+    ]
+   }
+  ]
+ },
+ "coastal_gravel_ferry": {
+  "variant": "coastal_gravel_ferry",
+  "length_km": 842.0,
+  "riding_time_h": 18.62,
+  "average_speed_kmh": 45.2,
+  "shoreline_coverage": {
+   "within_500m": 0.235,
+   "within_1km": 0.442,
+   "shore_points": 9852
+  },
+  "km_unpaved": 104.4,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 842.0
+  },
+  "same_as": "coastal_gravel_land",
+  "stops": 34
+ },
+ "exploration": {
+  "variant": "exploration",
+  "length_km": 876.3,
+  "riding_time_h": 30.5,
+  "average_speed_kmh": 28.7,
+  "shoreline_coverage": {
+   "within_500m": 0.329,
+   "within_1km": 0.54,
+   "shore_points": 9852
+  },
+  "km_unpaved": 211.9,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 757.1,
+   "unverified": 119.4
+  }
+ },
+ "settings": {
+  "shore_sample_spacing_m": 100
+ },
+ "windows": {
+  "total": 15,
+  "computed": 15,
+  "failed": []
+ },
+ "benchmark": {
+  "id": "estonia",
+  "name": "Estonia: Ainaži to Narva-Jõesuu",
+  "start": {
+   "name": "Ainaži",
+   "lat": 57.865,
+   "lon": 24.36,
+   "area": "Pärnu Bay",
+   "margin_deg": 0.2
+  },
+  "end": {
+   "name": "Narva-Jõesuu",
+   "lat": 59.46,
+   "lon": 28.04,
+   "area": "Ida-Viru Coast",
+   "margin_deg": 0.15
+  },
+  "projected_crs": "EPSG:3301",
+  "bbox": {
+   "south": 57.465,
+   "north": 59.98,
+   "west": 22.91,
+   "east": 28.64
+  }
+ }
+}
