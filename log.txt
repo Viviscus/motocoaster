@@ -1,0 +1,86 @@
+== window 54: Kungälv to Stenungsund
+  [   0.0 s] loaded 139744 ways
+  72 km² of estuaries and tidal water count as sea
+  [  88.6 s] shoreline
+  ferry Björköleden: motor vehicles, 24 boarding points
+  ferry Kornhallsleden: motor vehicles, 24 boarding points
+  ferry Nordöleden: not for motor vehicles
+  ferry Färja 296 Öckerö - Kalvsund - Framnäs - Grötö: not for motor vehicles
+  ferry Svanesundsleden: motor vehicles, 24 boarding points
+  ferry 46593679: not for motor vehicles
+  ferry Färja 296 Öckerö - Kalvsund - Framnäs - Grötö: not for motor vehicles
+  ferry Nordöleden: motor vehicles, 24 boarding points
+  ferry Kiel (D) – Göteborg (S): motor vehicles, 12 boarding points
+  ferry Dyrön-Rökan: not for motor vehicles
+  ferry Nordöleden: not for motor vehicles
+  ferry Färja 296 Öckerö - Kalvsund - Framnäs - Grötö: not for motor vehicles
+  ferry 485197097: not for motor vehicles
+  ferry Frederikshavn - Göteborg: motor vehicles, 12 boarding points
+  ferry 733390174: not for motor vehicles
+  ferry 891448195: not for motor vehicles
+  ferry Nordöleden: not for motor vehicles
+  ferry Färja 296 Öckerö - Kalvsund - Framnäs - Grötö: not for motor vehicles
+  ferry Färja 296 Öckerö - Kalvsund - Framnäs - Grötö: not for motor vehicles
+  ferry 1087026935: not for motor vehicles
+  ferry 1087416185: motor vehicles, 24 boarding points
+  ferry 1090884527: not for motor vehicles
+  ferry 1090884528: not for motor vehicles
+  ferry 1090884529: not for motor vehicles
+  ferry 1090884530: not for motor vehicles
+  ferry 1090884531: not for motor vehicles
+  ferry 1090884545: motor vehicles, 24 boarding points
+  ferry 1101012357: not for motor vehicles
+  ferry 1101012358: not for motor vehicles
+  ferry 1101015017: not for motor vehicles
+  ferry 1101404240: motor vehicles, 24 boarding points
+  ferry Hönöleden: motor vehicles, 24 boarding points
+  ferry 1261394670: not for motor vehicles
+  ferry Rökan-Älgön: not for motor vehicles
+  ferry Älgön-Brattön västra: not for motor vehicles
+  ferry Brattön västra-Lövön: not for motor vehicles
+  ferry Lövön-Brattön östra: not for motor vehicles
+  ferry Brattön östra-Rörtången: not for motor vehicles
+  ferry Dyrön-Risön: not for motor vehicles
+  ferry Risön-Krokholmen: not for motor vehicles
+  ferry Krokholmen-Hättan: not for motor vehicles
+  ferry 1536116634: not for motor vehicles
+  ferry Hönö Klåva - Stenpiren: not for motor vehicles
+  [  99.4 s] graph 445789 nodes, 855490 edges
+  [ 107.9 s] 59 possible stops
+  [ 110.6 s] route standard
+standard                 27.8 km   0.3 h  coverage 500m 9%  1km 13%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [ 130.6 s] route coastal_paved_land
+coastal_paved_land       35.7 km   0.6 h  coverage 500m 12%  1km 19%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [ 137.6 s] route coastal_paved_ferry
+coastal_paved_ferry      35.7 km   0.6 h  coverage 500m 12%  1km 19%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [ 147.2 s] route coastal_gravel_land
+coastal_gravel_land      35.7 km   0.6 h  coverage 500m 12%  1km 19%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [ 156.2 s] route coastal_gravel_ferry
+coastal_gravel_ferry     35.7 km   0.6 h  coverage 500m 12%  1km 19%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [ 158.9 s] route exploration
+exploration              42.7 km   0.9 h  coverage 500m 16%  1km 33%  unpaved 3.0 km  ferries 0  unverified 0.8 km
+ok: window 54
+	Command being timed: "python engine/build_region.py window regions/sweden/config.json work/sweden 54"
+	User time (seconds): 161.37
+	System time (seconds): 1.86
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:43.15
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 3339180
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 955541
+	Voluntary context switches: 527
+	Involuntary context switches: 1803
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 3584
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
