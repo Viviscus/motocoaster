@@ -1,74 +1,74 @@
 {
  "standard": {
   "variant": "standard",
-  "length_km": 1246.2,
-  "riding_time_h": 19.25,
-  "average_speed_kmh": 64.7,
+  "length_km": 1247.6,
+  "riding_time_h": 19.34,
+  "average_speed_kmh": 64.5,
   "shoreline_coverage": {
-   "within_500m": 0.112,
-   "within_1km": 0.202,
+   "within_500m": 0.111,
+   "within_1km": 0.201,
    "shore_points": 13896
   },
-  "km_unpaved": 3.9,
+  "km_unpaved": 5.0,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 1245.9
+   "public": 1247.5
   },
-  "stops": 200
+  "stops": 204
  },
  "coastal_paved_land": {
   "variant": "coastal_paved_land",
-  "length_km": 1593.5,
-  "riding_time_h": 31.22,
-  "average_speed_kmh": 51.0,
+  "length_km": 1599.9,
+  "riding_time_h": 31.31,
+  "average_speed_kmh": 51.1,
   "shoreline_coverage": {
    "within_500m": 0.3,
    "within_1km": 0.522,
    "shore_points": 13896
   },
-  "km_unpaved": 13.1,
+  "km_unpaved": 13.0,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 1588.7,
+   "public": 1595.0,
    "confirmed": 4.7
   },
-  "stops": 244
+  "stops": 246
  },
  "coastal_paved_ferry": {
   "variant": "coastal_paved_ferry",
-  "length_km": 1480.0,
-  "riding_time_h": 36.97,
-  "average_speed_kmh": 40.0,
+  "length_km": 1428.7,
+  "riding_time_h": 29.91,
+  "average_speed_kmh": 47.8,
   "shoreline_coverage": {
-   "within_500m": 0.239,
-   "within_1km": 0.432,
+   "within_500m": 0.268,
+   "within_1km": 0.473,
    "shore_points": 13896
   },
-  "km_unpaved": 13.1,
-  "ferry_crossings": 4,
+  "km_unpaved": 13.0,
+  "ferry_crossings": 3,
   "km_by_access_status": {
-   "public": 1475.3,
+   "public": 1423.8,
    "confirmed": 4.7
   },
-  "stops": 203
+  "stops": 217
  },
  "coastal_gravel_land": {
   "variant": "coastal_gravel_land",
-  "length_km": 1625.8,
-  "riding_time_h": 37.38,
-  "average_speed_kmh": 43.5,
+  "length_km": 1632.9,
+  "riding_time_h": 37.6,
+  "average_speed_kmh": 43.4,
   "shoreline_coverage": {
    "within_500m": 0.355,
    "within_1km": 0.596,
    "shore_points": 13896
   },
-  "km_unpaved": 162.6,
+  "km_unpaved": 163.7,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 1611.5,
+   "public": 1618.8,
    "confirmed": 14.2
   },
-  "stops": 240,
+  "stops": 242,
   "inland_stretches": [
    {
     "km": 58.2,
@@ -93,8 +93,19 @@
     ]
    },
    {
+    "km": 29.3,
+    "max_distance_m": 22450,
+    "roads": [
+     "Højer to Ribe",
+     "419",
+     "Gammelbyvej",
+     "Gærupvej",
+     "Harres"
+    ]
+   },
+   {
     "km": 28.4,
-    "max_distance_m": 26076,
+    "max_distance_m": 26023,
     "roads": [
      "Kolding to Haderslev",
      "170",
@@ -104,8 +115,8 @@
     ]
    },
    {
-    "km": 25.4,
-    "max_distance_m": 20303,
+    "km": 25.2,
+    "max_distance_m": 20404,
     "roads": [
      "Fjerritslev to Blokhus",
      "11",
@@ -123,17 +134,6 @@
      "181",
      "539",
      "De Thygesonvej"
-    ]
-   },
-   {
-    "km": 22.6,
-    "max_distance_m": 21415,
-    "roads": [
-     "Højer to Ribe",
-     "419",
-     "Ballum Hede",
-     "Byvej",
-     "Duborgvej"
     ]
    },
    {
@@ -235,13 +235,13 @@
    },
    {
     "km": 10.6,
-    "max_distance_m": 9575,
+    "max_distance_m": 9565,
     "roads": [
      "Hanstholm to Fjerritslev",
      "11;29",
-     "Algade",
      "Brøndumvej",
-     "Fuglskærvej"
+     "Fuglskærvej",
+     "Gøttrupvej"
     ]
    },
    {
@@ -257,13 +257,13 @@
    },
    {
     "km": 10.2,
-    "max_distance_m": 8860,
+    "max_distance_m": 8836,
     "roads": [
      "Fjerritslev to Blokhus",
-     "Algade",
      "Blegebrøndevej",
      "Husbyvej",
-     "Lejrmarksvej"
+     "Lejrmarksvej",
+     "Manstrup Strandvej"
     ]
    },
    {
@@ -292,37 +292,37 @@
  },
  "coastal_gravel_ferry": {
   "variant": "coastal_gravel_ferry",
-  "length_km": 1502.3,
-  "riding_time_h": 42.48,
-  "average_speed_kmh": 35.4,
+  "length_km": 1455.7,
+  "riding_time_h": 35.86,
+  "average_speed_kmh": 40.6,
   "shoreline_coverage": {
-   "within_500m": 0.287,
-   "within_1km": 0.49,
+   "within_500m": 0.32,
+   "within_1km": 0.539,
    "shore_points": 13896
   },
-  "km_unpaved": 148.3,
-  "ferry_crossings": 4,
+  "km_unpaved": 155.3,
+  "ferry_crossings": 3,
   "km_by_access_status": {
-   "public": 1488.0,
+   "public": 1441.7,
    "confirmed": 14.2
   },
-  "stops": 198
+  "stops": 212
  },
  "exploration": {
   "variant": "exploration",
-  "length_km": 1649.4,
-  "riding_time_h": 57.34,
-  "average_speed_kmh": 28.8,
+  "length_km": 1652.1,
+  "riding_time_h": 57.47,
+  "average_speed_kmh": 28.7,
   "shoreline_coverage": {
    "within_500m": 0.426,
    "within_1km": 0.673,
    "shore_points": 13896
   },
-  "km_unpaved": 363.3,
+  "km_unpaved": 364.6,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "unverified": 201.7,
-   "public": 1433.1,
+   "unverified": 203.1,
+   "public": 1434.5,
    "confirmed": 14.6
   }
  },
