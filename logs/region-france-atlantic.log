@@ -1,4 +1,4 @@
-##### work/france-atlantic/00/out/log.txt
+##### /tmp/fa-in/00/out/log.txt
 == window 00: Hondarribia to Hendaye
   [   0.0 s] loaded 41730 ways
   5 km² of estuaries and tidal water count as sea
@@ -51,7 +51,7 @@ ok: window 00
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/france-atlantic/01/out/log.txt
+##### /tmp/fa-in/01/out/log.txt
 == window 01: Hendaye to Saint-Jean-de-Luz
   [   0.0 s] loaded 61704 ways
   5 km² of estuaries and tidal water count as sea
@@ -101,7 +101,7 @@ ok: window 01
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/france-atlantic/02/out/log.txt
+##### /tmp/fa-in/02/out/log.txt
 == window 02: Saint-Jean-de-Luz to Bidart
   [   0.0 s] loaded 59372 ways
   4 km² of estuaries and tidal water count as sea
@@ -150,7 +150,7 @@ ok: window 02
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/france-atlantic/03/out/log.txt
+##### /tmp/fa-in/03/out/log.txt
 == window 03: Bidart to Biarritz
   [   0.0 s] loaded 59140 ways
   1 km² of estuaries and tidal water count as sea
@@ -201,7 +201,7 @@ ok: window 03
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/france-atlantic/04/out/log.txt
+##### /tmp/fa-in/04/out/log.txt
 == window 04: Biarritz to Capbreton
   [   0.0 s] loaded 70369 ways
   1 km² of estuaries and tidal water count as sea
@@ -251,7 +251,7 @@ ok: window 04
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/france-atlantic/05/out/log.txt
+##### /tmp/fa-in/05/out/log.txt
 == window 05: Capbreton to Vieux-Boucau-les-Bains
   [   0.0 s] loaded 56185 ways
   1 km² of estuaries and tidal water count as sea
@@ -297,7 +297,7 @@ ok: window 05
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/france-atlantic/06/out/log.txt
+##### /tmp/fa-in/06/out/log.txt
 == window 06: Vieux-Boucau-les-Bains to Léon
   [   0.0 s] loaded 30254 ways
   1 km² of estuaries and tidal water count as sea
@@ -343,7 +343,7 @@ ok: window 06
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/france-atlantic/07/out/log.txt
+##### /tmp/fa-in/07/out/log.txt
 == window 07: Léon to Lit-et-Mixe
   [   0.0 s] loaded 29257 ways
   1 km² of estuaries and tidal water count as sea
@@ -387,7 +387,7 @@ ok: window 07
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/france-atlantic/08/out/log.txt
+##### /tmp/fa-in/08/out/log.txt
 == window 08: Lit-et-Mixe to Mimizan
   [   0.0 s] loaded 18119 ways
   1 km² of estuaries and tidal water count as sea
@@ -431,7 +431,7 @@ ok: window 08
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/france-atlantic/09/out/log.txt
+##### /tmp/fa-in/09/out/log.txt
 == window 09: Mimizan to Biscarrosse
   [   0.0 s] loaded 18954 ways
   1 km² of estuaries and tidal water count as sea
@@ -477,7 +477,7 @@ ok: window 09
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/france-atlantic/10/out/log.txt
+##### /tmp/fa-in/10/out/log.txt
 == window 10: Biscarrosse to Pyla-sur-Mer
   [   0.0 s] loaded 36782 ways
   113 km² of estuaries and tidal water count as sea
@@ -530,7 +530,7 @@ ok: window 10
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/france-atlantic/100/out/log.txt
+##### /tmp/fa-in/100/out/log.txt
 == window 100: Le Crotoy to Fort-Mahon-Plage
   [   0.0 s] loaded 27348 ways
   24 km² of estuaries and tidal water count as sea
@@ -574,7 +574,7 @@ ok: window 100
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/france-atlantic/101/out/log.txt
+##### /tmp/fa-in/101/out/log.txt
 == window 101: Fort-Mahon-Plage to Berck
   [   0.0 s] loaded 19844 ways
   24 km² of estuaries and tidal water count as sea
@@ -618,7 +618,7 @@ ok: window 101
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/france-atlantic/102/out/log.txt
+##### /tmp/fa-in/102/out/log.txt
 == window 102: Berck to Le Touquet-Paris-Plage
   [   0.0 s] loaded 26413 ways
   22 km² of estuaries and tidal water count as sea
@@ -662,7 +662,7 @@ ok: window 102
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/france-atlantic/103/out/log.txt
+##### /tmp/fa-in/103/out/log.txt
 == window 103: Le Touquet-Paris-Plage to Boulogne-sur-Mer
   [   0.0 s] loaded 33108 ways
   37 km² of estuaries and tidal water count as sea
@@ -711,7 +711,7 @@ ok: window 103
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/france-atlantic/104/out/log.txt
+##### /tmp/fa-in/104/out/log.txt
 == window 104: Boulogne-sur-Mer to Wimereux
   [   0.0 s] loaded 22791 ways
   20 km² of estuaries and tidal water count as sea
@@ -759,7 +759,7 @@ ok: window 104
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/france-atlantic/105/out/log.txt
+##### /tmp/fa-in/105/out/log.txt
 == window 105: Wimereux to Wissant
   [   0.0 s] loaded 28068 ways
   22 km² of estuaries and tidal water count as sea
@@ -815,7 +815,7 @@ ok: window 105
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/france-atlantic/106/out/log.txt
+##### /tmp/fa-in/106/out/log.txt
 == window 106: Wissant to Calais
   [   0.0 s] loaded 32445 ways
   22 km² of estuaries and tidal water count as sea
@@ -874,7 +874,7 @@ ok: window 106
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/france-atlantic/107/out/log.txt
+##### /tmp/fa-in/107/out/log.txt
   [   0.0 s] loaded 37522 ways
   29 km² of estuaries and tidal water count as sea
   [   0.5 s] shoreline
@@ -935,7 +935,7 @@ ok: window 107
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/france-atlantic/108/out/log.txt
+##### /tmp/fa-in/108/out/log.txt
 == window 108: Gravelines to Dunkerque
   [   0.0 s] loaded 41126 ways
   17 km² of estuaries and tidal water count as sea
@@ -988,7 +988,7 @@ ok: window 108
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/france-atlantic/109/out/log.txt
+##### /tmp/fa-in/109/out/log.txt
 == window 109: Dunkerque to Bray-Dunes
   [   0.0 s] loaded 32609 ways
   15 km² of estuaries and tidal water count as sea
@@ -1035,7 +1035,7 @@ ok: window 109
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/france-atlantic/11/out/log.txt
+##### /tmp/fa-in/11/out/log.txt
 == window 11: Pyla-sur-Mer to Arcachon
   [   0.0 s] loaded 27415 ways
   113 km² of estuaries and tidal water count as sea
@@ -1088,7 +1088,7 @@ ok: window 11
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/france-atlantic/110/out/log.txt
+##### /tmp/fa-in/110/out/log.txt
 == window 110: Bray-Dunes to De Panne
   [   0.0 s] loaded 23284 ways
   10 km² of estuaries and tidal water count as sea
@@ -1133,7 +1133,7 @@ ok: window 110
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/france-atlantic/12/out/log.txt
+##### /tmp/fa-in/12/out/log.txt
 == window 12: Arcachon to Andernos-les-Bains
   [   0.0 s] loaded 29230 ways
   115 km² of estuaries and tidal water count as sea
@@ -1186,7 +1186,7 @@ ok: window 12
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/france-atlantic/13/out/log.txt
+##### /tmp/fa-in/13/out/log.txt
 == window 13: Andernos-les-Bains to Lacanau
   [   0.0 s] loaded 30968 ways
   120 km² of estuaries and tidal water count as sea
@@ -1239,7 +1239,7 @@ ok: window 13
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/france-atlantic/14/out/log.txt
+##### /tmp/fa-in/14/out/log.txt
 == window 14: Lacanau to Hourtin
   [   0.0 s] loaded 11033 ways
   12 km² of estuaries and tidal water count as sea
@@ -1283,7 +1283,7 @@ ok: window 14
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/france-atlantic/15/out/log.txt
+##### /tmp/fa-in/15/out/log.txt
 == window 15: Hourtin to Vendays-Montalivet
   [   0.0 s] loaded 11247 ways
   20 km² of estuaries and tidal water count as sea
@@ -1327,7 +1327,7 @@ ok: window 15
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/france-atlantic/16/out/log.txt
+##### /tmp/fa-in/16/out/log.txt
 == window 16: Vendays-Montalivet to Soulac-sur-Mer
   [   0.0 s] loaded 35099 ways
   43 km² of estuaries and tidal water count as sea
@@ -1372,7 +1372,7 @@ ok: window 16
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/france-atlantic/17/out/log.txt
+##### /tmp/fa-in/17/out/log.txt
   [  25.2 s] shoreline
   ferry Bac Blaye-Lamarque: motor vehicles, 24 boarding points
   ferry Jetée Bélisaire (Cap-Ferret) - Jetée Thiers (Arcachon): not for motor vehicles
@@ -1433,7 +1433,7 @@ ok: window 17
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/france-atlantic/18/out/log.txt
+##### /tmp/fa-in/18/out/log.txt
 == window 18: Royan to Marennes
   [   0.0 s] loaded 61709 ways
   265 km² of estuaries and tidal water count as sea
@@ -1494,7 +1494,7 @@ ok: window 18
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/france-atlantic/19/out/log.txt
+##### /tmp/fa-in/19/out/log.txt
 == window 19: Marennes to Rochefort
   [   0.0 s] loaded 64102 ways
   287 km² of estuaries and tidal water count as sea
@@ -1554,7 +1554,7 @@ ok: window 19
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/france-atlantic/20/out/log.txt
+##### /tmp/fa-in/20/out/log.txt
   275 km² of estuaries and tidal water count as sea
   257 km² of water behind road bridges does not count as sea
   [   2.3 s] shoreline
@@ -1615,7 +1615,7 @@ ok: window 20
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/france-atlantic/21/out/log.txt
+##### /tmp/fa-in/21/out/log.txt
 == window 21: Châtelaillon-Plage to La Rochelle
   [   0.0 s] loaded 51832 ways
   230 km² of estuaries and tidal water count as sea
@@ -1676,7 +1676,7 @@ ok: window 21
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/france-atlantic/22/out/log.txt
+##### /tmp/fa-in/22/out/log.txt
   ferry La Rochelle - Saint-Martin-de-Ré: not for motor vehicles
   ferry Liaison Maritime La Rochelle - Oléron (Boyardville): not for motor vehicles
   ferry Liaison Maritime Fouras - Île d'Aix: not for motor vehicles
@@ -1737,7 +1737,7 @@ ok: window 22
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/france-atlantic/23/out/log.txt
+##### /tmp/fa-in/23/out/log.txt
 == window 23: Marans to L'Aiguillon-sur-Mer
   [   0.0 s] loaded 58374 ways
   103 km² of estuaries and tidal water count as sea
@@ -1791,7 +1791,7 @@ ok: window 23
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/france-atlantic/24/out/log.txt
+##### /tmp/fa-in/24/out/log.txt
 == window 24: L'Aiguillon-sur-Mer to La Tranche-sur-Mer
   [   0.0 s] loaded 40114 ways
   120 km² of estuaries and tidal water count as sea
@@ -1842,7 +1842,7 @@ ok: window 24
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/france-atlantic/25/out/log.txt
+##### /tmp/fa-in/25/out/log.txt
 == window 25: La Tranche-sur-Mer to Les Sables-d'Olonne
   [   0.0 s] loaded 68769 ways
   81 km² of estuaries and tidal water count as sea
@@ -1894,7 +1894,7 @@ ok: window 25
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/france-atlantic/26/out/log.txt
+##### /tmp/fa-in/26/out/log.txt
 == window 26: Les Sables-d'Olonne to Saint-Gilles-Croix-de-Vie
   [   0.0 s] loaded 55651 ways
   23 km² of estuaries and tidal water count as sea
@@ -1945,7 +1945,7 @@ ok: window 26
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/france-atlantic/27/out/log.txt
+##### /tmp/fa-in/27/out/log.txt
 == window 27: Saint-Gilles-Croix-de-Vie to Saint-Jean-de-Monts
   [   0.0 s] loaded 45215 ways
   80 km² of estuaries and tidal water count as sea
@@ -1997,7 +1997,7 @@ ok: window 27
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/france-atlantic/28/out/log.txt
+##### /tmp/fa-in/28/out/log.txt
 == window 28: Saint-Jean-de-Monts to Bourgneuf-en-Retz
   [   0.0 s] loaded 58663 ways
   147 km² of estuaries and tidal water count as sea
@@ -2048,7 +2048,7 @@ ok: window 28
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/france-atlantic/29/out/log.txt
+##### /tmp/fa-in/29/out/log.txt
 == window 29: Bourgneuf-en-Retz to Pornic
   [   0.0 s] loaded 54288 ways
   196 km² of estuaries and tidal water count as sea
@@ -2097,7 +2097,7 @@ ok: window 29
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/france-atlantic/30/out/log.txt
+##### /tmp/fa-in/30/out/log.txt
 == window 30: Pornic to Saint-Brevin-les-Pins
   [   0.0 s] loaded 53980 ways
   161 km² of estuaries and tidal water count as sea
@@ -2153,7 +2153,7 @@ ok: window 30
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/france-atlantic/31/out/log.txt
+##### /tmp/fa-in/31/out/log.txt
 == window 31: Saint-Brevin-les-Pins to Saint-Nazaire
   [   0.0 s] loaded 43543 ways
   66 km² of estuaries and tidal water count as sea
@@ -2197,7 +2197,7 @@ ok: window 31
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/france-atlantic/32/out/log.txt
+##### /tmp/fa-in/32/out/log.txt
 == window 32: Saint-Nazaire to Pornichet
   [   0.0 s] loaded 50224 ways
   68 km² of estuaries and tidal water count as sea
@@ -2245,7 +2245,7 @@ ok: window 32
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/france-atlantic/33/out/log.txt
+##### /tmp/fa-in/33/out/log.txt
 == window 33: Pornichet to La Baule
   [   0.0 s] loaded 39209 ways
   55 km² of estuaries and tidal water count as sea
@@ -2297,7 +2297,7 @@ ok: window 33
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/france-atlantic/34/out/log.txt
+##### /tmp/fa-in/34/out/log.txt
 == window 34: La Baule to La Turballe
   [   0.0 s] loaded 37960 ways
   83 km² of estuaries and tidal water count as sea
@@ -2352,7 +2352,7 @@ ok: window 34
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/france-atlantic/35/out/log.txt
+##### /tmp/fa-in/35/out/log.txt
 == window 35: La Turballe to Piriac-sur-Mer
   [   0.0 s] loaded 27236 ways
   83 km² of estuaries and tidal water count as sea
@@ -2402,7 +2402,7 @@ ok: window 35
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/france-atlantic/36/out/log.txt
+##### /tmp/fa-in/36/out/log.txt
 == window 36: Piriac-sur-Mer to Pénestin
   [   0.0 s] loaded 44135 ways
   93 km² of estuaries and tidal water count as sea
@@ -2457,7 +2457,7 @@ ok: window 36
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/france-atlantic/37/out/log.txt
+##### /tmp/fa-in/37/out/log.txt
 == window 37: Pénestin to Damgan
   [   0.0 s] loaded 50883 ways
   85 km² of estuaries and tidal water count as sea
@@ -2517,7 +2517,7 @@ ok: window 37
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/france-atlantic/38/out/log.txt
+##### /tmp/fa-in/38/out/log.txt
   ferry Barrarac'h - Arz: not for motor vehicles
   ferry Le Petit Passeur: not for motor vehicles
   ferry Port Navalo - Île aux Moines: not for motor vehicles
@@ -2578,7 +2578,7 @@ ok: window 38
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/france-atlantic/39/out/log.txt
+##### /tmp/fa-in/39/out/log.txt
   ferry Vannes - Barrarac'h: not for motor vehicles
   ferry Barrarac'h - Arz: not for motor vehicles
   ferry Le Petit Passeur: not for motor vehicles
@@ -2639,7 +2639,7 @@ ok: window 39
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/france-atlantic/40/out/log.txt
+##### /tmp/fa-in/40/out/log.txt
   ferry Larmor-Baden - Gavrinis: not for motor vehicles
   ferry Gavrinis - Larmor-Baden: not for motor vehicles
   ferry Île-aux-Moines - Locmariaquer: not for motor vehicles
@@ -2700,7 +2700,7 @@ ok: window 40
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/france-atlantic/41/out/log.txt
+##### /tmp/fa-in/41/out/log.txt
   ferry Port Blanc - Île aux Moines: not for motor vehicles
   ferry Larmor-Baden - Gavrinis: not for motor vehicles
   ferry Gavrinis - Larmor-Baden: not for motor vehicles
@@ -2761,7 +2761,7 @@ ok: window 41
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/france-atlantic/42/out/log.txt
+##### /tmp/fa-in/42/out/log.txt
   ferry Ligne B3: not for motor vehicles
   ferry Ligne B4: not for motor vehicles
   ferry Port Navalo - Île aux Moines: not for motor vehicles
@@ -2822,7 +2822,7 @@ ok: window 42
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/france-atlantic/43/out/log.txt
+##### /tmp/fa-in/43/out/log.txt
   [   7.2 s] shoreline
   ferry Ligne B2: not for motor vehicles
   ferry Lorient-Groix: motor vehicles, 23 boarding points
@@ -2883,7 +2883,7 @@ ok: window 43
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/france-atlantic/44/out/log.txt
+##### /tmp/fa-in/44/out/log.txt
 == window 44: Lorient to Guidel
   [   0.0 s] loaded 47455 ways
   23 km² of estuaries and tidal water count as sea
@@ -2944,7 +2944,7 @@ ok: window 44
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/france-atlantic/45/out/log.txt
+##### /tmp/fa-in/45/out/log.txt
   ferry Ligne B2: not for motor vehicles
   ferry Lorient-Groix: motor vehicles, 23 boarding points
   ferry Ligne B1: not for motor vehicles
@@ -3005,7 +3005,7 @@ ok: window 45
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/france-atlantic/46/out/log.txt
+##### /tmp/fa-in/46/out/log.txt
 == window 46: Concarneau to Bénodet
   [   0.0 s] loaded 52188 ways
   39 km² of estuaries and tidal water count as sea
@@ -3056,7 +3056,7 @@ ok: window 46
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/france-atlantic/47/out/log.txt
+##### /tmp/fa-in/47/out/log.txt
 == window 47: Bénodet to Penmarc'h
   [   0.0 s] loaded 48690 ways
   23 km² of estuaries and tidal water count as sea
@@ -3107,7 +3107,7 @@ ok: window 47
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/france-atlantic/48/out/log.txt
+##### /tmp/fa-in/48/out/log.txt
 == window 48: Penmarc'h to Audierne
   [   0.0 s] loaded 35620 ways
   272 km² of estuaries and tidal water count as sea
@@ -3153,7 +3153,7 @@ ok: window 48
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/france-atlantic/49/out/log.txt
+##### /tmp/fa-in/49/out/log.txt
 == window 49: Audierne to Douarnenez
   [   0.0 s] loaded 40751 ways
   515 km² of estuaries and tidal water count as sea
@@ -3202,7 +3202,7 @@ ok: window 49
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/france-atlantic/50/out/log.txt
+##### /tmp/fa-in/50/out/log.txt
 == window 50: Douarnenez to Crozon
   [   0.0 s] loaded 83621 ways
   415 km² of estuaries and tidal water count as sea
@@ -3252,7 +3252,7 @@ ok: window 50
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/france-atlantic/51/out/log.txt
+##### /tmp/fa-in/51/out/log.txt
 == window 51: Crozon to Le Faou
   [   0.0 s] loaded 95467 ways
   419 km² of estuaries and tidal water count as sea
@@ -3301,7 +3301,7 @@ ok: window 51
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/france-atlantic/52/out/log.txt
+##### /tmp/fa-in/52/out/log.txt
 == window 52: Le Faou to Brest
   [   0.0 s] loaded 109852 ways
   418 km² of estuaries and tidal water count as sea
@@ -3354,7 +3354,7 @@ ok: window 52
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/france-atlantic/53/out/log.txt
+##### /tmp/fa-in/53/out/log.txt
 == window 53: Brest to Le Conquet
   [   0.0 s] loaded 73980 ways
   25 km² of estuaries and tidal water count as sea
@@ -3406,7 +3406,7 @@ ok: window 53
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/france-atlantic/54/out/log.txt
+##### /tmp/fa-in/54/out/log.txt
 == window 54: Le Conquet to Lanildut
   [   0.0 s] loaded 22104 ways
   18 km² of estuaries and tidal water count as sea
@@ -3458,7 +3458,7 @@ ok: window 54
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/france-atlantic/55/out/log.txt
+##### /tmp/fa-in/55/out/log.txt
 == window 55: Lanildut to Lannilis
   [   0.0 s] loaded 68852 ways
   21 km² of estuaries and tidal water count as sea
@@ -3511,7 +3511,7 @@ ok: window 55
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/france-atlantic/56/out/log.txt
+##### /tmp/fa-in/56/out/log.txt
 == window 56: Lannilis to Brignogan-Plages
   [   0.0 s] loaded 81514 ways
   17 km² of estuaries and tidal water count as sea
@@ -3567,7 +3567,7 @@ ok: window 56
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/france-atlantic/57/out/log.txt
+##### /tmp/fa-in/57/out/log.txt
 == window 57: Brignogan-Plages to Roscoff
   [   0.0 s] loaded 51076 ways
   13 km² of estuaries and tidal water count as sea
@@ -3624,7 +3624,7 @@ ok: window 57
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/france-atlantic/58/out/log.txt
+##### /tmp/fa-in/58/out/log.txt
 == window 58: Roscoff to Morlaix
   [   0.0 s] loaded 40369 ways
   12 km² of estuaries and tidal water count as sea
@@ -3677,7 +3677,7 @@ ok: window 58
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/france-atlantic/59/out/log.txt
+##### /tmp/fa-in/59/out/log.txt
 == window 59: Morlaix to Locquirec
   [   0.0 s] loaded 43457 ways
   34 km² of estuaries and tidal water count as sea
@@ -3728,7 +3728,7 @@ ok: window 59
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/france-atlantic/60/out/log.txt
+##### /tmp/fa-in/60/out/log.txt
 == window 60: Locquirec to Lannion
   [   0.0 s] loaded 36122 ways
   38 km² of estuaries and tidal water count as sea
@@ -3773,7 +3773,7 @@ ok: window 60
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/france-atlantic/61/out/log.txt
+##### /tmp/fa-in/61/out/log.txt
 == window 61: Lannion to Trébeurden
   [   0.0 s] loaded 27793 ways
   37 km² of estuaries and tidal water count as sea
@@ -3817,7 +3817,7 @@ ok: window 61
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/france-atlantic/62/out/log.txt
+##### /tmp/fa-in/62/out/log.txt
 == window 62: Trébeurden to Perros-Guirec
   [   0.0 s] loaded 25621 ways
   38 km² of estuaries and tidal water count as sea
@@ -3861,7 +3861,7 @@ ok: window 62
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/france-atlantic/63/out/log.txt
+##### /tmp/fa-in/63/out/log.txt
 == window 63: Perros-Guirec to Tréguier
   [   0.0 s] loaded 34350 ways
   81 km² of estuaries and tidal water count as sea
@@ -3905,7 +3905,7 @@ ok: window 63
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/france-atlantic/64/out/log.txt
+##### /tmp/fa-in/64/out/log.txt
 == window 64: Tréguier to Paimpol
   [   0.0 s] loaded 28147 ways
   70 km² of estuaries and tidal water count as sea
@@ -3957,7 +3957,7 @@ ok: window 64
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/france-atlantic/65/out/log.txt
+##### /tmp/fa-in/65/out/log.txt
 == window 65: Paimpol to Saint-Quay-Portrieux
   [   0.0 s] loaded 48375 ways
   68 km² of estuaries and tidal water count as sea
@@ -4005,7 +4005,7 @@ ok: window 65
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/france-atlantic/66/out/log.txt
+##### /tmp/fa-in/66/out/log.txt
 == window 66: Saint-Quay-Portrieux to Saint-Brieuc
   [   0.0 s] loaded 39543 ways
   29 km² of estuaries and tidal water count as sea
@@ -4053,7 +4053,7 @@ ok: window 66
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/france-atlantic/67/out/log.txt
+##### /tmp/fa-in/67/out/log.txt
 == window 67: Saint-Brieuc to Erquy
   [   0.0 s] loaded 48248 ways
   31 km² of estuaries and tidal water count as sea
@@ -4097,7 +4097,7 @@ ok: window 67
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/france-atlantic/68/out/log.txt
+##### /tmp/fa-in/68/out/log.txt
 == window 68: Erquy to Saint-Cast-le-Guildo
   [   0.0 s] loaded 27197 ways
   40 km² of estuaries and tidal water count as sea
@@ -4144,7 +4144,7 @@ ok: window 68
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/france-atlantic/69/out/log.txt
+##### /tmp/fa-in/69/out/log.txt
 == window 69: Saint-Cast-le-Guildo to Dinard
   [   0.0 s] loaded 39603 ways
   253 km² of estuaries and tidal water count as sea
@@ -4201,7 +4201,7 @@ ok: window 69
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/france-atlantic/70/out/log.txt
+##### /tmp/fa-in/70/out/log.txt
 == window 70: Dinard to Saint-Malo
   [   0.0 s] loaded 35648 ways
   74 km² of estuaries and tidal water count as sea
@@ -4254,7 +4254,7 @@ ok: window 70
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/france-atlantic/71/out/log.txt
+##### /tmp/fa-in/71/out/log.txt
 == window 71: Saint-Malo to Cancale
   [   0.0 s] loaded 35287 ways
   112 km² of estuaries and tidal water count as sea
@@ -4308,7 +4308,7 @@ ok: window 71
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/france-atlantic/72/out/log.txt
+##### /tmp/fa-in/72/out/log.txt
 == window 72: Cancale to Pontorson
   [   0.0 s] loaded 58971 ways
   408 km² of estuaries and tidal water count as sea
@@ -4363,7 +4363,7 @@ ok: window 72
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/france-atlantic/73/out/log.txt
+##### /tmp/fa-in/73/out/log.txt
 == window 73: Pontorson to Avranches
   [   0.0 s] loaded 42296 ways
   178 km² of estuaries and tidal water count as sea
@@ -4409,7 +4409,7 @@ ok: window 73
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/france-atlantic/74/out/log.txt
+##### /tmp/fa-in/74/out/log.txt
 == window 74: Avranches to Granville
   [   0.0 s] loaded 43282 ways
   237 km² of estuaries and tidal water count as sea
@@ -4455,7 +4455,7 @@ ok: window 74
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/france-atlantic/75/out/log.txt
+##### /tmp/fa-in/75/out/log.txt
 == window 75: Granville to Agon-Coutainville
   [   0.0 s] loaded 22958 ways
   78 km² of estuaries and tidal water count as sea
@@ -4501,7 +4501,7 @@ ok: window 75
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/france-atlantic/76/out/log.txt
+##### /tmp/fa-in/76/out/log.txt
 == window 76: Agon-Coutainville to Pirou
   [   0.0 s] loaded 20105 ways
   47 km² of estuaries and tidal water count as sea
@@ -4547,7 +4547,7 @@ ok: window 76
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/france-atlantic/77/out/log.txt
+##### /tmp/fa-in/77/out/log.txt
 == window 77: Pirou to Portbail
   [   0.0 s] loaded 24461 ways
   18 km² of estuaries and tidal water count as sea
@@ -4593,7 +4593,7 @@ ok: window 77
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/france-atlantic/78/out/log.txt
+##### /tmp/fa-in/78/out/log.txt
 == window 78: Portbail to Barneville-Carteret
   [   0.0 s] loaded 15059 ways
   10 km² of estuaries and tidal water count as sea
@@ -4640,7 +4640,7 @@ ok: window 78
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/france-atlantic/79/out/log.txt
+##### /tmp/fa-in/79/out/log.txt
 == window 79: Barneville-Carteret to Les Pieux
   [   0.0 s] loaded 26004 ways
   19 km² of estuaries and tidal water count as sea
@@ -4691,7 +4691,7 @@ ok: window 79
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/france-atlantic/80/out/log.txt
+##### /tmp/fa-in/80/out/log.txt
 == window 80: Les Pieux to Auderville
   [   0.0 s] loaded 21251 ways
   14 km² of estuaries and tidal water count as sea
@@ -4742,7 +4742,7 @@ ok: window 80
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/france-atlantic/81/out/log.txt
+##### /tmp/fa-in/81/out/log.txt
 == window 81: Auderville to Cherbourg
   [   0.0 s] loaded 28066 ways
   27 km² of estuaries and tidal water count as sea
@@ -4796,7 +4796,7 @@ ok: window 81
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/france-atlantic/82/out/log.txt
+##### /tmp/fa-in/82/out/log.txt
 == window 82: Cherbourg to Barfleur
   [   0.0 s] loaded 29491 ways
   41 km² of estuaries and tidal water count as sea
@@ -4845,7 +4845,7 @@ ok: window 82
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/france-atlantic/83/out/log.txt
+##### /tmp/fa-in/83/out/log.txt
 == window 83: Barfleur to Saint-Vaast-la-Hougue
   [   0.0 s] loaded 7941 ways
   33 km² of estuaries and tidal water count as sea
@@ -4890,7 +4890,7 @@ ok: window 83
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/france-atlantic/84/out/log.txt
+##### /tmp/fa-in/84/out/log.txt
 == window 84: Saint-Vaast-la-Hougue to Carentan
   [   0.0 s] loaded 22635 ways
   53 km² of estuaries and tidal water count as sea
@@ -4935,7 +4935,7 @@ ok: window 84
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/france-atlantic/85/out/log.txt
+##### /tmp/fa-in/85/out/log.txt
 == window 85: Carentan to Grandcamp-Maisy
   [   0.0 s] loaded 26857 ways
   47 km² of estuaries and tidal water count as sea
@@ -4980,7 +4980,7 @@ ok: window 85
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/france-atlantic/86/out/log.txt
+##### /tmp/fa-in/86/out/log.txt
 == window 86: Grandcamp-Maisy to Arromanches-les-Bains
   [   0.0 s] loaded 43864 ways
   31 km² of estuaries and tidal water count as sea
@@ -5028,7 +5028,7 @@ ok: window 86
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/france-atlantic/87/out/log.txt
+##### /tmp/fa-in/87/out/log.txt
 == window 87: Arromanches-les-Bains to Ouistreham
   [   0.0 s] loaded 137383 ways
   33 km² of estuaries and tidal water count as sea
@@ -5074,7 +5074,7 @@ ok: window 87
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/france-atlantic/88/out/log.txt
+##### /tmp/fa-in/88/out/log.txt
 == window 88: Ouistreham to Cabourg
   [   0.0 s] loaded 115488 ways
   33 km² of estuaries and tidal water count as sea
@@ -5121,7 +5121,7 @@ ok: window 88
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/france-atlantic/89/out/log.txt
+##### /tmp/fa-in/89/out/log.txt
 == window 89: Cabourg to Deauville
   [   0.0 s] loaded 82785 ways
   38 km² of estuaries and tidal water count as sea
@@ -5168,7 +5168,7 @@ ok: window 89
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/france-atlantic/90/out/log.txt
+##### /tmp/fa-in/90/out/log.txt
 == window 90: Deauville to Honfleur
   [   0.0 s] loaded 60824 ways
   44 km² of estuaries and tidal water count as sea
@@ -5214,7 +5214,7 @@ ok: window 90
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/france-atlantic/91/out/log.txt
+##### /tmp/fa-in/91/out/log.txt
 == window 91: Honfleur to Le Havre
   [   0.0 s] loaded 58273 ways
   44 km² of estuaries and tidal water count as sea
@@ -5260,7 +5260,7 @@ ok: window 91
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/france-atlantic/92/out/log.txt
+##### /tmp/fa-in/92/out/log.txt
 == window 92: Le Havre to Étretat
   [   0.0 s] loaded 52804 ways
   44 km² of estuaries and tidal water count as sea
@@ -5306,7 +5306,7 @@ ok: window 92
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/france-atlantic/93/out/log.txt
+##### /tmp/fa-in/93/out/log.txt
 == window 93: Étretat to Fécamp
   [   0.0 s] loaded 33878 ways
   3 km² of estuaries and tidal water count as sea
@@ -5350,7 +5350,7 @@ ok: window 93
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/france-atlantic/94/out/log.txt
+##### /tmp/fa-in/94/out/log.txt
 == window 94: Fécamp to Saint-Valery-en-Caux
   [   0.0 s] loaded 38113 ways
   [   0.1 s] shoreline
@@ -5393,7 +5393,7 @@ ok: window 94
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/france-atlantic/95/out/log.txt
+##### /tmp/fa-in/95/out/log.txt
 == window 95: Saint-Valery-en-Caux to Dieppe
   [   0.0 s] loaded 30653 ways
   4 km² of estuaries and tidal water count as sea
@@ -5442,7 +5442,7 @@ ok: window 95
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/france-atlantic/96/out/log.txt
+##### /tmp/fa-in/96/out/log.txt
 == window 96: Dieppe to Le Tréport
   [   0.0 s] loaded 28839 ways
   4 km² of estuaries and tidal water count as sea
@@ -5491,7 +5491,7 @@ ok: window 96
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/france-atlantic/97/out/log.txt
+##### /tmp/fa-in/97/out/log.txt
 == window 97: Le Tréport to Cayeux-sur-Mer
   [   0.0 s] loaded 20506 ways
   22 km² of estuaries and tidal water count as sea
@@ -5535,7 +5535,7 @@ ok: window 97
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/france-atlantic/98/out/log.txt
+##### /tmp/fa-in/98/out/log.txt
 == window 98: Cayeux-sur-Mer to Saint-Valery-sur-Somme
   [   0.0 s] loaded 20194 ways
   22 km² of estuaries and tidal water count as sea
@@ -5579,7 +5579,7 @@ ok: window 98
 	Page size (bytes): 4096
 	Exit status: 0
 exit 0
-##### work/france-atlantic/99/out/log.txt
+##### /tmp/fa-in/99/out/log.txt
 == window 99: Saint-Valery-sur-Somme to Le Crotoy
   [   0.0 s] loaded 19030 ways
   22 km² of estuaries and tidal water count as sea
@@ -5646,18 +5646,15 @@ window 08: removed 0.8 km out and back at Lit-et-Mixe
 window 08: removed 0.8 km out and back at Lit-et-Mixe
 window 08: removed 0.8 km out and back at Lit-et-Mixe
 window 08: removed 0.8 km out and back at Lit-et-Mixe
-window 101: removed 1.0 km out and back at Fort-Mahon-Plage
-window 101: removed 0.1 km out and back at Fort-Mahon-Plage
-window 101: removed 0.1 km out and back at Fort-Mahon-Plage
-window 101: removed 0.1 km out and back at Fort-Mahon-Plage
-window 101: removed 0.1 km out and back at Fort-Mahon-Plage
-window 102: removed 0.5 km out and back at Berck
-window 106: removed 0.5 km out and back at Wissant
-window 107: removed 0.4 km out and back at Calais
-window 107: removed 0.4 km out and back at Calais
-window 107: removed 0.4 km out and back at Calais
-window 107: removed 0.4 km out and back at Calais
-window 107: removed 0.4 km out and back at Calais
+window 11: removed 0.8 km out and back at Pyla-sur-Mer
+window 11: removed 0.8 km out and back at Pyla-sur-Mer
+window 11: removed 0.8 km out and back at Pyla-sur-Mer
+window 11: removed 0.8 km out and back at Pyla-sur-Mer
+window 11: removed 0.8 km out and back at Pyla-sur-Mer
+window 12: removed 0.1 km out and back at Arcachon
+window 12: removed 0.1 km out and back at Arcachon
+window 12: removed 0.1 km out and back at Arcachon
+window 12: removed 0.1 km out and back at Arcachon
 window 13: removed 0.2 km out and back at Andernos-les-Bains
 window 13: removed 0.4 km out and back at Andernos-les-Bains
 window 13: removed 0.4 km out and back at Andernos-les-Bains
@@ -5832,6 +5829,18 @@ window 97: removed 0.2 km out and back at Le Tréport
 window 97: removed 0.2 km out and back at Le Tréport
 window 97: removed 0.2 km out and back at Le Tréport
 window 97: removed 0.2 km out and back at Le Tréport
+window 101: removed 1.0 km out and back at Fort-Mahon-Plage
+window 101: removed 0.1 km out and back at Fort-Mahon-Plage
+window 101: removed 0.1 km out and back at Fort-Mahon-Plage
+window 101: removed 0.1 km out and back at Fort-Mahon-Plage
+window 101: removed 0.1 km out and back at Fort-Mahon-Plage
+window 102: removed 0.5 km out and back at Berck
+window 106: removed 0.5 km out and back at Wissant
+window 107: removed 0.4 km out and back at Calais
+window 107: removed 0.4 km out and back at Calais
+window 107: removed 0.4 km out and back at Calais
+window 107: removed 0.4 km out and back at Calais
+window 107: removed 0.4 km out and back at Calais
 standard                2710.5 km   38.8 h  1km 16%  ferries 0  stops 1547
 coastal_paved_land      3577.6 km   68.8 h  1km 59%  ferries 0  stops 1827
 coastal_paved_ferry     3322.9 km   64.6 h  1km 54%  ferries 1  stops 1750
@@ -5839,5 +5848,4 @@ coastal_gravel_land     3593.1 km   69.4 h  1km 59%  ferries 0  stops 1830
 coastal_gravel_ferry    3337.7 km   65.2 h  1km 55%  ferries 1  stops 1753
 exploration             3669.8 km  121.4 h  1km 65%  ferries 0  stops -
 windows failed: []
-wrote outputs/france-atlantic/map.html (18836 KB)
-wrote site/data/france-atlantic.json (6379 KB)
+wrote outputs/france-atlantic/map.html (18824 KB)

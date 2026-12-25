@@ -106,16 +106,21 @@ def main():
         sys.exit(0 if compute_window(cfg, sys.argv[3], sys.argv[4]) else 1)
     if mode == "all":  # build_region.py all <cfg> <work_dir> <out_dir>: compute every window, then join
         cfg = json.load(open(sys.argv[2]))
-        for wid in sorted(d for d in os.listdir(sys.argv[3]) if os.path.exists(os.path.join(sys.argv[3], d, "window.json"))):
+        for wid in by_number(d for d in os.listdir(sys.argv[3]) if os.path.exists(os.path.join(sys.argv[3], d, "window.json"))):
             compute_window(cfg, sys.argv[3], wid)
     join(*sys.argv[2:5])
+
+
+def by_number(names):
+    """Window ids in route order: "9" before "10", and "100" after "99" (plain sorting put 100-110 after 10)."""
+    return sorted(names, key=lambda d: (0, int(d), "") if d.isdigit() else (1, 0, d))
 
 
 def join(cfg_path, work_dir, out_dir):
     cfg = json.load(open(cfg_path))
     os.makedirs(out_dir, exist_ok=True)
     done = []
-    for wid in sorted(os.listdir(work_dir)):
+    for wid in by_number(os.listdir(work_dir)):
         st = os.path.join(work_dir, wid, "out", "STATUS")
         if os.path.exists(st) and open(st).read() == "ok":
             done.append((wid, json.load(open(os.path.join(work_dir, wid, "out", "config.json"))),
@@ -126,7 +131,7 @@ def join(cfg_path, work_dir, out_dir):
     feats, base, agg, inland, failed = [], [], {v: None for v in ALL_VARIANTS}, [], []
     shore_feats = []
     expected = {w["id"] for w in windows(cfg)}
-    failed = sorted(expected - {d[0] for d in done})
+    failed = by_number(expected - {d[0] for d in done})
     for wid, wcfg, wout in done:
         wl = json.load(open(os.path.join(wout, "lines.json")))
         wm = json.load(open(os.path.join(wout, "metrics.json")))
