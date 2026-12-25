@@ -1,0 +1,24 @@
+{
+ "id": "scotland-highlands",
+ "name": "Scottish west coast and Highlands: Dumbarton to John o' Groats",
+ "start": {
+  "name": "Dumbarton",
+  "lat": 55.945,
+  "lon": -4.57,
+  "area": "Clyde Sea Lochs"
+ },
+ "end": {
+  "name": "John o' Groats",
+  "lat": 58.64,
+  "lon": -3.07,
+  "area": "North Coast",
+  "margin_deg": 0.15
+ },
+ "projected_crs": "EPSG:27700",
+ "bbox": {
+  "south": 55.545,
+  "north": 59.04,
+  "west": -6.409999999999999,
+  "east": -2.4699999999999998
+ }
+}

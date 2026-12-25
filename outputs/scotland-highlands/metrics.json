@@ -1,0 +1,327 @@
+{
+ "standard": {
+  "variant": "standard",
+  "length_km": 1137.7,
+  "riding_time_h": 14.83,
+  "average_speed_kmh": 76.7,
+  "shoreline_coverage": {
+   "within_500m": 0.191,
+   "within_1km": 0.276,
+   "shore_points": 14864
+  },
+  "km_unpaved": 0.2,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 1137.6
+  },
+  "stops": 135
+ },
+ "coastal_paved_land": {
+  "variant": "coastal_paved_land",
+  "length_km": 1175.3,
+  "riding_time_h": 16.3,
+  "average_speed_kmh": 72.1,
+  "shoreline_coverage": {
+   "within_500m": 0.233,
+   "within_1km": 0.347,
+   "shore_points": 14864
+  },
+  "km_unpaved": 0.0,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 1175.3
+  },
+  "stops": 144
+ },
+ "coastal_paved_ferry": {
+  "variant": "coastal_paved_ferry",
+  "length_km": 1131.5,
+  "riding_time_h": 17.46,
+  "average_speed_kmh": 64.8,
+  "shoreline_coverage": {
+   "within_500m": 0.219,
+   "within_1km": 0.331,
+   "shore_points": 14864
+  },
+  "km_unpaved": 0.0,
+  "ferry_crossings": 3,
+  "km_by_access_status": {
+   "public": 1131.5
+  },
+  "stops": 139
+ },
+ "coastal_gravel_land": {
+  "variant": "coastal_gravel_land",
+  "length_km": 1175.6,
+  "riding_time_h": 16.31,
+  "average_speed_kmh": 72.1,
+  "shoreline_coverage": {
+   "within_500m": 0.233,
+   "within_1km": 0.347,
+   "shore_points": 14864
+  },
+  "km_unpaved": 0.2,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 1175.6
+  },
+  "stops": 144,
+  "inland_stretches": [
+   {
+    "km": 75.6,
+    "max_distance_m": 42872,
+    "roads": [
+     "Lochailort to Invergarry",
+     "A82",
+     "A830",
+     "B8004",
+     "Mandally Road"
+    ]
+   },
+   {
+    "km": 54.0,
+    "max_distance_m": 41243,
+    "roads": [
+     "Invergarry to Shiel Bridge",
+     "A82",
+     "A87",
+     "Faichem Road",
+     "Mandally Road"
+    ]
+   },
+   {
+    "km": 52.6,
+    "max_distance_m": 16760,
+    "roads": [
+     "Fort William to Strontian",
+     "A82",
+     "A830",
+     "A861",
+     "Ardnevis Road"
+    ]
+   },
+   {
+    "km": 39.9,
+    "max_distance_m": 17827,
+    "roads": [
+     "Shiel Bridge to Kyle of Lochalsh",
+     "A87",
+     "B8083",
+     "Committee Road",
+     "Rathad a' Ghlinne"
+    ]
+   },
+   {
+    "km": 38.9,
+    "max_distance_m": 20767,
+    "roads": [
+     "Ullapool to Lochinver",
+     "A835",
+     "A893",
+     "C1003"
+    ]
+   },
+   {
+    "km": 30.8,
+    "max_distance_m": 12343,
+    "roads": [
+     "Arrochar to Inveraray",
+     "A83",
+     "The Avenue"
+    ]
+   },
+   {
+    "km": 29.5,
+    "max_distance_m": 9519,
+    "roads": [
+     "Poolewe to Ullapool",
+     "A832",
+     "A835"
+    ]
+   },
+   {
+    "km": 27.8,
+    "max_distance_m": 14479,
+    "roads": [
+     "Kinlochewe to Gairloch",
+     "A832",
+     "Slioch Terrace"
+    ]
+   },
+   {
+    "km": 24.2,
+    "max_distance_m": 15050,
+    "roads": [
+     "Lochgilphead to Oban",
+     "A816",
+     "A85",
+     "Ardconnel Road",
+     "Hill Street"
+    ]
+   },
+   {
+    "km": 21.2,
+    "max_distance_m": 7409,
+    "roads": [
+     "Salen to Lochailort",
+     "A861"
+    ]
+   },
+   {
+    "km": 20.4,
+    "max_distance_m": 8473,
+    "roads": [
+     "Scourie to Durness",
+     "A838"
+    ]
+   },
+   {
+    "km": 16.8,
+    "max_distance_m": 22591,
+    "roads": [
+     "Torridon to Kinlochewe",
+     "A832",
+     "A896",
+     "C1083",
+     "Slioch Terrace"
+    ]
+   },
+   {
+    "km": 16.2,
+    "max_distance_m": 18935,
+    "roads": [
+     "Strontian to Salen",
+     "A861",
+     "Monument Park"
+    ]
+   },
+   {
+    "km": 13.8,
+    "max_distance_m": 2066,
+    "roads": [
+     "Bettyhill to Thurso",
+     "A836"
+    ]
+   },
+   {
+    "km": 13.3,
+    "max_distance_m": 5455,
+    "roads": [
+     "Lochcarron to Applecross",
+     "C1087"
+    ]
+   },
+   {
+    "km": 12.8,
+    "max_distance_m": 4205,
+    "roads": [
+     "Lochgilphead to Oban",
+     "A816",
+     "B8025"
+    ]
+   },
+   {
+    "km": 12.3,
+    "max_distance_m": 8435,
+    "roads": [
+     "Fort William to Strontian",
+     "A861",
+     "Monument Park"
+    ]
+   },
+   {
+    "km": 12.2,
+    "max_distance_m": 4898,
+    "roads": [
+     "Durness to Tongue",
+     "A838"
+    ]
+   },
+   {
+    "km": 11.7,
+    "max_distance_m": 4793,
+    "roads": [
+     "Tongue to Bettyhill",
+     "A836"
+    ]
+   },
+   {
+    "km": 10.8,
+    "max_distance_m": 8798,
+    "roads": [
+     "Lochgilphead to Oban",
+     "A816",
+     "B8025",
+     "B841",
+     "C37"
+    ]
+   }
+  ]
+ },
+ "coastal_gravel_ferry": {
+  "variant": "coastal_gravel_ferry",
+  "length_km": 1131.8,
+  "riding_time_h": 17.47,
+  "average_speed_kmh": 64.8,
+  "shoreline_coverage": {
+   "within_500m": 0.219,
+   "within_1km": 0.331,
+   "shore_points": 14864
+  },
+  "km_unpaved": 0.2,
+  "ferry_crossings": 3,
+  "km_by_access_status": {
+   "public": 1131.8
+  },
+  "stops": 139
+ },
+ "exploration": {
+  "variant": "exploration",
+  "length_km": 1224.9,
+  "riding_time_h": 27.87,
+  "average_speed_kmh": 44.0,
+  "shoreline_coverage": {
+   "within_500m": 0.261,
+   "within_1km": 0.377,
+   "shore_points": 14864
+  },
+  "km_unpaved": 102.2,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 1119.5,
+   "unverified": 105.4
+  }
+ },
+ "settings": {
+  "shore_sample_spacing_m": 100
+ },
+ "windows": {
+  "total": 30,
+  "computed": 30,
+  "failed": []
+ },
+ "benchmark": {
+  "id": "scotland-highlands",
+  "name": "Scottish west coast and Highlands: Dumbarton to John o' Groats",
+  "start": {
+   "name": "Dumbarton",
+   "lat": 55.945,
+   "lon": -4.57,
+   "area": "Clyde Sea Lochs"
+  },
+  "end": {
+   "name": "John o' Groats",
+   "lat": 58.64,
+   "lon": -3.07,
+   "area": "North Coast",
+   "margin_deg": 0.15
+  },
+  "projected_crs": "EPSG:27700",
+  "bbox": {
+   "south": 55.545,
+   "north": 59.04,
+   "west": -6.409999999999999,
+   "east": -2.4699999999999998
+  }
+ }
+}

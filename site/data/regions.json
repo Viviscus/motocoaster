@@ -54,6 +54,15 @@
   "island": false
  },
  {
+  "id": "scotland-highlands",
+  "name": "Scottish west coast and Highlands",
+  "file": "scotland-highlands.json",
+  "km": 1161,
+  "stops": 144,
+  "updated": "2026-12-25",
+  "island": false
+ },
+ {
   "id": "england-west-wales",
   "name": "South-west England and Wales",
   "file": "england-west-wales.json",
