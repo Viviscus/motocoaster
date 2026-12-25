@@ -1,0 +1,400 @@
+{
+ "id": "sweden",
+ "name": "Sweden: Tornio to Halden",
+ "country": "SE",
+ "country_name": "Sweden",
+ "pbf_url": "https://download.geofabrik.de/europe/sweden-latest.osm.pbf",
+ "extra_pbf_urls": [
+  "https://download.geofabrik.de/europe/finland-latest.osm.pbf",
+  "https://download.geofabrik.de/europe/norway-latest.osm.pbf"
+ ],
+ "cache_from": "finland",
+ "projected_crs": "EPSG:3006",
+ "default_margin_deg": 0.2,
+ "day_ride_hours": 5,
+ "extreme_directions": [
+  "southern"
+ ],
+ "notes": "Sweden's mainland coast, from the last Finnish town at Tornio down the Gulf of Bothnia and the High Coast, through Stockholm, along the Baltic to Skåne (Smygehuk, the southernmost point), up the Öresund and the west coast through Gothenburg and Bohuslän to the first Norwegian town at Halden. The archipelagos, Öland and Gotland are left out. Each anchor's area names the stretch of coast from it to the next.",
+ "anchors": [
+  {
+   "name": "Tornio",
+   "lat": 65.85,
+   "lon": 24.15,
+   "area": "Bothnian Bay",
+   "margin_deg": 0.2
+  },
+  {
+   "name": "Haparanda",
+   "lat": 65.835,
+   "lon": 24.135,
+   "area": "Bothnian Bay",
+   "margin_deg": 0.2
+  },
+  {
+   "name": "Kalix",
+   "lat": 65.85,
+   "lon": 23.15,
+   "area": "Bothnian Bay"
+  },
+  {
+   "name": "Töre",
+   "lat": 65.91,
+   "lon": 22.65,
+   "area": "Bothnian Bay"
+  },
+  {
+   "name": "Luleå",
+   "lat": 65.585,
+   "lon": 22.15,
+   "area": "Bothnian Bay",
+   "margin_deg": 0.12
+  },
+  {
+   "name": "Piteå",
+   "lat": 65.32,
+   "lon": 21.48,
+   "area": "Bothnian Bay"
+  },
+  {
+   "name": "Byske",
+   "lat": 64.95,
+   "lon": 21.2,
+   "area": "Västerbotten Coast"
+  },
+  {
+   "name": "Skellefteå",
+   "lat": 64.75,
+   "lon": 20.95,
+   "area": "Västerbotten Coast"
+  },
+  {
+   "name": "Lövånger",
+   "lat": 64.37,
+   "lon": 21.3,
+   "area": "Västerbotten Coast"
+  },
+  {
+   "name": "Umeå",
+   "lat": 63.825,
+   "lon": 20.26,
+   "area": "Västerbotten Coast",
+   "margin_deg": 0.12
+  },
+  {
+   "name": "Hörnefors",
+   "lat": 63.63,
+   "lon": 19.9,
+   "area": "High Coast"
+  },
+  {
+   "name": "Nordmaling",
+   "lat": 63.57,
+   "lon": 19.5,
+   "area": "High Coast"
+  },
+  {
+   "name": "Örnsköldsvik",
+   "lat": 63.29,
+   "lon": 18.72,
+   "area": "High Coast"
+  },
+  {
+   "name": "Docksta",
+   "lat": 63.05,
+   "lon": 18.33,
+   "area": "High Coast"
+  },
+  {
+   "name": "Härnösand",
+   "lat": 62.63,
+   "lon": 17.94,
+   "area": "High Coast"
+  },
+  {
+   "name": "Sundsvall",
+   "lat": 62.39,
+   "lon": 17.31,
+   "area": "Hälsingland Coast",
+   "margin_deg": 0.12
+  },
+  {
+   "name": "Hudiksvall",
+   "lat": 61.73,
+   "lon": 17.1,
+   "area": "Hälsingland Coast"
+  },
+  {
+   "name": "Söderhamn",
+   "lat": 61.3,
+   "lon": 17.06,
+   "area": "Hälsingland Coast"
+  },
+  {
+   "name": "Gävle",
+   "lat": 60.675,
+   "lon": 17.14,
+   "area": "Uppland Coast",
+   "margin_deg": 0.12
+  },
+  {
+   "name": "Skutskär",
+   "lat": 60.63,
+   "lon": 17.41,
+   "area": "Uppland Coast"
+  },
+  {
+   "name": "Öregrund",
+   "lat": 60.34,
+   "lon": 18.44,
+   "area": "Uppland Coast"
+  },
+  {
+   "name": "Hallstavik",
+   "lat": 60.05,
+   "lon": 18.6,
+   "area": "Uppland Coast"
+  },
+  {
+   "name": "Norrtälje",
+   "lat": 59.76,
+   "lon": 18.7,
+   "area": "Stockholm Archipelago"
+  },
+  {
+   "name": "Åkersberga",
+   "lat": 59.48,
+   "lon": 18.3,
+   "area": "Stockholm Archipelago"
+  },
+  {
+   "name": "Stockholm",
+   "lat": 59.33,
+   "lon": 18.07,
+   "area": "Stockholm Archipelago",
+   "margin_deg": 0.12
+  },
+  {
+   "name": "Nynäshamn",
+   "lat": 58.9,
+   "lon": 17.95,
+   "area": "Sörmland Coast"
+  },
+  {
+   "name": "Trosa",
+   "lat": 58.895,
+   "lon": 17.55,
+   "area": "Sörmland Coast"
+  },
+  {
+   "name": "Nyköping",
+   "lat": 58.755,
+   "lon": 17.01,
+   "area": "Sörmland Coast"
+  },
+  {
+   "name": "Norrköping",
+   "lat": 58.59,
+   "lon": 16.19,
+   "area": "Östergötland Coast"
+  },
+  {
+   "name": "Söderköping",
+   "lat": 58.48,
+   "lon": 16.32,
+   "area": "Östergötland Coast"
+  },
+  {
+   "name": "Valdemarsvik",
+   "lat": 58.2,
+   "lon": 16.6,
+   "area": "Östergötland Coast"
+  },
+  {
+   "name": "Västervik",
+   "lat": 57.76,
+   "lon": 16.64,
+   "area": "Småland Coast"
+  },
+  {
+   "name": "Oskarshamn",
+   "lat": 57.265,
+   "lon": 16.45,
+   "area": "Småland Coast"
+  },
+  {
+   "name": "Kalmar",
+   "lat": 56.66,
+   "lon": 16.36,
+   "area": "Småland Coast",
+   "margin_deg": 0.12
+  },
+  {
+   "name": "Karlskrona",
+   "lat": 56.16,
+   "lon": 15.59,
+   "area": "Blekinge"
+  },
+  {
+   "name": "Ronneby",
+   "lat": 56.21,
+   "lon": 15.28,
+   "area": "Blekinge"
+  },
+  {
+   "name": "Karlshamn",
+   "lat": 56.17,
+   "lon": 14.86,
+   "area": "Blekinge"
+  },
+  {
+   "name": "Sölvesborg",
+   "lat": 56.05,
+   "lon": 14.58,
+   "area": "Blekinge"
+  },
+  {
+   "name": "Åhus",
+   "lat": 55.925,
+   "lon": 14.31,
+   "area": "Skåne"
+  },
+  {
+   "name": "Simrishamn",
+   "lat": 55.555,
+   "lon": 14.35,
+   "area": "Skåne"
+  },
+  {
+   "name": "Kåseberga",
+   "lat": 55.385,
+   "lon": 14.06,
+   "area": "Skåne"
+  },
+  {
+   "name": "Ystad",
+   "lat": 55.43,
+   "lon": 13.82,
+   "area": "Skåne"
+  },
+  {
+   "name": "Trelleborg",
+   "lat": 55.375,
+   "lon": 13.16,
+   "area": "Skåne"
+  },
+  {
+   "name": "Malmö",
+   "lat": 55.6,
+   "lon": 13.0,
+   "area": "Öresund Coast",
+   "margin_deg": 0.12
+  },
+  {
+   "name": "Landskrona",
+   "lat": 55.87,
+   "lon": 12.83,
+   "area": "Öresund Coast"
+  },
+  {
+   "name": "Helsingborg",
+   "lat": 56.045,
+   "lon": 12.69,
+   "area": "Öresund Coast",
+   "margin_deg": 0.12
+  },
+  {
+   "name": "Höganäs",
+   "lat": 56.2,
+   "lon": 12.56,
+   "area": "Öresund Coast"
+  },
+  {
+   "name": "Ängelholm",
+   "lat": 56.24,
+   "lon": 12.86,
+   "area": "Halland Coast"
+  },
+  {
+   "name": "Båstad",
+   "lat": 56.43,
+   "lon": 12.85,
+   "area": "Halland Coast"
+  },
+  {
+   "name": "Halmstad",
+   "lat": 56.67,
+   "lon": 12.86,
+   "area": "Halland Coast"
+  },
+  {
+   "name": "Falkenberg",
+   "lat": 56.905,
+   "lon": 12.49,
+   "area": "Halland Coast"
+  },
+  {
+   "name": "Varberg",
+   "lat": 57.105,
+   "lon": 12.25,
+   "area": "Halland Coast"
+  },
+  {
+   "name": "Kungsbacka",
+   "lat": 57.49,
+   "lon": 12.07,
+   "area": "Halland Coast"
+  },
+  {
+   "name": "Gothenburg",
+   "lat": 57.7,
+   "lon": 11.97,
+   "area": "Bohuslän",
+   "margin_deg": 0.12
+  },
+  {
+   "name": "Kungälv",
+   "lat": 57.87,
+   "lon": 11.98,
+   "area": "Bohuslän"
+  },
+  {
+   "name": "Stenungsund",
+   "lat": 58.07,
+   "lon": 11.82,
+   "area": "Bohuslän"
+  },
+  {
+   "name": "Uddevalla",
+   "lat": 58.35,
+   "lon": 11.94,
+   "area": "Bohuslän"
+  },
+  {
+   "name": "Fjällbacka",
+   "lat": 58.6,
+   "lon": 11.29,
+   "area": "Bohuslän"
+  },
+  {
+   "name": "Grebbestad",
+   "lat": 58.69,
+   "lon": 11.26,
+   "area": "Bohuslän"
+  },
+  {
+   "name": "Strömstad",
+   "lat": 58.94,
+   "lon": 11.17,
+   "area": "Bohuslän",
+   "margin_deg": 0.2
+  },
+  {
+   "name": "Halden",
+   "lat": 59.12,
+   "lon": 11.39,
+   "area": "Bohuslän",
+   "margin_deg": 0.2
+  }
+ ]
+}

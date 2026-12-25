@@ -1,0 +1,118 @@
+{
+ "id": "estonia",
+ "name": "Estonia: Ainaži to Narva-Jõesuu",
+ "country": "EE",
+ "country_name": "Estonia",
+ "pbf_url": "https://download.geofabrik.de/europe/estonia-latest.osm.pbf",
+ "extra_pbf_urls": [
+  "https://download.geofabrik.de/europe/latvia-latest.osm.pbf"
+ ],
+ "projected_crs": "EPSG:3301",
+ "default_margin_deg": 0.2,
+ "day_ride_hours": 5,
+ "extreme_points": false,
+ "notes": "Estonia's mainland coast, from the last Latvian town at Ainaži through Pärnu, round Matsalu Bay to Haapsalu, along the north coast through Tallinn and Lahemaa to Narva-Jõesuu at the Russian border, which this route does not cross. Saaremaa, Muhu and Hiiumaa are islands reached by ferry and are left out; no extreme points are marked, because the windows cut those islands open.",
+ "anchors": [
+  {
+   "name": "Ainaži",
+   "lat": 57.865,
+   "lon": 24.36,
+   "area": "Pärnu Bay",
+   "margin_deg": 0.2
+  },
+  {
+   "name": "Ikla",
+   "lat": 57.89,
+   "lon": 24.37,
+   "area": "Pärnu Bay",
+   "margin_deg": 0.2
+  },
+  {
+   "name": "Häädemeeste",
+   "lat": 58.08,
+   "lon": 24.5,
+   "area": "Pärnu Bay"
+  },
+  {
+   "name": "Pärnu",
+   "lat": 58.385,
+   "lon": 24.5,
+   "area": "Pärnu Bay",
+   "margin_deg": 0.12
+  },
+  {
+   "name": "Tõstamaa",
+   "lat": 58.33,
+   "lon": 23.98,
+   "area": "West Estonia"
+  },
+  {
+   "name": "Virtsu",
+   "lat": 58.575,
+   "lon": 23.51,
+   "area": "West Estonia"
+  },
+  {
+   "name": "Lihula",
+   "lat": 58.68,
+   "lon": 23.83,
+   "area": "West Estonia"
+  },
+  {
+   "name": "Haapsalu",
+   "lat": 58.94,
+   "lon": 23.54,
+   "area": "West Estonia"
+  },
+  {
+   "name": "Nõva",
+   "lat": 59.23,
+   "lon": 23.69,
+   "area": "North-West Estonia"
+  },
+  {
+   "name": "Paldiski",
+   "lat": 59.355,
+   "lon": 24.05,
+   "area": "North-West Estonia"
+  },
+  {
+   "name": "Tallinn",
+   "lat": 59.44,
+   "lon": 24.75,
+   "area": "Lahemaa Coast",
+   "margin_deg": 0.12
+  },
+  {
+   "name": "Loksa",
+   "lat": 59.58,
+   "lon": 25.71,
+   "area": "Lahemaa Coast"
+  },
+  {
+   "name": "Võsu",
+   "lat": 59.58,
+   "lon": 25.96,
+   "area": "Lahemaa Coast"
+  },
+  {
+   "name": "Kunda",
+   "lat": 59.52,
+   "lon": 26.53,
+   "area": "Ida-Viru Coast"
+  },
+  {
+   "name": "Toila",
+   "lat": 59.42,
+   "lon": 27.51,
+   "area": "Ida-Viru Coast"
+  },
+  {
+   "name": "Narva-Jõesuu",
+   "lat": 59.46,
+   "lon": 28.04,
+   "area": "Ida-Viru Coast",
+   "margin_deg": 0.15
+  }
+ ]
+}

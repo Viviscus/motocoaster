@@ -1,0 +1,193 @@
+{
+ "id": "finland",
+ "name": "Finland: Vaalimaa to Haparanda",
+ "country": "FI",
+ "country_name": "Finland",
+ "pbf_url": "https://download.geofabrik.de/europe/finland-latest.osm.pbf",
+ "extra_pbf_urls": [
+  "https://download.geofabrik.de/europe/sweden-latest.osm.pbf"
+ ],
+ "projected_crs": "EPSG:3067",
+ "default_margin_deg": 0.2,
+ "day_ride_hours": 5,
+ "extreme_directions": [
+  "southern"
+ ],
+ "notes": "Finland's mainland coast, from Vaalimaa at the Russian border along the Gulf of Finland through Helsinki past Hanko (the southernmost point, ridden out and back), through Turku and up the Gulf of Bothnia through Vaasa and Oulu to the first Swedish town at Haparanda. The archipelagos are left out: many of their islands are reached by ferry or are dead ends. Each anchor's area names the stretch of coast from it to the next.",
+ "anchors": [
+  {
+   "name": "Vaalimaa",
+   "lat": 60.57,
+   "lon": 27.85,
+   "area": "Kymenlaakso Coast"
+  },
+  {
+   "name": "Hamina",
+   "lat": 60.57,
+   "lon": 27.2,
+   "area": "Kymenlaakso Coast"
+  },
+  {
+   "name": "Kotka",
+   "lat": 60.47,
+   "lon": 26.95,
+   "area": "Kymenlaakso Coast"
+  },
+  {
+   "name": "Loviisa",
+   "lat": 60.46,
+   "lon": 26.23,
+   "area": "Uusimaa Coast"
+  },
+  {
+   "name": "Porvoo",
+   "lat": 60.39,
+   "lon": 25.66,
+   "area": "Uusimaa Coast"
+  },
+  {
+   "name": "Helsinki",
+   "lat": 60.17,
+   "lon": 24.94,
+   "area": "Uusimaa Coast",
+   "margin_deg": 0.12
+  },
+  {
+   "name": "Kirkkonummi",
+   "lat": 60.12,
+   "lon": 24.44,
+   "area": "West Uusimaa"
+  },
+  {
+   "name": "Inkoo",
+   "lat": 60.045,
+   "lon": 24.0,
+   "area": "West Uusimaa"
+  },
+  {
+   "name": "Ekenäs",
+   "lat": 59.975,
+   "lon": 23.43,
+   "area": "West Uusimaa"
+  },
+  {
+   "name": "Salo",
+   "lat": 60.385,
+   "lon": 23.13,
+   "area": "South-West Finland"
+  },
+  {
+   "name": "Turku",
+   "lat": 60.45,
+   "lon": 22.27,
+   "area": "South-West Finland",
+   "margin_deg": 0.12
+  },
+  {
+   "name": "Naantali",
+   "lat": 60.47,
+   "lon": 22.03,
+   "area": "South-West Finland"
+  },
+  {
+   "name": "Uusikaupunki",
+   "lat": 60.8,
+   "lon": 21.41,
+   "area": "Satakunta Coast"
+  },
+  {
+   "name": "Rauma",
+   "lat": 61.13,
+   "lon": 21.51,
+   "area": "Satakunta Coast"
+  },
+  {
+   "name": "Pori",
+   "lat": 61.48,
+   "lon": 21.8,
+   "area": "Satakunta Coast"
+  },
+  {
+   "name": "Kristinestad",
+   "lat": 62.27,
+   "lon": 21.38,
+   "area": "Ostrobothnia Coast"
+  },
+  {
+   "name": "Kaskinen",
+   "lat": 62.385,
+   "lon": 21.22,
+   "area": "Ostrobothnia Coast"
+  },
+  {
+   "name": "Vaasa",
+   "lat": 63.1,
+   "lon": 21.62,
+   "area": "Ostrobothnia Coast",
+   "margin_deg": 0.12
+  },
+  {
+   "name": "Nykarleby",
+   "lat": 63.52,
+   "lon": 22.53,
+   "area": "Ostrobothnia Coast"
+  },
+  {
+   "name": "Jakobstad",
+   "lat": 63.67,
+   "lon": 22.7,
+   "area": "Ostrobothnia Coast"
+  },
+  {
+   "name": "Kokkola",
+   "lat": 63.84,
+   "lon": 23.13,
+   "area": "North Ostrobothnia"
+  },
+  {
+   "name": "Kalajoki",
+   "lat": 64.26,
+   "lon": 23.95,
+   "area": "North Ostrobothnia"
+  },
+  {
+   "name": "Raahe",
+   "lat": 64.68,
+   "lon": 24.48,
+   "area": "North Ostrobothnia"
+  },
+  {
+   "name": "Oulu",
+   "lat": 65.01,
+   "lon": 25.47,
+   "area": "Bothnian Bay",
+   "margin_deg": 0.12
+  },
+  {
+   "name": "Ii",
+   "lat": 65.32,
+   "lon": 25.37,
+   "area": "Bothnian Bay"
+  },
+  {
+   "name": "Kemi",
+   "lat": 65.74,
+   "lon": 24.56,
+   "area": "Bothnian Bay"
+  },
+  {
+   "name": "Tornio",
+   "lat": 65.85,
+   "lon": 24.15,
+   "area": "Bothnian Bay",
+   "margin_deg": 0.2
+  },
+  {
+   "name": "Haparanda",
+   "lat": 65.835,
+   "lon": 24.135,
+   "area": "Bothnian Bay",
+   "margin_deg": 0.2
+  }
+ ]
+}

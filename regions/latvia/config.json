@@ -1,0 +1,127 @@
+{
+ "id": "latvia",
+ "name": "Latvia: Šventoji to Ikla",
+ "country": "LV",
+ "country_name": "Latvia",
+ "pbf_url": "https://download.geofabrik.de/europe/latvia-latest.osm.pbf",
+ "extra_pbf_urls": [
+  "https://download.geofabrik.de/europe/lithuania-latest.osm.pbf",
+  "https://download.geofabrik.de/europe/estonia-latest.osm.pbf"
+ ],
+ "projected_crs": "EPSG:3059",
+ "default_margin_deg": 0.2,
+ "day_ride_hours": 5,
+ "extreme_points": false,
+ "notes": "Latvia's coast, from the last Lithuanian town at Šventoji up the Baltic coast through Liepāja and Ventspils, round Cape Kolka and along the Gulf of Riga through Jūrmala and Riga to the first Estonian town at Ikla.",
+ "anchors": [
+  {
+   "name": "Šventoji",
+   "lat": 56.03,
+   "lon": 21.08,
+   "area": "Kurzeme Coast",
+   "margin_deg": 0.2
+  },
+  {
+   "name": "Rucava",
+   "lat": 56.16,
+   "lon": 21.17,
+   "area": "Kurzeme Coast",
+   "margin_deg": 0.2
+  },
+  {
+   "name": "Nida",
+   "lat": 56.12,
+   "lon": 21.07,
+   "area": "Kurzeme Coast"
+  },
+  {
+   "name": "Liepāja",
+   "lat": 56.51,
+   "lon": 21.01,
+   "area": "Kurzeme Coast",
+   "margin_deg": 0.12
+  },
+  {
+   "name": "Pāvilosta",
+   "lat": 56.89,
+   "lon": 21.18,
+   "area": "Kurzeme Coast"
+  },
+  {
+   "name": "Jūrkalne",
+   "lat": 57.0,
+   "lon": 21.38,
+   "area": "Kurzeme Coast"
+  },
+  {
+   "name": "Ventspils",
+   "lat": 57.39,
+   "lon": 21.56,
+   "area": "Slītere and Cape Kolka",
+   "margin_deg": 0.12
+  },
+  {
+   "name": "Kolka",
+   "lat": 57.75,
+   "lon": 22.59,
+   "area": "Slītere and Cape Kolka"
+  },
+  {
+   "name": "Roja",
+   "lat": 57.5,
+   "lon": 22.8,
+   "area": "Gulf of Riga"
+  },
+  {
+   "name": "Mērsrags",
+   "lat": 57.33,
+   "lon": 23.12,
+   "area": "Gulf of Riga"
+  },
+  {
+   "name": "Engure",
+   "lat": 57.16,
+   "lon": 23.22,
+   "area": "Gulf of Riga"
+  },
+  {
+   "name": "Jūrmala",
+   "lat": 56.97,
+   "lon": 23.77,
+   "area": "Gulf of Riga"
+  },
+  {
+   "name": "Riga",
+   "lat": 56.95,
+   "lon": 24.11,
+   "area": "Vidzeme Coast",
+   "margin_deg": 0.12
+  },
+  {
+   "name": "Saulkrasti",
+   "lat": 57.26,
+   "lon": 24.41,
+   "area": "Vidzeme Coast"
+  },
+  {
+   "name": "Salacgrīva",
+   "lat": 57.75,
+   "lon": 24.36,
+   "area": "Vidzeme Coast"
+  },
+  {
+   "name": "Ainaži",
+   "lat": 57.865,
+   "lon": 24.36,
+   "area": "Vidzeme Coast",
+   "margin_deg": 0.2
+  },
+  {
+   "name": "Ikla",
+   "lat": 57.89,
+   "lon": 24.37,
+   "area": "Vidzeme Coast",
+   "margin_deg": 0.2
+  }
+ ]
+}

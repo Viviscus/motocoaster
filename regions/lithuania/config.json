@@ -1,0 +1,56 @@
+{
+ "id": "lithuania",
+ "name": "Lithuania: Kintai to Rucava",
+ "country": "LT",
+ "country_name": "Lithuania",
+ "pbf_url": "https://download.geofabrik.de/europe/lithuania-latest.osm.pbf",
+ "extra_pbf_urls": [
+  "https://download.geofabrik.de/europe/latvia-latest.osm.pbf"
+ ],
+ "projected_crs": "EPSG:3346",
+ "default_margin_deg": 0.2,
+ "day_ride_hours": 5,
+ "extreme_points": false,
+ "notes": "Lithuania's coast, from the Curonian Lagoon at Kintai (the coast further south belongs to Russia's Kaliningrad region, which this route does not enter) through Klaipėda and Palanga to the first Latvian town at Rucava. The Curonian Spit is reached only by ferry and is a dead end, so it is left out.",
+ "anchors": [
+  {
+   "name": "Kintai",
+   "lat": 55.42,
+   "lon": 21.27,
+   "area": "Curonian Lagoon"
+  },
+  {
+   "name": "Dreverna",
+   "lat": 55.52,
+   "lon": 21.24,
+   "area": "Curonian Lagoon"
+  },
+  {
+   "name": "Klaipėda",
+   "lat": 55.71,
+   "lon": 21.13,
+   "area": "Lithuanian Seaside",
+   "margin_deg": 0.12
+  },
+  {
+   "name": "Palanga",
+   "lat": 55.92,
+   "lon": 21.07,
+   "area": "Lithuanian Seaside"
+  },
+  {
+   "name": "Šventoji",
+   "lat": 56.03,
+   "lon": 21.08,
+   "area": "Lithuanian Seaside",
+   "margin_deg": 0.2
+  },
+  {
+   "name": "Rucava",
+   "lat": 56.16,
+   "lon": 21.17,
+   "area": "Lithuanian Seaside",
+   "margin_deg": 0.2
+  }
+ ]
+}

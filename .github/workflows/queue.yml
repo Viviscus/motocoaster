@@ -13,6 +13,9 @@ on:
       publish:
         description: "Publish the results (true/false)"
         default: "true"
+      delay_minutes:
+        description: "Minutes to wait before the first start"
+        default: "0"
 permissions:
   actions: write
   contents: read
@@ -27,7 +30,9 @@ jobs:
           REGIONS: ${{ inputs.regions }}
           GAP: ${{ inputs.gap_minutes }}
           PUBLISH: ${{ inputs.publish }}
+          DELAY: ${{ inputs.delay_minutes }}
         run: |
+          sleep $((DELAY * 60))
           first=1
           for r in $REGIONS; do
             [ $first = 1 ] || sleep $((GAP * 60))
