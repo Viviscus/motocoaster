@@ -1065,17 +1065,25 @@ def main():
                     return True
                 except nx.NetworkXNoPath:
                     return False
+            if not reachable(z) and "unverified" not in spec["allowed"]:
+                # the only road on is one the map does not confirm as open to traffic (Grense Jakobselv,
+                # some Norwegian fjord roads): use it there, rather than a ferry
+                trial = dict(spec, allowed=spec["allowed"] | {"unverified"})
+                w0 = edge_cost(trial, set())
+                if reachable(z):
+                    print(f"  {variant}: only unconfirmed roads lead on: uses them on this stretch", flush=True)
+                    spec = trial
+                else:
+                    w0 = edge_cost(spec, set())
             if not spec["ferry"] and not reachable(z):
                 # no road round within this stretch's map area (a fjord whose road round lies further inland):
                 # this version takes the ferry here, and says so
                 print(f"  {variant}: no road round within reach: takes the ferry on this stretch", flush=True)
                 spec = dict(spec, ferry=True)
                 w0 = edge_cost(spec, set())
-            if not reachable(z) and "unverified" not in spec["allowed"]:
-                # the only road there is one the map does not confirm as open to traffic (Grense Jakobselv)
-                print(f"  {variant}: only unconfirmed roads lead on: uses them on this stretch", flush=True)
-                spec = dict(spec, allowed=spec["allowed"] | {"unverified"})
-                w0 = edge_cost(spec, set())
+                if not reachable(z):
+                    spec = dict(spec, allowed=spec["allowed"] | {"unverified"})
+                    w0 = edge_cost(spec, set())
             for n, w in via_nodes:
                 if not reachable(n):
                     print(f"  {variant}: skipped waypoint {w['name']}: no road to it in this variant", flush=True)

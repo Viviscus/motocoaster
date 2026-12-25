@@ -17,9 +17,15 @@
    70.85,
    26.5,
    71.25
+  ],
+  [
+   24.3,
+   70.9,
+   24.8,
+   71.06
   ]
  ],
- "notes": "Norway's coast, last stretch: from Alta to the North Cape (on Magerøya, through the North Cape tunnel, ridden out and back as Europe's best-known northern point), round the Porsangerfjord, over the Nordkinn and Varanger peninsulas to Kirkenes and Grense Jakobselv at the Russian border, which this route does not cross. Mainland Norway's northernmost point you can ride to is marked; Magerøya is an island and is excluded from that search. Where a fjord has no bridge near the sea, the version without ferries rides round it, often far inland; the window reaches the roads round the fjord through window_include. Windows are wider here (0.4°) than elsewhere: roads are few, and the way between two coastal towns often swings far inland.",
+ "notes": "Norway's coast, last stretch: from Alta to the North Cape (on Magerøya, through the North Cape tunnel, ridden out and back as Europe's best-known northern point), round the Porsangerfjord, over the Nordkinn and Varanger peninsulas to Kirkenes and Grense Jakobselv at the Russian border, which this route does not cross. Mainland Norway's northernmost point you can ride to is marked; Magerøya is an island and is excluded from that search. Where a fjord has no bridge near the sea, the version without ferries rides round it, often far inland; the window reaches the roads round the fjord through window_include. Windows are wider here (0.4°) than elsewhere: roads are few, and the way between two coastal towns often swings far inland. The window from Børselv reaches the Nordkinn peninsula (Slettnes, mainland Norway's northernmost point with a road); Havøya, an island on a bridge, is excluded from that search.",
  "anchors": [
   {
    "name": "Alta",
@@ -57,7 +63,13 @@
    "name": "Børselv",
    "lat": 70.31,
    "lon": 25.55,
-   "area": "Porsanger"
+   "area": "Porsanger",
+   "window_include": [
+    {
+     "lat": 71.09,
+     "lon": 28.22
+    }
+   ]
   },
   {
    "name": "Ifjord",
