@@ -1,0 +1,44 @@
+== window 15: Buggerru to Oristano
+  [   0.0 s] loaded 56248 ways
+  162 km² of estuaries and tidal water count as sea
+  [   1.6 s] shoreline
+  ferry Carloforte - Portovesme: motor vehicles, 13 boarding points
+  [  13.4 s] graph 446225 nodes, 892025 edges
+  [  16.7 s] 105 possible stops
+  [  20.0 s] route standard
+standard                 84.6 km   1.3 h  coverage 500m 6%  1km 7%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  30.5 s] route coastal_paved_land
+coastal_paved_land      111.8 km   2.1 h  coverage 500m 17%  1km 24%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  34.0 s] route coastal_paved_ferry
+coastal_paved_ferry     111.8 km   2.1 h  coverage 500m 17%  1km 24%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  39.9 s] route coastal_gravel_land
+coastal_gravel_land      98.1 km   1.9 h  coverage 500m 19%  1km 27%  unpaved 5.9 km  ferries 0  unverified 0.0 km
+  [  45.2 s] route coastal_gravel_ferry
+coastal_gravel_ferry     98.1 km   1.9 h  coverage 500m 19%  1km 27%  unpaved 5.9 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  48.6 s] route exploration
+exploration             102.5 km   5.9 h  coverage 500m 30%  1km 44%  unpaved 49.3 km  ferries 0  unverified 39.7 km
+ok: window 15
+	Command being timed: "python engine/build_region.py window regions/sardinia/config.json work/sardinia 15"
+	User time (seconds): 49.42
+	System time (seconds): 1.79
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:51.22
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2408728
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 951940
+	Voluntary context switches: 452
+	Involuntary context switches: 481
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 5080
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
