@@ -1,0 +1,46 @@
+== window 00: Nyborg to Kerteminde
+  [   0.0 s] loaded 31366 ways
+  16 km² of estuaries and tidal water count as sea
+  259 km² of water behind road bridges does not count as sea
+  [   2.4 s] shoreline
+  ferry Kiel (D) – Oslo (N): motor vehicles, 0 boarding points
+  ferry Kiel (D) – Göteborg (S): motor vehicles, 0 boarding points
+  [   5.0 s] graph 78230 nodes, 155689 edges
+  [   6.3 s] 57 possible stops
+  [   7.0 s] route standard
+standard                 19.8 km   0.3 h  coverage 500m 34%  1km 45%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   9.1 s] route coastal_paved_land
+coastal_paved_land       25.8 km   0.5 h  coverage 500m 71%  1km 97%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   9.7 s] route coastal_paved_ferry
+coastal_paved_ferry      25.8 km   0.5 h  coverage 500m 71%  1km 97%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  10.3 s] route coastal_gravel_land
+coastal_gravel_land      25.8 km   0.5 h  coverage 500m 71%  1km 97%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  10.9 s] route coastal_gravel_ferry
+coastal_gravel_ferry     25.8 km   0.5 h  coverage 500m 71%  1km 97%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  11.4 s] route exploration
+exploration              25.8 km   0.5 h  coverage 500m 71%  1km 97%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 00
+	Command being timed: "python engine/build_region.py window regions/funen/config.json work/funen 00"
+	User time (seconds): 13.08
+	System time (seconds): 0.36
+	Percent of CPU this job got: 107%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:12.56
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 451224
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 121506
+	Voluntary context switches: 100
+	Involuntary context switches: 191
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2112
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
