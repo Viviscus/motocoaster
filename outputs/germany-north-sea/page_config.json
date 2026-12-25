@@ -1,0 +1,25 @@
+{
+ "id": "germany-north-sea",
+ "name": "Germany North Sea coast: Nieuweschans to Højer",
+ "start": {
+  "name": "Nieuweschans",
+  "lat": 53.185,
+  "lon": 7.205,
+  "area": "Ems and Dollart",
+  "margin_deg": 0.2
+ },
+ "end": {
+  "name": "Højer",
+  "lat": 54.96,
+  "lon": 8.71,
+  "area": "North Frisia",
+  "margin_deg": 0.2
+ },
+ "projected_crs": "EPSG:25832",
+ "bbox": {
+  "south": 52.785000000000004,
+  "north": 55.36,
+  "west": 6.5,
+  "east": 9.74
+ }
+}

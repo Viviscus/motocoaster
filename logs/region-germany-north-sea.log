@@ -1,0 +1,1490 @@
+##### work/germany-north-sea/00/out/log.txt
+  [   0.6 s] shoreline
+  ferry Pünte (self service ferry): not for motor vehicles
+  ferry Leher Pünte: not for motor vehicles
+  ferry 115781880: not for motor vehicles
+  ferry Pontje van Aart: not for motor vehicles
+  ferry Emden-Borkum: not for motor vehicles
+  ferry Fähre Ditzum–Petkum: not for motor vehicles
+  ferry Fähre Ditzum–Petkum: motor vehicles, 3 boarding points
+  ferry 496494364: not for motor vehicles
+  ferry 497214441: not for motor vehicles
+  ferry Fähre Ditzum–Petkum: motor vehicles, 24 boarding points
+  ferry 613537154: not for motor vehicles
+  ferry 631364246: not for motor vehicles
+  ferry 631369590: not for motor vehicles
+  ferry 640417643: not for motor vehicles
+  ferry Emden-Borkum: motor vehicles, 12 boarding points
+  ferry Fähre Ditzum–Petkum: motor vehicles, 2 boarding points
+  ferry Fähre Ditzum–Petkum: motor vehicles, 14 boarding points
+  ferry Fähre Ditzum–Petkum: motor vehicles, 2 boarding points
+  ferry 1331890996: not for motor vehicles
+  ferry Kurbelfähre Fehntjer Tief: not for motor vehicles
+  [   3.9 s] graph 127794 nodes, 252763 edges
+  [   6.2 s] 93 possible stops
+  [   6.8 s] route standard
+standard                  5.4 km   0.1 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   9.5 s] route coastal_paved_land
+coastal_paved_land        5.4 km   0.1 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  10.2 s] route coastal_paved_ferry
+coastal_paved_ferry       5.4 km   0.1 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  10.9 s] route coastal_gravel_land
+coastal_gravel_land       5.4 km   0.1 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  11.5 s] route coastal_gravel_ferry
+coastal_gravel_ferry      5.4 km   0.1 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  12.1 s] route exploration
+exploration               5.4 km   0.1 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 00
+	Command being timed: "python engine/build_region.py window regions/germany-north-sea/config.json work/germany-north-sea 00"
+	User time (seconds): 13.77
+	System time (seconds): 0.44
+	Percent of CPU this job got: 105%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:13.51
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 710452
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 193392
+	Voluntary context switches: 102
+	Involuntary context switches: 168
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 1800
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/germany-north-sea/01/out/log.txt
+  ferry 115781880: not for motor vehicles
+  ferry Pontje van Aart: not for motor vehicles
+  ferry Kurbelfähre (crank ferry) "Pünte" Heikeschloot: not for motor vehicles
+  ferry Emden-Borkum: not for motor vehicles
+  ferry Fähre Ditzum–Petkum: not for motor vehicles
+  ferry Fähre Ditzum–Petkum: motor vehicles, 3 boarding points
+  ferry 496494364: not for motor vehicles
+  ferry 497214441: not for motor vehicles
+  ferry Fähre Ditzum–Petkum: motor vehicles, 24 boarding points
+  ferry 613537154: not for motor vehicles
+  ferry 631364246: not for motor vehicles
+  ferry 631369590: not for motor vehicles
+  ferry 640417643: not for motor vehicles
+  ferry Emden-Borkum: motor vehicles, 12 boarding points
+  ferry Fähre Ditzum–Petkum: motor vehicles, 2 boarding points
+  ferry Fähre Ditzum–Petkum: motor vehicles, 14 boarding points
+  ferry Fähre Ditzum–Petkum: motor vehicles, 2 boarding points
+  ferry 1331890996: not for motor vehicles
+  ferry Kurbelfähre Fehntjer Tief: not for motor vehicles
+  [   8.5 s] graph 244188 nodes, 489276 edges
+  [  14.5 s] 200 possible stops
+  [  16.9 s] route standard
+standard                 48.7 km   0.5 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [ 225.5 s] route coastal_paved_land
+coastal_paved_land       45.9 km   0.8 h  coverage 500m 12%  1km 31%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: rode the main road instead of town streets in 1 places
+  [ 227.9 s] route coastal_paved_ferry
+coastal_paved_ferry      40.8 km   1.4 h  coverage 500m 27%  1km 74%  unpaved 0.0 km  ferries 1  unverified 0.0 km
+  [ 427.5 s] route coastal_gravel_land
+coastal_gravel_land      45.9 km   0.8 h  coverage 500m 12%  1km 31%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: rode the main road instead of town streets in 1 places
+  [ 429.7 s] route coastal_gravel_ferry
+coastal_gravel_ferry     40.8 km   1.4 h  coverage 500m 27%  1km 74%  unpaved 0.0 km  ferries 1  unverified 0.0 km
+  [ 432.4 s] route exploration
+exploration              47.2 km   1.4 h  coverage 500m 16%  1km 36%  unpaved 4.0 km  ferries 0  unverified 8.1 km
+ok: window 01
+	Command being timed: "python engine/build_region.py window regions/germany-north-sea/config.json work/germany-north-sea 01"
+	User time (seconds): 432.49
+	System time (seconds): 2.99
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 7:15.11
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2255344
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 1413539
+	Voluntary context switches: 634
+	Involuntary context switches: 2911
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 4224
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/germany-north-sea/02/out/log.txt
+  ferry 1152677688: not for motor vehicles
+  ferry 1152681824: motor vehicles, 22 boarding points
+  ferry 1152687528: not for motor vehicles
+  ferry 1155420329: motor vehicles, 22 boarding points
+  ferry 1155423873: not for motor vehicles
+  ferry 1275280293: not for motor vehicles
+  ferry 1275291931: not for motor vehicles
+  ferry Juister Fahrwasser: not for motor vehicles
+  ferry Schnellfähre (bei Hochwasser): not for motor vehicles
+  ferry 1275502426: not for motor vehicles
+  ferry Schnellfähre (bei Hochwasser): not for motor vehicles
+  ferry Memmert Wattfahrwasser: not for motor vehicles
+  ferry 1275502429: motor vehicles, 24 boarding points
+  ferry Memmertbalje: not for motor vehicles
+  ferry Juister Balje: not for motor vehicles
+  ferry Memmert Wattfahrwasser: not for motor vehicles
+  ferry Fähre Ditzum–Petkum: motor vehicles, 14 boarding points
+  ferry Fähre Ditzum–Petkum: motor vehicles, 2 boarding points
+  ferry 1291359863: motor vehicles, 24 boarding points
+  ferry 1331890996: not for motor vehicles
+  ferry Kurbelfähre Fehntjer Tief: not for motor vehicles
+  [   4.6 s] graph 128498 nodes, 256361 edges
+  [   6.9 s] 109 possible stops
+  [   7.8 s] route standard
+standard                 20.5 km   0.4 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  14.4 s] route coastal_paved_land
+coastal_paved_land       40.1 km   1.0 h  coverage 500m 15%  1km 23%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  17.4 s] route coastal_paved_ferry
+coastal_paved_ferry      40.1 km   1.0 h  coverage 500m 15%  1km 23%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  20.4 s] route coastal_gravel_land
+coastal_gravel_land      40.1 km   1.0 h  coverage 500m 15%  1km 23%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  23.4 s] route coastal_gravel_ferry
+coastal_gravel_ferry     40.1 km   1.0 h  coverage 500m 15%  1km 23%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  24.5 s] route exploration
+exploration              43.8 km   2.0 h  coverage 500m 64%  1km 71%  unpaved 4.2 km  ferries 0  unverified 17.1 km
+ok: window 02
+	Command being timed: "python engine/build_region.py window regions/germany-north-sea/config.json work/germany-north-sea 02"
+	User time (seconds): 25.85
+	System time (seconds): 0.31
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:25.74
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 798532
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 228355
+	Voluntary context switches: 82
+	Involuntary context switches: 332
+	Swaps: 0
+	File system inputs: 3328
+	File system outputs: 2968
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/germany-north-sea/03/out/log.txt
+  ferry 1152677687: motor vehicles, 13 boarding points
+  ferry 1152677688: not for motor vehicles
+  ferry 1152681824: motor vehicles, 22 boarding points
+  ferry 1152687528: not for motor vehicles
+  ferry 1155420329: motor vehicles, 22 boarding points
+  ferry 1155423873: not for motor vehicles
+  ferry 1275280293: not for motor vehicles
+  ferry 1275291931: not for motor vehicles
+  ferry Juister Fahrwasser: not for motor vehicles
+  ferry Schnellfähre (bei Hochwasser): not for motor vehicles
+  ferry 1275502426: not for motor vehicles
+  ferry Schnellfähre (bei Hochwasser): not for motor vehicles
+  ferry Memmert Wattfahrwasser: not for motor vehicles
+  ferry 1275502429: motor vehicles, 24 boarding points
+  ferry Memmertbalje: not for motor vehicles
+  ferry Juister Balje: not for motor vehicles
+  ferry Memmert Wattfahrwasser: not for motor vehicles
+  ferry Fähre Ditzum–Petkum: motor vehicles, 14 boarding points
+  ferry Fähre Ditzum–Petkum: motor vehicles, 2 boarding points
+  ferry 1291359863: motor vehicles, 24 boarding points
+  ferry Kurbelfähre Fehntjer Tief: not for motor vehicles
+  [   4.3 s] graph 101425 nodes, 203581 edges
+  [   6.6 s] 82 possible stops
+  [   7.3 s] route standard
+standard                 16.4 km   0.3 h  coverage 500m 32%  1km 39%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  11.1 s] route coastal_paved_land
+coastal_paved_land       25.1 km   0.5 h  coverage 500m 92%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  11.9 s] route coastal_paved_ferry
+coastal_paved_ferry      25.1 km   0.5 h  coverage 500m 92%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  12.6 s] route coastal_gravel_land
+coastal_gravel_land      25.1 km   0.5 h  coverage 500m 92%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  13.3 s] route coastal_gravel_ferry
+coastal_gravel_ferry     25.1 km   0.5 h  coverage 500m 92%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  13.8 s] route exploration
+exploration              25.1 km   0.5 h  coverage 500m 92%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 03
+	Command being timed: "python engine/build_region.py window regions/germany-north-sea/config.json work/germany-north-sea 03"
+	User time (seconds): 15.62
+	System time (seconds): 0.42
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:15.93
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 595268
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 159963
+	Voluntary context switches: 108
+	Involuntary context switches: 344
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2160
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/germany-north-sea/04/out/log.txt
+  ferry 496353297: motor vehicles, 1 boarding points
+  ferry 496383415: motor vehicles, 22 boarding points
+  ferry Neuharlingersiel - Spiekeroog: not for motor vehicles
+  ferry 1145579755: motor vehicles, 22 boarding points
+  ferry 1152677687: motor vehicles, 13 boarding points
+  ferry 1152677688: not for motor vehicles
+  ferry 1152681824: motor vehicles, 22 boarding points
+  ferry 1155420329: motor vehicles, 22 boarding points
+  ferry Neuharlingersiel - Spiekeroog: not for motor vehicles
+  ferry Neuharlingersiel - Spiekeroog: not for motor vehicles
+  ferry Neuharlingersiel - Spiekeroog: not for motor vehicles
+  ferry Neuharlingersiel - Spiekeroog: not for motor vehicles
+  ferry 1275280293: not for motor vehicles
+  ferry Juister Fahrwasser: not for motor vehicles
+  ferry Schnellfähre (bei Hochwasser): not for motor vehicles
+  ferry Schnellfähre (bei Hochwasser): not for motor vehicles
+  ferry Memmert Wattfahrwasser: not for motor vehicles
+  ferry 1275502429: motor vehicles, 24 boarding points
+  ferry Memmert Wattfahrwasser: not for motor vehicles
+  ferry 1291359863: motor vehicles, 24 boarding points
+  ferry Wangerooge - Spiekeroog: not for motor vehicles
+  [   4.3 s] graph 132330 nodes, 270171 edges
+  [   7.8 s] 129 possible stops
+  [   9.3 s] route standard
+standard                 33.1 km   0.6 h  coverage 500m 4%  1km 22%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  12.9 s] route coastal_paved_land
+coastal_paved_land       40.6 km   1.1 h  coverage 500m 33%  1km 79%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  14.2 s] route coastal_paved_ferry
+coastal_paved_ferry      40.6 km   1.1 h  coverage 500m 33%  1km 79%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  15.5 s] route coastal_gravel_land
+coastal_gravel_land      41.4 km   1.3 h  coverage 500m 42%  1km 80%  unpaved 1.3 km  ferries 0  unverified 0.0 km
+  [  16.8 s] route coastal_gravel_ferry
+coastal_gravel_ferry     41.4 km   1.3 h  coverage 500m 42%  1km 80%  unpaved 1.3 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  17.6 s] route exploration
+exploration              37.5 km   2.1 h  coverage 500m 85%  1km 100%  unpaved 9.4 km  ferries 0  unverified 12.3 km
+ok: window 04
+	Command being timed: "python engine/build_region.py window regions/germany-north-sea/config.json work/germany-north-sea 04"
+	User time (seconds): 19.50
+	System time (seconds): 0.41
+	Percent of CPU this job got: 104%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:19.05
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 733408
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 203203
+	Voluntary context switches: 97
+	Involuntary context switches: 374
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2656
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/germany-north-sea/05/out/log.txt
+== window 05: Bensersiel to Carolinensiel
+  [   0.0 s] loaded 27501 ways
+  246 km² of estuaries and tidal water count as sea
+  [   0.3 s] shoreline
+  ferry Harlesiel - Wangerooge: not for motor vehicles
+  ferry Bensersiel - Langeoog: not for motor vehicles
+  ferry Wangerooge - Spiekeroog: not for motor vehicles
+  ferry Langeoog - Spiekeroog: not for motor vehicles
+  ferry Neuharlingersiel - Spiekeroog: not for motor vehicles
+  ferry Wilhelmshaven-Hooksiel-Helgoland: not for motor vehicles
+  ferry Neuharlingersiel - Spiekeroog: not for motor vehicles
+  ferry Neuharlingersiel - Spiekeroog: not for motor vehicles
+  ferry Neuharlingersiel - Spiekeroog: not for motor vehicles
+  ferry Neuharlingersiel - Spiekeroog: not for motor vehicles
+  ferry Neuharlingersiel - Spiekeroog: not for motor vehicles
+  ferry Wangerooge - Spiekeroog: not for motor vehicles
+  [   2.8 s] graph 89683 nodes, 181692 edges
+  [   4.4 s] 93 possible stops
+  [   4.9 s] route standard
+standard                 16.5 km   0.3 h  coverage 500m 32%  1km 62%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_land: rode the main road instead of town streets in 1 places
+  [   7.0 s] route coastal_paved_land
+coastal_paved_land       17.1 km   0.3 h  coverage 500m 45%  1km 80%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: rode the main road instead of town streets in 1 places
+  [   7.6 s] route coastal_paved_ferry
+coastal_paved_ferry      17.1 km   0.3 h  coverage 500m 45%  1km 80%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: rode the main road instead of town streets in 1 places
+  [   8.2 s] route coastal_gravel_land
+coastal_gravel_land      17.1 km   0.3 h  coverage 500m 45%  1km 80%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: rode the main road instead of town streets in 1 places
+  [   8.8 s] route coastal_gravel_ferry
+coastal_gravel_ferry     17.1 km   0.3 h  coverage 500m 45%  1km 80%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [   9.3 s] route exploration
+exploration              18.6 km   0.6 h  coverage 500m 63%  1km 88%  unpaved 0.0 km  ferries 0  unverified 1.3 km
+ok: window 05
+	Command being timed: "python engine/build_region.py window regions/germany-north-sea/config.json work/germany-north-sea 05"
+	User time (seconds): 10.92
+	System time (seconds): 0.33
+	Percent of CPU this job got: 108%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:10.40
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 510368
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 135434
+	Voluntary context switches: 96
+	Involuntary context switches: 338
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2168
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/germany-north-sea/06/out/log.txt
+== window 06: Carolinensiel to Schillig
+  [   0.0 s] loaded 30356 ways
+  335 km² of estuaries and tidal water count as sea
+  [   0.5 s] shoreline
+  ferry Harlesiel - Wangerooge: not for motor vehicles
+  ferry Pers. u. Fahrradfähre Wilhelmshaven-Eckwarderhörne: not for motor vehicles
+  ferry Wangerooge - Spiekeroog: not for motor vehicles
+  ferry Langeoog - Spiekeroog: not for motor vehicles
+  ferry Neuharlingersiel - Spiekeroog: not for motor vehicles
+  ferry Wilhelmshaven-Hooksiel-Helgoland: not for motor vehicles
+  ferry Neuharlingersiel - Spiekeroog: not for motor vehicles
+  ferry Neuharlingersiel - Spiekeroog: not for motor vehicles
+  ferry Neuharlingersiel - Spiekeroog: not for motor vehicles
+  ferry Neuharlingersiel - Spiekeroog: not for motor vehicles
+  ferry Neuharlingersiel - Spiekeroog: not for motor vehicles
+  ferry Wangerooge - Spiekeroog: not for motor vehicles
+  [   2.9 s] graph 84438 nodes, 168246 edges
+  [   4.9 s] 76 possible stops
+  [   5.4 s] route standard
+standard                 17.6 km   0.3 h  coverage 500m 3%  1km 14%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   7.7 s] route coastal_paved_land
+coastal_paved_land       21.8 km   0.6 h  coverage 500m 13%  1km 63%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   8.4 s] route coastal_paved_ferry
+coastal_paved_ferry      21.8 km   0.6 h  coverage 500m 13%  1km 63%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [   9.1 s] route coastal_gravel_land
+coastal_gravel_land      21.6 km   0.6 h  coverage 500m 13%  1km 66%  unpaved 1.1 km  ferries 0  unverified 0.0 km
+  [   9.8 s] route coastal_gravel_ferry
+coastal_gravel_ferry     21.6 km   0.6 h  coverage 500m 13%  1km 66%  unpaved 1.1 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  10.3 s] route exploration
+exploration              20.5 km   0.8 h  coverage 500m 13%  1km 74%  unpaved 1.1 km  ferries 0  unverified 4.0 km
+ok: window 06
+	Command being timed: "python engine/build_region.py window regions/germany-north-sea/config.json work/germany-north-sea 06"
+	User time (seconds): 12.03
+	System time (seconds): 0.34
+	Percent of CPU this job got: 107%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:11.52
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 498648
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 132643
+	Voluntary context switches: 101
+	Involuntary context switches: 259
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2056
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/germany-north-sea/07/out/log.txt
+== window 07: Schillig to Wilhelmshaven
+  [   0.0 s] loaded 34587 ways
+  477 km² of estuaries and tidal water count as sea
+  [   0.3 s] shoreline
+  ferry Harlesiel - Wangerooge: not for motor vehicles
+  ferry Pers. u. Fahrradfähre Wilhelmshaven-Eckwarderhörne: not for motor vehicles
+  ferry Wilhelmshaven-Hooksiel-Helgoland: not for motor vehicles
+  ferry Wangerooge - Spiekeroog: not for motor vehicles
+  [   2.5 s] graph 92203 nodes, 184006 edges
+  [   4.1 s] 88 possible stops
+  [   4.7 s] route standard
+standard                 26.5 km   0.4 h  coverage 500m 2%  1km 6%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   7.3 s] route coastal_paved_land
+coastal_paved_land       35.7 km   0.8 h  coverage 500m 48%  1km 62%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   8.4 s] route coastal_paved_ferry
+coastal_paved_ferry      35.7 km   0.8 h  coverage 500m 48%  1km 62%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [   9.6 s] route coastal_gravel_land
+coastal_gravel_land      35.7 km   0.8 h  coverage 500m 48%  1km 62%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  10.6 s] route coastal_gravel_ferry
+coastal_gravel_ferry     35.7 km   0.8 h  coverage 500m 48%  1km 62%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  11.1 s] route exploration
+exploration              39.3 km   0.9 h  coverage 500m 51%  1km 70%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 07
+	Command being timed: "python engine/build_region.py window regions/germany-north-sea/config.json work/germany-north-sea 07"
+	User time (seconds): 12.52
+	System time (seconds): 0.22
+	Percent of CPU this job got: 104%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:12.20
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 542708
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 144667
+	Voluntary context switches: 75
+	Involuntary context switches: 344
+	Swaps: 0
+	File system inputs: 3328
+	File system outputs: 2560
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/germany-north-sea/08/out/log.txt
+== window 08: Wilhelmshaven to Dangast
+  [   0.0 s] loaded 37291 ways
+  357 km² of estuaries and tidal water count as sea
+  [   0.2 s] shoreline
+  ferry Pers. u. Fahrradfähre Wilhelmshaven-Eckwarderhörne: not for motor vehicles
+  ferry Wilhelmshaven-Hooksiel-Helgoland: not for motor vehicles
+  ferry 1060500322: not for motor vehicles
+  [   2.5 s] graph 97233 nodes, 193622 edges
+  [   4.1 s] 89 possible stops
+  [   4.7 s] route standard
+standard                 32.2 km   0.4 h  coverage 500m 3%  1km 8%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   6.9 s] route coastal_paved_land
+coastal_paved_land       32.0 km   0.9 h  coverage 500m 61%  1km 92%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   7.5 s] route coastal_paved_ferry
+coastal_paved_ferry      32.0 km   0.9 h  coverage 500m 61%  1km 92%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [   8.2 s] route coastal_gravel_land
+coastal_gravel_land      32.0 km   0.9 h  coverage 500m 61%  1km 92%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   8.8 s] route coastal_gravel_ferry
+coastal_gravel_ferry     32.0 km   0.9 h  coverage 500m 61%  1km 92%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [   9.3 s] route exploration
+exploration              30.1 km   1.0 h  coverage 500m 61%  1km 92%  unpaved 2.5 km  ferries 0  unverified 2.5 km
+ok: window 08
+	Command being timed: "python engine/build_region.py window regions/germany-north-sea/config.json work/germany-north-sea 08"
+	User time (seconds): 10.96
+	System time (seconds): 0.26
+	Percent of CPU this job got: 109%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:10.27
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 560792
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 149596
+	Voluntary context switches: 205
+	Involuntary context switches: 346
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2432
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/germany-north-sea/09/out/log.txt
+== window 09: Dangast to Burhave
+  [   0.0 s] loaded 57253 ways
+  682 km² of estuaries and tidal water count as sea
+  [   0.9 s] shoreline
+  ferry Schnellfähre Brake-Sandstedt: motor vehicles, 15 boarding points
+  ferry Personenfähre Brake - Harriersand: not for motor vehicles
+  ferry Pers. u. Fahrradfähre Wilhelmshaven-Eckwarderhörne: not for motor vehicles
+  ferry Weserfähre Bremerhaven–Nordenham: motor vehicles, 12 boarding points
+  ferry 312631040: not for motor vehicles
+  ferry Brake - Nordenham: not for motor vehicles
+  ferry Farge - Brake: not for motor vehicles
+  ferry Nordenham - Bremerhaven: not for motor vehicles
+  ferry Wilhelmshaven-Hooksiel-Helgoland: not for motor vehicles
+  ferry 1060500322: not for motor vehicles
+  ferry Columbushopper: motor vehicles, 24 boarding points
+  ferry Weserfähre Bremerhaven - Blexen: not for motor vehicles
+  [   5.1 s] graph 149121 nodes, 297777 edges
+  [   7.9 s] 126 possible stops
+  [   9.5 s] route standard
+standard                 41.2 km   0.8 h  coverage 500m 19%  1km 44%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  13.2 s] route coastal_paved_land
+coastal_paved_land       57.5 km   1.4 h  coverage 500m 54%  1km 91%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  14.1 s] route coastal_paved_ferry
+coastal_paved_ferry      57.5 km   1.4 h  coverage 500m 54%  1km 91%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  15.1 s] route coastal_gravel_land
+coastal_gravel_land      58.2 km   1.5 h  coverage 500m 57%  1km 97%  unpaved 2.4 km  ferries 0  unverified 0.0 km
+  [  16.0 s] route coastal_gravel_ferry
+coastal_gravel_ferry     58.2 km   1.5 h  coverage 500m 57%  1km 97%  unpaved 2.4 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  16.8 s] route exploration
+exploration              54.6 km   2.4 h  coverage 500m 82%  1km 100%  unpaved 1.4 km  ferries 0  unverified 18.4 km
+ok: window 09
+	Command being timed: "python engine/build_region.py window regions/germany-north-sea/config.json work/germany-north-sea 09"
+	User time (seconds): 18.64
+	System time (seconds): 0.51
+	Percent of CPU this job got: 103%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:18.47
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 787060
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 229028
+	Voluntary context switches: 102
+	Involuntary context switches: 195
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2816
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/germany-north-sea/10/out/log.txt
+== window 10: Burhave to Nordenham
+  [   0.0 s] loaded 42365 ways
+  490 km² of estuaries and tidal water count as sea
+  [   0.5 s] shoreline
+  ferry Schnellfähre Brake-Sandstedt: motor vehicles, 15 boarding points
+  ferry Personenfähre Brake - Harriersand: not for motor vehicles
+  ferry Pers. u. Fahrradfähre Wilhelmshaven-Eckwarderhörne: not for motor vehicles
+  ferry Weserfähre Bremerhaven–Nordenham: motor vehicles, 24 boarding points
+  ferry 312631040: not for motor vehicles
+  ferry Brake - Nordenham: not for motor vehicles
+  ferry Farge - Brake: not for motor vehicles
+  ferry Nordenham - Bremerhaven: not for motor vehicles
+  ferry Wilhelmshaven-Hooksiel-Helgoland: not for motor vehicles
+  ferry Columbushopper: motor vehicles, 24 boarding points
+  ferry Weserfähre Bremerhaven - Blexen: not for motor vehicles
+  [   3.2 s] graph 97540 nodes, 194809 edges
+  [   4.9 s] 68 possible stops
+  [   5.5 s] route standard
+standard                 16.8 km   0.3 h  coverage 500m 9%  1km 16%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   7.8 s] route coastal_paved_land
+coastal_paved_land       22.0 km   0.5 h  coverage 500m 68%  1km 95%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   8.4 s] route coastal_paved_ferry
+coastal_paved_ferry      22.0 km   0.5 h  coverage 500m 68%  1km 95%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [   9.2 s] route coastal_gravel_land
+coastal_gravel_land      22.0 km   0.5 h  coverage 500m 68%  1km 95%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   9.9 s] route coastal_gravel_ferry
+coastal_gravel_ferry     22.0 km   0.5 h  coverage 500m 68%  1km 95%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  10.3 s] route exploration
+exploration              24.8 km   1.1 h  coverage 500m 98%  1km 100%  unpaved 1.9 km  ferries 0  unverified 7.0 km
+ok: window 10
+	Command being timed: "python engine/build_region.py window regions/germany-north-sea/config.json work/germany-north-sea 10"
+	User time (seconds): 12.05
+	System time (seconds): 0.35
+	Percent of CPU this job got: 106%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:11.65
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 524604
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 139244
+	Voluntary context switches: 195
+	Involuntary context switches: 360
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2016
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/germany-north-sea/11/out/log.txt
+== window 11: Nordenham to Bremerhaven
+  [   0.0 s] loaded 42437 ways
+  246 km² of estuaries and tidal water count as sea
+  [   0.5 s] shoreline
+  ferry Schnellfähre Brake-Sandstedt: motor vehicles, 15 boarding points
+  ferry Personenfähre Brake - Harriersand: not for motor vehicles
+  ferry Weserfähre Bremerhaven–Nordenham: motor vehicles, 24 boarding points
+  ferry 312631040: not for motor vehicles
+  ferry Brake - Nordenham: not for motor vehicles
+  ferry Farge - Brake: not for motor vehicles
+  ferry Nordenham - Bremerhaven: not for motor vehicles
+  ferry Columbushopper: motor vehicles, 24 boarding points
+  ferry Weserfähre Bremerhaven - Blexen: not for motor vehicles
+  [   3.7 s] graph 99659 nodes, 200281 edges
+  [   5.3 s] 74 possible stops
+  [   6.3 s] route standard
+standard                 34.5 km   0.4 h  coverage 500m 0%  1km 9%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   9.5 s] route coastal_paved_land
+coastal_paved_land       36.6 km   0.7 h  coverage 500m 52%  1km 59%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  10.3 s] route coastal_paved_ferry
+coastal_paved_ferry      12.6 km   0.9 h  coverage 500m 25%  1km 36%  unpaved 0.0 km  ferries 1  unverified 0.0 km
+  [  11.2 s] route coastal_gravel_land
+coastal_gravel_land      36.6 km   0.7 h  coverage 500m 52%  1km 59%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  12.1 s] route coastal_gravel_ferry
+coastal_gravel_ferry     12.6 km   0.9 h  coverage 500m 25%  1km 36%  unpaved 0.0 km  ferries 1  unverified 0.0 km
+  [  12.7 s] route exploration
+exploration              32.8 km   1.3 h  coverage 500m 100%  1km 100%  unpaved 2.4 km  ferries 0  unverified 12.2 km
+ok: window 11
+	Command being timed: "python engine/build_region.py window regions/germany-north-sea/config.json work/germany-north-sea 11"
+	User time (seconds): 14.50
+	System time (seconds): 0.34
+	Percent of CPU this job got: 105%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:14.05
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 558660
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 148527
+	Voluntary context switches: 99
+	Involuntary context switches: 290
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2800
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/germany-north-sea/12/out/log.txt
+== window 12: Bremerhaven to Dorum
+  [   0.0 s] loaded 45875 ways
+  338 km² of estuaries and tidal water count as sea
+  [   0.4 s] shoreline
+  ferry Cuxhaven-Neuwerk: not for motor vehicles
+  ferry Schnellfähre Brake-Sandstedt: motor vehicles, 15 boarding points
+  ferry Cuxhaven-Helgoland: not for motor vehicles
+  ferry Weserfähre Bremerhaven–Nordenham: motor vehicles, 24 boarding points
+  ferry 312631040: not for motor vehicles
+  ferry Brake - Nordenham: not for motor vehicles
+  ferry Nordenham - Bremerhaven: not for motor vehicles
+  ferry helgoline: not for motor vehicles
+  ferry Columbushopper: motor vehicles, 24 boarding points
+  ferry helgoline: not for motor vehicles
+  ferry Weserfähre Bremerhaven - Blexen: not for motor vehicles
+  [   3.0 s] graph 96062 nodes, 191611 edges
+  [   4.6 s] 60 possible stops
+  [   5.1 s] route standard
+standard                 25.9 km   0.3 h  coverage 500m 0%  1km 2%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   7.8 s] route coastal_paved_land
+coastal_paved_land       31.8 km   0.7 h  coverage 500m 46%  1km 85%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   8.3 s] route coastal_paved_ferry
+coastal_paved_ferry      31.8 km   0.7 h  coverage 500m 46%  1km 85%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [   8.9 s] route coastal_gravel_land
+coastal_gravel_land      31.8 km   0.7 h  coverage 500m 46%  1km 85%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   9.5 s] route coastal_gravel_ferry
+coastal_gravel_ferry     31.8 km   0.7 h  coverage 500m 46%  1km 85%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  10.0 s] route exploration
+exploration              31.8 km   0.7 h  coverage 500m 46%  1km 85%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 12
+	Command being timed: "python engine/build_region.py window regions/germany-north-sea/config.json work/germany-north-sea 12"
+	User time (seconds): 11.70
+	System time (seconds): 0.27
+	Percent of CPU this job got: 106%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:11.20
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 532224
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 143893
+	Voluntary context switches: 97
+	Involuntary context switches: 289
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2696
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/germany-north-sea/13/out/log.txt
+== window 13: Dorum to Cuxhaven
+  [   0.0 s] loaded 44864 ways
+  597 km² of estuaries and tidal water count as sea
+  [   0.5 s] shoreline
+  ferry Cuxhaven-Neuwerk: not for motor vehicles
+  ferry Cuxhaven-Helgoland: not for motor vehicles
+  ferry Weserfähre Bremerhaven–Nordenham: motor vehicles, 24 boarding points
+  ferry Nordenham - Bremerhaven: not for motor vehicles
+  ferry helgoline: not for motor vehicles
+  ferry Columbushopper: motor vehicles, 24 boarding points
+  ferry helgoline: not for motor vehicles
+  ferry Weserfähre Bremerhaven - Blexen: not for motor vehicles
+  [   3.1 s] graph 86190 nodes, 172375 edges
+  [   4.6 s] 47 possible stops
+  [   5.3 s] route standard
+standard                 31.5 km   0.4 h  coverage 500m 0%  1km 3%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  10.9 s] route coastal_paved_land
+coastal_paved_land       32.4 km   0.8 h  coverage 500m 36%  1km 54%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  13.1 s] route coastal_paved_ferry
+coastal_paved_ferry      32.4 km   0.8 h  coverage 500m 36%  1km 54%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  15.5 s] route coastal_gravel_land
+coastal_gravel_land      32.9 km   0.8 h  coverage 500m 36%  1km 54%  unpaved 0.6 km  ferries 0  unverified 0.0 km
+  [  17.8 s] route coastal_gravel_ferry
+coastal_gravel_ferry     32.9 km   0.8 h  coverage 500m 36%  1km 54%  unpaved 0.6 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  18.8 s] route exploration
+exploration              35.1 km   1.3 h  coverage 500m 43%  1km 59%  unpaved 3.9 km  ferries 0  unverified 4.5 km
+ok: window 13
+	Command being timed: "python engine/build_region.py window regions/germany-north-sea/config.json work/germany-north-sea 13"
+	User time (seconds): 19.95
+	System time (seconds): 0.53
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:20.09
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 647876
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 292813
+	Voluntary context switches: 154
+	Involuntary context switches: 444
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2760
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/germany-north-sea/14/out/log.txt
+== window 14: Cuxhaven to Otterndorf
+  [   0.0 s] loaded 32617 ways
+  408 km² of estuaries and tidal water count as sea
+  [   0.4 s] shoreline
+  ferry Cuxhaven-Neuwerk: not for motor vehicles
+  ferry helgoline: not for motor vehicles
+  ferry Cuxhaven-Helgoland: not for motor vehicles
+  ferry helgoline: not for motor vehicles
+  ferry Floß zur Pirateninsel: not for motor vehicles
+  ferry helgoline: not for motor vehicles
+  [   2.4 s] graph 73017 nodes, 146840 edges
+  [   3.7 s] 70 possible stops
+  [   4.3 s] route standard
+standard                 18.4 km   0.3 h  coverage 500m 0%  1km 12%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_land: rode the main road instead of town streets in 1 places
+  [   6.3 s] route coastal_paved_land
+coastal_paved_land       17.9 km   0.5 h  coverage 500m 9%  1km 57%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: rode the main road instead of town streets in 1 places
+  [   6.9 s] route coastal_paved_ferry
+coastal_paved_ferry      17.9 km   0.5 h  coverage 500m 9%  1km 57%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: rode the main road instead of town streets in 1 places
+  [   7.5 s] route coastal_gravel_land
+coastal_gravel_land      17.9 km   0.5 h  coverage 500m 9%  1km 57%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: rode the main road instead of town streets in 1 places
+  [   8.0 s] route coastal_gravel_ferry
+coastal_gravel_ferry     17.9 km   0.5 h  coverage 500m 9%  1km 57%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [   8.5 s] route exploration
+exploration              21.8 km   1.0 h  coverage 500m 64%  1km 95%  unpaved 1.2 km  ferries 0  unverified 7.7 km
+ok: window 14
+	Command being timed: "python engine/build_region.py window regions/germany-north-sea/config.json work/germany-north-sea 14"
+	User time (seconds): 10.01
+	System time (seconds): 0.23
+	Percent of CPU this job got: 106%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:09.62
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 427088
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 111967
+	Voluntary context switches: 96
+	Involuntary context switches: 172
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2360
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/germany-north-sea/15/out/log.txt
+  ferry 62: not for motor vehicles
+  ferry 61: not for motor vehicles
+  ferry 61: not for motor vehicles
+  ferry 61: not for motor vehicles
+  ferry 61: not for motor vehicles
+  ferry 61: not for motor vehicles
+  ferry 62: not for motor vehicles
+  ferry 62: not for motor vehicles
+  ferry 62: not for motor vehicles
+  ferry 62: not for motor vehicles
+  ferry 62: not for motor vehicles
+  ferry 62: not for motor vehicles
+  ferry Alsterkreuzfahrt: not for motor vehicles
+  ferry Alsterkreuzfahrt: not for motor vehicles
+  ferry Alsterkreuzfahrt: not for motor vehicles
+  ferry Alsterkreuzfahrt: not for motor vehicles
+  ferry Alsterkreuzfahrt: not for motor vehicles
+  ferry Alsterkreuzfahrt: not for motor vehicles
+  ferry Kanalfähre Hohenhörn: motor vehicles, 24 boarding points
+  [  28.5 s] graph 773833 nodes, 1513324 edges
+  [  46.9 s] 599 possible stops
+  [  59.6 s] route standard
+standard                183.3 km   2.4 h  coverage 500m 3%  1km 5%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_land: rode the main road instead of town streets in 2 places
+  [ 255.7 s] route coastal_paved_land
+coastal_paved_land      224.9 km   4.5 h  coverage 500m 27%  1km 48%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [ 289.7 s] route coastal_paved_ferry
+coastal_paved_ferry      74.9 km   2.8 h  coverage 500m 9%  1km 14%  unpaved 0.0 km  ferries 2  unverified 0.0 km
+  coastal_gravel_land: rode the main road instead of town streets in 2 places
+  [ 476.8 s] route coastal_gravel_land
+coastal_gravel_land     224.9 km   4.5 h  coverage 500m 27%  1km 48%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [ 511.1 s] route coastal_gravel_ferry
+coastal_gravel_ferry     74.9 km   2.8 h  coverage 500m 9%  1km 14%  unpaved 0.0 km  ferries 2  unverified 0.0 km
+  [ 518.2 s] route exploration
+exploration             230.3 km   6.0 h  coverage 500m 36%  1km 60%  unpaved 4.5 km  ferries 0  unverified 23.4 km
+ok: window 15
+	Command being timed: "python engine/build_region.py window regions/germany-north-sea/config.json work/germany-north-sea 15"
+	User time (seconds): 510.35
+	System time (seconds): 12.66
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 8:45.47
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 6245992
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 7074034
+	Voluntary context switches: 5007
+	Involuntary context switches: 4595
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 10304
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/germany-north-sea/16/out/log.txt
+  [   0.0 s] loaded 41980 ways
+  452 km² of estuaries and tidal water count as sea
+  [   0.3 s] shoreline
+  ferry Kanalfähre Ostermoor: motor vehicles, 24 boarding points
+  ferry Kanalfähre Kudensee: motor vehicles, 24 boarding points
+  ferry Cuxhaven-Neuwerk: not for motor vehicles
+  ferry Kanalfähre Brunsbüttel: motor vehicles, 24 boarding points
+  ferry Kanalfähre Hochdonn: motor vehicles, 24 boarding points
+  ferry Kanalfähre Burg (Dithmarschen): motor vehicles, 24 boarding points
+  ferry helgoline: not for motor vehicles
+  ferry Cuxhaven-Helgoland: not for motor vehicles
+  ferry Kanalfähre Brunsbüttel: motor vehicles, 24 boarding points
+  ferry Büsum-Helgoland: not for motor vehicles
+  ferry helgoline: not for motor vehicles
+  ferry Floß zur Pirateninsel: not for motor vehicles
+  ferry helgoline: not for motor vehicles
+  ferry Kanalfähre Hohenhörn: motor vehicles, 24 boarding points
+  [   3.1 s] graph 110499 nodes, 222324 edges
+  [   4.6 s] 140 possible stops
+  [   5.4 s] route standard
+standard                 27.4 km   0.5 h  coverage 500m 0%  1km 9%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_land: rode the main road instead of town streets in 1 places
+  [   8.1 s] route coastal_paved_land
+coastal_paved_land       38.8 km   0.9 h  coverage 500m 71%  1km 86%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: rode the main road instead of town streets in 1 places
+  [   8.6 s] route coastal_paved_ferry
+coastal_paved_ferry      38.8 km   0.9 h  coverage 500m 71%  1km 86%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: rode the main road instead of town streets in 1 places
+  [   9.1 s] route coastal_gravel_land
+coastal_gravel_land      38.8 km   0.9 h  coverage 500m 71%  1km 86%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: rode the main road instead of town streets in 1 places
+  [   9.6 s] route coastal_gravel_ferry
+coastal_gravel_ferry     38.8 km   0.9 h  coverage 500m 71%  1km 86%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  10.0 s] route exploration
+exploration              38.9 km   0.9 h  coverage 500m 71%  1km 86%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 16
+	Command being timed: "python engine/build_region.py window regions/germany-north-sea/config.json work/germany-north-sea 16"
+	User time (seconds): 10.73
+	System time (seconds): 0.32
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:11.11
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 603968
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 162905
+	Voluntary context switches: 119
+	Involuntary context switches: 264
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2256
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/germany-north-sea/17/out/log.txt
+== window 17: Friedrichskoog to Büsum
+  [   0.0 s] loaded 21144 ways
+  545 km² of estuaries and tidal water count as sea
+  [   0.3 s] shoreline
+  ferry Cuxhaven-Neuwerk: not for motor vehicles
+  ferry Cuxhaven-Helgoland: not for motor vehicles
+  ferry Büsum-Helgoland: not for motor vehicles
+  ferry helgoline: not for motor vehicles
+  ferry helgoline: not for motor vehicles
+  [   1.3 s] graph 51213 nodes, 101431 edges
+  [   2.1 s] 64 possible stops
+  [   2.5 s] route standard
+standard                 46.7 km   0.8 h  coverage 500m 16%  1km 29%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   4.0 s] route coastal_paved_land
+coastal_paved_land       39.9 km   0.8 h  coverage 500m 48%  1km 66%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   4.4 s] route coastal_paved_ferry
+coastal_paved_ferry      39.9 km   0.8 h  coverage 500m 48%  1km 66%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [   4.8 s] route coastal_gravel_land
+coastal_gravel_land      39.9 km   0.8 h  coverage 500m 48%  1km 66%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   5.1 s] route coastal_gravel_ferry
+coastal_gravel_ferry     39.9 km   0.8 h  coverage 500m 48%  1km 66%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [   5.4 s] route exploration
+exploration              38.6 km   0.9 h  coverage 500m 49%  1km 66%  unpaved 0.0 km  ferries 0  unverified 0.9 km
+ok: window 17
+	Command being timed: "python engine/build_region.py window regions/germany-north-sea/config.json work/germany-north-sea 17"
+	User time (seconds): 6.59
+	System time (seconds): 0.17
+	Percent of CPU this job got: 109%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:06.18
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 374596
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 104983
+	Voluntary context switches: 73
+	Involuntary context switches: 244
+	Swaps: 0
+	File system inputs: 3328
+	File system outputs: 2392
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/germany-north-sea/18/out/log.txt
+== window 18: Büsum to Tönning
+  [   0.0 s] loaded 28018 ways
+  590 km² of estuaries and tidal water count as sea
+  [   0.4 s] shoreline
+  ferry Nordstrand - Pellworm: motor vehicles, 21 boarding points
+  ferry Pellworm - Gröde: not for motor vehicles
+  ferry Nordstrand - Hooge: not for motor vehicles
+  ferry Büsum-Helgoland: not for motor vehicles
+  [   2.4 s] graph 85400 nodes, 172160 edges
+  [   3.9 s] 104 possible stops
+  [   4.5 s] route standard
+standard                 31.3 km   0.5 h  coverage 500m 1%  1km 4%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_land: smoothed 1 short detours off the road
+  [   7.7 s] route coastal_paved_land
+coastal_paved_land       35.8 km   0.8 h  coverage 500m 20%  1km 46%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: smoothed 1 short detours off the road
+  [   8.3 s] route coastal_paved_ferry
+coastal_paved_ferry      35.8 km   0.8 h  coverage 500m 20%  1km 46%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: smoothed 1 short detours off the road
+  [   9.0 s] route coastal_gravel_land
+coastal_gravel_land      35.8 km   0.8 h  coverage 500m 20%  1km 46%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: smoothed 1 short detours off the road
+  [   9.6 s] route coastal_gravel_ferry
+coastal_gravel_ferry     35.8 km   0.8 h  coverage 500m 20%  1km 46%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  10.0 s] route exploration
+exploration              37.6 km   1.6 h  coverage 500m 55%  1km 85%  unpaved 4.8 km  ferries 0  unverified 10.3 km
+ok: window 18
+	Command being timed: "python engine/build_region.py window regions/germany-north-sea/config.json work/germany-north-sea 18"
+	User time (seconds): 10.76
+	System time (seconds): 0.30
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:10.97
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 484312
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 134457
+	Voluntary context switches: 114
+	Involuntary context switches: 267
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2512
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/germany-north-sea/19/out/log.txt
+== window 19: Tönning to St. Peter-Ording
+  [   0.0 s] loaded 23943 ways
+  461 km² of estuaries and tidal water count as sea
+  [   0.5 s] shoreline
+  ferry Nordstrand - Pellworm: motor vehicles, 21 boarding points
+  ferry Pellworm - Gröde: not for motor vehicles
+  ferry Nordstrand - Hooge: not for motor vehicles
+  ferry Büsum-Helgoland: not for motor vehicles
+  [   2.6 s] graph 72623 nodes, 146008 edges
+  [   4.0 s] 86 possible stops
+  [   4.4 s] route standard
+standard                 23.2 km   0.4 h  coverage 500m 0%  1km 1%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   6.5 s] route coastal_paved_land
+coastal_paved_land       31.6 km   0.7 h  coverage 500m 62%  1km 77%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   7.0 s] route coastal_paved_ferry
+coastal_paved_ferry      31.6 km   0.7 h  coverage 500m 62%  1km 77%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [   7.5 s] route coastal_gravel_land
+coastal_gravel_land      31.6 km   0.7 h  coverage 500m 62%  1km 77%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   8.0 s] route coastal_gravel_ferry
+coastal_gravel_ferry     31.6 km   0.7 h  coverage 500m 62%  1km 77%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [   8.3 s] route exploration
+exploration              29.7 km   1.4 h  coverage 500m 82%  1km 100%  unpaved 4.4 km  ferries 0  unverified 12.5 km
+ok: window 19
+	Command being timed: "python engine/build_region.py window regions/germany-north-sea/config.json work/germany-north-sea 19"
+	User time (seconds): 9.93
+	System time (seconds): 0.22
+	Percent of CPU this job got: 108%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:09.34
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 428280
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 111035
+	Voluntary context switches: 98
+	Involuntary context switches: 183
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2208
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/germany-north-sea/20/out/log.txt
+== window 20: St. Peter-Ording to Husum
+  [   0.0 s] loaded 35696 ways
+  751 km² of estuaries and tidal water count as sea
+  [   1.6 s] shoreline
+  ferry Dagebüll-Wittdün: motor vehicles, 0 boarding points
+  ferry Dagebüll-Wyk: motor vehicles, 0 boarding points
+  ferry Nordstrand - Pellworm: motor vehicles, 21 boarding points
+  ferry Schlüttsiel - Oland: not for motor vehicles
+  ferry Wittdün-Wyk: motor vehicles, 0 boarding points
+  ferry Schlüttsiel - Gröde: not for motor vehicles
+  ferry Gröde - Hooge: not for motor vehicles
+  ferry Hooge - Langeneß: motor vehicles, 23 boarding points
+  ferry Pellworm - Gröde: not for motor vehicles
+  ferry Wittdün-Hooge: not for motor vehicles
+  ferry Nordstrand - Hooge: not for motor vehicles
+  ferry Büsum-Helgoland: not for motor vehicles
+  ferry Wyk-Hooge: not for motor vehicles
+  ferry Hooge - Langeneß: not for motor vehicles
+  ferry Schlüttsiel-Hooge: motor vehicles, 12 boarding points
+  [   4.8 s] graph 125407 nodes, 255098 edges
+  [   7.6 s] 168 possible stops
+  [   8.5 s] route standard
+standard                 45.4 km   0.7 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  11.6 s] route coastal_paved_land
+coastal_paved_land       55.3 km   1.1 h  coverage 500m 26%  1km 50%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  13.0 s] route coastal_paved_ferry
+coastal_paved_ferry      55.3 km   1.1 h  coverage 500m 26%  1km 50%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  14.3 s] route coastal_gravel_land
+coastal_gravel_land      55.3 km   1.1 h  coverage 500m 26%  1km 50%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  15.6 s] route coastal_gravel_ferry
+coastal_gravel_ferry     55.3 km   1.1 h  coverage 500m 26%  1km 50%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  16.2 s] route exploration
+exploration              48.1 km   2.5 h  coverage 500m 43%  1km 55%  unpaved 9.8 km  ferries 0  unverified 22.3 km
+ok: window 20
+	Command being timed: "python engine/build_region.py window regions/germany-north-sea/config.json work/germany-north-sea 20"
+	User time (seconds): 17.85
+	System time (seconds): 0.37
+	Percent of CPU this job got: 103%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:17.57
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 674684
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 179358
+	Voluntary context switches: 97
+	Involuntary context switches: 459
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 3032
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/germany-north-sea/21/out/log.txt
+== window 21: Husum to Bredstedt
+  [   0.0 s] loaded 26826 ways
+  151 km² of estuaries and tidal water count as sea
+  [   0.3 s] shoreline
+  ferry Nordstrand - Pellworm: motor vehicles, 12 boarding points
+  ferry Pellworm - Gröde: not for motor vehicles
+  ferry Nordstrand - Hooge: not for motor vehicles
+  [   2.8 s] graph 104909 nodes, 215287 edges
+  [   4.9 s] 141 possible stops
+  [   5.6 s] route standard
+standard                 17.1 km   0.3 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   9.6 s] route coastal_paved_land
+coastal_paved_land       25.1 km   0.5 h  coverage 500m 9%  1km 14%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  10.9 s] route coastal_paved_ferry
+coastal_paved_ferry      25.1 km   0.5 h  coverage 500m 9%  1km 14%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  12.1 s] route coastal_gravel_land
+coastal_gravel_land      25.1 km   0.5 h  coverage 500m 9%  1km 14%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  13.3 s] route coastal_gravel_ferry
+coastal_gravel_ferry     25.1 km   0.5 h  coverage 500m 9%  1km 14%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  13.8 s] route exploration
+exploration              52.1 km   1.4 h  coverage 500m 72%  1km 88%  unpaved 0.0 km  ferries 0  unverified 7.3 km
+ok: window 21
+	Command being timed: "python engine/build_region.py window regions/germany-north-sea/config.json work/germany-north-sea 21"
+	User time (seconds): 14.44
+	System time (seconds): 0.36
+	Percent of CPU this job got: 98%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:14.98
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 551144
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 150118
+	Voluntary context switches: 116
+	Involuntary context switches: 410
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2336
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/germany-north-sea/22/out/log.txt
+== window 22: Bredstedt to Niebüll
+  [   0.0 s] loaded 29004 ways
+  286 km² of estuaries and tidal water count as sea
+  [   0.5 s] shoreline
+  ferry Dagebüll-Wittdün: motor vehicles, 12 boarding points
+  ferry Dagebüll-Wyk: motor vehicles, 12 boarding points
+  ferry Nordstrand - Pellworm: motor vehicles, 21 boarding points
+  ferry Schlüttsiel - Oland: not for motor vehicles
+  ferry Schlüttsiel - Gröde: not for motor vehicles
+  ferry Gröde - Hooge: not for motor vehicles
+  ferry Pellworm - Gröde: not for motor vehicles
+  ferry Nordstrand - Hooge: not for motor vehicles
+  ferry Schlüttsiel-Hooge: motor vehicles, 12 boarding points
+  ferry 966032778: not for motor vehicles
+  [   2.9 s] graph 103378 nodes, 211506 edges
+  [   4.7 s] 120 possible stops
+  [   5.3 s] route standard
+standard                 24.4 km   0.4 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   7.7 s] route coastal_paved_land
+coastal_paved_land       44.0 km   0.8 h  coverage 500m 28%  1km 53%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   8.2 s] route coastal_paved_ferry
+coastal_paved_ferry      44.0 km   0.8 h  coverage 500m 28%  1km 53%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [   8.8 s] route coastal_gravel_land
+coastal_gravel_land      44.0 km   0.8 h  coverage 500m 28%  1km 53%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   9.3 s] route coastal_gravel_ferry
+coastal_gravel_ferry     44.0 km   0.8 h  coverage 500m 28%  1km 53%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [   9.8 s] route exploration
+exploration              43.0 km   0.9 h  coverage 500m 28%  1km 53%  unpaved 0.0 km  ferries 0  unverified 2.9 km
+ok: window 22
+	Command being timed: "python engine/build_region.py window regions/germany-north-sea/config.json work/germany-north-sea 22"
+	User time (seconds): 11.04
+	System time (seconds): 0.23
+	Percent of CPU this job got: 104%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:10.79
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 548684
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 148192
+	Voluntary context switches: 73
+	Involuntary context switches: 223
+	Swaps: 0
+	File system inputs: 3328
+	File system outputs: 2400
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/germany-north-sea/23/out/log.txt
+== window 23: Niebüll to Rodenäs
+  [   0.0 s] loaded 24007 ways
+  366 km² of estuaries and tidal water count as sea
+  [   0.3 s] shoreline
+  ferry Dagebüll-Wittdün: motor vehicles, 12 boarding points
+  ferry Dagebüll-Wyk: motor vehicles, 24 boarding points
+  ferry Schlüttsiel - Oland: not for motor vehicles
+  ferry Sylt - Rømø (List - Havneby): motor vehicles, 12 boarding points
+  ferry Wittdün-Wyk: motor vehicles, 12 boarding points
+  ferry Schlüttsiel - Gröde: not for motor vehicles
+  ferry Gröde - Hooge: not for motor vehicles
+  ferry Hooge - Langeneß: motor vehicles, 12 boarding points
+  ferry Pellworm - Gröde: not for motor vehicles
+  ferry Wittdün-Hooge: not for motor vehicles
+  ferry Nordstrand - Hooge: not for motor vehicles
+  ferry Wyk-Hooge: not for motor vehicles
+  ferry Hooge - Langeneß: not for motor vehicles
+  ferry Schlüttsiel-Hooge: motor vehicles, 12 boarding points
+  ferry 966032778: not for motor vehicles
+  [   2.1 s] graph 77903 nodes, 159693 edges
+  [   3.4 s] 93 possible stops
+  [   3.7 s] route standard
+standard                 17.8 km   0.3 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   5.4 s] route coastal_paved_land
+coastal_paved_land       33.1 km   0.8 h  coverage 500m 42%  1km 67%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   5.8 s] route coastal_paved_ferry
+coastal_paved_ferry      33.1 km   0.8 h  coverage 500m 42%  1km 67%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [   6.2 s] route coastal_gravel_land
+coastal_gravel_land      32.0 km   0.8 h  coverage 500m 42%  1km 67%  unpaved 0.9 km  ferries 0  unverified 0.0 km
+  [   6.6 s] route coastal_gravel_ferry
+coastal_gravel_ferry     32.0 km   0.8 h  coverage 500m 42%  1km 67%  unpaved 0.9 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [   6.9 s] route exploration
+exploration              32.2 km   1.0 h  coverage 500m 63%  1km 89%  unpaved 1.4 km  ferries 0  unverified 5.8 km
+ok: window 23
+	Command being timed: "python engine/build_region.py window regions/germany-north-sea/config.json work/germany-north-sea 23"
+	User time (seconds): 8.33
+	System time (seconds): 0.21
+	Percent of CPU this job got: 111%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:07.69
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 441996
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 119718
+	Voluntary context switches: 98
+	Involuntary context switches: 213
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 1776
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/germany-north-sea/24/out/log.txt
+== window 24: Rodenäs to Højer
+  [   0.0 s] loaded 18793 ways
+  251 km² of estuaries and tidal water count as sea
+  [   0.2 s] shoreline
+  ferry Dagebüll-Wittdün: motor vehicles, 12 boarding points
+  ferry Dagebüll-Wyk: motor vehicles, 24 boarding points
+  ferry Sylt - Rømø (List - Havneby): motor vehicles, 12 boarding points
+  ferry Wittdün-Wyk: motor vehicles, 12 boarding points
+  ferry Wyk-Hooge: not for motor vehicles
+  [   1.5 s] graph 54854 nodes, 112250 edges
+  [   2.4 s] 58 possible stops
+  [   2.7 s] route standard
+standard                 11.2 km   0.2 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   4.3 s] route coastal_paved_land
+coastal_paved_land       11.2 km   0.2 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   4.7 s] route coastal_paved_ferry
+coastal_paved_ferry      11.2 km   0.2 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [   5.0 s] route coastal_gravel_land
+coastal_gravel_land      11.2 km   0.2 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   5.3 s] route coastal_gravel_ferry
+coastal_gravel_ferry     11.2 km   0.2 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [   5.7 s] route exploration
+exploration              17.5 km   1.1 h  coverage 500m 26%  1km 33%  unpaved 5.9 km  ferries 0  unverified 8.6 km
+ok: window 24
+	Command being timed: "python engine/build_region.py window regions/germany-north-sea/config.json work/germany-north-sea 24"
+	User time (seconds): 6.78
+	System time (seconds): 0.23
+	Percent of CPU this job got: 106%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:06.60
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 333928
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 89048
+	Voluntary context switches: 103
+	Involuntary context switches: 287
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 1512
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+window 01: removed 0.3 km out and back at Bunde
+window 01: removed 0.1 km out and back at Bunde
+window 01: removed 3.9 km out and back at Bunde
+window 01: removed 0.1 km out and back at Bunde
+window 01: removed 3.9 km out and back at Bunde
+window 02: removed 0.9 km out and back at Emden
+window 02: removed 0.9 km out and back at Emden
+window 02: removed 0.9 km out and back at Emden
+window 02: removed 0.9 km out and back at Emden
+window 02: removed 0.9 km out and back at Emden
+window 03: removed 0.3 km out and back at Greetsiel
+window 03: removed 0.3 km out and back at Greetsiel
+window 03: removed 0.3 km out and back at Greetsiel
+window 03: removed 0.3 km out and back at Greetsiel
+window 03: removed 0.3 km out and back at Greetsiel
+window 04: removed 0.6 km out and back at Norden
+window 05: removed 0.7 km out and back at Bensersiel
+window 05: removed 0.7 km out and back at Bensersiel
+window 05: removed 0.7 km out and back at Bensersiel
+window 05: removed 0.7 km out and back at Bensersiel
+window 05: removed 0.7 km out and back at Bensersiel
+window 06: removed 0.3 km out and back at Carolinensiel
+window 06: removed 0.3 km out and back at Carolinensiel
+window 06: removed 0.3 km out and back at Carolinensiel
+window 06: removed 0.3 km out and back at Carolinensiel
+window 06: removed 0.3 km out and back at Carolinensiel
+window 07: removed 0.4 km out and back at Schillig
+window 07: removed 0.4 km out and back at Schillig
+window 07: removed 0.4 km out and back at Schillig
+window 07: removed 0.4 km out and back at Schillig
+window 07: removed 0.4 km out and back at Schillig
+window 08: removed 0.3 km out and back at Wilhelmshaven
+window 08: removed 4.0 km out and back at Wilhelmshaven
+window 08: removed 4.0 km out and back at Wilhelmshaven
+window 08: removed 4.0 km out and back at Wilhelmshaven
+window 08: removed 4.0 km out and back at Wilhelmshaven
+window 09: removed 2.8 km out and back at Dangast
+window 09: removed 2.8 km out and back at Dangast
+window 09: removed 2.8 km out and back at Dangast
+window 09: removed 2.8 km out and back at Dangast
+window 09: removed 2.8 km out and back at Dangast
+window 10: removed 0.9 km out and back at Burhave
+window 10: removed 0.9 km out and back at Burhave
+window 10: removed 0.9 km out and back at Burhave
+window 10: removed 0.9 km out and back at Burhave
+window 10: removed 0.9 km out and back at Burhave
+window 11: removed 0.3 km out and back at Nordenham
+window 11: removed 1.5 km out and back at Nordenham
+window 11: removed 10.0 km out and back at Nordenham
+window 11: removed 1.5 km out and back at Nordenham
+window 11: removed 10.0 km out and back at Nordenham
+window 12: removed 0.1 km out and back at Bremerhaven
+window 12: removed 0.9 km out and back at Bremerhaven
+window 12: removed 0.9 km out and back at Bremerhaven
+window 12: removed 0.9 km out and back at Bremerhaven
+window 12: removed 0.9 km out and back at Bremerhaven
+window 13: removed 9.4 km out and back at Dorum
+window 13: removed 7.7 km out and back at Dorum
+window 13: removed 7.7 km out and back at Dorum
+window 13: removed 7.7 km out and back at Dorum
+window 13: removed 7.7 km out and back at Dorum
+window 16: removed 3.4 km out and back at Brunsbüttel
+window 16: removed 0.2 km out and back at Brunsbüttel
+window 16: removed 3.4 km out and back at Brunsbüttel
+window 16: removed 0.2 km out and back at Brunsbüttel
+window 17: removed 1.5 km out and back at Friedrichskoog
+window 17: removed 1.5 km out and back at Friedrichskoog
+window 17: removed 1.5 km out and back at Friedrichskoog
+window 17: removed 1.5 km out and back at Friedrichskoog
+window 18: removed 0.1 km out and back at Büsum
+window 18: removed 0.1 km out and back at Büsum
+window 18: removed 0.1 km out and back at Büsum
+window 18: removed 0.1 km out and back at Büsum
+window 18: removed 0.1 km out and back at Büsum
+window 19: removed 8.9 km out and back at Tönning
+window 19: removed 8.9 km out and back at Tönning
+window 19: removed 8.9 km out and back at Tönning
+window 19: removed 8.9 km out and back at Tönning
+window 20: removed 9.7 km out and back at St. Peter-Ording
+window 20: removed 0.7 km out and back at St. Peter-Ording
+window 20: removed 0.7 km out and back at St. Peter-Ording
+window 20: removed 0.7 km out and back at St. Peter-Ording
+window 20: removed 0.7 km out and back at St. Peter-Ording
+window 21: removed 0.3 km out and back at Husum
+window 21: removed 0.3 km out and back at Husum
+window 21: removed 0.3 km out and back at Husum
+window 21: removed 0.3 km out and back at Husum
+window 21: removed 0.3 km out and back at Husum
+window 22: removed 9.9 km out and back at Bredstedt
+window 22: removed 9.9 km out and back at Bredstedt
+window 22: removed 9.9 km out and back at Bredstedt
+window 22: removed 9.9 km out and back at Bredstedt
+window 23: removed 10.0 km out and back at Niebüll
+window 23: removed 10.0 km out and back at Niebüll
+window 23: removed 10.0 km out and back at Niebüll
+window 23: removed 10.0 km out and back at Niebüll
+window 24: removed 2.0 km out and back at Rodenäs
+window 24: removed 2.0 km out and back at Rodenäs
+window 24: removed 2.0 km out and back at Rodenäs
+window 24: removed 0.4 km out and back at Rodenäs
+window 24: removed 0.4 km out and back at Rodenäs
+standard                 813.0 km   12.3 h  1km 10%  ferries 0  stops 239
+coastal_paved_land      1001.6 km   21.7 h  1km 54%  ferries 0  stops 216
+coastal_paved_ferry      822.5 km   20.9 h  1km 48%  ferries 4  stops 177
+coastal_gravel_land     1002.3 km   22.1 h  1km 54%  ferries 0  stops 215
+coastal_gravel_ferry     823.2 km   21.2 h  1km 48%  ferries 4  stops 176
+exploration             1036.4 km   34.9 h  1km 68%  ferries 0  stops -
+windows failed: []
+wrote outputs/germany-north-sea/map.html (3238 KB)
+wrote site/data/germany-north-sea.json (845 KB)

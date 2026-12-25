@@ -45,6 +45,15 @@
   "island": false
  },
  {
+  "id": "germany-north-sea",
+  "name": "Germany North Sea coast",
+  "file": "germany-north-sea.json",
+  "km": 946,
+  "stops": 215,
+  "updated": "2026-12-25",
+  "island": false
+ },
+ {
   "id": "italy-east",
   "name": "Italy Ionian and Adriatic coast",
   "file": "italy-east.json",

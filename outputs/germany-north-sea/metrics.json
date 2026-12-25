@@ -1,0 +1,363 @@
+{
+ "standard": {
+  "variant": "standard",
+  "length_km": 813.0,
+  "riding_time_h": 12.35,
+  "average_speed_kmh": 65.8,
+  "shoreline_coverage": {
+   "within_500m": 0.04,
+   "within_1km": 0.095,
+   "shore_points": 9501
+  },
+  "km_unpaved": 0.0,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 812.9
+  },
+  "stops": 239
+ },
+ "coastal_paved_land": {
+  "variant": "coastal_paved_land",
+  "length_km": 1001.6,
+  "riding_time_h": 21.66,
+  "average_speed_kmh": 46.2,
+  "shoreline_coverage": {
+   "within_500m": 0.325,
+   "within_1km": 0.539,
+   "shore_points": 9501
+  },
+  "km_unpaved": 0.0,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 996.0,
+   "confirmed": 5.6
+  },
+  "stops": 216
+ },
+ "coastal_paved_ferry": {
+  "variant": "coastal_paved_ferry",
+  "length_km": 822.5,
+  "riding_time_h": 20.85,
+  "average_speed_kmh": 39.4,
+  "shoreline_coverage": {
+   "within_500m": 0.291,
+   "within_1km": 0.48,
+   "shore_points": 9501
+  },
+  "km_unpaved": 0.0,
+  "ferry_crossings": 4,
+  "km_by_access_status": {
+   "public": 816.9,
+   "confirmed": 5.6
+  },
+  "stops": 177
+ },
+ "coastal_gravel_land": {
+  "variant": "coastal_gravel_land",
+  "length_km": 1002.3,
+  "riding_time_h": 22.06,
+  "average_speed_kmh": 45.4,
+  "shoreline_coverage": {
+   "within_500m": 0.33,
+   "within_1km": 0.543,
+   "shore_points": 9501
+  },
+  "km_unpaved": 6.3,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 996.1,
+   "confirmed": 6.3
+  },
+  "stops": 215,
+  "inland_stretches": [
+   {
+    "km": 44.2,
+    "max_distance_m": 5205,
+    "roads": [
+     "Otterndorf to Brunsbüttel",
+     "B 495",
+     "Elbdeich-West",
+     "K 5",
+     "K 7"
+    ]
+   },
+   {
+    "km": 28.3,
+    "max_distance_m": 11623,
+    "roads": [
+     "Bunde to Emden",
+     "A 31",
+     "K 1",
+     "K 36",
+     "Kirchstiege"
+    ]
+   },
+   {
+    "km": 28.0,
+    "max_distance_m": 9539,
+    "roads": [
+     "Otterndorf to Brunsbüttel",
+     "Audeich",
+     "B 431",
+     "Fleien",
+     "Hafenspange"
+    ]
+   },
+   {
+    "km": 20.4,
+    "max_distance_m": 4086,
+    "roads": [
+     "Friedrichskoog to Büsum",
+     "Elpersbüttelerdeich",
+     "Hafenstraße",
+     "K 17",
+     "K 20"
+    ]
+   },
+   {
+    "km": 17.5,
+    "max_distance_m": 3951,
+    "roads": [
+     "Otterndorf to Brunsbüttel",
+     "B 431",
+     "B 5",
+     "K 33",
+     "K 58"
+    ]
+   },
+   {
+    "km": 16.2,
+    "max_distance_m": 3398,
+    "roads": [
+     "Otterndorf to Brunsbüttel",
+     "Achtern Dörp",
+     "Austraße",
+     "B 431",
+     "Fieten Ort"
+    ]
+   },
+   {
+    "km": 12.8,
+    "max_distance_m": 2963,
+    "roads": [
+     "Emden to Greetsiel",
+     "Am Judendobbe",
+     "Buntelsweg",
+     "Burgelsweg",
+     "Denkmalstraße"
+    ]
+   },
+   {
+    "km": 12.2,
+    "max_distance_m": 4157,
+    "roads": [
+     "Wilhelmshaven to Dangast",
+     "Grodenstraße",
+     "K 104",
+     "K 110",
+     "Rotenhahner Straße"
+    ]
+   },
+   {
+    "km": 12.2,
+    "max_distance_m": 3799,
+    "roads": [
+     "Nordenham to Bremerhaven",
+     "B 212",
+     "B 437",
+     "Bahnhofstraße",
+     "Brucknerstraße"
+    ]
+   },
+   {
+    "km": 12.0,
+    "max_distance_m": 2816,
+    "roads": [
+     "Otterndorf to Brunsbüttel",
+     "K 32",
+     "L 111",
+     "L 140"
+    ]
+   },
+   {
+    "km": 11.8,
+    "max_distance_m": 4181,
+    "roads": [
+     "Büsum to Tönning",
+     "Dorfstraße",
+     "Hellschener Weg",
+     "K 55",
+     "K 56"
+    ]
+   },
+   {
+    "km": 11.3,
+    "max_distance_m": 9019,
+    "roads": [
+     "Niebüll to Rodenäs",
+     "Feddershagener Weg",
+     "Friesische Straße",
+     "Gottesgabener Weg",
+     "Gotteswohnungsweg"
+    ]
+   },
+   {
+    "km": 11.2,
+    "max_distance_m": 3300,
+    "roads": [
+     "Rodenäs to Højer",
+     "K 98",
+     "Kovej",
+     "Ophusum",
+     "Siltoftvej"
+    ]
+   },
+   {
+    "km": 10.3,
+    "max_distance_m": 9019,
+    "roads": [
+     "Bredstedt to Niebüll",
+     "Feddershagener Weg",
+     "Friesische Straße",
+     "Gottesgabener Weg",
+     "Gotteswohnungsweg"
+    ]
+   },
+   {
+    "km": 9.6,
+    "max_distance_m": 4107,
+    "roads": [
+     "Husum to Bredstedt",
+     "Cecilienkoog",
+     "Deichweg",
+     "Hattstedter Koog",
+     "L 278"
+    ]
+   },
+   {
+    "km": 9.4,
+    "max_distance_m": 3839,
+    "roads": [
+     "Nordenham to Bremerhaven",
+     "Am Luneort",
+     "B 6",
+     "B 71",
+     "Hauptstraße"
+    ]
+   },
+   {
+    "km": 9.1,
+    "max_distance_m": 3869,
+    "roads": [
+     "Niebüll to Rodenäs",
+     "Annettenhofweg",
+     "Dreieckskoog",
+     "K 130",
+     "Westerdeich"
+    ]
+   },
+   {
+    "km": 8.9,
+    "max_distance_m": 7755,
+    "roads": [
+     "Büsum to Tönning",
+     "Herzog-Philipp-Allee",
+     "K 3",
+     "K 41",
+     "L 241"
+    ]
+   },
+   {
+    "km": 8.9,
+    "max_distance_m": 7755,
+    "roads": [
+     "Tönning to St. Peter-Ording",
+     "Herzog-Philipp-Allee",
+     "K 3",
+     "K 41",
+     "L 241"
+    ]
+   },
+   {
+    "km": 8.6,
+    "max_distance_m": 3258,
+    "roads": [
+     "Dorum to Cuxhaven",
+     "Arenscher Weg",
+     "K 2",
+     "K 3",
+     "K 7"
+    ]
+   }
+  ]
+ },
+ "coastal_gravel_ferry": {
+  "variant": "coastal_gravel_ferry",
+  "length_km": 823.2,
+  "riding_time_h": 21.25,
+  "average_speed_kmh": 38.7,
+  "shoreline_coverage": {
+   "within_500m": 0.295,
+   "within_1km": 0.485,
+   "shore_points": 9501
+  },
+  "km_unpaved": 6.3,
+  "ferry_crossings": 4,
+  "km_by_access_status": {
+   "public": 816.9,
+   "confirmed": 6.3
+  },
+  "stops": 176
+ },
+ "exploration": {
+  "variant": "exploration",
+  "length_km": 1036.4,
+  "riding_time_h": 34.88,
+  "average_speed_kmh": 29.7,
+  "shoreline_coverage": {
+   "within_500m": 0.496,
+   "within_1km": 0.677,
+   "shore_points": 9501
+  },
+  "km_unpaved": 62.9,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 839.9,
+   "unverified": 189.3,
+   "confirmed": 7.5
+  }
+ },
+ "settings": {
+  "shore_sample_spacing_m": 100
+ },
+ "windows": {
+  "total": 25,
+  "computed": 25,
+  "failed": []
+ },
+ "benchmark": {
+  "id": "germany-north-sea",
+  "name": "Germany North Sea coast: Nieuweschans to Højer",
+  "start": {
+   "name": "Nieuweschans",
+   "lat": 53.185,
+   "lon": 7.205,
+   "area": "Ems and Dollart",
+   "margin_deg": 0.2
+  },
+  "end": {
+   "name": "Højer",
+   "lat": 54.96,
+   "lon": 8.71,
+   "area": "North Frisia",
+   "margin_deg": 0.2
+  },
+  "projected_crs": "EPSG:25832",
+  "bbox": {
+   "south": 52.785000000000004,
+   "north": 55.36,
+   "west": 6.5,
+   "east": 9.74
+  }
+ }
+}
