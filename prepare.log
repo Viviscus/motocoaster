@@ -1,0 +1,116 @@
+cut the region out of spain-latest.osm.pbf
+cut the region out of portugal-latest.osm.pbf
+cut the region out of languedoc-roussillon-latest.osm.pbf
+merged the country files (newest version of each object)
+extreme points: 4755 coastline ways, 804925 road points within 1 km of the sea
+  Cap de Creus: Easternmost point of mainland Spain you can ride to (42.31914, 3.316101)
+  Cabo de Palos: South-easternmost point of mainland Spain you can ride to (37.632834, -0.689843)
+  Punta de Tarifa: Southernmost point of mainland Spain you can ride to (36.005278, -5.609366)
+cut windows 00, 01 (11 s)
+cut windows 02, 03 (22 s)
+cut windows 04, 05 (34 s)
+cut windows 06, 07 (47 s)
+cut windows 08, 09 (58 s)
+cut windows 10, 11 (69 s)
+cut windows 12, 13 (81 s)
+cut windows 14, 15 (93 s)
+cut windows 16, 17 (104 s)
+cut windows 18, 19 (116 s)
+cut windows 20, 21 (128 s)
+cut windows 22, 23 (140 s)
+cut windows 24, 25 (151 s)
+cut windows 26, 27 (162 s)
+cut windows 28, 29 (173 s)
+cut windows 30, 31 (184 s)
+cut windows 32, 33 (196 s)
+cut windows 34, 35 (208 s)
+cut windows 36, 37 (220 s)
+cut windows 38, 39 (232 s)
+cut windows 40, 41 (243 s)
+cut windows 42, 43 (255 s)
+cut windows 44, 45 (268 s)
+cut windows 46, 47 (279 s)
+cut windows 48, 49 (290 s)
+cut windows 50, 51 (302 s)
+cut windows 52, 53 (313 s)
+cut windows 54, 55 (325 s)
+cut windows 56, 57 (339 s)
+cut windows 58, 59 (352 s)
+cut windows 60, 61 (363 s)
+cut windows 62, 63 (375 s)
+cut windows 64, 65 (387 s)
+cut windows 66, 67 (398 s)
+cut windows 68, 69 (409 s)
+cut windows 70 (419 s)
+window 00 Vila Real de Santo António -> Ayamonte: 13684 ways
+window 01 Ayamonte -> Isla Cristina: 16197 ways
+window 02 Isla Cristina -> Huelva: 31780 ways
+window 03 Huelva -> Mazagón: 21120 ways
+window 04 Mazagón -> Matalascañas: 120771 ways
+window 05 Matalascañas -> Sanlúcar de Barrameda: 169686 ways
+window 06 Sanlúcar de Barrameda -> Chipiona: 105104 ways
+window 07 Chipiona -> Rota: 28378 ways
+window 08 Rota -> El Puerto de Santa María: 45834 ways
+window 09 El Puerto de Santa María -> Chiclana de la Frontera via Cádiz: 55610 ways
+window 10 Chiclana de la Frontera -> Conil de la Frontera: 35309 ways
+window 11 Conil de la Frontera -> Barbate: 25336 ways
+window 12 Barbate -> Zahara de los Atunes: 13320 ways
+window 13 Zahara de los Atunes -> Tarifa via Punta de Tarifa: 24045 ways
+window 14 Tarifa -> Algeciras: 31780 ways
+window 15 Algeciras -> Sotogrande: 38841 ways
+window 16 Sotogrande -> Estepona: 46788 ways
+window 17 Estepona -> Marbella: 42130 ways
+window 18 Marbella -> Fuengirola: 30574 ways
+window 19 Fuengirola -> Málaga: 69846 ways
+window 20 Málaga -> Nerja: 96043 ways
+window 21 Nerja -> Almuñécar: 35669 ways
+window 22 Almuñécar -> Motril: 34939 ways
+window 23 Motril -> Adra: 42371 ways
+window 24 Adra -> Almería: 46965 ways
+window 25 Almería -> San José: 33810 ways
+window 26 San José -> Carboneras: 19988 ways
+window 27 Carboneras -> Mojácar: 20941 ways
+window 28 Mojácar -> Águilas: 37205 ways
+window 29 Águilas -> Mazarrón: 34111 ways
+window 30 Mazarrón -> Cartagena: 52038 ways
+window 31 Cartagena -> Cabo de Palos via Cabo de Palos: 48846 ways
+window 32 Cabo de Palos -> San Javier: 70120 ways
+window 33 San Javier -> Torrevieja: 95136 ways
+window 34 Torrevieja -> Santa Pola: 100412 ways
+window 35 Santa Pola -> Alicante: 75055 ways
+window 36 Alicante -> Villajoyosa: 81180 ways
+window 37 Villajoyosa -> Benidorm: 39538 ways
+window 38 Benidorm -> Calp: 58996 ways
+window 39 Calp -> Xàbia: 55487 ways
+window 40 Xàbia -> Dénia: 34998 ways
+window 41 Dénia -> Gandia: 64973 ways
+window 42 Gandia -> Cullera: 53631 ways
+window 43 Cullera -> Valencia: 161720 ways
+window 44 Valencia -> Sagunt: 142056 ways
+window 45 Sagunt -> Castelló de la Plana: 119334 ways
+window 46 Castelló de la Plana -> Orpesa: 52010 ways
+window 47 Orpesa -> Peníscola: 40014 ways
+window 48 Peníscola -> Vinaròs: 20475 ways
+window 49 Vinaròs -> Sant Carles de la Ràpita: 31575 ways
+window 50 Sant Carles de la Ràpita -> Deltebre: 29730 ways
+window 51 Deltebre -> L'Ametlla de Mar: 28163 ways
+window 52 L'Ametlla de Mar -> Cambrils: 59517 ways
+window 53 Cambrils -> Tarragona: 71515 ways
+window 54 Tarragona -> Torredembarra: 78028 ways
+window 55 Torredembarra -> Sitges: 113932 ways
+window 56 Sitges -> Castelldefels: 174616 ways
+window 57 Castelldefels -> Barcelona: 195032 ways
+window 58 Barcelona -> Badalona: 150876 ways
+window 59 Badalona -> Mataró: 151521 ways
+window 60 Mataró -> Blanes: 80602 ways
+window 61 Blanes -> Lloret de Mar: 33737 ways
+window 62 Lloret de Mar -> Tossa de Mar: 37857 ways
+window 63 Tossa de Mar -> Sant Feliu de Guíxols: 48050 ways
+window 64 Sant Feliu de Guíxols -> Palamós: 38056 ways
+window 65 Palamós -> L'Escala: 52503 ways
+window 66 L'Escala -> Roses: 41169 ways
+window 67 Roses -> El Port de la Selva via Cadaqués, Cap de Creus: 23581 ways
+window 68 El Port de la Selva -> Llançà: 21835 ways
+window 69 Llançà -> Portbou: 20448 ways
+window 70 Portbou -> Cerbère: 17001 ways
+exit 0
