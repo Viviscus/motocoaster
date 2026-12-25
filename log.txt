@@ -1,0 +1,78 @@
+== window 18: IJmuiden to Egmond aan Zee
+  [   0.0 s] loaded 157614 ways
+  8 km² of estuaries and tidal water count as sea
+  [   0.5 s] shoreline
+  ferry Buitenhuizerpont: motor vehicles, 24 boarding points
+  ferry DFDS: Newcastle-IJmuiden: not for motor vehicles
+  ferry Velserpont: motor vehicles, 23 boarding points
+  ferry Het Pontje: not for motor vehicles
+  ferry Veerpont Nieuwe Meer: not for motor vehicles
+  ferry de Woude-Starnmeer: motor vehicles, 24 boarding points
+  ferry Voetveer Oostknollendam - Starnmeerdijk: not for motor vehicles
+  ferry Stroomboot: not for motor vehicles
+  ferry Spaarneveer: not for motor vehicles
+  ferry Pont Akersloot-Zuidschermer: motor vehicles, 24 boarding points
+  ferry Watertaxi IJmuiden - Velsen Noord: not for motor vehicles
+  ferry Watertaxi IJmuiden - Velsen Noord: not for motor vehicles
+  ferry Newcastle - IJmuiden: motor vehicles, 12 boarding points
+  ferry 289908283: not for motor vehicles
+  ferry Voetveer Zaandijk: not for motor vehicles
+  ferry Pontje Alkmaar: not for motor vehicles
+  ferry 408050732: not for motor vehicles
+  ferry 416793775: not for motor vehicles
+  ferry 431515764: not for motor vehicles
+  ferry 444798265: not for motor vehicles
+  ferry 457327515: not for motor vehicles
+  ferry 641008232: not for motor vehicles
+  ferry 641237013: not for motor vehicles
+  ferry 687974568: not for motor vehicles
+  ferry 816200199: not for motor vehicles
+  ferry 823003809: not for motor vehicles
+  ferry 833149110: not for motor vehicles
+  ferry Voetveer Zaandijk: not for motor vehicles
+  ferry Voetveer Zaandijk: not for motor vehicles
+  ferry 896262568: not for motor vehicles
+  ferry 1048128835: not for motor vehicles
+  ferry Molletjesveer: not for motor vehicles
+  ferry pontje Meermond: not for motor vehicles
+  ferry 1429491978: not for motor vehicles
+  ferry Voetveer Woudhaven: not for motor vehicles
+  [   9.4 s] graph 272715 nodes, 503096 edges
+  [  16.7 s] 96 possible stops
+  [  20.4 s] route standard
+standard                 30.6 km   0.5 h  coverage 500m 2%  1km 5%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [ 105.9 s] route coastal_paved_land
+coastal_paved_land       29.5 km   0.6 h  coverage 500m 2%  1km 5%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [ 114.0 s] route coastal_paved_ferry
+coastal_paved_ferry      26.8 km   1.1 h  coverage 500m 2%  1km 5%  unpaved 0.0 km  ferries 1  unverified 0.0 km
+  [ 192.2 s] route coastal_gravel_land
+coastal_gravel_land      29.5 km   0.6 h  coverage 500m 2%  1km 5%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [ 200.1 s] route coastal_gravel_ferry
+coastal_gravel_ferry     26.8 km   1.1 h  coverage 500m 2%  1km 5%  unpaved 0.0 km  ferries 1  unverified 0.0 km
+  [ 203.7 s] route exploration
+exploration              29.5 km   0.6 h  coverage 500m 2%  1km 5%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 18
+	Command being timed: "python engine/build_region.py window regions/netherlands/config.json work/netherlands 18"
+	User time (seconds): 199.17
+	System time (seconds): 6.96
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 3:26.98
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 3361240
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 3866730
+	Voluntary context switches: 2045
+	Involuntary context switches: 2411
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 3840
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
