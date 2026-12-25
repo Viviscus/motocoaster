@@ -1,0 +1,43 @@
+== window 06: Byske to Skellefteå
+  [   0.0 s] loaded 12335 ways
+  7 km² of estuaries and tidal water count as sea
+  [   1.9 s] shoreline
+  [   3.2 s] graph 67958 nodes, 136260 edges
+  [   4.0 s] 20 possible stops
+  [   4.3 s] route standard
+standard                 30.2 km   0.4 h  coverage 500m 2%  1km 7%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   7.8 s] route coastal_paved_land
+coastal_paved_land       33.6 km   0.7 h  coverage 500m 3%  1km 10%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   9.7 s] route coastal_paved_ferry
+coastal_paved_ferry      33.6 km   0.7 h  coverage 500m 3%  1km 10%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  13.1 s] route coastal_gravel_land
+coastal_gravel_land      34.6 km   0.8 h  coverage 500m 7%  1km 20%  unpaved 8.4 km  ferries 0  unverified 0.0 km
+  [  16.7 s] route coastal_gravel_ferry
+coastal_gravel_ferry     34.6 km   0.8 h  coverage 500m 7%  1km 20%  unpaved 8.4 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  17.1 s] route exploration
+exploration              46.2 km   1.9 h  coverage 500m 14%  1km 34%  unpaved 14.1 km  ferries 0  unverified 10.0 km
+ok: window 06
+	Command being timed: "python engine/build_region.py window regions/sweden/config.json work/sweden 06"
+	User time (seconds): 17.97
+	System time (seconds): 0.24
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:17.82
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 528380
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 133550
+	Voluntary context switches: 134
+	Involuntary context switches: 295
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2352
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
