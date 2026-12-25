@@ -1,0 +1,50 @@
+== window 22: Kirkcaldy to South Queensferry
+  [   0.0 s] loaded 142481 ways
+  19 km² of estuaries and tidal water count as sea
+  42 km² of water behind road bridges does not count as sea
+  [   1.6 s] shoreline
+  ferry Hawes Pier - Inchcolm Island: not for motor vehicles
+  ferry 60856991: not for motor vehicles
+  [  13.6 s] graph 389072 nodes, 758362 edges
+  [  22.8 s] 156 possible stops
+  [  25.8 s] route standard
+standard                 32.2 km   0.4 h  coverage 500m 15%  1km 20%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_land: smoothed 1 short detours off the road
+  [  35.2 s] route coastal_paved_land
+coastal_paved_land       31.7 km   0.6 h  coverage 500m 62%  1km 87%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: smoothed 1 short detours off the road
+  [  38.0 s] route coastal_paved_ferry
+coastal_paved_ferry      31.7 km   0.6 h  coverage 500m 62%  1km 87%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: smoothed 1 short detours off the road
+  [  40.7 s] route coastal_gravel_land
+coastal_gravel_land      31.7 km   0.6 h  coverage 500m 62%  1km 87%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: smoothed 1 short detours off the road
+  [  43.5 s] route coastal_gravel_ferry
+coastal_gravel_ferry     31.7 km   0.6 h  coverage 500m 62%  1km 87%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  45.6 s] route exploration
+exploration              32.3 km   0.8 h  coverage 500m 64%  1km 88%  unpaved 1.3 km  ferries 0  unverified 1.3 km
+ok: window 22
+	Command being timed: "python engine/build_region.py window regions/east-scotland-england/config.json work/east-scotland-england 22"
+	User time (seconds): 48.57
+	System time (seconds): 1.28
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:49.18
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1996740
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 617793
+	Voluntary context switches: 216
+	Involuntary context switches: 492
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 3288
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
