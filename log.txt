@@ -1,0 +1,55 @@
+== window 09: Dangast to Burhave
+  [   0.0 s] loaded 57253 ways
+  682 km² of estuaries and tidal water count as sea
+  [   0.9 s] shoreline
+  ferry Schnellfähre Brake-Sandstedt: motor vehicles, 15 boarding points
+  ferry Personenfähre Brake - Harriersand: not for motor vehicles
+  ferry Pers. u. Fahrradfähre Wilhelmshaven-Eckwarderhörne: not for motor vehicles
+  ferry Weserfähre Bremerhaven–Nordenham: motor vehicles, 12 boarding points
+  ferry 312631040: not for motor vehicles
+  ferry Brake - Nordenham: not for motor vehicles
+  ferry Farge - Brake: not for motor vehicles
+  ferry Nordenham - Bremerhaven: not for motor vehicles
+  ferry Wilhelmshaven-Hooksiel-Helgoland: not for motor vehicles
+  ferry 1060500322: not for motor vehicles
+  ferry Columbushopper: motor vehicles, 24 boarding points
+  ferry Weserfähre Bremerhaven - Blexen: not for motor vehicles
+  [   5.1 s] graph 149121 nodes, 297777 edges
+  [   7.9 s] 126 possible stops
+  [   9.5 s] route standard
+standard                 41.2 km   0.8 h  coverage 500m 19%  1km 44%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  13.2 s] route coastal_paved_land
+coastal_paved_land       57.5 km   1.4 h  coverage 500m 54%  1km 91%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  14.1 s] route coastal_paved_ferry
+coastal_paved_ferry      57.5 km   1.4 h  coverage 500m 54%  1km 91%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  15.1 s] route coastal_gravel_land
+coastal_gravel_land      58.2 km   1.5 h  coverage 500m 57%  1km 97%  unpaved 2.4 km  ferries 0  unverified 0.0 km
+  [  16.0 s] route coastal_gravel_ferry
+coastal_gravel_ferry     58.2 km   1.5 h  coverage 500m 57%  1km 97%  unpaved 2.4 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  16.8 s] route exploration
+exploration              54.6 km   2.4 h  coverage 500m 82%  1km 100%  unpaved 1.4 km  ferries 0  unverified 18.4 km
+ok: window 09
+	Command being timed: "python engine/build_region.py window regions/germany-north-sea/config.json work/germany-north-sea 09"
+	User time (seconds): 18.64
+	System time (seconds): 0.51
+	Percent of CPU this job got: 103%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:18.47
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 787060
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 229028
+	Voluntary context switches: 102
+	Involuntary context switches: 195
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2816
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
