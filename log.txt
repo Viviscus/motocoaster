@@ -1,0 +1,50 @@
+== window 24: L'Aiguillon-sur-Mer to La Tranche-sur-Mer
+  [   0.0 s] loaded 40114 ways
+  120 km² of estuaries and tidal water count as sea
+  [   1.0 s] shoreline
+  ferry Liaison Maritime La Rochelle - Saint-Denis: not for motor vehicles
+  ferry La Rochelle - Saint-Martin-de-Ré: not for motor vehicles
+  ferry Liaison Maritime La Rochelle - Oléron (Boyardville): not for motor vehicles
+  ferry Passeur Yélo.: not for motor vehicles
+  ferry Bus de mer: not for motor vehicles
+  ferry Liaison Maritime La Rochelle - Île d'Aix: not for motor vehicles
+  ferry Vieux-Port - Les Minimes: not for motor vehicles
+  [   5.1 s] graph 171901 nodes, 332732 edges
+  [   9.5 s] 253 possible stops
+  [  10.2 s] route standard
+standard                 12.2 km   0.2 h  coverage 500m 5%  1km 15%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  14.7 s] route coastal_paved_land
+coastal_paved_land       10.7 km   0.3 h  coverage 500m 13%  1km 39%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  16.3 s] route coastal_paved_ferry
+coastal_paved_ferry      10.7 km   0.3 h  coverage 500m 13%  1km 39%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  18.0 s] route coastal_gravel_land
+coastal_gravel_land      10.7 km   0.3 h  coverage 500m 13%  1km 39%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  19.6 s] route coastal_gravel_ferry
+coastal_gravel_ferry     10.7 km   0.3 h  coverage 500m 13%  1km 39%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  20.3 s] route exploration
+exploration              10.7 km   0.3 h  coverage 500m 13%  1km 39%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 24
+	Command being timed: "python engine/build_region.py window regions/france-atlantic/config.json work/france-atlantic 24"
+	User time (seconds): 21.93
+	System time (seconds): 0.40
+	Percent of CPU this job got: 103%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:21.61
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1125600
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 301647
+	Voluntary context switches: 131
+	Involuntary context switches: 364
+	Swaps: 0
+	File system inputs: 3328
+	File system outputs: 2016
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
