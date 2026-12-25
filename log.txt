@@ -1,0 +1,114 @@
+== window 01: Fauske to Narvik
+this stretch has no road around: every version takes the ferry
+  [   0.0 s] loaded 53493 ways
+  29 km² of estuaries and tidal water count as sea
+  608 km² of water behind road bridges does not count as sea
+  [  52.6 s] shoreline
+  ferry Evenes - Kjeldebotn THN Rute 18-615: not for motor vehicles
+  ferry 5014790: not for motor vehicles
+  ferry Skarberget - Bognes: motor vehicles, 24 boarding points
+  ferry Stangnes - Sørrollnes: motor vehicles, 24 boarding points
+  ferry Bognes - Lødingen: not for motor vehicles
+  ferry Lofoten Charterbåt AS: not for motor vehicles
+  ferry 25193991: not for motor vehicles
+  ferry 25193992: not for motor vehicles
+  ferry Hurtigruten: not for motor vehicles
+  ferry Hurtigruten: not for motor vehicles
+  ferry 26408611: motor vehicles, 2 boarding points
+  ferry Revsnes - Flesnes: motor vehicles, 24 boarding points
+  ferry Drag - Kjøpsvik: motor vehicles, 24 boarding points
+  ferry Hurtigruten: not for motor vehicles
+  ferry Hurtigruten: not for motor vehicles
+  ferry 137647114: not for motor vehicles
+  ferry 723512489: not for motor vehicles
+  ferry 723565952: not for motor vehicles
+  ferry 723565955: not for motor vehicles
+  ferry 723598530: not for motor vehicles
+  ferry Skutvik - Svolvær: motor vehicles, 12 boarding points
+  ferry Skutvik - Skrova: motor vehicles, 12 boarding points
+  ferry 1032026315: not for motor vehicles
+  ferry 1032026316: not for motor vehicles
+  ferry 1032026317: not for motor vehicles
+  ferry 1032026318: not for motor vehicles
+  ferry 1032026319: not for motor vehicles
+  ferry 1032026320: not for motor vehicles
+  ferry 1032026321: not for motor vehicles
+  ferry 1032026322: not for motor vehicles
+  ferry 1032026323: not for motor vehicles
+  ferry 1032026324: not for motor vehicles
+  ferry 1032026325: not for motor vehicles
+  ferry 1032026326: not for motor vehicles
+  ferry 1032026327: not for motor vehicles
+  ferry 1032026328: not for motor vehicles
+  ferry 1032026329: not for motor vehicles
+  ferry 1032026330: not for motor vehicles
+  ferry 1032353663: not for motor vehicles
+  ferry 1032353664: motor vehicles, 3 boarding points
+  ferry 1032353675: not for motor vehicles
+  ferry 1032353676: not for motor vehicles
+  ferry 1032353677: motor vehicles, 24 boarding points
+  ferry 1032353678: motor vehicles, 24 boarding points
+  ferry 1032353679: motor vehicles, 14 boarding points
+  ferry 1032353680: motor vehicles, 24 boarding points
+  ferry 1032353681: not for motor vehicles
+  ferry 1032353682: motor vehicles, 2 boarding points
+  ferry 1032353683: not for motor vehicles
+  ferry 1032353684: motor vehicles, 2 boarding points
+  ferry 1032353685: motor vehicles, 2 boarding points
+  ferry 1032353686: motor vehicles, 13 boarding points
+  ferry 1032353687: not for motor vehicles
+  ferry 1032353689: not for motor vehicles
+  ferry 1032353690: not for motor vehicles
+  ferry 1032353691: not for motor vehicles
+  ferry 1032353692: not for motor vehicles
+  ferry 1032353693: not for motor vehicles
+  ferry 1032353694: not for motor vehicles
+  ferry 1032353695: not for motor vehicles
+  ferry 1032353696: not for motor vehicles
+  ferry 1032353697: not for motor vehicles
+  ferry 1032353698: not for motor vehicles
+  ferry 1032353699: not for motor vehicles
+  ferry 1032353700: not for motor vehicles
+  ferry 1032353701: not for motor vehicles
+  ferry 1093182673: not for motor vehicles
+  ferry 1093182675: not for motor vehicles
+  ferry Bognes - Lødingen: not for motor vehicles
+  [  66.2 s] graph 246145 nodes, 490456 edges
+  [  69.9 s] 62 possible stops
+  [  77.9 s] route standard
+standard                249.2 km   4.2 h  coverage 500m 8%  1km 11%  unpaved 0.0 km  ferries 1  unverified 0.0 km
+  [  94.3 s] route coastal_paved_land
+coastal_paved_land      271.9 km   5.1 h  coverage 500m 12%  1km 14%  unpaved 0.0 km  ferries 1  unverified 0.0 km
+  [ 106.7 s] route coastal_paved_ferry
+coastal_paved_ferry     271.9 km   5.1 h  coverage 500m 12%  1km 14%  unpaved 0.0 km  ferries 1  unverified 0.0 km  = coastal_paved_land
+  [ 119.3 s] route coastal_gravel_land
+coastal_gravel_land     277.9 km   5.4 h  coverage 500m 12%  1km 15%  unpaved 8.3 km  ferries 1  unverified 0.0 km
+  [ 133.4 s] route coastal_gravel_ferry
+coastal_gravel_ferry    277.9 km   5.4 h  coverage 500m 12%  1km 15%  unpaved 8.3 km  ferries 1  unverified 0.0 km  = coastal_gravel_land
+  [ 141.5 s] route exploration
+exploration             277.9 km   5.4 h  coverage 500m 12%  1km 15%  unpaved 8.8 km  ferries 1  unverified 0.5 km
+ok: window 01
+	Command being timed: "python engine/build_region.py window regions/norway-north/config.json work/norway-north 01"
+	User time (seconds): 140.26
+	System time (seconds): 5.82
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:25.93
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 5109692
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 3595383
+	Voluntary context switches: 1543
+	Involuntary context switches: 1341
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 13376
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
