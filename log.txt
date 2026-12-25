@@ -1,0 +1,68 @@
+== window 21: Hallstavik to Norrtälje
+  [   0.0 s] loaded 16890 ways
+  12 km² of estuaries and tidal water count as sea
+  [  13.4 s] shoreline
+  ferry 76368975: not for motor vehicles
+  ferry 76369018: not for motor vehicles
+  ferry 140517501: motor vehicles, 0 boarding points
+  ferry 216598131: not for motor vehicles
+  ferry 216598133: not for motor vehicles
+  ferry 216598134: not for motor vehicles
+  ferry 216598137: not for motor vehicles
+  ferry 216598138: not for motor vehicles
+  ferry 216638219: not for motor vehicles
+  ferry 220800722: not for motor vehicles
+  ferry 220800724: not for motor vehicles
+  ferry 229419732: not for motor vehicles
+  ferry Singö - Vässarö: not for motor vehicles
+  ferry Grisslehamn-Eckerö: motor vehicles, 12 boarding points
+  ferry Eckerö - Grisslehamn: motor vehicles, 12 boarding points
+  ferry Högmarsöfärjan: not for motor vehicles
+  ferry 580179165: not for motor vehicles
+  ferry 835876404: not for motor vehicles
+  ferry 835876407: not for motor vehicles
+  ferry 835876411: not for motor vehicles
+  ferry 835876412: not for motor vehicles
+  ferry 939184687: not for motor vehicles
+  ferry 1087558747: not for motor vehicles
+  ferry 1547530240: not for motor vehicles
+  ferry 1547530241: not for motor vehicles
+  [  15.8 s] graph 117546 nodes, 236062 edges
+  [  17.1 s] 37 possible stops
+  [  17.7 s] route standard
+standard                 40.8 km   0.7 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  25.7 s] route coastal_paved_land
+coastal_paved_land       71.7 km   1.4 h  coverage 500m 3%  1km 6%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  28.7 s] route coastal_paved_ferry
+coastal_paved_ferry      71.7 km   1.4 h  coverage 500m 3%  1km 6%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  32.7 s] route coastal_gravel_land
+coastal_gravel_land      71.4 km   1.4 h  coverage 500m 2%  1km 6%  unpaved 1.6 km  ferries 0  unverified 0.0 km
+  [  36.6 s] route coastal_gravel_ferry
+coastal_gravel_ferry     71.4 km   1.4 h  coverage 500m 2%  1km 6%  unpaved 1.6 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  37.4 s] route exploration
+exploration              76.1 km   2.0 h  coverage 500m 2%  1km 6%  unpaved 12.0 km  ferries 0  unverified 3.6 km
+ok: window 21
+	Command being timed: "python engine/build_region.py window regions/sweden/config.json work/sweden 21"
+	User time (seconds): 38.63
+	System time (seconds): 0.32
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:38.51
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 951580
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 247354
+	Voluntary context switches: 99
+	Involuntary context switches: 451
+	Swaps: 0
+	File system inputs: 3328
+	File system outputs: 3296
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
