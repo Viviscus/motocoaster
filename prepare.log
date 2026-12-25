@@ -1,0 +1,182 @@
+cut the region out of aquitaine-latest.osm.pbf
+cut the region out of poitou-charentes-latest.osm.pbf
+cut the region out of pays-de-la-loire-latest.osm.pbf
+cut the region out of bretagne-latest.osm.pbf
+cut the region out of basse-normandie-latest.osm.pbf
+cut the region out of haute-normandie-latest.osm.pbf
+cut the region out of picardie-latest.osm.pbf
+cut the region out of nord-pas-de-calais-latest.osm.pbf
+cut the region out of pais-vasco-latest.osm.pbf
+cut the region out of belgium-latest.osm.pbf
+merged the country files (newest version of each object)
+extreme points: 6138 coastline ways, 1122722 road points within 1 km of the sea
+  Pointe de Corsen: Westernmost point of mainland France you can ride to (48.414857, -4.794024)
+  Pointe de Landunvez: North-westernmost point of mainland France you can ride to (48.545305, -4.745255)
+cut windows 00, 01 (20 s)
+cut windows 02, 03 (41 s)
+cut windows 04, 05 (62 s)
+cut windows 06, 07 (82 s)
+cut windows 08, 09 (101 s)
+cut windows 10, 11 (121 s)
+cut windows 12, 13 (141 s)
+cut windows 14, 15 (161 s)
+cut windows 16, 17 (184 s)
+cut windows 18, 19 (205 s)
+cut windows 20, 21 (226 s)
+cut windows 22, 23 (247 s)
+cut windows 24, 25 (268 s)
+cut windows 26, 27 (289 s)
+cut windows 28, 29 (311 s)
+cut windows 30, 31 (332 s)
+cut windows 32, 33 (353 s)
+cut windows 34, 35 (373 s)
+cut windows 36, 37 (394 s)
+cut windows 38, 39 (414 s)
+cut windows 40, 41 (436 s)
+cut windows 42, 43 (456 s)
+cut windows 44, 45 (477 s)
+cut windows 46, 47 (498 s)
+cut windows 48, 49 (518 s)
+cut windows 50, 51 (539 s)
+cut windows 52, 53 (560 s)
+cut windows 54, 55 (580 s)
+cut windows 56, 57 (601 s)
+cut windows 58, 59 (622 s)
+cut windows 60, 61 (642 s)
+cut windows 62, 63 (662 s)
+cut windows 64, 65 (682 s)
+cut windows 66, 67 (702 s)
+cut windows 68, 69 (722 s)
+cut windows 70, 71 (743 s)
+cut windows 72, 73 (764 s)
+cut windows 74, 75 (783 s)
+cut windows 76, 77 (803 s)
+cut windows 78, 79 (825 s)
+cut windows 80, 81 (846 s)
+cut windows 82, 83 (865 s)
+cut windows 84, 85 (884 s)
+cut windows 86, 87 (905 s)
+cut windows 88, 89 (926 s)
+cut windows 90, 91 (947 s)
+cut windows 92, 93 (967 s)
+cut windows 94, 95 (987 s)
+cut windows 96, 97 (1007 s)
+cut windows 98, 99 (1026 s)
+cut windows 100, 101 (1046 s)
+cut windows 102, 103 (1066 s)
+cut windows 104, 105 (1085 s)
+cut windows 106, 107 (1105 s)
+cut windows 108, 109 (1126 s)
+cut windows 110 (1144 s)
+window 00 Hondarribia -> Hendaye: 41812 ways
+window 01 Hendaye -> Saint-Jean-de-Luz: 61745 ways
+window 02 Saint-Jean-de-Luz -> Bidart: 59374 ways
+window 03 Bidart -> Biarritz: 59142 ways
+window 04 Biarritz -> Capbreton: 70371 ways
+window 05 Capbreton -> Vieux-Boucau-les-Bains: 56187 ways
+window 06 Vieux-Boucau-les-Bains -> Léon: 30254 ways
+window 07 Léon -> Lit-et-Mixe: 29266 ways
+window 08 Lit-et-Mixe -> Mimizan: 18119 ways
+window 09 Mimizan -> Biscarrosse: 18954 ways
+window 10 Biscarrosse -> Pyla-sur-Mer: 36782 ways
+window 11 Pyla-sur-Mer -> Arcachon: 27415 ways
+window 12 Arcachon -> Andernos-les-Bains: 29230 ways
+window 13 Andernos-les-Bains -> Lacanau: 30968 ways
+window 14 Lacanau -> Hourtin: 11033 ways
+window 15 Hourtin -> Vendays-Montalivet: 11247 ways
+window 16 Vendays-Montalivet -> Soulac-sur-Mer: 35099 ways
+window 17 Soulac-sur-Mer -> Royan: 229563 ways
+window 18 Royan -> Marennes: 61709 ways
+window 19 Marennes -> Rochefort: 64103 ways
+window 20 Rochefort -> Châtelaillon-Plage: 61553 ways
+window 21 Châtelaillon-Plage -> La Rochelle: 51833 ways
+window 22 La Rochelle -> Marans: 56724 ways
+window 23 Marans -> L'Aiguillon-sur-Mer: 58374 ways
+window 24 L'Aiguillon-sur-Mer -> La Tranche-sur-Mer: 40114 ways
+window 25 La Tranche-sur-Mer -> Les Sables-d'Olonne: 68769 ways
+window 26 Les Sables-d'Olonne -> Saint-Gilles-Croix-de-Vie: 55651 ways
+window 27 Saint-Gilles-Croix-de-Vie -> Saint-Jean-de-Monts: 45215 ways
+window 28 Saint-Jean-de-Monts -> Bourgneuf-en-Retz: 58663 ways
+window 29 Bourgneuf-en-Retz -> Pornic: 54288 ways
+window 30 Pornic -> Saint-Brevin-les-Pins: 53980 ways
+window 31 Saint-Brevin-les-Pins -> Saint-Nazaire: 43543 ways
+window 32 Saint-Nazaire -> Pornichet: 50224 ways
+window 33 Pornichet -> La Baule: 39209 ways
+window 34 La Baule -> La Turballe via Le Croisic: 37960 ways
+window 35 La Turballe -> Piriac-sur-Mer: 27236 ways
+window 36 Piriac-sur-Mer -> Pénestin: 44135 ways
+window 37 Pénestin -> Damgan: 50883 ways
+window 38 Damgan -> Sarzeau: 56589 ways
+window 39 Sarzeau -> Vannes: 47901 ways
+window 40 Vannes -> Auray: 71110 ways
+window 41 Auray -> Carnac: 50543 ways
+window 42 Carnac -> Étel: 54177 ways
+window 43 Étel -> Lorient: 62547 ways
+window 44 Lorient -> Guidel: 47456 ways
+window 45 Guidel -> Concarneau: 78886 ways
+window 46 Concarneau -> Bénodet: 52192 ways
+window 47 Bénodet -> Penmarc'h: 48694 ways
+window 48 Penmarc'h -> Audierne: 35620 ways
+window 49 Audierne -> Douarnenez: 40755 ways
+window 50 Douarnenez -> Crozon: 83628 ways
+window 51 Crozon -> Le Faou: 95473 ways
+window 52 Le Faou -> Brest: 109878 ways
+window 53 Brest -> Le Conquet: 74004 ways
+window 54 Le Conquet -> Lanildut via Pointe de Corsen: 22105 ways
+window 55 Lanildut -> Lannilis via Pointe de Landunvez: 68906 ways
+window 56 Lannilis -> Brignogan-Plages: 81574 ways
+window 57 Brignogan-Plages -> Roscoff: 51133 ways
+window 58 Roscoff -> Morlaix: 40367 ways
+window 59 Morlaix -> Locquirec: 43455 ways
+window 60 Locquirec -> Lannion: 36122 ways
+window 61 Lannion -> Trébeurden: 27793 ways
+window 62 Trébeurden -> Perros-Guirec: 25621 ways
+window 63 Perros-Guirec -> Tréguier: 34350 ways
+window 64 Tréguier -> Paimpol: 28147 ways
+window 65 Paimpol -> Saint-Quay-Portrieux: 48376 ways
+window 66 Saint-Quay-Portrieux -> Saint-Brieuc: 39544 ways
+window 67 Saint-Brieuc -> Erquy: 48270 ways
+window 68 Erquy -> Saint-Cast-le-Guildo: 27219 ways
+window 69 Saint-Cast-le-Guildo -> Dinard: 39625 ways
+window 70 Dinard -> Saint-Malo: 35648 ways
+window 71 Saint-Malo -> Cancale: 35287 ways
+window 72 Cancale -> Pontorson: 58977 ways
+window 73 Pontorson -> Avranches: 42302 ways
+window 74 Avranches -> Granville: 43294 ways
+window 75 Granville -> Agon-Coutainville: 22968 ways
+window 76 Agon-Coutainville -> Pirou: 20114 ways
+window 77 Pirou -> Portbail: 24476 ways
+window 78 Portbail -> Barneville-Carteret: 15067 ways
+window 79 Barneville-Carteret -> Les Pieux: 26007 ways
+window 80 Les Pieux -> Auderville: 21254 ways
+window 81 Auderville -> Cherbourg: 28074 ways
+window 82 Cherbourg -> Barfleur: 29498 ways
+window 83 Barfleur -> Saint-Vaast-la-Hougue: 7941 ways
+window 84 Saint-Vaast-la-Hougue -> Carentan: 22635 ways
+window 85 Carentan -> Grandcamp-Maisy: 26857 ways
+window 86 Grandcamp-Maisy -> Arromanches-les-Bains: 43864 ways
+window 87 Arromanches-les-Bains -> Ouistreham: 137383 ways
+window 88 Ouistreham -> Cabourg: 115488 ways
+window 89 Cabourg -> Deauville: 82785 ways
+window 90 Deauville -> Honfleur: 60824 ways
+window 91 Honfleur -> Le Havre: 58273 ways
+window 92 Le Havre -> Étretat: 52804 ways
+window 93 Étretat -> Fécamp: 33883 ways
+window 94 Fécamp -> Saint-Valery-en-Caux: 38118 ways
+window 95 Saint-Valery-en-Caux -> Dieppe: 30661 ways
+window 96 Dieppe -> Le Tréport: 28844 ways
+window 97 Le Tréport -> Cayeux-sur-Mer: 20506 ways
+window 98 Cayeux-sur-Mer -> Saint-Valery-sur-Somme: 20194 ways
+window 99 Saint-Valery-sur-Somme -> Le Crotoy: 19030 ways
+window 100 Le Crotoy -> Fort-Mahon-Plage: 27358 ways
+window 101 Fort-Mahon-Plage -> Berck: 19854 ways
+window 102 Berck -> Le Touquet-Paris-Plage: 26423 ways
+window 103 Le Touquet-Paris-Plage -> Boulogne-sur-Mer: 33118 ways
+window 104 Boulogne-sur-Mer -> Wimereux: 22791 ways
+window 105 Wimereux -> Wissant: 28068 ways
+window 106 Wissant -> Calais: 32449 ways
+window 107 Calais -> Gravelines: 37527 ways
+window 108 Gravelines -> Dunkerque: 41127 ways
+window 109 Dunkerque -> Bray-Dunes: 32610 ways
+window 110 Bray-Dunes -> De Panne: 23284 ways
+exit 0
