@@ -1,0 +1,8 @@
+cut the region out of norway-latest.osm.pbf
+cut windows 00, 01 (14 s)
+cut windows 02, 03 (26 s)
+window 00 Stavanger -> Haugesund: 200230 ways
+window 01 Haugesund -> Leirvik: 59391 ways
+window 02 Leirvik -> Os: 210538 ways
+window 03 Os -> Bergen: 114401 ways
+exit 0
