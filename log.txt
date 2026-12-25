@@ -1,0 +1,53 @@
+== window 06: Sandefjord to Larvik
+  [   0.0 s] loaded 41875 ways
+  5 km² of estuaries and tidal water count as sea
+  [  17.7 s] shoreline
+  ferry Strömstad - Sandefjord: motor vehicles, 12 boarding points
+  ferry Hirtshals - Larvik: motor vehicles, 12 boarding points
+  ferry 54060101: not for motor vehicles
+  ferry 175699254: not for motor vehicles
+  ferry Vestgården - Engø: not for motor vehicles
+  ferry Engø - Tangen: not for motor vehicles
+  ferry Helgeroa - Langesund: not for motor vehicles
+  ferry Stavern - Malmøya: not for motor vehicles
+  ferry Malmøya - Svenner: not for motor vehicles
+  ferry Svenner - Stavern: not for motor vehicles
+  [  23.9 s] graph 164851 nodes, 323569 edges
+  [  26.7 s] 27 possible stops
+  [  28.3 s] route standard
+standard                 21.1 km   0.3 h  coverage 500m 2%  1km 3%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [ 119.6 s] route coastal_paved_land
+coastal_paved_land       23.4 km   0.5 h  coverage 500m 4%  1km 13%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [ 207.0 s] route coastal_paved_ferry
+coastal_paved_ferry      23.4 km   0.5 h  coverage 500m 4%  1km 13%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [ 299.8 s] route coastal_gravel_land
+coastal_gravel_land      23.4 km   0.5 h  coverage 500m 4%  1km 13%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [ 390.9 s] route coastal_gravel_ferry
+coastal_gravel_ferry     23.4 km   0.5 h  coverage 500m 4%  1km 13%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [ 393.0 s] route exploration
+exploration              23.4 km   0.5 h  coverage 500m 4%  1km 13%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 06
+	Command being timed: "python engine/build_region.py window regions/norway-south/config.json work/norway-south 06"
+	User time (seconds): 394.17
+	System time (seconds): 1.64
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 6:35.05
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1516152
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 805977
+	Voluntary context switches: 399
+	Involuntary context switches: 3225
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 3136
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
