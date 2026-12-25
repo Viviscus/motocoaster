@@ -1,0 +1,70 @@
+== window 59: Rosolina Mare to Chioggia
+  [   0.0 s] loaded 18672 ways
+  63 km² of estuaries and tidal water count as sea
+  [   3.7 s] shoreline
+  ferry Fusina - Zattera 16: not for motor vehicles
+  ferry Lido - Punta Sabbioni: not for motor vehicles
+  ferry Actv 11: motor vehicles, 24 boarding points
+  ferry San Marco - Lido: not for motor vehicles
+  ferry 194751715: not for motor vehicles
+  ferry Bragozzo Ulisse: not for motor vehicles
+  ferry Bragozzo Ulisse: not for motor vehicles
+  ferry Actv 11: motor vehicles, 20 boarding points
+  ferry Sant'Elena - Lido: not for motor vehicles
+  ferry Lido - San Pietro: not for motor vehicles
+  ferry Βενετία - Ηγουμενίτσα: motor vehicles, 1 boarding points
+  ferry 300382403: not for motor vehicles
+  ferry Βενετία - Πάτρα: motor vehicles, 1 boarding points
+  ferry Sant'Elena - Lido: not for motor vehicles
+  ferry Certosa - Lido: not for motor vehicles
+  ferry Lido - Arsenale: not for motor vehicles
+  ferry Piran/Pirano - Venezia: not for motor vehicles
+  ferry San Marco Giardinetti - Lido: not for motor vehicles
+  ferry San Lazzaro - San Servolo: not for motor vehicles
+  ferry Sant'Elena - Lido: not for motor vehicles
+  ferry Sant'Elena - Lido: not for motor vehicles
+  ferry Lido - Arsenale: not for motor vehicles
+  ferry 729667215: not for motor vehicles
+  ferry San Servolo - San Zaccaria: not for motor vehicles
+  ferry 892692912: not for motor vehicles
+  ferry San Servolo - Lido Casino: not for motor vehicles
+  ferry Isola San Clemente: not for motor vehicles
+  [   5.1 s] graph 78273 nodes, 151892 edges
+  [   6.1 s] 61 possible stops
+  [   6.4 s] route standard
+standard                 21.9 km   0.4 h  coverage 500m 0%  1km 10%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   7.9 s] route coastal_paved_land
+coastal_paved_land       32.7 km   0.7 h  coverage 500m 40%  1km 80%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   8.4 s] route coastal_paved_ferry
+coastal_paved_ferry      32.7 km   0.7 h  coverage 500m 40%  1km 80%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [   8.8 s] route coastal_gravel_land
+coastal_gravel_land      33.1 km   0.9 h  coverage 500m 52%  1km 94%  unpaved 1.1 km  ferries 0  unverified 0.0 km
+  [   9.3 s] route coastal_gravel_ferry
+coastal_gravel_ferry     33.1 km   0.9 h  coverage 500m 52%  1km 94%  unpaved 1.1 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [   9.6 s] route exploration
+exploration              33.2 km   1.4 h  coverage 500m 40%  1km 94%  unpaved 7.1 km  ferries 0  unverified 6.0 km
+ok: window 59
+	Command being timed: "python engine/build_region.py window regions/italy-east/config.json work/italy-east 59"
+	User time (seconds): 10.80
+	System time (seconds): 0.33
+	Percent of CPU this job got: 104%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:10.68
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 886976
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 231249
+	Voluntary context switches: 100
+	Involuntary context switches: 316
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2568
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
