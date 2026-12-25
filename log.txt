@@ -1,0 +1,45 @@
+== window 34: Ostia to Anzio
+  [   0.0 s] loaded 189440 ways
+  4 km² of estuaries and tidal water count as sea
+  [   0.6 s] shoreline
+  ferry Anzio - Ponza: not for motor vehicles
+  ferry Battelli di Roma: not for motor vehicles
+  [  22.0 s] graph 701177 nodes, 1213305 edges
+  [  34.3 s] 116 possible stops
+  [  38.8 s] route standard
+standard                 45.4 km   0.9 h  coverage 500m 78%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  53.9 s] route coastal_paved_land
+coastal_paved_land       45.7 km   0.9 h  coverage 500m 79%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  56.8 s] route coastal_paved_ferry
+coastal_paved_ferry      45.7 km   0.9 h  coverage 500m 79%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  59.7 s] route coastal_gravel_land
+coastal_gravel_land      45.7 km   0.9 h  coverage 500m 79%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  62.6 s] route coastal_gravel_ferry
+coastal_gravel_ferry     45.7 km   0.9 h  coverage 500m 79%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  64.8 s] route exploration
+exploration              47.5 km   1.1 h  coverage 500m 86%  1km 100%  unpaved 0.9 km  ferries 0  unverified 2.1 km
+ok: window 34
+	Command being timed: "python engine/build_region.py window regions/italy-west/config.json work/italy-west 34"
+	User time (seconds): 67.95
+	System time (seconds): 1.50
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:08.99
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 3743568
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 1146376
+	Voluntary context switches: 473
+	Involuntary context switches: 621
+	Swaps: 0
+	File system inputs: 3328
+	File system outputs: 3536
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
