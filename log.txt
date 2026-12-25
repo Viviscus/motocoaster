@@ -1,0 +1,43 @@
+== window 06: Roccella Ionica to Soverato
+  [   0.0 s] loaded 43302 ways
+  15 km² of estuaries and tidal water count as sea
+  [   0.3 s] shoreline
+  [  12.1 s] graph 387180 nodes, 775649 edges
+  [  17.6 s] 111 possible stops
+  [  21.1 s] route standard
+standard                 48.9 km   0.8 h  coverage 500m 75%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  28.6 s] route coastal_paved_land
+coastal_paved_land       49.7 km   0.9 h  coverage 500m 77%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  30.7 s] route coastal_paved_ferry
+coastal_paved_ferry      49.7 km   0.9 h  coverage 500m 77%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  32.7 s] route coastal_gravel_land
+coastal_gravel_land      49.7 km   0.9 h  coverage 500m 77%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  34.8 s] route coastal_gravel_ferry
+coastal_gravel_ferry     49.7 km   0.9 h  coverage 500m 77%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  36.5 s] route exploration
+exploration              52.8 km   1.5 h  coverage 500m 84%  1km 100%  unpaved 6.5 km  ferries 0  unverified 5.3 km
+ok: window 06
+	Command being timed: "python engine/build_region.py window regions/italy-east/config.json work/italy-east 06"
+	User time (seconds): 38.34
+	System time (seconds): 1.21
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:38.92
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1884232
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 598726
+	Voluntary context switches: 248
+	Involuntary context switches: 523
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 3496
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
