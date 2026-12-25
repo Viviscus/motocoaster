@@ -1,0 +1,68 @@
+== window 01: Halden to Fredrikstad
+  [   0.0 s] loaded 68247 ways
+  13 km² of estuaries and tidal water count as sea
+  [ 125.9 s] shoreline
+  ferry Strömstad - Sandefjord: motor vehicles, 12 boarding points
+  ferry 39674501: not for motor vehicles
+  ferry Byferga: not for motor vehicles
+  ferry Gamlebyferga: not for motor vehicles
+  ferry 111481589: not for motor vehicles
+  ferry Färja 899 Strömstad - Kosteröarna: not for motor vehicles
+  ferry Färja 899 Strömstad - Kosteröarna: not for motor vehicles
+  ferry 173777063: not for motor vehicles
+  ferry 176633013: not for motor vehicles
+  ferry 176633014: not for motor vehicles
+  ferry 176633019: not for motor vehicles
+  ferry 176633020: not for motor vehicles
+  ferry Sellebakk - Lisleby: not for motor vehicles
+  ferry Hankøferga: not for motor vehicles
+  ferry Färja 899 Strömstad - Kosteröarna: not for motor vehicles
+  ferry Färja 899 Strömstad - Kosteröarna: not for motor vehicles
+  ferry Färja 899 Strömstad - Kosteröarna: not for motor vehicles
+  ferry Färja 899 Strömstad - Kosteröarna: not for motor vehicles
+  ferry Färja 899 Strömstad - Kosteröarna: not for motor vehicles
+  ferry Färja 899 Strömstad - Kosteröarna: not for motor vehicles
+  ferry Hankøferga: not for motor vehicles
+  ferry Hankøferga: not for motor vehicles
+  ferry 864976692: not for motor vehicles
+  ferry 864977589: not for motor vehicles
+  ferry Bekkhus - Vaterland: not for motor vehicles
+  [ 134.0 s] graph 198950 nodes, 389345 edges
+  [ 137.4 s] 43 possible stops
+  [ 139.2 s] route standard
+standard                 34.9 km   0.5 h  coverage 500m 0%  1km 2%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [ 156.0 s] route coastal_paved_land
+coastal_paved_land       43.5 km   0.8 h  coverage 500m 1%  1km 4%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [ 168.1 s] route coastal_paved_ferry
+coastal_paved_ferry      43.5 km   0.8 h  coverage 500m 1%  1km 4%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [ 183.8 s] route coastal_gravel_land
+coastal_gravel_land      45.5 km   0.8 h  coverage 500m 3%  1km 6%  unpaved 1.0 km  ferries 0  unverified 0.0 km
+  [ 200.0 s] route coastal_gravel_ferry
+coastal_gravel_ferry     45.5 km   0.8 h  coverage 500m 3%  1km 6%  unpaved 1.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [ 202.3 s] route exploration
+exploration              45.6 km   0.9 h  coverage 500m 2%  1km 5%  unpaved 0.9 km  ferries 0  unverified 0.5 km
+ok: window 01
+	Command being timed: "python engine/build_region.py window regions/norway-south/config.json work/norway-south 01"
+	User time (seconds): 203.28
+	System time (seconds): 2.97
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 3:26.11
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 4967236
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 1478615
+	Voluntary context switches: 359
+	Involuntary context switches: 1612
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 4224
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
