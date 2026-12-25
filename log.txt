@@ -1,0 +1,85 @@
+== window 13: Hoek van Holland to Scheveningen
+  [   0.0 s] loaded 207168 ways
+  45 km² of estuaries and tidal water count as sea
+  [   1.3 s] shoreline
+  ferry Rhoonsveer: not for motor vehicles
+  ferry Valkenburg - Rijnsburg: not for motor vehicles
+  ferry Veerpont De Kwakel: not for motor vehicles
+  ferry Hull - Rotterdam: motor vehicles, 12 boarding points
+  ferry Rhoonsveer: not for motor vehicles
+  ferry Europoort - Teesport: not for motor vehicles
+  ferry Hoek van Holland - Harwich: motor vehicles, 12 boarding points
+  ferry De Trekschuit: not for motor vehicles
+  ferry Veerpont De Kwakel: not for motor vehicles
+  ferry Veer Maassluis-Rozenburg: motor vehicles, 21 boarding points
+  ferry Veer Brielle - Rozenburg: not for motor vehicles
+  ferry Rotterdam-Immingham: motor vehicles, 12 boarding points
+  ferry 232581695: not for motor vehicles
+  ferry 232581696: not for motor vehicles
+  ferry Pontje: not for motor vehicles
+  ferry Hoeksveer: not for motor vehicles
+  ferry Trekpont: not for motor vehicles
+  ferry Trekveer: not for motor vehicles
+  ferry Rhoonsveer: not for motor vehicles
+  ferry 510019883: not for motor vehicles
+  ferry Hekelingen - Nieuw Beijerland: motor vehicles, 24 boarding points
+  ferry 621241910: not for motor vehicles
+  ferry 636631870: not for motor vehicles
+  ferry De Kabelveerpont: not for motor vehicles
+  ferry Trekveer: not for motor vehicles
+  ferry 769650362: not for motor vehicles
+  ferry 803404994: not for motor vehicles
+  ferry Trekpont: not for motor vehicles
+  ferry 889819803: not for motor vehicles
+  ferry 955916161: not for motor vehicles
+  ferry 981376493: not for motor vehicles
+  ferry Veerdienst RDM/Heijplaat – Marconistraat/M4H: not for motor vehicles
+  ferry Hoek van Holland - Killingholme: not for motor vehicles
+  ferry Trekpont: not for motor vehicles
+  ferry 1155971745: not for motor vehicles
+  ferry 1157174860: not for motor vehicles
+  ferry Veer Maassluis-Rozenburg: not for motor vehicles
+  ferry 1168271274: not for motor vehicles
+  ferry 1195051568: not for motor vehicles
+  ferry Trekvlot: not for motor vehicles
+  ferry Trekpont: not for motor vehicles
+  ferry 1501202650: not for motor vehicles
+  [  14.1 s] graph 338457 nodes, 589464 edges
+  [  23.8 s] 61 possible stops
+  [  27.3 s] route standard
+standard                 21.9 km   0.4 h  coverage 500m 2%  1km 16%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  35.2 s] route coastal_paved_land
+coastal_paved_land       21.3 km   0.5 h  coverage 500m 3%  1km 29%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  38.1 s] route coastal_paved_ferry
+coastal_paved_ferry      21.3 km   0.5 h  coverage 500m 3%  1km 29%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  40.7 s] route coastal_gravel_land
+coastal_gravel_land      21.3 km   0.5 h  coverage 500m 3%  1km 29%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  43.4 s] route coastal_gravel_ferry
+coastal_gravel_ferry     21.3 km   0.5 h  coverage 500m 3%  1km 29%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  45.6 s] route exploration
+exploration              21.3 km   0.5 h  coverage 500m 3%  1km 29%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 13
+	Command being timed: "python engine/build_region.py window regions/netherlands/config.json work/netherlands 13"
+	User time (seconds): 49.37
+	System time (seconds): 1.38
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:49.96
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1949116
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 627742
+	Voluntary context switches: 317
+	Involuntary context switches: 504
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 3272
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
