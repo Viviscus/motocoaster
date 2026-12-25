@@ -1,0 +1,62 @@
+== window 19: Warnemünde to Graal-Müritz
+  [   0.0 s] loaded 60840 ways
+  18 km² of estuaries and tidal water count as sea
+  [   0.5 s] shoreline
+  ferry Rostock - Trelleborg: motor vehicles, 12 boarding points
+  ferry Fähre Warnemünde - Hohe Düne: motor vehicles, 24 boarding points
+  ferry Gehlsdorf - Kabutzenhof: not for motor vehicles
+  ferry Schnatermann - Markgrafenheide: not for motor vehicles
+  ferry 57776491: not for motor vehicles
+  ferry Travemünde (D) – Liepāja (LV): motor vehicles, 0 boarding points
+  ferry Travemünde (D) – Trelleborg (SE): motor vehicles, 0 boarding points
+  ferry Born a. Darß - Althagen: not for motor vehicles
+  ferry Ribnitz-Damgarten - Dierhagen - Wustrow: not for motor vehicles
+  ferry Ribnitz-Damgarten - Dierhagen - Wustrow: not for motor vehicles
+  ferry Travemünde – Rostock: motor vehicles, 12 boarding points
+  ferry Klaipėda (LT) – Kiel (D): motor vehicles, 0 boarding points
+  ferry Rostock (D) - Trelleborg (SE): motor vehicles, 12 boarding points
+  ferry Travemünde (D) – Helsinki (FIN): motor vehicles, 0 boarding points
+  ferry Zingst - Bodstedt - Born - Ahrenshoop - Ribnitz-Damgarten: not for motor vehicles
+  ferry Travemünde (D) – Turku (FIN): not for motor vehicles
+  ferry Travemünde (D) – Malmö (SE): motor vehicles, 0 boarding points
+  ferry Rostock (D) – Gedser (S): motor vehicles, 12 boarding points
+  ferry Travemünde (D) - Klaipėda (LT): motor vehicles, 0 boarding points
+  [   4.0 s] graph 108230 nodes, 208481 edges
+  [   6.4 s] 95 possible stops
+  [   7.4 s] route standard
+standard                 31.1 km   0.5 h  coverage 500m 0%  1km 11%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  42.9 s] route coastal_paved_land
+coastal_paved_land       29.2 km   0.6 h  coverage 500m 0%  1km 11%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  58.1 s] route coastal_paved_ferry
+coastal_paved_ferry      19.5 km   0.9 h  coverage 500m 31%  1km 42%  unpaved 0.0 km  ferries 1  unverified 0.0 km
+  [  91.9 s] route coastal_gravel_land
+coastal_gravel_land      29.2 km   0.6 h  coverage 500m 0%  1km 11%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [ 108.0 s] route coastal_gravel_ferry
+coastal_gravel_ferry     19.5 km   0.9 h  coverage 500m 31%  1km 42%  unpaved 0.0 km  ferries 1  unverified 0.0 km
+  [ 109.2 s] route exploration
+exploration              39.6 km   2.3 h  coverage 500m 36%  1km 71%  unpaved 15.3 km  ferries 0  unverified 15.3 km
+ok: window 19
+	Command being timed: "python engine/build_region.py window regions/germany-baltic/config.json work/germany-baltic 19"
+	User time (seconds): 111.16
+	System time (seconds): 0.55
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:50.97
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 801372
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 232042
+	Voluntary context switches: 98
+	Involuntary context switches: 866
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 3624
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
