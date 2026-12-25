@@ -1,0 +1,58 @@
+== window 08: Morecambe to Arnside
+  [   0.0 s] loaded 60511 ways
+  244 km² of estuaries and tidal water count as sea
+  [   1.4 s] shoreline
+  ferry Windermere Ferry: motor vehicles, 23 boarding points
+  ferry Douglas - Heysham: motor vehicles, 12 boarding points
+  ferry Bowness to Ash Landing (Cross Lakes Shuttle): not for motor vehicles
+  ferry Fell Foot Ferry: not for motor vehicles
+  ferry Red Cruise: not for motor vehicles
+  ferry Yellow Cruise: not for motor vehicles
+  ferry 171146441: not for motor vehicles
+  ferry Dublin - Heysham: not for motor vehicles
+  ferry Heysham - Belfast (Freight only): not for motor vehicles
+  ferry Green Cruise: not for motor vehicles
+  ferry Knott End to Fleetwood: not for motor vehicles
+  ferry Seatruck Heysham - Warrenpoint (Freight only): not for motor vehicles
+  ferry Islands Cruise: not for motor vehicles
+  ferry Red Cruise: not for motor vehicles
+  ferry Green Cruise: not for motor vehicles
+  [   6.1 s] graph 182743 nodes, 362171 edges
+  [   9.7 s] 127 possible stops
+  [  10.9 s] route standard
+standard                 28.5 km   0.4 h  coverage 500m 6%  1km 14%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  14.5 s] route coastal_paved_land
+coastal_paved_land       27.3 km   0.6 h  coverage 500m 56%  1km 84%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  15.5 s] route coastal_paved_ferry
+coastal_paved_ferry      27.3 km   0.6 h  coverage 500m 56%  1km 84%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  16.4 s] route coastal_gravel_land
+coastal_gravel_land      27.3 km   0.6 h  coverage 500m 56%  1km 84%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  17.4 s] route coastal_gravel_ferry
+coastal_gravel_ferry     27.3 km   0.6 h  coverage 500m 56%  1km 84%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  18.2 s] route exploration
+exploration              27.3 km   0.6 h  coverage 500m 56%  1km 84%  unpaved 0.1 km  ferries 0  unverified 0.1 km
+ok: window 08
+	Command being timed: "python engine/build_region.py window regions/england-nw-scotland-sw/config.json work/england-nw-scotland-sw 08"
+	User time (seconds): 20.10
+	System time (seconds): 0.58
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:20.17
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1061184
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 341769
+	Voluntary context switches: 259
+	Involuntary context switches: 306
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2880
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
