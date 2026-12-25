@@ -1,0 +1,46 @@
+== window 22: Hadsund to Grenaa
+  [   0.0 s] loaded 78557 ways
+  55 km² of estuaries and tidal water count as sea
+  [   0.6 s] shoreline
+  ferry Udbyhøj Kabelfærge: motor vehicles, 24 boarding points
+  ferry Mellerup - Voer: motor vehicles, 18 boarding points
+  [   8.6 s] graph 203339 nodes, 403535 edges
+  [  11.5 s] 134 possible stops
+  [  12.0 s] waypoint Fornæs (0 m from the road)
+  [  16.1 s] route standard
+standard                102.9 km   1.6 h  coverage 500m 5%  1km 10%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  81.4 s] route coastal_paved_land
+coastal_paved_land      147.5 km   3.0 h  coverage 500m 21%  1km 37%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [ 104.5 s] route coastal_paved_ferry
+coastal_paved_ferry     113.2 km   2.8 h  coverage 500m 23%  1km 45%  unpaved 0.0 km  ferries 1  unverified 0.0 km
+  [ 130.3 s] route coastal_gravel_land
+coastal_gravel_land     174.0 km   4.7 h  coverage 500m 38%  1km 62%  unpaved 21.4 km  ferries 0  unverified 0.0 km
+  [ 151.7 s] route coastal_gravel_ferry
+coastal_gravel_ferry    135.8 km   4.6 h  coverage 500m 40%  1km 69%  unpaved 22.9 km  ferries 1  unverified 0.0 km
+  [ 158.4 s] route exploration
+exploration             172.2 km   7.9 h  coverage 500m 48%  1km 74%  unpaved 57.1 km  ferries 0  unverified 33.6 km
+ok: window 22
+	Command being timed: "python engine/build_region.py window regions/denmark-jutland/config.json work/denmark-jutland 22"
+	User time (seconds): 159.90
+	System time (seconds): 1.42
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:40.73
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1798292
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 710467
+	Voluntary context switches: 429
+	Involuntary context switches: 1112
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 5712
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
