@@ -1,0 +1,81 @@
+cut the region out of spain-latest.osm.pbf
+cut the region out of portugal-latest.osm.pbf
+cut the region out of aquitaine-latest.osm.pbf
+merged the country files (newest version of each object)
+extreme points: 3727 coastline ways, 654189 road points within 1 km of the sea
+  Punta da Estaca de Bares: Northernmost point of mainland Spain you can ride to (43.785615, -7.679589)
+  Cabo Touriñan: Westernmost point of mainland Spain you can ride to (43.053293, -9.297676)
+  Cabo Vilán: North-westernmost point of mainland Spain you can ride to (43.158237, -9.210043)
+cut windows 00, 01 (5 s)
+cut windows 02, 03 (10 s)
+cut windows 04, 05 (17 s)
+cut windows 06, 07 (22 s)
+cut windows 08, 09 (27 s)
+cut windows 10, 11 (32 s)
+cut windows 12, 13 (37 s)
+cut windows 14, 15 (42 s)
+cut windows 16, 17 (47 s)
+cut windows 18, 19 (53 s)
+cut windows 20, 21 (58 s)
+cut windows 22, 23 (63 s)
+cut windows 24, 25 (67 s)
+cut windows 26, 27 (72 s)
+cut windows 28, 29 (77 s)
+cut windows 30, 31 (82 s)
+cut windows 32, 33 (87 s)
+cut windows 34, 35 (92 s)
+cut windows 36, 37 (97 s)
+cut windows 38, 39 (102 s)
+cut windows 40, 41 (107 s)
+cut windows 42, 43 (113 s)
+cut windows 44, 45 (118 s)
+cut windows 46, 47 (123 s)
+window 00 Caminha -> A Guarda: 27350 ways
+window 01 A Guarda -> Baiona: 64498 ways
+window 02 Baiona -> Vigo: 83088 ways
+window 03 Vigo -> Cangas: 75914 ways
+window 04 Cangas -> Bueu: 73221 ways
+window 05 Bueu -> Pontevedra: 95616 ways
+window 06 Pontevedra -> Sanxenxo: 76632 ways
+window 07 Sanxenxo -> Vilagarcía de Arousa via O Grove: 86456 ways
+window 08 Vilagarcía de Arousa -> Rianxo: 56098 ways
+window 09 Rianxo -> Ribeira: 56491 ways
+window 10 Ribeira -> Porto do Son: 27565 ways
+window 11 Porto do Son -> Noia: 42506 ways
+window 12 Noia -> Muros: 36180 ways
+window 13 Muros -> Cee: 28231 ways
+window 14 Cee -> Laxe via Fisterra, Cabo Touriñan, Muxía, Camariñas, Cabo Vilán: 32255 ways
+window 15 Laxe -> Malpica: 21096 ways
+window 16 Malpica -> A Coruña: 60366 ways
+window 17 A Coruña -> Betanzos: 68556 ways
+window 18 Betanzos -> Pontedeume: 55543 ways
+window 19 Pontedeume -> Ferrol: 55738 ways
+window 20 Ferrol -> Cedeira: 53401 ways
+window 21 Cedeira -> Cariño: 21760 ways
+window 22 Cariño -> O Vicedo via Punta da Estaca de Bares: 14127 ways
+window 23 O Vicedo -> Viveiro: 14268 ways
+window 24 Viveiro -> Burela: 18095 ways
+window 25 Burela -> Foz: 17122 ways
+window 26 Foz -> Ribadeo: 21039 ways
+window 27 Ribadeo -> Luarca: 19499 ways
+window 28 Luarca -> Cudillero: 17051 ways
+window 29 Cudillero -> Avilés: 35318 ways
+window 30 Avilés -> Gijón: 38024 ways
+window 31 Gijón -> Villaviciosa: 57317 ways
+window 32 Villaviciosa -> Ribadesella: 23815 ways
+window 33 Ribadesella -> Llanes: 15389 ways
+window 34 Llanes -> San Vicente de la Barquera: 18436 ways
+window 35 San Vicente de la Barquera -> Comillas: 13870 ways
+window 36 Comillas -> Suances: 44803 ways
+window 37 Suances -> Santander: 65335 ways
+window 38 Santander -> Santoña: 64453 ways
+window 39 Santoña -> Laredo: 21826 ways
+window 40 Laredo -> Castro Urdiales: 41638 ways
+window 41 Castro Urdiales -> Getxo: 82522 ways
+window 42 Getxo -> Bermeo: 99489 ways
+window 43 Bermeo -> Lekeitio: 56162 ways
+window 44 Lekeitio -> Zumaia: 51162 ways
+window 45 Zumaia -> Donostia / San Sebastián: 77015 ways
+window 46 Donostia / San Sebastián -> Hondarribia: 61664 ways
+window 47 Hondarribia -> Hendaye: 34137 ways
+exit 0
