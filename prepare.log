@@ -1,0 +1,12 @@
+cut the region out of lithuania-latest.osm.pbf
+cut the region out of latvia-latest.osm.pbf
+merged the country files (newest version of each object)
+cut windows 00, 01 (3 s)
+cut windows 02, 03 (7 s)
+cut windows 04 (8 s)
+window 00 Kintai -> Dreverna: 19899 ways
+window 01 Dreverna -> Klaipėda: 29305 ways
+window 02 Klaipėda -> Palanga: 27700 ways
+window 03 Palanga -> Šventoji: 15250 ways
+window 04 Šventoji -> Rucava: 11772 ways
+exit 0
