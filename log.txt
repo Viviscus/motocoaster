@@ -1,0 +1,46 @@
+== window 63: Maldon to Burnham-on-Crouch
+  [   0.0 s] loaded 86743 ways
+  239 km² of estuaries and tidal water count as sea
+  [  82.6 s] shoreline
+  ferry Brightlingsea Foot Ferry: not for motor vehicles
+  ferry Burnham Ferry: not for motor vehicles
+  ferry Wivenhoe Fingringhoe Rowhedge Ferry: not for motor vehicles
+  [  90.1 s] graph 247919 nodes, 479182 edges
+  [  95.5 s] 150 possible stops
+  [  97.0 s] route standard
+standard                 18.3 km   0.3 h  coverage 500m 0%  1km 2%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [ 106.6 s] route coastal_paved_land
+coastal_paved_land       19.9 km   0.4 h  coverage 500m 0%  1km 3%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [ 110.5 s] route coastal_paved_ferry
+coastal_paved_ferry      19.9 km   0.4 h  coverage 500m 0%  1km 3%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [ 113.7 s] route coastal_gravel_land
+coastal_gravel_land      19.9 km   0.4 h  coverage 500m 0%  1km 3%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [ 116.9 s] route coastal_gravel_ferry
+coastal_gravel_ferry     19.9 km   0.4 h  coverage 500m 0%  1km 3%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [ 118.2 s] route exploration
+exploration              19.9 km   0.4 h  coverage 500m 0%  1km 3%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 63
+	Command being timed: "python engine/build_region.py window regions/east-scotland-england/config.json work/east-scotland-england 63"
+	User time (seconds): 120.45
+	System time (seconds): 1.27
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:01.04
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2735572
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 804529
+	Voluntary context switches: 247
+	Involuntary context switches: 1027
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2416
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
