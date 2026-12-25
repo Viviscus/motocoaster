@@ -1,0 +1,17 @@
+cut the region out of norway-latest.osm.pbf
+cut windows 00, 01 (7 s)
+cut windows 02, 03 (11 s)
+cut windows 04, 05 (16 s)
+cut windows 06, 07 (21 s)
+cut windows 08, 09 (25 s)
+window 00 Bodø -> Fauske: 26328 ways
+window 01 Fauske -> Narvik: 53493 ways
+window 02 Narvik -> Bjerkvik: 10657 ways
+window 03 Bjerkvik -> Gratangen: 10580 ways
+window 04 Gratangen -> Finnsnes: 23537 ways
+window 05 Finnsnes -> Nordkjosbotn: 25456 ways
+window 06 Nordkjosbotn -> Skibotn: 33310 ways
+window 07 Skibotn -> Olderdalen: 5811 ways
+window 08 Olderdalen -> Burfjord: 10420 ways
+window 09 Burfjord -> Alta: 13639 ways
+exit 0
