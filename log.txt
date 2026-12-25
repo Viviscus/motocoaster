@@ -1,0 +1,70 @@
+== window 18: Fareham to Southampton
+  [   0.0 s] loaded 174795 ways
+  83 km² of estuaries and tidal water count as sea
+  [   3.7 s] shoreline
+  ferry Wightlink Yarmouth - Lymington: motor vehicles, 24 boarding points
+  ferry Southampton - East Cowes: motor vehicles, 24 boarding points
+  ferry Southampton - Cowes: not for motor vehicles
+  ferry Cowes Floating Bridge (Chain Ferry): motor vehicles, 24 boarding points
+  ferry Wightlink: Fishbourne - Portsmouth: motor vehicles, 24 boarding points
+  ferry Hamble-Warsash Ferry: not for motor vehicles
+  ferry Hurst Castle Ferry: not for motor vehicles
+  ferry Portsmouth (UK) - Cherbourg-en-Cotentin (F): motor vehicles, 12 boarding points
+  ferry Wightlink: Ryde - Portsmouth Fastcat (passenger): not for motor vehicles
+  ferry Hovertravel Ryde to Southsea: not for motor vehicles
+  ferry Portsmouth - Santander: motor vehicles, 12 boarding points
+  ferry Gosport Ferry (passenger): motor vehicles, 13 boarding points
+  ferry Portsmouth (UK) - Saint-Malo (F): motor vehicles, 12 boarding points
+  ferry Portsmouth (UK) - Ouistreham (F): motor vehicles, 12 boarding points
+  ferry Portsmouth - Bilbao: not for motor vehicles
+  ferry Hayling Ferry (Passenger): motor vehicles, 24 boarding points
+  ferry Guernsey (GBG) - Portsmouth (UK): motor vehicles, 12 boarding points
+  ferry Waterbus: not for motor vehicles
+  ferry Portsmouth (UK) - Jersey (GBJ): motor vehicles, 12 boarding points
+  ferry Bembridge Water Taxi (Regular shuttle service): not for motor vehicles
+  ferry Bembridge Water Taxi (By arrangement): not for motor vehicles
+  ferry Bembridge Water Taxi (By arrangement): not for motor vehicles
+  ferry Bembridge Water Taxi (By arrangement): not for motor vehicles
+  ferry Hurst Castle Ferry: not for motor vehicles
+  ferry Yarmouth - Lymington Town: not for motor vehicles
+  ferry Hovertravel Ryde to Lee-on-the-Solent: not for motor vehicles
+  ferry Waterbus: not for motor vehicles
+  [  14.1 s] graph 419854 nodes, 814238 edges
+  [  24.2 s] 208 possible stops
+  [  27.1 s] route standard
+standard                 21.8 km   0.3 h  coverage 500m 0%  1km 11%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  44.5 s] route coastal_paved_land
+coastal_paved_land       37.3 km   0.8 h  coverage 500m 40%  1km 60%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  65.8 s] route coastal_paved_ferry
+coastal_paved_ferry      37.3 km   0.8 h  coverage 500m 40%  1km 60%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  78.2 s] route coastal_gravel_land
+coastal_gravel_land      37.3 km   0.8 h  coverage 500m 40%  1km 60%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  97.8 s] route coastal_gravel_ferry
+coastal_gravel_ferry     37.3 km   0.8 h  coverage 500m 40%  1km 60%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [ 100.1 s] route exploration
+exploration              37.3 km   0.9 h  coverage 500m 43%  1km 65%  unpaved 0.0 km  ferries 0  unverified 1.2 km
+ok: window 18
+	Command being timed: "python engine/build_region.py window regions/england-south/config.json work/england-south 18"
+	User time (seconds): 101.78
+	System time (seconds): 2.30
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:43.98
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 3460704
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 1446432
+	Voluntary context switches: 1021
+	Involuntary context switches: 871
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 3896
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
