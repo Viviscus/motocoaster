@@ -1,0 +1,45 @@
+== window 14: Portoscuso to Buggerru
+  [   0.0 s] loaded 23179 ways
+  122 km² of estuaries and tidal water count as sea
+  [   0.8 s] shoreline
+  ferry Carloforte - Portovesme: motor vehicles, 24 boarding points
+  ferry Carloforte - Calasetta: motor vehicles, 24 boarding points
+  [   5.6 s] graph 185838 nodes, 370314 edges
+  [   6.7 s] 42 possible stops
+  [   7.2 s] route standard
+standard                 40.4 km   0.7 h  coverage 500m 22%  1km 42%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  11.9 s] route coastal_paved_land
+coastal_paved_land       41.5 km   0.7 h  coverage 500m 25%  1km 52%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  12.6 s] route coastal_paved_ferry
+coastal_paved_ferry      41.5 km   0.7 h  coverage 500m 25%  1km 52%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  13.2 s] route coastal_gravel_land
+coastal_gravel_land      39.4 km   0.9 h  coverage 500m 27%  1km 55%  unpaved 3.8 km  ferries 0  unverified 0.0 km
+  [  13.8 s] route coastal_gravel_ferry
+coastal_gravel_ferry     39.4 km   0.9 h  coverage 500m 27%  1km 55%  unpaved 3.8 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  14.3 s] route exploration
+exploration              38.5 km   1.4 h  coverage 500m 30%  1km 59%  unpaved 7.9 km  ferries 0  unverified 5.1 km
+ok: window 14
+	Command being timed: "python engine/build_region.py window regions/sardinia/config.json work/sardinia 14"
+	User time (seconds): 15.88
+	System time (seconds): 0.38
+	Percent of CPU this job got: 105%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:15.35
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 816144
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 214477
+	Voluntary context switches: 96
+	Involuntary context switches: 239
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2824
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
