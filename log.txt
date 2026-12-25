@@ -1,0 +1,44 @@
+== window 27: Ribadeo to Luarca
+  [   0.0 s] loaded 19499 ways
+  12 km² of estuaries and tidal water count as sea
+  7 km² of water behind road bridges does not count as sea
+  [   1.3 s] shoreline
+  [   7.4 s] graph 318122 nodes, 640897 edges
+  [  10.7 s] 163 possible stops
+  [  11.8 s] route standard
+standard                 44.7 km   0.5 h  coverage 500m 2%  1km 4%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  16.1 s] route coastal_paved_land
+coastal_paved_land       70.9 km   1.5 h  coverage 500m 26%  1km 83%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  18.0 s] route coastal_paved_ferry
+coastal_paved_ferry      70.9 km   1.5 h  coverage 500m 26%  1km 83%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  19.3 s] route coastal_gravel_land
+coastal_gravel_land      72.9 km   1.8 h  coverage 500m 29%  1km 86%  unpaved 2.8 km  ferries 0  unverified 0.0 km
+  [  20.6 s] route coastal_gravel_ferry
+coastal_gravel_ferry     72.9 km   1.8 h  coverage 500m 29%  1km 86%  unpaved 2.8 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  21.9 s] route exploration
+exploration              77.5 km   3.9 h  coverage 500m 48%  1km 94%  unpaved 25.5 km  ferries 0  unverified 20.6 km
+ok: window 27
+	Command being timed: "python engine/build_region.py window regions/spain-north/config.json work/spain-north 27"
+	User time (seconds): 23.38
+	System time (seconds): 0.56
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:23.44
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1425768
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 429650
+	Voluntary context switches: 179
+	Involuntary context switches: 406
+	Swaps: 0
+	File system inputs: 3328
+	File system outputs: 4136
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
