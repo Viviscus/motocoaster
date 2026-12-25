@@ -1,0 +1,47 @@
+== window 11: Banff to Fraserburgh
+  [   0.0 s] loaded 13400 ways
+  718 km² of estuaries and tidal water count as sea
+  [   0.7 s] shoreline
+  [   2.6 s] graph 81883 nodes, 166963 edges
+  [   3.8 s] 45 possible stops
+  [   4.6 s] route standard
+standard                 37.5 km   0.6 h  coverage 500m 19%  1km 44%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_land: rode the main road instead of town streets in 1 places
+  [   7.4 s] route coastal_paved_land
+coastal_paved_land       39.4 km   0.7 h  coverage 500m 41%  1km 73%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: rode the main road instead of town streets in 1 places
+  [   8.1 s] route coastal_paved_ferry
+coastal_paved_ferry      39.4 km   0.7 h  coverage 500m 41%  1km 73%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: rode the main road instead of town streets in 1 places
+  [   8.7 s] route coastal_gravel_land
+coastal_gravel_land      39.4 km   0.7 h  coverage 500m 41%  1km 73%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: rode the main road instead of town streets in 1 places
+  [   9.4 s] route coastal_gravel_ferry
+coastal_gravel_ferry     39.4 km   0.7 h  coverage 500m 41%  1km 73%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [   9.8 s] route exploration
+exploration              42.4 km   1.0 h  coverage 500m 46%  1km 80%  unpaved 2.0 km  ferries 0  unverified 2.0 km
+ok: window 11
+	Command being timed: "python engine/build_region.py window regions/east-scotland-england/config.json work/east-scotland-england 11"
+	User time (seconds): 10.70
+	System time (seconds): 0.24
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:10.74
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 431600
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 132529
+	Voluntary context switches: 115
+	Involuntary context switches: 319
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2480
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
