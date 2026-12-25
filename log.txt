@@ -1,0 +1,45 @@
+== window 21: Poolewe to Ullapool
+  [   0.0 s] loaded 5024 ways
+  80 km² of estuaries and tidal water count as sea
+  [   2.7 s] shoreline
+  ferry Ullapool - Stornoway: motor vehicles, 12 boarding points
+  ferry Badluarach - Scoraig: not for motor vehicles
+  [   3.4 s] graph 36806 nodes, 73891 edges
+  [   3.6 s] 26 possible stops
+  [   3.7 s] route standard
+standard                 81.0 km   1.1 h  coverage 500m 28%  1km 38%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   5.0 s] route coastal_paved_land
+coastal_paved_land       81.0 km   1.1 h  coverage 500m 28%  1km 38%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   5.9 s] route coastal_paved_ferry
+coastal_paved_ferry      81.0 km   1.1 h  coverage 500m 28%  1km 38%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [   6.7 s] route coastal_gravel_land
+coastal_gravel_land      81.0 km   1.1 h  coverage 500m 28%  1km 38%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   7.5 s] route coastal_gravel_ferry
+coastal_gravel_ferry     81.0 km   1.1 h  coverage 500m 28%  1km 38%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [   7.8 s] route exploration
+exploration              81.1 km   1.2 h  coverage 500m 28%  1km 38%  unpaved 1.0 km  ferries 0  unverified 1.0 km
+ok: window 21
+	Command being timed: "python engine/build_region.py window regions/scotland-highlands/config.json work/scotland-highlands 21"
+	User time (seconds): 9.14
+	System time (seconds): 0.17
+	Percent of CPU this job got: 109%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:08.47
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 395780
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 96958
+	Voluntary context switches: 160
+	Involuntary context switches: 336
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2912
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
