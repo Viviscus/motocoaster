@@ -14,7 +14,7 @@
   "north-eastern",
   "eastern"
  ],
- "notes": "Great Britain's coast, fifth stretch: from John o' Groats down the east coast of Scotland (over the Dornoch, Cromarty, Moray, Tay and Forth crossings) and England (Humber Bridge, round the Wash, the Essex estuaries and the Thames at Dartford) back to Dover. Great Britain's north-easternmost and easternmost points are marked. Each anchor's area names the stretch of coast from it to the next.",
+ "notes": "Great Britain's coast, fifth stretch: from John o' Groats down the east coast of Scotland (over the Dornoch, Cromarty, Moray, Tay and Forth crossings) and England (Humber Bridge, round the Wash, the Essex estuaries and the Thames at Dartford) back to Dover. Great Britain's north-easternmost and easternmost points are marked. Each anchor's area names the stretch of coast from it to the next. Windows are clipped at 58.70° N, so that the Orkney islands south of Scapa Flow do not count as the mainland coast.",
  "anchors": [
   {
    "name": "John o' Groats",
@@ -487,5 +487,8 @@
    "lon": 1.315,
    "area": "North Kent"
   }
- ]
+ ],
+ "clip": {
+  "north": 58.7
+ }
 }

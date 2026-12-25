@@ -9,7 +9,7 @@
  "default_margin_deg": 0.2,
  "day_ride_hours": 5,
  "extreme_scope": "the island of Ireland",
- "notes": "A round trip around the island of Ireland, including Northern Ireland, from Dublin: south along the Wicklow and Wexford coasts, round the Cork and Kerry peninsulas, up the Wild Atlantic Way through Clare, Connemara, Mayo and Donegal, along the Causeway and Antrim coasts and back south through County Down and Louth. Where a big estuary has no bridge near the sea (Waterford Harbour, the Shannon), the window reaches the first bridge inland through window_include, so the ferry version can still take the car ferries. island: true keeps the island's own coast as the shoreline; extremes are those of the island.",
+ "notes": "A round trip around the island of Ireland, including Northern Ireland, from Dublin: south along the Wicklow and Wexford coasts, round the Cork and Kerry peninsulas, up the Wild Atlantic Way through Clare, Connemara, Mayo and Donegal, along the Causeway and Antrim coasts and back south through County Down and Louth. Where a big estuary has no bridge near the sea (Waterford Harbour, the Shannon), the window reaches the first bridge inland through window_include, so the ferry version can still take the car ferries. island: true keeps the island's own coast as the shoreline; extremes are those of the island. Without the Strangford ferry the route rides round the head of Strangford Lough, so the window from Portaferry reaches Newtownards through window_include.",
  "anchors": [
   {
    "name": "Dublin",
@@ -542,7 +542,13 @@
    "name": "Portaferry",
    "lat": 54.38,
    "lon": -5.55,
-   "area": "Ards and Down"
+   "area": "Ards and Down",
+   "window_include": [
+    {
+     "lat": 54.6,
+     "lon": -5.69
+    }
+   ]
   },
   {
    "name": "Strangford",
