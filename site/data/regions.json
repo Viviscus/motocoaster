@@ -90,6 +90,15 @@
   "island": false
  },
  {
+  "id": "lithuania",
+  "name": "Lithuania",
+  "file": "lithuania.json",
+  "km": 113,
+  "stops": 60,
+  "updated": "2026-12-25",
+  "island": false
+ },
+ {
   "id": "netherlands",
   "name": "Netherlands",
   "file": "netherlands.json",

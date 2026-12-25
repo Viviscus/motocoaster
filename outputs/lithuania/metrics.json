@@ -1,0 +1,203 @@
+{
+ "standard": {
+  "variant": "standard",
+  "length_km": 109.5,
+  "riding_time_h": 1.8,
+  "average_speed_kmh": 60.8,
+  "shoreline_coverage": {
+   "within_500m": 0.024,
+   "within_1km": 0.124,
+   "shore_points": 840
+  },
+  "km_unpaved": 8.1,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 109.5
+  },
+  "stops": 80
+ },
+ "coastal_paved_land": {
+  "variant": "coastal_paved_land",
+  "length_km": 124.3,
+  "riding_time_h": 2.17,
+  "average_speed_kmh": 57.3,
+  "shoreline_coverage": {
+   "within_500m": 0.075,
+   "within_1km": 0.329,
+   "shore_points": 840
+  },
+  "km_unpaved": 0.0,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 124.2
+  },
+  "stops": 73
+ },
+ "coastal_paved_ferry": {
+  "variant": "coastal_paved_ferry",
+  "length_km": 124.3,
+  "riding_time_h": 2.17,
+  "average_speed_kmh": 57.3,
+  "shoreline_coverage": {
+   "within_500m": 0.075,
+   "within_1km": 0.329,
+   "shore_points": 840
+  },
+  "km_unpaved": 0.0,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 124.2
+  },
+  "same_as": "coastal_paved_land",
+  "stops": 73
+ },
+ "coastal_gravel_land": {
+  "variant": "coastal_gravel_land",
+  "length_km": 113.0,
+  "riding_time_h": 2.65,
+  "average_speed_kmh": 42.6,
+  "shoreline_coverage": {
+   "within_500m": 0.142,
+   "within_1km": 0.449,
+   "shore_points": 840
+  },
+  "km_unpaved": 22.1,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 113.0
+  },
+  "stops": 60,
+  "inland_stretches": [
+   {
+    "km": 26.1,
+    "max_distance_m": 6978,
+    "roads": [
+     "Dreverna to Klaipėda",
+     "141",
+     "2201",
+     "2202",
+     "2203"
+    ]
+   },
+   {
+    "km": 17.3,
+    "max_distance_m": 8807,
+    "roads": [
+     "Šventoji to Rucava",
+     "A11",
+     "A13",
+     "Būtingės g.",
+     "Gubojų g."
+    ]
+   },
+   {
+    "km": 10.8,
+    "max_distance_m": 4158,
+    "roads": [
+     "Klaipėda to Palanga",
+     "2217",
+     "2218",
+     "2253",
+     "A13"
+    ]
+   },
+   {
+    "km": 6.2,
+    "max_distance_m": 2038,
+    "roads": [
+     "Palanga to Šventoji",
+     "2304",
+     "Miško tak.",
+     "Paliepgirių kel."
+    ]
+   },
+   {
+    "km": 4.6,
+    "max_distance_m": 2587,
+    "roads": [
+     "Klaipėda to Palanga",
+     "168",
+     "2212",
+     "2217",
+     "Danės g."
+    ]
+   },
+   {
+    "km": 4.3,
+    "max_distance_m": 1432,
+    "roads": [
+     "Kintai to Dreverna",
+     "2201",
+     "Pušyno g."
+    ]
+   }
+  ]
+ },
+ "coastal_gravel_ferry": {
+  "variant": "coastal_gravel_ferry",
+  "length_km": 113.0,
+  "riding_time_h": 2.65,
+  "average_speed_kmh": 42.6,
+  "shoreline_coverage": {
+   "within_500m": 0.142,
+   "within_1km": 0.449,
+   "shore_points": 840
+  },
+  "km_unpaved": 22.1,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 113.0
+  },
+  "same_as": "coastal_gravel_land",
+  "stops": 60
+ },
+ "exploration": {
+  "variant": "exploration",
+  "length_km": 109.6,
+  "riding_time_h": 4.24,
+  "average_speed_kmh": 25.8,
+  "shoreline_coverage": {
+   "within_500m": 0.245,
+   "within_1km": 0.557,
+   "shore_points": 840
+  },
+  "km_unpaved": 38.8,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 94.5,
+   "unverified": 15.1
+  }
+ },
+ "settings": {
+  "shore_sample_spacing_m": 100
+ },
+ "windows": {
+  "total": 5,
+  "computed": 5,
+  "failed": []
+ },
+ "benchmark": {
+  "id": "lithuania",
+  "name": "Lithuania: Kintai to Rucava",
+  "start": {
+   "name": "Kintai",
+   "lat": 55.42,
+   "lon": 21.27,
+   "area": "Curonian Lagoon"
+  },
+  "end": {
+   "name": "Rucava",
+   "lat": 56.16,
+   "lon": 21.17,
+   "area": "Lithuanian Seaside",
+   "margin_deg": 0.2
+  },
+  "projected_crs": "EPSG:3346",
+  "bbox": {
+   "south": 55.02,
+   "north": 56.559999999999995,
+   "west": 20.47,
+   "east": 21.87
+  }
+ }
+}
