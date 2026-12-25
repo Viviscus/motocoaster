@@ -1,0 +1,52 @@
+== window 63: Bibione to Marano Lagunare
+  [   0.0 s] loaded 44772 ways
+  88 km² of estuaries and tidal water count as sea
+  [   0.6 s] shoreline
+  ferry Traghetto Caronte: motor vehicles, 24 boarding points
+  ferry Marano-Lignano: not for motor vehicles
+  ferry Grado - Trieste: not for motor vehicles
+  ferry X River Lignano - Bibione: not for motor vehicles
+  ferry Caorle-San Gaetano: not for motor vehicles
+  ferry Grado-Lignano: not for motor vehicles
+  ferry Aquileia - Grado: not for motor vehicles
+  ferry Caorle-Vallevecchia: not for motor vehicles
+  ferry X Lagoon Caorle-Vallevecchia-Bibione: not for motor vehicles
+  [   4.1 s] graph 153723 nodes, 290820 edges
+  [   7.1 s] 179 possible stops
+  [   8.0 s] route standard
+standard                 37.9 km   0.6 h  coverage 500m 0%  1km 3%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  16.8 s] route coastal_paved_land
+coastal_paved_land       38.0 km   0.7 h  coverage 500m 0%  1km 8%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  23.1 s] route coastal_paved_ferry
+coastal_paved_ferry      38.0 km   0.7 h  coverage 500m 0%  1km 8%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  29.7 s] route coastal_gravel_land
+coastal_gravel_land      38.0 km   0.7 h  coverage 500m 0%  1km 8%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  36.5 s] route coastal_gravel_ferry
+coastal_gravel_ferry     38.0 km   0.7 h  coverage 500m 0%  1km 8%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  37.3 s] route exploration
+exploration              36.7 km   1.6 h  coverage 500m 3%  1km 12%  unpaved 9.0 km  ferries 0  unverified 7.5 km
+ok: window 63
+	Command being timed: "python engine/build_region.py window regions/italy-east/config.json work/italy-east 63"
+	User time (seconds): 38.78
+	System time (seconds): 0.80
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:38.82
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 954224
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 366545
+	Voluntary context switches: 123
+	Involuntary context switches: 499
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 3136
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
