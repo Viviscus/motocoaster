@@ -1,0 +1,47 @@
+== window 13: Valras-Plage to Agde
+  [   0.0 s] loaded 65276 ways
+  27 km² of estuaries and tidal water count as sea
+  [   0.6 s] shoreline
+  ferry Lily Passeur: not for motor vehicles
+  ferry Passeur Mimi: not for motor vehicles
+  ferry Passeur Paul: not for motor vehicles
+  ferry Circuit Touristique: not for motor vehicles
+  [  13.1 s] graph 365494 nodes, 712388 edges
+  [  17.8 s] 72 possible stops
+  [  19.7 s] route standard
+standard                 25.3 km   0.4 h  coverage 500m 0%  1km 7%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  35.8 s] route coastal_paved_land
+coastal_paved_land       26.8 km   0.6 h  coverage 500m 10%  1km 30%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  44.9 s] route coastal_paved_ferry
+coastal_paved_ferry      26.8 km   0.6 h  coverage 500m 10%  1km 30%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  54.0 s] route coastal_gravel_land
+coastal_gravel_land      28.5 km   0.6 h  coverage 500m 17%  1km 34%  unpaved 0.3 km  ferries 0  unverified 0.0 km
+  [  63.2 s] route coastal_gravel_ferry
+coastal_gravel_ferry     28.5 km   0.6 h  coverage 500m 17%  1km 34%  unpaved 0.3 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  64.8 s] route exploration
+exploration              30.2 km   1.0 h  coverage 500m 17%  1km 37%  unpaved 4.1 km  ferries 0  unverified 4.5 km
+ok: window 13
+	Command being timed: "python engine/build_region.py window regions/france-med/config.json work/france-med 13"
+	User time (seconds): 66.86
+	System time (seconds): 1.15
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:07.20
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1523132
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 537094
+	Voluntary context switches: 290
+	Involuntary context switches: 765
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2904
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
