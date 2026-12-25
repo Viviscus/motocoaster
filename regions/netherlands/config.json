@@ -24,7 +24,7 @@
   "east": 7.3,
   "north": 53.5
  },
- "notes": "The Dutch coast, from the last Belgian town at Knokke-Heist to the first German town at Bunde, over the Delta Works dams and the Afsluitdijk. The Westerschelde and the Nieuwe Waterweg have no bridge near the sea: the land version takes the Westerschelde tunnel and the Rotterdam crossings (window_include), the ferry version can use the car ferries. Windows are clipped at 3.27° E and 7.30° E so that no Belgian or German point counts as one of the Netherlands' extremes. Windows are also clipped at 53.50° N, so that the German Wadden islands do not count as the Netherlands' northernmost point.",
+ "notes": "The Dutch coast, from the last Belgian town at Knokke-Heist to the first German town at Bunde, over the Delta Works dams and the Afsluitdijk. The Westerschelde and the Nieuwe Waterweg have no bridge near the sea: the land version takes the Westerschelde tunnel and the Rotterdam crossings (window_include), the ferry version can use the car ferries. Windows are clipped at 3.27° E and 7.30° E so that no Belgian or German point counts as one of the Netherlands' extremes. Windows are also clipped at 53.50° N, so that the German Wadden islands do not count as the Netherlands' northernmost point. The German shore north of the Ems (Krummhörn, Emden) is excluded from the extreme-point search (extreme_exclude).",
  "anchors": [
   {
    "name": "Knokke-Heist",
@@ -237,5 +237,13 @@
    "margin_deg": 0.2
   }
  ],
- "cache_from": "belgium"
+ "cache_from": "belgium",
+ "extreme_exclude": [
+  [
+   6.98,
+   53.36,
+   7.4,
+   53.6
+  ]
+ ]
 }
