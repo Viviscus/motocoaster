@@ -1,58 +1,58 @@
 ##### work/norway-helgeland/00/out/log.txt
+  ferry 1029323212: not for motor vehicles
+  ferry 1029323216: not for motor vehicles
+  ferry 1029323217: not for motor vehicles
+  ferry 1029323220: not for motor vehicles
+  ferry 1029323222: not for motor vehicles
   ferry 1029323223: not for motor vehicles
   ferry 1029323233: not for motor vehicles
   ferry 1029323235: not for motor vehicles
   ferry 1029323236: not for motor vehicles
   ferry 1029323245: not for motor vehicles
   ferry 1029323246: not for motor vehicles
-  ferry Hurtigruten: motor vehicles, 24 boarding points
   ferry Igerøy - Ylvingen: motor vehicles, 24 boarding points
   ferry 1029350004: not for motor vehicles
-  ferry 1029350006: not for motor vehicles
   ferry 1029350007: not for motor vehicles
   ferry 1029350008: not for motor vehicles
-  ferry 1029350009: not for motor vehicles
   ferry Brønnøysund - Sauren: motor vehicles, 24 boarding points
   ferry Hestøya - Brønnøysund: motor vehicles, 24 boarding points
-  ferry Hurtigruten: motor vehicles, 12 boarding points
   ferry Mosjøen - Hundåla: motor vehicles, 12 boarding points
   ferry Mosjøen - Sørnes: motor vehicles, 12 boarding points
   ferry Mosjøen - Vikdal: motor vehicles, 12 boarding points
-  [ 202.1 s] graph 259208 nodes, 518191 edges
-  [ 205.1 s] 63 possible stops
-  [ 209.9 s] route standard
+  [ 261.5 s] graph 494538 nodes, 987410 edges
+  [ 268.6 s] 63 possible stops
+  [ 279.4 s] route standard
 standard                273.8 km   3.7 h  coverage 500m 2%  1km 2%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  coastal_paved_land: smoothed 1 short detours off the road
-  [ 233.5 s] route coastal_paved_land
-coastal_paved_land      283.8 km   4.0 h  coverage 500m 2%  1km 2%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [ 385.0 s] route coastal_paved_ferry
-coastal_paved_ferry     176.7 km   8.6 h  coverage 500m 5%  1km 9%  unpaved 0.0 km  ferries 2  unverified 0.0 km
-  coastal_gravel_land: smoothed 1 short detours off the road
-  [ 403.0 s] route coastal_gravel_land
-coastal_gravel_land     283.8 km   4.0 h  coverage 500m 2%  1km 2%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [ 567.9 s] route coastal_gravel_ferry
-coastal_gravel_ferry    177.2 km   8.6 h  coverage 500m 5%  1km 9%  unpaved 7.9 km  ferries 2  unverified 0.0 km
-  [ 577.5 s] route exploration
-exploration             284.2 km   4.0 h  coverage 500m 2%  1km 2%  unpaved 0.2 km  ferries 0  unverified 0.2 km
+  [ 328.6 s] route coastal_paved_land
+coastal_paved_land      284.0 km   4.0 h  coverage 500m 2%  1km 2%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [ 375.1 s] route coastal_paved_ferry
+coastal_paved_ferry     232.1 km   5.2 h  coverage 500m 9%  1km 14%  unpaved 0.0 km  ferries 2  unverified 0.0 km
+  [ 405.9 s] route coastal_gravel_land
+coastal_gravel_land     284.0 km   4.0 h  coverage 500m 2%  1km 2%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: rode the main road instead of town streets in 1 places
+  [ 463.4 s] route coastal_gravel_ferry
+coastal_gravel_ferry    232.6 km   5.3 h  coverage 500m 9%  1km 14%  unpaved 7.9 km  ferries 2  unverified 0.0 km
+  [ 480.7 s] route exploration
+exploration             275.1 km   4.3 h  coverage 500m 2%  1km 2%  unpaved 2.9 km  ferries 0  unverified 2.9 km
 ok: window 00
 	Command being timed: "python engine/build_region.py window regions/norway-helgeland/config.json work/norway-helgeland 00"
-	User time (seconds): 580.95
-	System time (seconds): 4.54
+	User time (seconds): 484.06
+	System time (seconds): 8.79
 	Percent of CPU this job got: 99%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 9:45.78
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 8:13.95
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 7383712
+	Maximum resident set size (kbytes): 8847428
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 3369608
-	Voluntary context switches: 1228
-	Involuntary context switches: 4309
+	Minor (reclaiming a frame) page faults: 4534394
+	Voluntary context switches: 1986
+	Involuntary context switches: 3453
 	Swaps: 0
 	File system inputs: 3120
-	File system outputs: 13840
+	File system outputs: 16120
 	Socket messages sent: 0
 	Socket messages received: 0
 	Signals delivered: 0
@@ -60,8 +60,6 @@ ok: window 00
 	Exit status: 0
 exit 0
 ##### work/norway-helgeland/01/out/log.txt
-  ferry Løkta - Sandnessjøen: motor vehicles, 24 boarding points
-  ferry Hurtigruten: motor vehicles, 24 boarding points
   ferry 1030067530: not for motor vehicles
   ferry 1030067531: not for motor vehicles
   ferry 1030082386: not for motor vehicles
@@ -80,40 +78,42 @@ exit 0
   ferry 1329370807: not for motor vehicles
   ferry 1329370808: not for motor vehicles
   ferry 1329370809: not for motor vehicles
-  [ 277.0 s] graph 202610 nodes, 406077 edges
-  [ 280.3 s] 47 possible stops
-  [ 285.5 s] route standard
+  [ 275.4 s] graph 282216 nodes, 565302 edges
+  [ 279.6 s] 47 possible stops
+  [ 285.7 s] route standard
 standard                219.4 km   3.0 h  coverage 500m 6%  1km 8%  unpaved 0.2 km  ferries 0  unverified 0.0 km
-  [ 305.3 s] route coastal_paved_land
+  [ 309.1 s] route coastal_paved_land
 coastal_paved_land      222.4 km   3.3 h  coverage 500m 6%  1km 8%  unpaved 0.2 km  ferries 0  unverified 0.0 km
-  [ 376.5 s] route coastal_paved_ferry
-coastal_paved_ferry      70.7 km   5.1 h  coverage 500m 1%  1km 6%  unpaved 0.2 km  ferries 1  unverified 0.0 km
+  coastal_paved_ferry: rode the main road instead of town streets in 1 places
+  [ 319.6 s] route coastal_paved_ferry
+coastal_paved_ferry      91.3 km   3.4 h  coverage 500m 12%  1km 19%  unpaved 0.2 km  ferries 2  unverified 0.0 km
   coastal_gravel_land: took in a stretch by the sea near (66.00434719999998, 12.567903800000002) (+11.7 km, 7.0 km more by the sea)
-  [ 399.3 s] route coastal_gravel_land
+  [ 344.4 s] route coastal_gravel_land
 coastal_gravel_land     235.1 km   4.1 h  coverage 500m 7%  1km 10%  unpaved 17.6 km  ferries 0  unverified 0.0 km
-  [ 478.8 s] route coastal_gravel_ferry
-coastal_gravel_ferry     70.7 km   5.1 h  coverage 500m 1%  1km 6%  unpaved 0.2 km  ferries 1  unverified 0.0 km
-  [ 483.1 s] route exploration
+  coastal_gravel_ferry: rode the main road instead of town streets in 1 places
+  [ 355.5 s] route coastal_gravel_ferry
+coastal_gravel_ferry     91.8 km   3.5 h  coverage 500m 12%  1km 20%  unpaved 1.1 km  ferries 2  unverified 0.0 km
+  [ 361.6 s] route exploration
 exploration             223.3 km   3.8 h  coverage 500m 6%  1km 8%  unpaved 17.5 km  ferries 0  unverified 0.2 km
 ok: window 01
 	Command being timed: "python engine/build_region.py window regions/norway-helgeland/config.json work/norway-helgeland 01"
-	User time (seconds): 495.85
-	System time (seconds): 2.48
+	User time (seconds): 374.63
+	System time (seconds): 2.54
 	Percent of CPU this job got: 100%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 8:17.79
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 6:16.59
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 3885544
+	Maximum resident set size (kbytes): 4026540
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 1215163
-	Voluntary context switches: 417
-	Involuntary context switches: 3941
+	Minor (reclaiming a frame) page faults: 1257178
+	Voluntary context switches: 496
+	Involuntary context switches: 2708
 	Swaps: 0
 	File system inputs: 3120
-	File system outputs: 10792
+	File system outputs: 11712
 	Socket messages sent: 0
 	Socket messages received: 0
 	Signals delivered: 0
@@ -142,39 +142,39 @@ exit 0
   ferry 1329370807: not for motor vehicles
   ferry 1329370808: not for motor vehicles
   ferry 1329370809: not for motor vehicles
-  [  66.2 s] graph 220104 nodes, 440176 edges
-  [  68.8 s] 53 possible stops
-  [  71.9 s] route standard
+  [  82.0 s] graph 311808 nodes, 623723 edges
+  [  86.7 s] 54 possible stops
+  [  91.2 s] route standard
 standard                176.8 km   2.4 h  coverage 500m 22%  1km 29%  unpaved 0.2 km  ferries 0  unverified 0.0 km
-  [  85.5 s] route coastal_paved_land
+  [ 114.9 s] route coastal_paved_land
 coastal_paved_land      189.6 km   2.9 h  coverage 500m 24%  1km 30%  unpaved 0.2 km  ferries 0  unverified 0.0 km
-  [  99.4 s] route coastal_paved_ferry
-coastal_paved_ferry      28.6 km   2.4 h  coverage 500m 1%  1km 6%  unpaved 0.2 km  ferries 1  unverified 0.0 km
-  [ 108.8 s] route coastal_gravel_land
+  [ 129.2 s] route coastal_paved_ferry
+coastal_paved_ferry      42.5 km   1.6 h  coverage 500m 4%  1km 8%  unpaved 0.2 km  ferries 1  unverified 0.0 km
+  [ 145.5 s] route coastal_gravel_land
 coastal_gravel_land     189.6 km   2.9 h  coverage 500m 24%  1km 30%  unpaved 0.2 km  ferries 0  unverified 0.0 km
-  [ 124.9 s] route coastal_gravel_ferry
-coastal_gravel_ferry     28.6 km   2.4 h  coverage 500m 1%  1km 6%  unpaved 0.2 km  ferries 1  unverified 0.0 km
-  [ 128.4 s] route exploration
+  [ 159.8 s] route coastal_gravel_ferry
+coastal_gravel_ferry     42.5 km   1.6 h  coverage 500m 4%  1km 8%  unpaved 0.2 km  ferries 1  unverified 0.0 km
+  [ 166.5 s] route exploration
 exploration             189.4 km   2.9 h  coverage 500m 24%  1km 30%  unpaved 0.1 km  ferries 0  unverified 0.0 km
 ok: window 02
 	Command being timed: "python engine/build_region.py window regions/norway-helgeland/config.json work/norway-helgeland 02"
-	User time (seconds): 133.16
-	System time (seconds): 1.16
+	User time (seconds): 171.58
+	System time (seconds): 2.19
 	Percent of CPU this job got: 100%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:13.99
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:52.88
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 3061192
+	Maximum resident set size (kbytes): 3788296
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 950580
-	Voluntary context switches: 223
-	Involuntary context switches: 833
+	Minor (reclaiming a frame) page faults: 1385076
+	Voluntary context switches: 393
+	Involuntary context switches: 1267
 	Swaps: 0
-	File system inputs: 3328
-	File system outputs: 8280
+	File system inputs: 3120
+	File system outputs: 8672
 	Socket messages sent: 0
 	Socket messages received: 0
 	Signals delivered: 0
@@ -203,39 +203,39 @@ exit 0
   ferry 1329370807: not for motor vehicles
   ferry 1329370808: not for motor vehicles
   ferry 1329370809: not for motor vehicles
-  [ 133.9 s] graph 293849 nodes, 585329 edges
-  [ 138.5 s] 69 possible stops
-  [ 150.9 s] route standard
+  [ 105.8 s] graph 425692 nodes, 846424 edges
+  [ 110.7 s] 69 possible stops
+  [ 122.6 s] route standard
 standard                362.9 km   4.8 h  coverage 500m 4%  1km 6%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [ 194.6 s] route coastal_paved_land
+  [ 158.9 s] route coastal_paved_land
 coastal_paved_land      381.4 km   5.4 h  coverage 500m 4%  1km 6%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [ 297.5 s] route coastal_paved_ferry
-coastal_paved_ferry      98.1 km   7.0 h  coverage 500m 1%  1km 3%  unpaved 0.0 km  ferries 1  unverified 0.0 km
-  [ 335.4 s] route coastal_gravel_land
+  [ 168.2 s] route coastal_paved_ferry
+coastal_paved_ferry     189.2 km   7.6 h  coverage 500m 20%  1km 28%  unpaved 0.0 km  ferries 3  unverified 0.0 km
+  [ 198.0 s] route coastal_gravel_land
 coastal_gravel_land     388.0 km   5.7 h  coverage 500m 4%  1km 6%  unpaved 6.1 km  ferries 0  unverified 0.0 km
-  [ 447.7 s] route coastal_gravel_ferry
-coastal_gravel_ferry     98.1 km   7.0 h  coverage 500m 1%  1km 3%  unpaved 0.0 km  ferries 1  unverified 0.0 km
-  [ 463.5 s] route exploration
-exploration             388.1 km   5.8 h  coverage 500m 4%  1km 6%  unpaved 7.0 km  ferries 0  unverified 0.9 km
+  [ 207.9 s] route coastal_gravel_ferry
+coastal_gravel_ferry    189.2 km   7.6 h  coverage 500m 20%  1km 28%  unpaved 0.0 km  ferries 3  unverified 0.0 km
+  [ 225.2 s] route exploration
+exploration             387.7 km   6.5 h  coverage 500m 4%  1km 6%  unpaved 14.2 km  ferries 0  unverified 8.1 km
 ok: window 03
 	Command being timed: "python engine/build_region.py window regions/norway-helgeland/config.json work/norway-helgeland 03"
-	User time (seconds): 463.56
-	System time (seconds): 8.83
+	User time (seconds): 223.92
+	System time (seconds): 9.71
 	Percent of CPU this job got: 99%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 7:53.41
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 3:53.88
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 7675456
+	Maximum resident set size (kbytes): 11897028
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 4769680
-	Voluntary context switches: 2269
-	Involuntary context switches: 4233
+	Minor (reclaiming a frame) page faults: 7774509
+	Voluntary context switches: 1657
+	Involuntary context switches: 1683
 	Swaps: 0
-	File system inputs: 3120
-	File system outputs: 13504
+	File system inputs: 3328
+	File system outputs: 15632
 	Socket messages sent: 0
 	Socket messages received: 0
 	Signals delivered: 0
@@ -264,36 +264,36 @@ exit 0
   ferry 1031293412: not for motor vehicles
   ferry 1031293413: not for motor vehicles
   ferry 1031327751: not for motor vehicles
-  [  19.9 s] graph 104183 nodes, 207221 edges
-  [  21.2 s] 24 possible stops
-  [  22.4 s] route standard
+  [  25.4 s] graph 129584 nodes, 257930 edges
+  [  27.0 s] 24 possible stops
+  [  28.8 s] route standard
 standard                118.3 km   1.7 h  coverage 500m 22%  1km 31%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  84.9 s] route coastal_paved_land
+  [ 114.4 s] route coastal_paved_land
 coastal_paved_land      121.1 km   1.9 h  coverage 500m 26%  1km 37%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [ 152.1 s] route coastal_paved_ferry
+  [ 196.9 s] route coastal_paved_ferry
 coastal_paved_ferry     121.1 km   1.9 h  coverage 500m 26%  1km 37%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
-  [ 221.4 s] route coastal_gravel_land
+  [ 287.5 s] route coastal_gravel_land
 coastal_gravel_land     121.1 km   1.9 h  coverage 500m 26%  1km 37%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [ 295.1 s] route coastal_gravel_ferry
+  [ 375.4 s] route coastal_gravel_ferry
 coastal_gravel_ferry    121.1 km   1.9 h  coverage 500m 26%  1km 37%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [ 296.2 s] route exploration
+  [ 377.1 s] route exploration
 exploration             121.2 km   2.0 h  coverage 500m 26%  1km 37%  unpaved 0.9 km  ferries 0  unverified 0.9 km
 ok: window 04
 	Command being timed: "python engine/build_region.py window regions/norway-helgeland/config.json work/norway-helgeland 04"
-	User time (seconds): 298.23
-	System time (seconds): 0.81
+	User time (seconds): 379.69
+	System time (seconds): 1.44
 	Percent of CPU this job got: 100%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 4:58.58
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 6:20.43
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 1502276
+	Maximum resident set size (kbytes): 1589748
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 493977
-	Voluntary context switches: 342
-	Involuntary context switches: 1988
+	Minor (reclaiming a frame) page faults: 717183
+	Voluntary context switches: 277
+	Involuntary context switches: 3396
 	Swaps: 0
 	File system inputs: 3120
 	File system outputs: 6400
@@ -305,29 +305,27 @@ ok: window 04
 exit 0
 window 01: removed 10.0 km out and back at Brønnøysund
 window 01: removed 10.0 km out and back at Brønnøysund
-window 01: removed 2.6 km out and back at Brønnøysund
+window 01: removed 8.5 km out and back at Brønnøysund
 window 01: removed 10.0 km out and back at Brønnøysund
-window 01: removed 2.6 km out and back at Brønnøysund
+window 01: removed 8.5 km out and back at Brønnøysund
 window 02: removed 10.0 km out and back at Sandnessjøen
 window 02: removed 10.0 km out and back at Sandnessjøen
-window 02: removed 1.8 km out and back at Sandnessjøen
-window 02: removed 1.8 km out and back at Sandnessjøen
+window 02: removed 0.7 km out and back at Sandnessjøen
+window 02: removed 0.7 km out and back at Sandnessjøen
 window 03: removed 9.6 km out and back at Nesna
 window 03: removed 9.6 km out and back at Nesna
-window 03: removed 1.1 km out and back at Nesna
 window 03: removed 9.6 km out and back at Nesna
-window 03: removed 1.1 km out and back at Nesna
 window 04: removed 10.1 km out and back at Ørnes
 window 04: removed 10.1 km out and back at Ørnes
 window 04: removed 1.3 km out and back at Ørnes
 window 04: removed 10.1 km out and back at Ørnes
 window 04: removed 1.3 km out and back at Ørnes
 standard                1151.2 km   15.5 h  1km 11%  ferries 0  stops 39
-coastal_paved_land      1198.3 km   17.6 h  1km 12%  ferries 0  stops 42
-coastal_paved_ferry      495.2 km   24.9 h  1km 10%  ferries 5  stops 13
-coastal_gravel_land     1217.6 km   18.6 h  1km 12%  ferries 0  stops 43
-coastal_gravel_ferry     495.7 km   25.0 h  1km 10%  ferries 5  stops 13
-exploration             1206.2 km   18.6 h  1km 12%  ferries 0  stops -
+coastal_paved_land      1198.5 km   17.6 h  1km 12%  ferries 0  stops 42
+coastal_paved_ferry      676.2 km   19.7 h  1km 20%  ferries 8  stops 26
+coastal_gravel_land     1217.8 km   18.6 h  1km 12%  ferries 0  stops 43
+coastal_gravel_ferry     677.2 km   19.8 h  1km 20%  ferries 8  stops 26
+exploration             1196.7 km   19.5 h  1km 12%  ferries 0  stops -
 windows failed: []
-wrote outputs/norway-helgeland/map.html (6128 KB)
-wrote site/data/norway-helgeland.json (849 KB)
+wrote outputs/norway-helgeland/map.html (6439 KB)
+wrote site/data/norway-helgeland.json (1053 KB)

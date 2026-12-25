@@ -18,9 +18,9 @@
  },
  "coastal_paved_land": {
   "variant": "coastal_paved_land",
-  "length_km": 1198.3,
-  "riding_time_h": 17.55,
-  "average_speed_kmh": 68.3,
+  "length_km": 1198.5,
+  "riding_time_h": 17.58,
+  "average_speed_kmh": 68.2,
   "shoreline_coverage": {
    "within_500m": 0.087,
    "within_1km": 0.12,
@@ -29,32 +29,32 @@
   "km_unpaved": 0.4,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 1198.3
+   "public": 1198.5
   },
   "stops": 42
  },
  "coastal_paved_ferry": {
   "variant": "coastal_paved_ferry",
-  "length_km": 495.2,
-  "riding_time_h": 24.94,
-  "average_speed_kmh": 19.9,
+  "length_km": 676.2,
+  "riding_time_h": 19.73,
+  "average_speed_kmh": 34.3,
   "shoreline_coverage": {
-   "within_500m": 0.05,
-   "within_1km": 0.098,
+   "within_500m": 0.134,
+   "within_1km": 0.203,
    "shore_points": 21460
   },
   "km_unpaved": 0.4,
-  "ferry_crossings": 5,
+  "ferry_crossings": 8,
   "km_by_access_status": {
-   "public": 495.3
+   "public": 676.2
   },
-  "stops": 13
+  "stops": 26
  },
  "coastal_gravel_land": {
   "variant": "coastal_gravel_land",
-  "length_km": 1217.6,
-  "riding_time_h": 18.62,
-  "average_speed_kmh": 65.4,
+  "length_km": 1217.8,
+  "riding_time_h": 18.65,
+  "average_speed_kmh": 65.3,
   "shoreline_coverage": {
    "within_500m": 0.09,
    "within_1km": 0.122,
@@ -63,7 +63,7 @@
   "km_unpaved": 23.9,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 1217.6
+   "public": 1217.8
   },
   "stops": 43,
   "inland_stretches": [
@@ -79,7 +79,7 @@
     ]
    },
    {
-    "km": 210.5,
+    "km": 210.6,
     "max_distance_m": 57738,
     "roads": [
      "Namsos to Brønnøysund",
@@ -235,36 +235,36 @@
  },
  "coastal_gravel_ferry": {
   "variant": "coastal_gravel_ferry",
-  "length_km": 495.7,
-  "riding_time_h": 24.98,
-  "average_speed_kmh": 19.8,
+  "length_km": 677.2,
+  "riding_time_h": 19.8,
+  "average_speed_kmh": 34.2,
   "shoreline_coverage": {
-   "within_500m": 0.05,
-   "within_1km": 0.098,
+   "within_500m": 0.134,
+   "within_1km": 0.204,
    "shore_points": 21460
   },
-  "km_unpaved": 8.3,
-  "ferry_crossings": 5,
+  "km_unpaved": 9.2,
+  "ferry_crossings": 8,
   "km_by_access_status": {
-   "public": 495.7
+   "public": 677.1
   },
-  "stops": 13
+  "stops": 26
  },
  "exploration": {
   "variant": "exploration",
-  "length_km": 1206.2,
-  "riding_time_h": 18.55,
-  "average_speed_kmh": 65.0,
+  "length_km": 1196.7,
+  "riding_time_h": 19.49,
+  "average_speed_kmh": 61.4,
   "shoreline_coverage": {
    "within_500m": 0.087,
    "within_1km": 0.12,
    "shore_points": 21460
   },
-  "km_unpaved": 25.8,
+  "km_unpaved": 35.5,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 1203.9,
-   "unverified": 2.3
+   "public": 1184.6,
+   "unverified": 12.1
   }
  },
  "settings": {
