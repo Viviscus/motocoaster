@@ -1,0 +1,63 @@
+== window 14: Kristiansand to Mandal
+  [   0.0 s] loaded 40679 ways
+  9 km² of estuaries and tidal water count as sea
+  8 km² of water behind road bridges does not count as sea
+  [  45.8 s] shoreline
+  ferry Kristiansand - Hirtshals: motor vehicles, 12 boarding points
+  ferry Hirtshals - Kristiansand: motor vehicles, 12 boarding points
+  ferry 293428474: not for motor vehicles
+  ferry Forsvar av Abra Havn: not for motor vehicles
+  ferry Frokost med sjørøvere: not for motor vehicles
+  ferry Høllen - Ny-Hellesund: not for motor vehicles
+  ferry Hirtshals - Stavanger: motor vehicles, 0 boarding points
+  ferry 1265144048: not for motor vehicles
+  ferry Kongshavn - Randøyana: not for motor vehicles
+  ferry Kongshavn - Randøyana: not for motor vehicles
+  ferry Kongshavn - Randøyana: not for motor vehicles
+  ferry Kongshavn - Randøyana: not for motor vehicles
+  ferry Blindleia M/S Øya: not for motor vehicles
+  ferry 1547847293: not for motor vehicles
+  [  52.2 s] graph 192542 nodes, 375124 edges
+  [  56.0 s] 30 possible stops
+  [  56.5 s] waypoint Våodden (0 m from the road)
+  [  59.8 s] route standard
+standard                 61.3 km   0.9 h  coverage 500m 3%  1km 10%  unpaved 0.6 km  ferries 0  unverified 0.0 km
+  coastal_paved_land: smoothed 1 short detours off the road
+  [  74.4 s] route coastal_paved_land
+coastal_paved_land       74.7 km   1.4 h  coverage 500m 9%  1km 27%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: smoothed 1 short detours off the road
+  [  85.2 s] route coastal_paved_ferry
+coastal_paved_ferry      74.7 km   1.4 h  coverage 500m 9%  1km 27%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: smoothed 1 short detours off the road
+  [  97.6 s] route coastal_gravel_land
+coastal_gravel_land      75.1 km   1.4 h  coverage 500m 9%  1km 27%  unpaved 0.6 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: smoothed 1 short detours off the road
+  [ 110.2 s] route coastal_gravel_ferry
+coastal_gravel_ferry     75.1 km   1.4 h  coverage 500m 9%  1km 27%  unpaved 0.6 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [ 115.6 s] route exploration
+exploration              75.2 km   1.4 h  coverage 500m 9%  1km 28%  unpaved 0.6 km  ferries 0  unverified 0.1 km
+ok: window 14
+	Command being timed: "python engine/build_region.py window regions/norway-south/config.json work/norway-south 14"
+	User time (seconds): 117.18
+	System time (seconds): 1.46
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:57.99
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1661844
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 783403
+	Voluntary context switches: 426
+	Involuntary context switches: 1169
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 5944
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
