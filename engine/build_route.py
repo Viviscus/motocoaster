@@ -260,8 +260,7 @@ def build_shoreline(coast_ways, bbox_poly, proj, bridge_ways=(), island_point=No
             sea = unary_union([sea] + tidal)
             print(f"  {added / 1e6:.0f} km² of estuaries and tidal water count as sea", flush=True)
     w = SETTINGS["estuary_width_m"] / 2
-    # (low quad_segs: rounded corners do not matter here, and Norway's fjord coasts make this the slowest step)
-    opened = sea.simplify(2).buffer(-w, quad_segs=2).buffer(w, quad_segs=2)
+    opened = sea.buffer(-w).buffer(w)
     if bridge_ways:
         cuts = [LineString([proj.xy(g["lon"], g["lat"]) for g in b["geometry"]]) for b in bridge_ways
                 if len(b.get("geometry", [])) >= 2]
