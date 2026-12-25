@@ -1,0 +1,47 @@
+== window 56: Sitges to Castelldefels
+  [   0.0 s] loaded 174616 ways
+  2 km² of estuaries and tidal water count as sea
+  [   0.8 s] shoreline
+  ferry Barcelona (E) – Posthudorra / Porto Torres (I): motor vehicles, 12 boarding points
+  ferry Barcelona (E) – Civitavecchia (I): not for motor vehicles
+  ferry Barcelona – Nador: not for motor vehicles
+  ferry Barcelone – Tanger Med: motor vehicles, 9 boarding points
+  [  15.9 s] graph 500576 nodes, 867549 edges
+  [  23.6 s] 67 possible stops
+  [  25.8 s] route standard
+standard                 16.5 km   0.2 h  coverage 500m 46%  1km 78%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  36.9 s] route coastal_paved_land
+coastal_paved_land       17.9 km   0.3 h  coverage 500m 95%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  39.3 s] route coastal_paved_ferry
+coastal_paved_ferry      17.9 km   0.3 h  coverage 500m 95%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  41.7 s] route coastal_gravel_land
+coastal_gravel_land      17.9 km   0.3 h  coverage 500m 95%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  44.1 s] route coastal_gravel_ferry
+coastal_gravel_ferry     17.9 km   0.3 h  coverage 500m 95%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  45.8 s] route exploration
+exploration              17.9 km   0.3 h  coverage 500m 95%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 56
+	Command being timed: "python engine/build_region.py window regions/spain-south/config.json work/spain-south 56"
+	User time (seconds): 49.75
+	System time (seconds): 1.14
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:50.10
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2268684
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 652992
+	Voluntary context switches: 262
+	Involuntary context switches: 510
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2928
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
