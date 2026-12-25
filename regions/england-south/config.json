@@ -307,5 +307,6 @@
    "area": "South Cornwall",
    "margin_deg": 0.15
   }
- ]
+ ],
+ "cache_from": "england-west-wales"
 }

@@ -53,12 +53,17 @@ jobs:
           pip install -r requirements.txt osmium
       - name: Today's date
         id: day
-        run: echo "d=$(date -u +%F)" >> "$GITHUB_OUTPUT"
+        run: |
+          echo "d=$(date -u +%F)" >> "$GITHUB_OUTPUT"
+          # a region can also start from another region's saved map files (cache_from), when they share a big file
+          echo "from=$(python -c "import json;print(json.load(open('regions/$REGION/config.json')).get('cache_from','none'))")" >> "$GITHUB_OUTPUT"
       - uses: actions/cache@v4
         with:
           path: /tmp/pbf
           key: pbf-${{ steps.which.outputs.region }}-${{ steps.day.outputs.d }}
-          restore-keys: pbf-${{ steps.which.outputs.region }}-
+          restore-keys: |
+            pbf-${{ steps.which.outputs.region }}-
+            pbf-${{ steps.day.outputs.from }}-
       - name: Download map data
         run: |
           mkdir -p /tmp/pbf
