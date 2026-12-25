@@ -1,0 +1,63 @@
+== window 40: Cannes to Antibes
+  [   0.0 s] loaded 94082 ways
+  2 km² of estuaries and tidal water count as sea
+  [   4.8 s] shoreline
+  ferry 24222813: not for motor vehicles
+  ferry Juan les Pins - Golfe-Juan - Île Sainte-Marguerite: not for motor vehicles
+  ferry 24222821: not for motor vehicles
+  ferry Bac du Golf (usage privé): not for motor vehicles
+  ferry Cannes-Îles de Lerins: not for motor vehicles
+  ferry Nice - Bastia: motor vehicles, 12 boarding points
+  ferry Nice - L'Île-Rousse: motor vehicles, 12 boarding points
+  ferry Cannes-Île Saint-Honorat: not for motor vehicles
+  ferry Cannes-Île Sainte-Marguerite: not for motor vehicles
+  ferry Lou Passagin: not for motor vehicles
+  ferry Cannes-Île Sainte-Marguerite: not for motor vehicles
+  ferry 239441378: not for motor vehicles
+  ferry 239441379: not for motor vehicles
+  ferry Nice - Ajaccio: motor vehicles, 9 boarding points
+  ferry 625335160: not for motor vehicles
+  ferry Nizza - Porto Vecchio: motor vehicles, 12 boarding points
+  [  16.7 s] graph 370217 nodes, 683538 edges
+  [  24.9 s] 67 possible stops
+  [  27.1 s] route standard
+standard                 11.4 km   0.2 h  coverage 500m 30%  1km 49%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_land: took in a stretch by the sea near (43.549091600000004, 7.122944599999999) (+6.2 km, 6.2 km more by the sea)
+  [  36.0 s] route coastal_paved_land
+coastal_paved_land       17.9 km   0.4 h  coverage 500m 76%  1km 97%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: took in a stretch by the sea near (43.549091600000004, 7.122944599999999) (+6.2 km, 6.2 km more by the sea)
+  [  39.1 s] route coastal_paved_ferry
+coastal_paved_ferry      17.9 km   0.4 h  coverage 500m 76%  1km 97%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: took in a stretch by the sea near (43.549091600000004, 7.122944599999999) (+6.2 km, 6.2 km more by the sea)
+  [  42.2 s] route coastal_gravel_land
+coastal_gravel_land      17.9 km   0.4 h  coverage 500m 76%  1km 97%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: took in a stretch by the sea near (43.549091600000004, 7.122944599999999) (+6.2 km, 6.2 km more by the sea)
+  [  45.3 s] route coastal_gravel_ferry
+coastal_gravel_ferry     17.9 km   0.4 h  coverage 500m 76%  1km 97%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  47.0 s] route exploration
+exploration              11.7 km   0.3 h  coverage 500m 46%  1km 60%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 40
+	Command being timed: "python engine/build_region.py window regions/france-med/config.json work/france-med 40"
+	User time (seconds): 49.75
+	System time (seconds): 1.10
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:50.07
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1859528
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 528900
+	Voluntary context switches: 496
+	Involuntary context switches: 734
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2688
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
