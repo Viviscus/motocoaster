@@ -1,0 +1,94 @@
+== window 06: Ørsta to Ålesund
+  [   0.0 s] loaded 73722 ways
+  9 km² of estuaries and tidal water count as sea
+  15 km² of water behind road bridges does not count as sea
+  [  23.6 s] shoreline
+  ferry Anda - Lote: motor vehicles, 24 boarding points
+  ferry Furneset - Molde: motor vehicles, 24 boarding points
+  ferry Festøya - Solavågen: motor vehicles, 24 boarding points
+  ferry Sykkylven - Magerholm: motor vehicles, 24 boarding points
+  ferry Geiranger - Hellesylt: motor vehicles, 24 boarding points
+  ferry Stranda - Liabygda: motor vehicles, 24 boarding points
+  ferry Linge - Eidsdal: motor vehicles, 24 boarding points
+  ferry Solholmen - Mordalsvågen: motor vehicles, 18 boarding points
+  ferry Aukra - Hollingsholmen: motor vehicles, 24 boarding points
+  ferry 66684146: not for motor vehicles
+  ferry Hundeidvika - Festøya: motor vehicles, 24 boarding points
+  ferry Trandal - Sæbø: motor vehicles, 24 boarding points
+  ferry Molde - Sekken: motor vehicles, 24 boarding points
+  ferry Brattvåg - Dryna: motor vehicles, 24 boarding points
+  ferry Lauvstad - Volda: motor vehicles, 24 boarding points
+  ferry Hjertøybåten: not for motor vehicles
+  ferry Småge - Orta: motor vehicles, 12 boarding points
+  ferry Finnøya - Sandøya: motor vehicles, 24 boarding points
+  ferry Orta - Sandøya: motor vehicles, 24 boarding points
+  ferry Orta - Finnøya: motor vehicles, 24 boarding points
+  ferry Småge - Ona: not for motor vehicles
+  ferry Sandøya - Ona: motor vehicles, 24 boarding points
+  ferry Hareid - Sulesund: motor vehicles, 24 boarding points
+  ferry Hareid - Valderøy - Ålesund: not for motor vehicles
+  ferry Folkestad - Volda: motor vehicles, 24 boarding points
+  ferry Kjendal II: not for motor vehicles
+  ferry Småge - Ona: not for motor vehicles
+  ferry Småge - Orta: motor vehicles, 12 boarding points
+  ferry Sandøya - Ona: not for motor vehicles
+  ferry Småge - Ona: not for motor vehicles
+  ferry Sæbø - Skår: not for motor vehicles
+  ferry Trandal - Standal: motor vehicles, 24 boarding points
+  ferry Hareid - Valderøy - Ålesund: not for motor vehicles
+  ferry Hareid - Sulesund: motor vehicles, 24 boarding points
+  ferry Ålesund - Langevåg: not for motor vehicles
+  ferry 559075591: not for motor vehicles
+  ferry 559075592: not for motor vehicles
+  ferry Kystruten / Hurtigruten (June - Octobre): not for motor vehicles
+  ferry Hareid - Ålesund: not for motor vehicles
+  ferry Lekneset - Sæbø: motor vehicles, 24 boarding points
+  ferry Kystruten / Hurtigruten (Septembre - Octobre): not for motor vehicles
+  ferry Ålesund-Geiranger: not for motor vehicles
+  ferry Ålesund-Geiranger: not for motor vehicles
+  ferry Ålesund-Geiranger: not for motor vehicles
+  [  36.6 s] graph 542409 nodes, 1082076 edges
+  [  45.4 s] 131 possible stops
+  standard: no road round within reach: takes the ferry on this stretch
+  [  70.9 s] route standard
+standard                174.3 km   3.1 h  coverage 500m 7%  1km 18%  unpaved 0.0 km  ferries 1  unverified 0.0 km
+  coastal_paved_land: no road round within reach: takes the ferry on this stretch
+  [ 162.9 s] route coastal_paved_land
+coastal_paved_land       61.0 km   1.7 h  coverage 500m 17%  1km 32%  unpaved 0.0 km  ferries 1  unverified 0.0 km
+  [ 234.0 s] route coastal_paved_ferry
+coastal_paved_ferry      61.0 km   1.7 h  coverage 500m 17%  1km 32%  unpaved 0.0 km  ferries 1  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: no road round within reach: takes the ferry on this stretch
+  coastal_gravel_land: smoothed 1 short detours off the road
+  [ 318.9 s] route coastal_gravel_land
+coastal_gravel_land      61.2 km   1.8 h  coverage 500m 17%  1km 32%  unpaved 2.2 km  ferries 1  unverified 0.0 km
+  coastal_gravel_ferry: smoothed 1 short detours off the road
+  [ 391.1 s] route coastal_gravel_ferry
+coastal_gravel_ferry     61.2 km   1.8 h  coverage 500m 17%  1km 32%  unpaved 2.2 km  ferries 1  unverified 0.0 km  = coastal_gravel_land
+  exploration: no road round within reach: takes the ferry on this stretch
+  [ 407.6 s] route exploration
+exploration              61.3 km   1.8 h  coverage 500m 17%  1km 32%  unpaved 2.3 km  ferries 1  unverified 0.1 km
+ok: window 06
+	Command being timed: "python engine/build_region.py window regions/norway-west-2/config.json work/norway-west-2 06"
+	User time (seconds): 405.94
+	System time (seconds): 4.98
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 6:51.65
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 10648224
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 3396729
+	Voluntary context switches: 1105
+	Involuntary context switches: 3949
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 5320
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
