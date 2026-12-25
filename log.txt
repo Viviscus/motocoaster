@@ -1,0 +1,46 @@
+== window 08: Vilagarcía de Arousa to Rianxo
+  [   0.0 s] loaded 56098 ways
+  17 km² of estuaries and tidal water count as sea
+  1 km² of water behind road bridges does not count as sea
+  [   4.5 s] shoreline
+  ferry Sanxenxo - Portonovo - A Illa de Ons: not for motor vehicles
+  ferry O Carril - Illa de Cortegada: not for motor vehicles
+  [  16.8 s] graph 463643 nodes, 920128 edges
+  [  29.7 s] 342 possible stops
+  [  32.4 s] route standard
+standard                 24.4 km   0.4 h  coverage 500m 42%  1km 72%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  46.6 s] route coastal_paved_land
+coastal_paved_land       23.5 km   0.5 h  coverage 500m 58%  1km 91%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  50.1 s] route coastal_paved_ferry
+coastal_paved_ferry      23.5 km   0.5 h  coverage 500m 58%  1km 91%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  53.5 s] route coastal_gravel_land
+coastal_gravel_land      23.5 km   0.5 h  coverage 500m 58%  1km 91%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  57.0 s] route coastal_gravel_ferry
+coastal_gravel_ferry     23.5 km   0.5 h  coverage 500m 58%  1km 91%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  61.4 s] route exploration
+exploration              25.2 km   0.8 h  coverage 500m 64%  1km 96%  unpaved 3.8 km  ferries 0  unverified 3.8 km
+ok: window 08
+	Command being timed: "python engine/build_region.py window regions/spain-north/config.json work/spain-north 08"
+	User time (seconds): 63.49
+	System time (seconds): 1.87
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:04.53
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 3040728
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 1083186
+	Voluntary context switches: 239
+	Involuntary context switches: 757
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 3120
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
