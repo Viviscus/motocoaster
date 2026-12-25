@@ -1,0 +1,79 @@
+== window 32: Toulon to Hyères
+  [   0.0 s] loaded 71605 ways
+  3 km² of estuaries and tidal water count as sea
+  [   3.9 s] shoreline
+  ferry 55130422: not for motor vehicles
+  ferry Marseille - Bastia: motor vehicles, 0 boarding points
+  ferry 176435867: motor vehicles, 13 boarding points
+  ferry Toulon - Bastia: motor vehicles, 12 boarding points
+  ferry Toulon - L'Île-Rousse: motor vehicles, 12 boarding points
+  ferry Ajaccio - Toulon: motor vehicles, 12 boarding points
+  ferry Marseille - L'Île-Rousse: not for motor vehicles
+  ferry Ligne 18M: not for motor vehicles
+  ferry Ligne 8M: not for motor vehicles
+  ferry Liaison Le Brusc-Les Embiez: motor vehicles, 24 boarding points
+  ferry Liaison Sanary-Les Embiez: not for motor vehicles
+  ferry Ligne 28M: not for motor vehicles
+  ferry Ligne 28M: not for motor vehicles
+  ferry Ligne 28M: not for motor vehicles
+  ferry Sanary - Porquerolles: not for motor vehicles
+  ferry Ligne 28M: not for motor vehicles
+  ferry Port Hyeres - Port Cros (TLV): not for motor vehicles
+  ferry Toulon - Alcúdia: motor vehicles, 12 boarding points
+  ferry Ligne 18M: not for motor vehicles
+  ferry Ligne 18M: not for motor vehicles
+  ferry Ligne 18M: not for motor vehicles
+  ferry Ligne 28M: not for motor vehicles
+  ferry Ligne 28M: not for motor vehicles
+  ferry Ligne 28M: not for motor vehicles
+  ferry Ligne 28M: not for motor vehicles
+  ferry Porto Vecchio - Toulon: motor vehicles, 12 boarding points
+  ferry La Londe - Porquerolles: not for motor vehicles
+  ferry Toulon - Porquerolles: not for motor vehicles
+  ferry 1169950336: not for motor vehicles
+  ferry Ligne 8M: not for motor vehicles
+  ferry Ligne 8M: not for motor vehicles
+  ferry Toulon - Porto Torres: motor vehicles, 12 boarding points
+  ferry 1289363333: not for motor vehicles
+  ferry Ligne 18M: not for motor vehicles
+  ferry Ligne 8M: not for motor vehicles
+  ferry hyeres-porquerolles: not for motor vehicles
+  [  12.7 s] graph 351052 nodes, 666051 edges
+  [  18.2 s] 51 possible stops
+  [  20.1 s] route standard
+standard                 18.9 km   0.2 h  coverage 500m 0%  1km 2%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  44.5 s] route coastal_paved_land
+coastal_paved_land       29.5 km   0.6 h  coverage 500m 27%  1km 38%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  65.8 s] route coastal_paved_ferry
+coastal_paved_ferry      29.5 km   0.6 h  coverage 500m 27%  1km 38%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  85.1 s] route coastal_gravel_land
+coastal_gravel_land      29.5 km   0.6 h  coverage 500m 27%  1km 38%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [ 104.8 s] route coastal_gravel_ferry
+coastal_gravel_ferry     29.5 km   0.6 h  coverage 500m 27%  1km 38%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [ 106.6 s] route exploration
+exploration              29.3 km   0.8 h  coverage 500m 27%  1km 38%  unpaved 1.8 km  ferries 0  unverified 1.8 km
+ok: window 32
+	Command being timed: "python engine/build_region.py window regions/france-med/config.json work/france-med 32"
+	User time (seconds): 107.24
+	System time (seconds): 2.31
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:49.07
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1867776
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 1207734
+	Voluntary context switches: 851
+	Involuntary context switches: 1047
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 3608
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
