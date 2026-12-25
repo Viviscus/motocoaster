@@ -1,0 +1,37 @@
+name: Queue region builds
+# Starts several region builds one after another, a few minutes apart, so the map downloads
+# don't all hit Geofabrik at once. Runs by hand only.
+on:
+  workflow_dispatch:
+    inputs:
+      regions:
+        description: "Region ids, separated by spaces, in the order to start them"
+        required: true
+      gap_minutes:
+        description: "Minutes between two starts"
+        default: "10"
+      publish:
+        description: "Publish the results (true/false)"
+        default: "true"
+permissions:
+  actions: write
+  contents: read
+jobs:
+  queue:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - name: Start the builds
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REGIONS: ${{ inputs.regions }}
+          GAP: ${{ inputs.gap_minutes }}
+          PUBLISH: ${{ inputs.publish }}
+        run: |
+          first=1
+          for r in $REGIONS; do
+            [ $first = 1 ] || sleep $((GAP * 60))
+            first=0
+            gh workflow run region.yml --repo "$GITHUB_REPOSITORY" -f region="$r" -f publish="$PUBLISH"
+            echo "$(date -u +%H:%M) started $r"
+          done
