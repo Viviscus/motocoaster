@@ -1,0 +1,51 @@
+== window 13: Shiel Bridge to Kyle of Lochalsh
+  [   0.0 s] loaded 6065 ways
+  228 km² of estuaries and tidal water count as sea
+  [   9.3 s] shoreline
+  ferry Mallaig - Armadale: motor vehicles, 13 boarding points
+  ferry Glenelg-Skye: motor vehicles, 24 boarding points
+  ferry 79885401: not for motor vehicles
+  ferry 79885402: not for motor vehicles
+  ferry 79885403: not for motor vehicles
+  ferry 96136725: not for motor vehicles
+  ferry Mallaig - Lochboisdale: motor vehicles, 1 boarding points
+  ferry 1221371988: not for motor vehicles
+  [  10.1 s] graph 42432 nodes, 85076 edges
+  [  10.4 s] 41 possible stops
+  [  10.6 s] route standard
+standard                 25.5 km   0.3 h  coverage 500m 71%  1km 91%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  11.9 s] route coastal_paved_land
+coastal_paved_land       26.7 km   0.4 h  coverage 500m 72%  1km 91%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  12.1 s] route coastal_paved_ferry
+coastal_paved_ferry      26.7 km   0.4 h  coverage 500m 72%  1km 91%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  12.4 s] route coastal_gravel_land
+coastal_gravel_land      26.7 km   0.4 h  coverage 500m 72%  1km 91%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  12.6 s] route coastal_gravel_ferry
+coastal_gravel_ferry     26.7 km   0.4 h  coverage 500m 72%  1km 91%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  12.8 s] route exploration
+exploration              27.0 km   0.7 h  coverage 500m 72%  1km 91%  unpaved 3.2 km  ferries 0  unverified 3.2 km
+ok: window 13
+	Command being timed: "python engine/build_region.py window regions/scotland-highlands/config.json work/scotland-highlands 13"
+	User time (seconds): 14.08
+	System time (seconds): 0.27
+	Percent of CPU this job got: 105%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:13.58
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 445600
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 111989
+	Voluntary context switches: 98
+	Involuntary context switches: 301
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2144
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
