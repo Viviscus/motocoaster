@@ -1,0 +1,38 @@
+cut the region out of norway-latest.osm.pbf
+cut the region out of sweden-latest.osm.pbf
+merged the country files (newest version of each object)
+extreme points: 30056 coastline ways, 870290 road points within 1 km of the sea
+  Våodden: Southernmost point of mainland Norway you can ride to (57.994895, 7.50842)
+cut windows 00, 01 (6 s)
+cut windows 02, 03 (14 s)
+cut windows 04, 05 (20 s)
+cut windows 06, 07 (26 s)
+cut windows 08, 09 (31 s)
+cut windows 10, 11 (37 s)
+cut windows 12, 13 (43 s)
+cut windows 14, 15 (49 s)
+cut windows 16, 17 (55 s)
+cut windows 18, 19 (60 s)
+cut windows 20 (65 s)
+window 00 Strömstad -> Halden: 50999 ways
+window 01 Halden -> Fredrikstad: 68247 ways
+window 02 Fredrikstad -> Moss: 74862 ways
+window 03 Moss -> Horten: 293459 ways
+window 04 Horten -> Tønsberg: 52522 ways
+window 05 Tønsberg -> Sandefjord: 51997 ways
+window 06 Sandefjord -> Larvik: 41875 ways
+window 07 Larvik -> Kragerø: 58139 ways
+window 08 Kragerø -> Risør: 16710 ways
+window 09 Risør -> Tvedestrand: 28195 ways
+window 10 Tvedestrand -> Arendal: 29735 ways
+window 11 Arendal -> Grimstad: 28835 ways
+window 12 Grimstad -> Lillesand: 27813 ways
+window 13 Lillesand -> Kristiansand: 40441 ways
+window 14 Kristiansand -> Mandal via Våodden: 40679 ways
+window 15 Mandal -> Spangereid: 15722 ways
+window 16 Spangereid -> Farsund: 17905 ways
+window 17 Farsund -> Flekkefjord: 16280 ways
+window 18 Flekkefjord -> Egersund: 22115 ways
+window 19 Egersund -> Bryne: 68052 ways
+window 20 Bryne -> Stavanger: 87035 ways
+exit 0
