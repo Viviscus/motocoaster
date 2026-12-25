@@ -1,0 +1,46 @@
+== window 21: Ghisonaccia to Aléria
+  [   0.0 s] loaded 7624 ways
+  9 km² of estuaries and tidal water count as sea
+  [   0.2 s] shoreline
+  ferry Genova - Olbia: motor vehicles, 0 boarding points
+  ferry Savona - Golfo Aranci: motor vehicles, 0 boarding points
+  ferry Nizza - Porto Vecchio: motor vehicles, 0 boarding points
+  [   3.1 s] graph 101678 nodes, 204660 edges
+  [   4.1 s] 67 possible stops
+  [   4.5 s] route standard
+standard                 14.6 km   0.2 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   7.3 s] route coastal_paved_land
+coastal_paved_land       14.6 km   0.2 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   8.3 s] route coastal_paved_ferry
+coastal_paved_ferry      14.6 km   0.2 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [   9.2 s] route coastal_gravel_land
+coastal_gravel_land      14.6 km   0.2 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  10.0 s] route coastal_gravel_ferry
+coastal_gravel_ferry     14.6 km   0.2 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  10.6 s] route exploration
+exploration              22.5 km   1.0 h  coverage 500m 6%  1km 16%  unpaved 6.7 km  ferries 0  unverified 6.7 km
+ok: window 21
+	Command being timed: "python engine/build_region.py window regions/corsica/config.json work/corsica 21"
+	User time (seconds): 12.00
+	System time (seconds): 0.33
+	Percent of CPU this job got: 107%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:11.49
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 489404
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 131201
+	Voluntary context switches: 97
+	Involuntary context switches: 349
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 1504
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
