@@ -1,0 +1,47 @@
+== window 30: Avilés to Gijón
+  [   0.0 s] loaded 38024 ways
+  2 km² of estuaries and tidal water count as sea
+  [   0.6 s] shoreline
+  [   5.0 s] graph 216173 nodes, 412853 edges
+  [   8.6 s] 90 possible stops
+  [   9.9 s] route standard
+standard                 26.9 km   0.3 h  coverage 500m 2%  1km 5%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_land: smoothed 1 short detours off the road
+  [  13.9 s] route coastal_paved_land
+coastal_paved_land       46.9 km   1.0 h  coverage 500m 22%  1km 56%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: smoothed 1 short detours off the road
+  [  15.3 s] route coastal_paved_ferry
+coastal_paved_ferry      46.9 km   1.0 h  coverage 500m 22%  1km 56%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: smoothed 1 short detours off the road
+  [  16.6 s] route coastal_gravel_land
+coastal_gravel_land      47.3 km   1.1 h  coverage 500m 24%  1km 56%  unpaved 0.2 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: smoothed 1 short detours off the road
+  [  18.1 s] route coastal_gravel_ferry
+coastal_gravel_ferry     47.3 km   1.1 h  coverage 500m 24%  1km 56%  unpaved 0.2 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  19.2 s] route exploration
+exploration              50.3 km   1.8 h  coverage 500m 31%  1km 62%  unpaved 7.5 km  ferries 0  unverified 7.2 km
+ok: window 30
+	Command being timed: "python engine/build_region.py window regions/spain-north/config.json work/spain-north 30"
+	User time (seconds): 20.79
+	System time (seconds): 0.73
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:20.93
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1105188
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 428287
+	Voluntary context switches: 277
+	Involuntary context switches: 357
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 4024
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
