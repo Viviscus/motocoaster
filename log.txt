@@ -1,0 +1,99 @@
+== window 01: Haugesund to Leirvik
+  [   0.0 s] loaded 59391 ways
+  1 km² of estuaries and tidal water count as sea
+  128 km² of water behind road bridges does not count as sea
+  [  55.3 s] shoreline
+  ferry Arsvågen - Mortavika: motor vehicles, 12 boarding points
+  ferry Jektavik - Hodnanes: not for motor vehicles
+  ferry Hodnanes - Nordhuglo: not for motor vehicles
+  ferry Jektavik - Nordhuglo: not for motor vehicles
+  ferry Husavik - Sandvikvåg: not for motor vehicles
+  ferry Buavåg - Langevåg: motor vehicles, 24 boarding points
+  ferry Skjersholmane - Ranavik: motor vehicles, 24 boarding points
+  ferry Utbjoa - Sydnes: motor vehicles, 24 boarding points
+  ferry Haugesund - Utsira: motor vehicles, 12 boarding points
+  ferry Fjelbergøy - Sydnes: not for motor vehicles
+  ferry Borgundøy - Fjelbergøy: not for motor vehicles
+  ferry Leirvik - Sunde - Skånevik - Ølen: not for motor vehicles
+  ferry Leirvik - Sunde - Skånevik - Ølen: not for motor vehicles
+  ferry Leirvik - Sunde - Skånevik - Ølen: not for motor vehicles
+  ferry Ølen - Utbjoa - Leirvik: not for motor vehicles
+  ferry Ølen - Utbjoa - Leirvik: not for motor vehicles
+  ferry Malkenes – (Snilstveitøy) - Rosendal: not for motor vehicles
+  ferry Bekkjarvik - Hufthamar/Storebø: not for motor vehicles
+  ferry Bekkjarvik - Litlekalsøy - Møkster - Hufthamar: not for motor vehicles
+  ferry Bekkjarvik - Litlekalsøy: not for motor vehicles
+  ferry Rubbestadneset - Bekkjarvik: not for motor vehicles
+  ferry Leirvik - Rubbestadneset: not for motor vehicles
+  ferry Bekkjarvik - Lundøy: not for motor vehicles
+  ferry Lundøy - Litlekalsøy: not for motor vehicles
+  ferry 499262343: not for motor vehicles
+  ferry 771590030: not for motor vehicles
+  ferry 772455831: not for motor vehicles
+  ferry 772455834: not for motor vehicles
+  ferry 772455836: not for motor vehicles
+  ferry 772455837: not for motor vehicles
+  ferry 772455838: not for motor vehicles
+  ferry Halhjem - Sandvikvåg: motor vehicles, 12 boarding points
+  ferry 824761689: not for motor vehicles
+  ferry Eidesvik - Espevær: not for motor vehicles
+  ferry 898471839: not for motor vehicles
+  ferry 898471840: not for motor vehicles
+  ferry 898471841: not for motor vehicles
+  ferry 898471842: not for motor vehicles
+  ferry 898471843: not for motor vehicles
+  ferry 898471844: not for motor vehicles
+  ferry 898471851: not for motor vehicles
+  ferry 898471853: not for motor vehicles
+  ferry 898471854: not for motor vehicles
+  ferry 954496681: not for motor vehicles
+  ferry 1179986989: not for motor vehicles
+  ferry 1238872247: motor vehicles, 12 boarding points
+  ferry 1238872248: motor vehicles, 12 boarding points
+  ferry 1312623483: not for motor vehicles
+  ferry Skånevik-Sydnes: not for motor vehicles
+  ferry Sunnhordlandsruta: not for motor vehicles
+  ferry Sunnhordlandsruta: not for motor vehicles
+  ferry Sunnhordlandruta: not for motor vehicles
+  ferry Sunnhordlandsruta: not for motor vehicles
+  ferry Sunnhordlandsruta: not for motor vehicles
+  ferry Sunnhordlandsruta: not for motor vehicles
+  [  65.7 s] graph 387397 nodes, 764308 edges
+  [  72.1 s] 72 possible stops
+  [  76.5 s] route standard
+standard                 56.9 km   0.8 h  coverage 500m 2%  1km 11%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  93.3 s] route coastal_paved_land
+coastal_paved_land       77.3 km   1.3 h  coverage 500m 13%  1km 42%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  99.1 s] route coastal_paved_ferry
+coastal_paved_ferry      77.3 km   1.3 h  coverage 500m 13%  1km 42%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [ 105.0 s] route coastal_gravel_land
+coastal_gravel_land      77.4 km   1.3 h  coverage 500m 13%  1km 42%  unpaved 1.0 km  ferries 0  unverified 0.0 km
+  [ 110.2 s] route coastal_gravel_ferry
+coastal_gravel_ferry     77.4 km   1.3 h  coverage 500m 13%  1km 42%  unpaved 1.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [ 113.3 s] route exploration
+exploration              77.4 km   1.3 h  coverage 500m 13%  1km 42%  unpaved 1.1 km  ferries 0  unverified 0.1 km
+ok: window 01
+	Command being timed: "python engine/build_region.py window regions/norway-west-1/config.json work/norway-west-1 01"
+	User time (seconds): 115.66
+	System time (seconds): 2.47
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:57.92
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 4388416
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 1312581
+	Voluntary context switches: 486
+	Involuntary context switches: 961
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 5856
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
