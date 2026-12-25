@@ -1,0 +1,54 @@
+== window 72: Cancale to Pontorson
+  [   0.0 s] loaded 58977 ways
+  408 km² of estuaries and tidal water count as sea
+  15 km² of water behind road bridges does not count as sea
+  [   3.4 s] shoreline
+  ferry Saint Malo (F)- St. Helier (GBJ): motor vehicles, 12 boarding points
+  ferry Granville (F) - Jersey (GBJ): not for motor vehicles
+  ferry Dinard - Saint-Malo: not for motor vehicles
+  ferry Granville - Îles Chausey: not for motor vehicles
+  ferry Saint Malo (F) - St. Peter Port (GBG): motor vehicles, 12 boarding points
+  ferry Dinard - Saint-Malo: not for motor vehicles
+  ferry Portsmouth (UK) - Saint-Malo (F): motor vehicles, 12 boarding points
+  ferry Dinard - Saint-Malo: not for motor vehicles
+  ferry Saint-Malô - île Cézembre: not for motor vehicles
+  ferry Saint-Malô - îles Chausey: not for motor vehicles
+  [   9.8 s] graph 291002 nodes, 569642 edges
+  [  17.0 s] 287 possible stops
+  [  19.2 s] route standard
+standard                 39.1 km   0.6 h  coverage 500m 24%  1km 29%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  25.9 s] route coastal_paved_land
+coastal_paved_land       46.6 km   0.9 h  coverage 500m 68%  1km 77%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  28.8 s] route coastal_paved_ferry
+coastal_paved_ferry      46.6 km   0.9 h  coverage 500m 68%  1km 77%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  31.7 s] route coastal_gravel_land
+coastal_gravel_land      46.6 km   0.9 h  coverage 500m 68%  1km 77%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  34.7 s] route coastal_gravel_ferry
+coastal_gravel_ferry     46.6 km   0.9 h  coverage 500m 68%  1km 77%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  36.0 s] route exploration
+exploration              47.3 km   2.0 h  coverage 500m 93%  1km 100%  unpaved 11.3 km  ferries 0  unverified 12.8 km
+ok: window 72
+	Command being timed: "python engine/build_region.py window regions/france-atlantic/config.json work/france-atlantic 72"
+	User time (seconds): 37.73
+	System time (seconds): 1.12
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:38.09
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2063208
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 745022
+	Voluntary context switches: 297
+	Involuntary context switches: 513
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 3120
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
