@@ -2,47 +2,47 @@
 == window 00: Liverpool to Crosby
   [   0.0 s] loaded 108857 ways
   128 km² of estuaries and tidal water count as sea
-  [   1.0 s] shoreline
+  [   0.9 s] shoreline
   ferry Isle of Man - Liverpool: motor vehicles, 12 boarding points
   ferry Mersey Ferry: not for motor vehicles
   ferry Belfast - Liverpool (Birkenhead): motor vehicles, 12 boarding points
   ferry Dublin - Liverpool: not for motor vehicles
   ferry Mersey Ferry: not for motor vehicles
   ferry Mersey Ferry: not for motor vehicles
-  [  12.2 s] graph 300024 nodes, 580880 edges
-  [  20.0 s] 101 possible stops
-  [  22.0 s] route standard
+  [  11.0 s] graph 300024 nodes, 580880 edges
+  [  19.0 s] 101 possible stops
+  [  21.0 s] route standard
 standard                 10.6 km   0.2 h  coverage 500m 13%  1km 53%  unpaved 0.0 km  ferries 0  unverified 0.0 km
   coastal_paved_land: smoothed 1 short detours off the road
-  [  31.4 s] route coastal_paved_land
+  [  28.9 s] route coastal_paved_land
 coastal_paved_land       11.9 km   0.3 h  coverage 500m 25%  1km 75%  unpaved 0.0 km  ferries 0  unverified 0.0 km
   coastal_paved_ferry: smoothed 1 short detours off the road
-  [  33.4 s] route coastal_paved_ferry
+  [  31.0 s] route coastal_paved_ferry
 coastal_paved_ferry      11.9 km   0.3 h  coverage 500m 25%  1km 75%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
   coastal_gravel_land: smoothed 1 short detours off the road
-  [  35.3 s] route coastal_gravel_land
+  [  33.0 s] route coastal_gravel_land
 coastal_gravel_land      11.9 km   0.3 h  coverage 500m 25%  1km 75%  unpaved 0.0 km  ferries 0  unverified 0.0 km
   coastal_gravel_ferry: smoothed 1 short detours off the road
-  [  37.3 s] route coastal_gravel_ferry
+  [  35.0 s] route coastal_gravel_ferry
 coastal_gravel_ferry     11.9 km   0.3 h  coverage 500m 25%  1km 75%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [  38.9 s] route exploration
+  [  36.6 s] route exploration
 exploration              12.2 km   0.3 h  coverage 500m 25%  1km 77%  unpaved 0.0 km  ferries 0  unverified 0.0 km
 ok: window 00
 	Command being timed: "python engine/build_region.py window regions/england-nw-scotland-sw/config.json work/england-nw-scotland-sw 00"
-	User time (seconds): 41.78
-	System time (seconds): 0.83
+	User time (seconds): 39.02
+	System time (seconds): 0.96
 	Percent of CPU this job got: 101%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:41.86
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:39.42
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 1599876
+	Maximum resident set size (kbytes): 1599532
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 491165
-	Voluntary context switches: 250
-	Involuntary context switches: 634
+	Minor (reclaiming a frame) page faults: 491325
+	Voluntary context switches: 157
+	Involuntary context switches: 469
 	Swaps: 0
 	File system inputs: 3120
 	File system outputs: 2328
@@ -56,46 +56,46 @@ exit 0
 == window 01: Crosby to Formby
   [   0.0 s] loaded 94984 ways
   152 km² of estuaries and tidal water count as sea
-  [   0.8 s] shoreline
+  [   1.4 s] shoreline
   ferry Isle of Man - Liverpool: motor vehicles, 12 boarding points
   ferry Mersey Ferry: not for motor vehicles
   ferry Belfast - Liverpool (Birkenhead): motor vehicles, 12 boarding points
   ferry Dublin - Liverpool: not for motor vehicles
   ferry Mersey Ferry: not for motor vehicles
   ferry Mersey Ferry: not for motor vehicles
-  [   8.9 s] graph 257137 nodes, 501096 edges
-  [  14.5 s] 85 possible stops
-  [  15.6 s] route standard
+  [  13.5 s] graph 257137 nodes, 501096 edges
+  [  19.9 s] 85 possible stops
+  [  21.6 s] route standard
 standard                 11.1 km   0.2 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  23.7 s] route coastal_paved_land
+  [  35.2 s] route coastal_paved_land
 coastal_paved_land       11.3 km   0.2 h  coverage 500m 0%  1km 15%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  25.0 s] route coastal_paved_ferry
+  [  37.2 s] route coastal_paved_ferry
 coastal_paved_ferry      11.3 km   0.2 h  coverage 500m 0%  1km 15%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
-  [  26.3 s] route coastal_gravel_land
+  [  39.3 s] route coastal_gravel_land
 coastal_gravel_land      11.3 km   0.2 h  coverage 500m 0%  1km 15%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  27.6 s] route coastal_gravel_ferry
+  [  41.3 s] route coastal_gravel_ferry
 coastal_gravel_ferry     11.3 km   0.2 h  coverage 500m 0%  1km 15%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [  28.6 s] route exploration
+  [  42.8 s] route exploration
 exploration              12.4 km   0.4 h  coverage 500m 48%  1km 53%  unpaved 0.7 km  ferries 0  unverified 0.7 km
 ok: window 01
 	Command being timed: "python engine/build_region.py window regions/england-nw-scotland-sw/config.json work/england-nw-scotland-sw 01"
-	User time (seconds): 30.78
-	System time (seconds): 0.71
-	Percent of CPU this job got: 102%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:30.74
+	User time (seconds): 45.24
+	System time (seconds): 0.92
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:45.49
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 1383284
+	Maximum resident set size (kbytes): 1383304
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 427764
-	Voluntary context switches: 103
-	Involuntary context switches: 509
+	Minor (reclaiming a frame) page faults: 427303
+	Voluntary context switches: 135
+	Involuntary context switches: 452
 	Swaps: 0
 	File system inputs: 3120
-	File system outputs: 2152
+	File system outputs: 2160
 	Socket messages sent: 0
 	Socket messages received: 0
 	Signals delivered: 0
@@ -106,43 +106,43 @@ exit 0
 == window 02: Formby to Southport
   [   0.0 s] loaded 101100 ways
   89 km² of estuaries and tidal water count as sea
-  [   0.9 s] shoreline
+  [   1.0 s] shoreline
   ferry Isle of Man - Liverpool: motor vehicles, 12 boarding points
   ferry Mersey Ferry: not for motor vehicles
   ferry Belfast - Liverpool (Birkenhead): motor vehicles, 12 boarding points
   ferry Dublin - Liverpool: not for motor vehicles
   ferry Mersey Ferry: not for motor vehicles
   ferry Mersey Ferry: not for motor vehicles
-  [  11.8 s] graph 279998 nodes, 546052 edges
-  [  18.9 s] 81 possible stops
-  [  20.8 s] route standard
+  [  12.2 s] graph 279998 nodes, 546052 edges
+  [  19.5 s] 81 possible stops
+  [  21.4 s] route standard
 standard                 12.4 km   0.2 h  coverage 500m 0%  1km 21%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  30.2 s] route coastal_paved_land
+  [  31.2 s] route coastal_paved_land
 coastal_paved_land       14.0 km   0.3 h  coverage 500m 53%  1km 61%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  32.9 s] route coastal_paved_ferry
+  [  33.9 s] route coastal_paved_ferry
 coastal_paved_ferry      14.0 km   0.3 h  coverage 500m 53%  1km 61%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
-  [  35.0 s] route coastal_gravel_land
+  [  35.9 s] route coastal_gravel_land
 coastal_gravel_land      14.0 km   0.3 h  coverage 500m 53%  1km 61%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  37.1 s] route coastal_gravel_ferry
+  [  37.9 s] route coastal_gravel_ferry
 coastal_gravel_ferry     14.0 km   0.3 h  coverage 500m 53%  1km 61%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [  38.9 s] route exploration
+  [  39.7 s] route exploration
 exploration              14.0 km   0.3 h  coverage 500m 53%  1km 61%  unpaved 0.3 km  ferries 0  unverified 0.2 km
 ok: window 02
 	Command being timed: "python engine/build_region.py window regions/england-nw-scotland-sw/config.json work/england-nw-scotland-sw 02"
-	User time (seconds): 41.72
+	User time (seconds): 42.36
 	System time (seconds): 0.90
-	Percent of CPU this job got: 102%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:41.79
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:42.64
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 1457844
+	Maximum resident set size (kbytes): 1446244
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 430868
-	Voluntary context switches: 149
-	Involuntary context switches: 805
+	Minor (reclaiming a frame) page faults: 442665
+	Voluntary context switches: 235
+	Involuntary context switches: 376
 	Swaps: 0
 	File system inputs: 3120
 	File system outputs: 2192
@@ -156,41 +156,41 @@ exit 0
 == window 03: Southport to Lytham St Annes
   [   0.0 s] loaded 159464 ways
   100 km² of estuaries and tidal water count as sea
-  [   1.1 s] shoreline
+  [   0.8 s] shoreline
   ferry Isle of Man - Liverpool: motor vehicles, 0 boarding points
   ferry Belfast - Liverpool (Birkenhead): motor vehicles, 0 boarding points
   ferry Dublin - Liverpool: not for motor vehicles
   ferry Knott End to Fleetwood: not for motor vehicles
-  [  15.0 s] graph 483345 nodes, 946582 edges
-  [  27.0 s] 209 possible stops
-  [  31.6 s] route standard
+  [  12.3 s] graph 483345 nodes, 946582 edges
+  [  22.6 s] 209 possible stops
+  [  26.0 s] route standard
 standard                 45.7 km   0.7 h  coverage 500m 7%  1km 18%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  43.9 s] route coastal_paved_land
+  [  35.3 s] route coastal_paved_land
 coastal_paved_land       52.6 km   1.0 h  coverage 500m 27%  1km 30%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  51.1 s] route coastal_paved_ferry
+  [  41.0 s] route coastal_paved_ferry
 coastal_paved_ferry      52.6 km   1.0 h  coverage 500m 27%  1km 30%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
-  [  56.8 s] route coastal_gravel_land
+  [  45.2 s] route coastal_gravel_land
 coastal_gravel_land      52.6 km   1.0 h  coverage 500m 27%  1km 30%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  62.7 s] route coastal_gravel_ferry
+  [  49.5 s] route coastal_gravel_ferry
 coastal_gravel_ferry     52.6 km   1.0 h  coverage 500m 27%  1km 30%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [  68.0 s] route exploration
+  [  53.5 s] route exploration
 exploration              55.2 km   1.6 h  coverage 500m 37%  1km 40%  unpaved 6.0 km  ferries 0  unverified 6.0 km
 ok: window 03
 	Command being timed: "python engine/build_region.py window regions/england-nw-scotland-sw/config.json work/england-nw-scotland-sw 03"
-	User time (seconds): 69.87
-	System time (seconds): 2.47
-	Percent of CPU this job got: 100%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:11.96
+	User time (seconds): 55.45
+	System time (seconds): 1.97
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:56.80
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 3398672
+	Maximum resident set size (kbytes): 3398396
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 1317074
-	Voluntary context switches: 640
-	Involuntary context switches: 626
+	Minor (reclaiming a frame) page faults: 1318269
+	Voluntary context switches: 669
+	Involuntary context switches: 564
 	Swaps: 0
 	File system inputs: 3120
 	File system outputs: 4144
@@ -210,36 +210,36 @@ exit 0
   ferry Heysham - Belfast (Freight only): not for motor vehicles
   ferry Knott End to Fleetwood: not for motor vehicles
   ferry Seatruck Heysham - Warrenpoint (Freight only): not for motor vehicles
-  [   7.7 s] graph 176300 nodes, 348964 edges
-  [  11.9 s] 93 possible stops
-  [  13.2 s] route standard
+  [   7.6 s] graph 176300 nodes, 348964 edges
+  [  11.8 s] 93 possible stops
+  [  13.1 s] route standard
 standard                 12.6 km   0.2 h  coverage 500m 5%  1km 14%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  18.9 s] route coastal_paved_land
+  [  18.7 s] route coastal_paved_land
 coastal_paved_land       14.2 km   0.3 h  coverage 500m 96%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  20.2 s] route coastal_paved_ferry
+  [  20.0 s] route coastal_paved_ferry
 coastal_paved_ferry      14.2 km   0.3 h  coverage 500m 96%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
-  [  21.4 s] route coastal_gravel_land
+  [  21.2 s] route coastal_gravel_land
 coastal_gravel_land      14.2 km   0.3 h  coverage 500m 96%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  22.8 s] route coastal_gravel_ferry
+  [  22.5 s] route coastal_gravel_ferry
 coastal_gravel_ferry     14.2 km   0.3 h  coverage 500m 96%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [  23.7 s] route exploration
+  [  23.6 s] route exploration
 exploration              14.2 km   0.3 h  coverage 500m 96%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
 ok: window 04
 	Command being timed: "python engine/build_region.py window regions/england-nw-scotland-sw/config.json work/england-nw-scotland-sw 04"
-	User time (seconds): 25.89
-	System time (seconds): 0.60
-	Percent of CPU this job got: 103%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:25.68
+	User time (seconds): 25.60
+	System time (seconds): 0.65
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:25.53
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 985832
+	Maximum resident set size (kbytes): 985288
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 270707
-	Voluntary context switches: 182
-	Involuntary context switches: 455
+	Minor (reclaiming a frame) page faults: 270026
+	Voluntary context switches: 110
+	Involuntary context switches: 343
 	Swaps: 0
 	File system inputs: 3120
 	File system outputs: 2072
@@ -253,43 +253,43 @@ exit 0
 == window 05: Blackpool to Fleetwood
   [   0.0 s] loaded 48039 ways
   202 km² of estuaries and tidal water count as sea
-  [   2.4 s] shoreline
+  [   1.9 s] shoreline
   ferry Douglas - Heysham: motor vehicles, 12 boarding points
   ferry Piel Island Ferry: not for motor vehicles
   ferry Dublin - Heysham: not for motor vehicles
   ferry Heysham - Belfast (Freight only): not for motor vehicles
   ferry Knott End to Fleetwood: not for motor vehicles
   ferry Seatruck Heysham - Warrenpoint (Freight only): not for motor vehicles
-  [   7.2 s] graph 140266 nodes, 280613 edges
-  [  10.5 s] 66 possible stops
-  [  11.8 s] route standard
+  [   6.0 s] graph 140266 nodes, 280613 edges
+  [   9.4 s] 66 possible stops
+  [  10.5 s] route standard
 standard                 14.5 km   0.3 h  coverage 500m 9%  1km 38%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  16.1 s] route coastal_paved_land
+  [  14.2 s] route coastal_paved_land
 coastal_paved_land       16.0 km   0.3 h  coverage 500m 95%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  17.3 s] route coastal_paved_ferry
+  [  15.2 s] route coastal_paved_ferry
 coastal_paved_ferry      16.0 km   0.3 h  coverage 500m 95%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
-  [  18.4 s] route coastal_gravel_land
+  [  16.2 s] route coastal_gravel_land
 coastal_gravel_land      16.0 km   0.3 h  coverage 500m 95%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  19.7 s] route coastal_gravel_ferry
+  [  17.3 s] route coastal_gravel_ferry
 coastal_gravel_ferry     16.0 km   0.3 h  coverage 500m 95%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [  20.6 s] route exploration
+  [  18.0 s] route exploration
 exploration              15.2 km   0.4 h  coverage 500m 97%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.1 km
 ok: window 05
 	Command being timed: "python engine/build_region.py window regions/england-nw-scotland-sw/config.json work/england-nw-scotland-sw 05"
-	User time (seconds): 22.74
-	System time (seconds): 0.51
-	Percent of CPU this job got: 104%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:22.34
+	User time (seconds): 19.67
+	System time (seconds): 0.44
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:19.53
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 801208
+	Maximum resident set size (kbytes): 801588
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 219883
-	Voluntary context switches: 114
-	Involuntary context switches: 424
+	Minor (reclaiming a frame) page faults: 218976
+	Voluntary context switches: 187
+	Involuntary context switches: 261
 	Swaps: 0
 	File system inputs: 3120
 	File system outputs: 2224
@@ -303,46 +303,46 @@ exit 0
 == window 06: Fleetwood to Knott End-on-Sea
   [   0.0 s] loaded 49165 ways
   142 km² of estuaries and tidal water count as sea
-  [   1.0 s] shoreline
+  [   1.5 s] shoreline
   ferry Douglas - Heysham: motor vehicles, 12 boarding points
   ferry Piel Island Ferry: not for motor vehicles
   ferry Dublin - Heysham: not for motor vehicles
   ferry Heysham - Belfast (Freight only): not for motor vehicles
   ferry Knott End to Fleetwood: not for motor vehicles
   ferry Seatruck Heysham - Warrenpoint (Freight only): not for motor vehicles
-  [   4.3 s] graph 130036 nodes, 259155 edges
-  [   6.7 s] 65 possible stops
-  [   7.3 s] route standard
+  [   5.6 s] graph 130036 nodes, 259155 edges
+  [   8.5 s] 65 possible stops
+  [   9.5 s] route standard
 standard                 21.0 km   0.4 h  coverage 500m 21%  1km 48%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  10.3 s] route coastal_paved_land
+  [  13.9 s] route coastal_paved_land
 coastal_paved_land       26.4 km   0.6 h  coverage 500m 43%  1km 73%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  11.2 s] route coastal_paved_ferry
+  [  15.2 s] route coastal_paved_ferry
 coastal_paved_ferry      26.4 km   0.6 h  coverage 500m 43%  1km 73%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
-  [  12.5 s] route coastal_gravel_land
+  [  16.5 s] route coastal_gravel_land
 coastal_gravel_land      26.4 km   0.6 h  coverage 500m 43%  1km 73%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  13.4 s] route coastal_gravel_ferry
+  [  18.1 s] route coastal_gravel_ferry
 coastal_gravel_ferry     26.4 km   0.6 h  coverage 500m 43%  1km 73%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [  14.0 s] route exploration
+  [  19.0 s] route exploration
 exploration              27.1 km   1.0 h  coverage 500m 63%  1km 81%  unpaved 4.4 km  ferries 0  unverified 4.5 km
 ok: window 06
 	Command being timed: "python engine/build_region.py window regions/england-nw-scotland-sw/config.json work/england-nw-scotland-sw 06"
-	User time (seconds): 15.72
-	System time (seconds): 0.38
-	Percent of CPU this job got: 102%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:15.75
+	User time (seconds): 21.07
+	System time (seconds): 0.42
+	Percent of CPU this job got: 104%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:20.49
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 812724
+	Maximum resident set size (kbytes): 812916
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 221117
-	Voluntary context switches: 117
-	Involuntary context switches: 2227
+	Minor (reclaiming a frame) page faults: 221125
+	Voluntary context switches: 96
+	Involuntary context switches: 433
 	Swaps: 0
 	File system inputs: 3120
-	File system outputs: 2856
+	File system outputs: 2864
 	Socket messages sent: 0
 	Socket messages received: 0
 	Signals delivered: 0
@@ -360,44 +360,44 @@ exit 0
   ferry Heysham - Belfast (Freight only): not for motor vehicles
   ferry Knott End to Fleetwood: not for motor vehicles
   ferry Seatruck Heysham - Warrenpoint (Freight only): not for motor vehicles
-  [  11.6 s] graph 259465 nodes, 513159 edges
-  [  18.1 s] 165 possible stops
-  [  20.4 s] route standard
+  [  11.5 s] graph 259465 nodes, 513159 edges
+  [  18.2 s] 165 possible stops
+  [  20.6 s] route standard
 standard                 30.8 km   0.5 h  coverage 500m 9%  1km 23%  unpaved 0.0 km  ferries 0  unverified 0.0 km
   coastal_paved_land: took in a stretch by the sea near (54.051221997642116, -2.7987655877805624) (+7.0 km, 4.5 km more by the sea)
   coastal_paved_land: smoothed 1 short detours off the road
-  [  77.4 s] route coastal_paved_land
+  [  76.7 s] route coastal_paved_land
 coastal_paved_land       42.1 km   0.8 h  coverage 500m 20%  1km 42%  unpaved 0.0 km  ferries 0  unverified 0.0 km
   coastal_paved_ferry: took in a stretch by the sea near (54.051221997642116, -2.7987655877805624) (+7.0 km, 4.5 km more by the sea)
   coastal_paved_ferry: smoothed 1 short detours off the road
-  [ 129.4 s] route coastal_paved_ferry
+  [ 126.4 s] route coastal_paved_ferry
 coastal_paved_ferry      42.1 km   0.8 h  coverage 500m 20%  1km 42%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
   coastal_gravel_land: took in a stretch by the sea near (54.051221997642116, -2.7987655877805624) (+7.0 km, 4.5 km more by the sea)
   coastal_gravel_land: smoothed 1 short detours off the road
-  [ 186.0 s] route coastal_gravel_land
+  [ 180.3 s] route coastal_gravel_land
 coastal_gravel_land      42.1 km   0.8 h  coverage 500m 20%  1km 42%  unpaved 0.0 km  ferries 0  unverified 0.0 km
   coastal_gravel_ferry: took in a stretch by the sea near (54.051221997642116, -2.7987655877805624) (+7.0 km, 4.5 km more by the sea)
   coastal_gravel_ferry: smoothed 1 short detours off the road
-  [ 243.9 s] route coastal_gravel_ferry
+  [ 235.5 s] route coastal_gravel_ferry
 coastal_gravel_ferry     42.1 km   0.8 h  coverage 500m 20%  1km 42%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [ 247.1 s] route exploration
+  [ 238.6 s] route exploration
 exploration              34.6 km   0.7 h  coverage 500m 16%  1km 35%  unpaved 0.0 km  ferries 0  unverified 0.8 km
 ok: window 07
 	Command being timed: "python engine/build_region.py window regions/england-nw-scotland-sw/config.json work/england-nw-scotland-sw 07"
-	User time (seconds): 243.82
-	System time (seconds): 5.88
-	Percent of CPU this job got: 99%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 4:09.90
+	User time (seconds): 236.65
+	System time (seconds): 4.81
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 4:01.07
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 1965020
+	Maximum resident set size (kbytes): 1965392
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 3027347
-	Voluntary context switches: 1704
-	Involuntary context switches: 2006
+	Minor (reclaiming a frame) page faults: 2524800
+	Voluntary context switches: 1505
+	Involuntary context switches: 1970
 	Swaps: 0
 	File system inputs: 3120
 	File system outputs: 3792
@@ -411,7 +411,7 @@ exit 0
 == window 08: Morecambe to Arnside
   [   0.0 s] loaded 60511 ways
   244 km² of estuaries and tidal water count as sea
-  [   1.8 s] shoreline
+  [   1.4 s] shoreline
   ferry Windermere Ferry: motor vehicles, 23 boarding points
   ferry Douglas - Heysham: motor vehicles, 12 boarding points
   ferry Bowness to Ash Landing (Cross Lakes Shuttle): not for motor vehicles
@@ -428,37 +428,37 @@ exit 0
   ferry Red Cruise: not for motor vehicles
   ferry Green Cruise: not for motor vehicles
   [   6.1 s] graph 182743 nodes, 362171 edges
-  [   9.3 s] 127 possible stops
-  [  10.4 s] route standard
+  [   9.7 s] 127 possible stops
+  [  10.9 s] route standard
 standard                 28.5 km   0.4 h  coverage 500m 6%  1km 14%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  14.2 s] route coastal_paved_land
+  [  14.5 s] route coastal_paved_land
 coastal_paved_land       27.3 km   0.6 h  coverage 500m 56%  1km 84%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  15.2 s] route coastal_paved_ferry
+  [  15.5 s] route coastal_paved_ferry
 coastal_paved_ferry      27.3 km   0.6 h  coverage 500m 56%  1km 84%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
-  [  16.2 s] route coastal_gravel_land
+  [  16.4 s] route coastal_gravel_land
 coastal_gravel_land      27.3 km   0.6 h  coverage 500m 56%  1km 84%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  17.2 s] route coastal_gravel_ferry
+  [  17.4 s] route coastal_gravel_ferry
 coastal_gravel_ferry     27.3 km   0.6 h  coverage 500m 56%  1km 84%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [  17.9 s] route exploration
+  [  18.2 s] route exploration
 exploration              27.3 km   0.6 h  coverage 500m 56%  1km 84%  unpaved 0.1 km  ferries 0  unverified 0.1 km
 ok: window 08
 	Command being timed: "python engine/build_region.py window regions/england-nw-scotland-sw/config.json work/england-nw-scotland-sw 08"
-	User time (seconds): 19.66
-	System time (seconds): 0.48
+	User time (seconds): 20.10
+	System time (seconds): 0.58
 	Percent of CPU this job got: 102%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:19.63
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:20.17
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 1061204
+	Maximum resident set size (kbytes): 1061184
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 341560
-	Voluntary context switches: 225
-	Involuntary context switches: 277
+	Minor (reclaiming a frame) page faults: 341769
+	Voluntary context switches: 259
+	Involuntary context switches: 306
 	Swaps: 0
-	File system inputs: 3328
+	File system inputs: 3120
 	File system outputs: 2880
 	Socket messages sent: 0
 	Socket messages received: 0
@@ -470,7 +470,7 @@ exit 0
 == window 09: Arnside to Grange-over-Sands
   [   0.0 s] loaded 53150 ways
   210 km² of estuaries and tidal water count as sea
-  [   1.6 s] shoreline
+  [   1.1 s] shoreline
   ferry Windermere Ferry: motor vehicles, 23 boarding points
   ferry Douglas - Heysham: motor vehicles, 12 boarding points
   ferry Bowness to Ash Landing (Cross Lakes Shuttle): not for motor vehicles
@@ -487,36 +487,36 @@ exit 0
   ferry Islands Cruise: not for motor vehicles
   ferry Red Cruise: not for motor vehicles
   ferry Green Cruise: not for motor vehicles
-  [   5.7 s] graph 154481 nodes, 305307 edges
-  [   9.3 s] 114 possible stops
-  [  10.3 s] route standard
+  [   4.9 s] graph 154481 nodes, 305307 edges
+  [   8.4 s] 114 possible stops
+  [   9.2 s] route standard
 standard                 24.4 km   0.4 h  coverage 500m 31%  1km 57%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  14.5 s] route coastal_paved_land
+  [  12.3 s] route coastal_paved_land
 coastal_paved_land       26.1 km   0.5 h  coverage 500m 58%  1km 92%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  16.0 s] route coastal_paved_ferry
+  [  13.6 s] route coastal_paved_ferry
 coastal_paved_ferry      26.1 km   0.5 h  coverage 500m 58%  1km 92%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
-  [  17.5 s] route coastal_gravel_land
+  [  14.8 s] route coastal_gravel_land
 coastal_gravel_land      26.1 km   0.5 h  coverage 500m 58%  1km 92%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  19.0 s] route coastal_gravel_ferry
+  [  16.0 s] route coastal_gravel_ferry
 coastal_gravel_ferry     26.1 km   0.5 h  coverage 500m 58%  1km 92%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [  20.8 s] route exploration
+  [  17.7 s] route exploration
 exploration              26.1 km   0.5 h  coverage 500m 58%  1km 92%  unpaved 0.0 km  ferries 0  unverified 0.0 km
 ok: window 09
 	Command being timed: "python engine/build_region.py window regions/england-nw-scotland-sw/config.json work/england-nw-scotland-sw 09"
-	User time (seconds): 22.68
-	System time (seconds): 0.69
+	User time (seconds): 19.40
+	System time (seconds): 0.73
 	Percent of CPU this job got: 104%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:22.46
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:19.33
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 1067948
+	Maximum resident set size (kbytes): 1068104
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 412397
-	Voluntary context switches: 214
-	Involuntary context switches: 352
+	Minor (reclaiming a frame) page faults: 411944
+	Voluntary context switches: 174
+	Involuntary context switches: 311
 	Swaps: 0
 	File system inputs: 3120
 	File system outputs: 2472
@@ -546,36 +546,36 @@ exit 0
   ferry Seatruck Heysham - Warrenpoint (Freight only): not for motor vehicles
   ferry Islands Cruise: not for motor vehicles
   ferry Red Cruise: not for motor vehicles
-  [   9.9 s] graph 184565 nodes, 366730 edges
-  [  13.8 s] 141 possible stops
-  [  15.1 s] route standard
+  [   9.6 s] graph 184565 nodes, 366730 edges
+  [  13.5 s] 141 possible stops
+  [  14.7 s] route standard
 standard                 24.1 km   0.3 h  coverage 500m 7%  1km 13%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  20.8 s] route coastal_paved_land
+  [  19.9 s] route coastal_paved_land
 coastal_paved_land       25.9 km   0.5 h  coverage 500m 10%  1km 26%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  22.7 s] route coastal_paved_ferry
+  [  21.7 s] route coastal_paved_ferry
 coastal_paved_ferry      25.9 km   0.5 h  coverage 500m 10%  1km 26%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
-  [  25.0 s] route coastal_gravel_land
+  [  24.0 s] route coastal_gravel_land
 coastal_gravel_land      25.9 km   0.5 h  coverage 500m 10%  1km 26%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  26.9 s] route coastal_gravel_ferry
+  [  25.9 s] route coastal_gravel_ferry
 coastal_gravel_ferry     25.9 km   0.5 h  coverage 500m 10%  1km 26%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [  28.1 s] route exploration
+  [  27.0 s] route exploration
 exploration              28.2 km   0.7 h  coverage 500m 12%  1km 32%  unpaved 1.5 km  ferries 0  unverified 0.7 km
 ok: window 10
 	Command being timed: "python engine/build_region.py window regions/england-nw-scotland-sw/config.json work/england-nw-scotland-sw 10"
-	User time (seconds): 30.45
-	System time (seconds): 0.74
-	Percent of CPU this job got: 102%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:30.31
+	User time (seconds): 29.35
+	System time (seconds): 0.70
+	Percent of CPU this job got: 103%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:29.16
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 1074760
+	Maximum resident set size (kbytes): 1074540
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 331149
-	Voluntary context switches: 191
-	Involuntary context switches: 412
+	Minor (reclaiming a frame) page faults: 338060
+	Voluntary context switches: 126
+	Involuntary context switches: 374
 	Swaps: 0
 	File system inputs: 3120
 	File system outputs: 2512
@@ -589,7 +589,7 @@ exit 0
 == window 11: Ulverston to Barrow-in-Furness
   [   0.0 s] loaded 30695 ways
   154 km² of estuaries and tidal water count as sea
-  [   2.1 s] shoreline
+  [   3.1 s] shoreline
   ferry Windermere Ferry: motor vehicles, 23 boarding points
   ferry Douglas - Heysham: motor vehicles, 12 boarding points
   ferry Bowness to Ash Landing (Cross Lakes Shuttle): not for motor vehicles
@@ -606,36 +606,36 @@ exit 0
   ferry Seatruck Heysham - Warrenpoint (Freight only): not for motor vehicles
   ferry Islands Cruise: not for motor vehicles
   ferry Red Cruise: not for motor vehicles
-  [   4.6 s] graph 113090 nodes, 227569 edges
-  [   6.2 s] 98 possible stops
-  [   6.7 s] route standard
+  [   6.0 s] graph 113090 nodes, 227569 edges
+  [   7.9 s] 98 possible stops
+  [   8.5 s] route standard
 standard                 16.4 km   0.2 h  coverage 500m 0%  1km 2%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [   9.0 s] route coastal_paved_land
+  [  11.4 s] route coastal_paved_land
 coastal_paved_land       23.4 km   0.4 h  coverage 500m 40%  1km 53%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [   9.8 s] route coastal_paved_ferry
+  [  12.6 s] route coastal_paved_ferry
 coastal_paved_ferry      23.4 km   0.4 h  coverage 500m 40%  1km 53%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
-  [  10.6 s] route coastal_gravel_land
+  [  13.7 s] route coastal_gravel_land
 coastal_gravel_land      23.4 km   0.4 h  coverage 500m 40%  1km 53%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  11.4 s] route coastal_gravel_ferry
+  [  14.9 s] route coastal_gravel_ferry
 coastal_gravel_ferry     23.4 km   0.4 h  coverage 500m 40%  1km 53%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [  11.8 s] route exploration
+  [  15.4 s] route exploration
 exploration              23.4 km   0.4 h  coverage 500m 40%  1km 53%  unpaved 0.0 km  ferries 0  unverified 0.0 km
 ok: window 11
 	Command being timed: "python engine/build_region.py window regions/england-nw-scotland-sw/config.json work/england-nw-scotland-sw 11"
-	User time (seconds): 13.71
-	System time (seconds): 0.37
-	Percent of CPU this job got: 105%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:13.33
+	User time (seconds): 16.89
+	System time (seconds): 0.46
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:16.86
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 663176
+	Maximum resident set size (kbytes): 663568
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 204396
-	Voluntary context switches: 96
-	Involuntary context switches: 292
+	Minor (reclaiming a frame) page faults: 204455
+	Voluntary context switches: 98
+	Involuntary context switches: 350
 	Swaps: 0
 	File system inputs: 3120
 	File system outputs: 2520
@@ -659,39 +659,39 @@ exit 0
   ferry Heysham - Belfast (Freight only): not for motor vehicles
   ferry Seatruck Heysham - Warrenpoint (Freight only): not for motor vehicles
   [   4.4 s] graph 78128 nodes, 157274 edges
-  [   5.9 s] 70 possible stops
+  [   5.8 s] 70 possible stops
   [   6.6 s] route standard
 standard                 39.1 km   0.6 h  coverage 500m 5%  1km 25%  unpaved 0.0 km  ferries 0  unverified 0.0 km
   coastal_paved_land: smoothed 2 short detours off the road
-  [  11.9 s] route coastal_paved_land
+  [  11.8 s] route coastal_paved_land
 coastal_paved_land       39.3 km   0.6 h  coverage 500m 7%  1km 25%  unpaved 0.0 km  ferries 0  unverified 0.0 km
   coastal_paved_ferry: smoothed 2 short detours off the road
-  [  15.6 s] route coastal_paved_ferry
+  [  15.3 s] route coastal_paved_ferry
 coastal_paved_ferry      39.3 km   0.6 h  coverage 500m 7%  1km 25%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
   coastal_gravel_land: smoothed 2 short detours off the road
-  [  19.6 s] route coastal_gravel_land
+  [  19.1 s] route coastal_gravel_land
 coastal_gravel_land      39.3 km   0.6 h  coverage 500m 7%  1km 25%  unpaved 0.0 km  ferries 0  unverified 0.0 km
   coastal_gravel_ferry: smoothed 2 short detours off the road
-  [  23.5 s] route coastal_gravel_ferry
+  [  23.0 s] route coastal_gravel_ferry
 coastal_gravel_ferry     39.3 km   0.6 h  coverage 500m 7%  1km 25%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [  24.1 s] route exploration
+  [  23.6 s] route exploration
 exploration              37.0 km   1.4 h  coverage 500m 18%  1km 36%  unpaved 7.8 km  ferries 0  unverified 5.4 km
 ok: window 12
 	Command being timed: "python engine/build_region.py window regions/england-nw-scotland-sw/config.json work/england-nw-scotland-sw 12"
-	User time (seconds): 25.81
-	System time (seconds): 0.44
+	User time (seconds): 25.23
+	System time (seconds): 0.42
 	Percent of CPU this job got: 103%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:25.40
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:24.91
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 520744
+	Maximum resident set size (kbytes): 521644
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 187212
-	Voluntary context switches: 162
-	Involuntary context switches: 377
+	Minor (reclaiming a frame) page faults: 187469
+	Voluntary context switches: 114
+	Involuntary context switches: 445
 	Swaps: 0
 	File system inputs: 3120
 	File system outputs: 3088
@@ -705,45 +705,45 @@ exit 0
 == window 13: Millom to Ravenglass
   [   0.0 s] loaded 29063 ways
   79 km² of estuaries and tidal water count as sea
-  [   1.4 s] shoreline
+  [   2.0 s] shoreline
   ferry Piel Island Ferry: not for motor vehicles
   ferry Coniston Launch - Northern Service: not for motor vehicles
   ferry 171146441: not for motor vehicles
   ferry Heysham - Belfast (Freight only): not for motor vehicles
-  [   3.5 s] graph 97926 nodes, 197108 edges
-  [   5.1 s] 94 possible stops
-  [   5.5 s] route standard
+  [   4.7 s] graph 97926 nodes, 197108 edges
+  [   6.5 s] 94 possible stops
+  [   7.0 s] route standard
 standard                 25.6 km   0.3 h  coverage 500m 0%  1km 2%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [   7.9 s] route coastal_paved_land
+  [   9.8 s] route coastal_paved_land
 coastal_paved_land       35.7 km   0.6 h  coverage 500m 10%  1km 31%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [   8.4 s] route coastal_paved_ferry
+  [  10.5 s] route coastal_paved_ferry
 coastal_paved_ferry      35.7 km   0.6 h  coverage 500m 10%  1km 31%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
   coastal_gravel_land: took in a stretch by the sea near (54.19783379781252, -3.2813984880737013) (+5.2 km, 3.4 km more by the sea)
-  [   9.1 s] route coastal_gravel_land
+  [  11.4 s] route coastal_gravel_land
 coastal_gravel_land      40.9 km   1.1 h  coverage 500m 19%  1km 41%  unpaved 3.4 km  ferries 0  unverified 0.0 km
   coastal_gravel_ferry: took in a stretch by the sea near (54.19783379781252, -3.2813984880737013) (+5.2 km, 3.4 km more by the sea)
-  [   9.8 s] route coastal_gravel_ferry
+  [  12.4 s] route coastal_gravel_ferry
 coastal_gravel_ferry     40.9 km   1.1 h  coverage 500m 19%  1km 41%  unpaved 3.4 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [  10.2 s] route exploration
+  [  13.0 s] route exploration
 exploration              35.9 km   0.8 h  coverage 500m 10%  1km 31%  unpaved 2.0 km  ferries 0  unverified 2.0 km
 ok: window 13
 	Command being timed: "python engine/build_region.py window regions/england-nw-scotland-sw/config.json work/england-nw-scotland-sw 13"
-	User time (seconds): 11.46
-	System time (seconds): 0.22
-	Percent of CPU this job got: 102%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:11.42
+	User time (seconds): 14.98
+	System time (seconds): 0.32
+	Percent of CPU this job got: 106%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:14.31
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 632920
+	Maximum resident set size (kbytes): 632604
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 169962
-	Voluntary context switches: 73
-	Involuntary context switches: 239
+	Minor (reclaiming a frame) page faults: 170059
+	Voluntary context switches: 111
+	Involuntary context switches: 426
 	Swaps: 0
-	File system inputs: 3328
+	File system inputs: 3120
 	File system outputs: 2464
 	Socket messages sent: 0
 	Socket messages received: 0
@@ -755,43 +755,43 @@ exit 0
 == window 14: Ravenglass to Whitehaven
   [   0.0 s] loaded 24395 ways
   354 km² of estuaries and tidal water count as sea
-  [   1.6 s] shoreline
-  [   4.6 s] graph 88525 nodes, 177504 edges
-  [   6.3 s] 103 possible stops
-  [   6.9 s] route standard
+  [   1.0 s] shoreline
+  [   3.3 s] graph 88525 nodes, 177504 edges
+  [   4.6 s] 103 possible stops
+  [   5.0 s] route standard
 standard                 28.3 km   0.4 h  coverage 500m 1%  1km 6%  unpaved 0.0 km  ferries 0  unverified 0.0 km
   coastal_paved_land: smoothed 1 short detours off the road
-  [  13.8 s] route coastal_paved_land
+  [  10.1 s] route coastal_paved_land
 coastal_paved_land       37.0 km   0.7 h  coverage 500m 32%  1km 48%  unpaved 0.0 km  ferries 0  unverified 0.0 km
   coastal_paved_ferry: smoothed 1 short detours off the road
-  [  18.0 s] route coastal_paved_ferry
+  [  13.1 s] route coastal_paved_ferry
 coastal_paved_ferry      37.0 km   0.7 h  coverage 500m 32%  1km 48%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
   coastal_gravel_land: smoothed 1 short detours off the road
-  [  22.3 s] route coastal_gravel_land
+  [  16.1 s] route coastal_gravel_land
 coastal_gravel_land      36.1 km   0.7 h  coverage 500m 32%  1km 48%  unpaved 0.6 km  ferries 0  unverified 0.0 km
   coastal_gravel_ferry: smoothed 1 short detours off the road
-  [  26.6 s] route coastal_gravel_ferry
+  [  19.1 s] route coastal_gravel_ferry
 coastal_gravel_ferry     36.1 km   0.7 h  coverage 500m 32%  1km 48%  unpaved 0.6 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [  27.2 s] route exploration
+  [  19.5 s] route exploration
 exploration              35.9 km   1.0 h  coverage 500m 32%  1km 48%  unpaved 2.8 km  ferries 0  unverified 2.2 km
 ok: window 14
 	Command being timed: "python engine/build_region.py window regions/england-nw-scotland-sw/config.json work/england-nw-scotland-sw 14"
-	User time (seconds): 28.64
-	System time (seconds): 0.44
-	Percent of CPU this job got: 101%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:28.52
+	User time (seconds): 20.46
+	System time (seconds): 0.28
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:20.57
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 696612
+	Maximum resident set size (kbytes): 696764
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 192085
-	Voluntary context switches: 141
-	Involuntary context switches: 502
+	Minor (reclaiming a frame) page faults: 200734
+	Voluntary context switches: 187
+	Involuntary context switches: 356
 	Swaps: 0
-	File system inputs: 3120
+	File system inputs: 3328
 	File system outputs: 2704
 	Socket messages sent: 0
 	Socket messages received: 0
@@ -803,37 +803,37 @@ exit 0
 == window 15: Whitehaven to Workington
   [   0.0 s] loaded 16194 ways
   532 km² of estuaries and tidal water count as sea
-  [   0.4 s] shoreline
-  [   2.1 s] graph 61529 nodes, 123384 edges
-  [   3.3 s] 81 possible stops
-  [   3.7 s] route standard
+  [   0.5 s] shoreline
+  [   2.6 s] graph 61529 nodes, 123384 edges
+  [   4.0 s] 81 possible stops
+  [   4.4 s] route standard
 standard                 13.3 km   0.2 h  coverage 500m 14%  1km 25%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [   6.0 s] route coastal_paved_land
+  [   8.3 s] route coastal_paved_land
 coastal_paved_land       15.5 km   0.3 h  coverage 500m 40%  1km 89%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [   6.7 s] route coastal_paved_ferry
+  [   9.1 s] route coastal_paved_ferry
 coastal_paved_ferry      15.5 km   0.3 h  coverage 500m 40%  1km 89%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
-  [   7.3 s] route coastal_gravel_land
+  [   9.7 s] route coastal_gravel_land
 coastal_gravel_land      15.5 km   0.3 h  coverage 500m 40%  1km 89%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [   7.8 s] route coastal_gravel_ferry
+  [  10.3 s] route coastal_gravel_ferry
 coastal_gravel_ferry     15.5 km   0.3 h  coverage 500m 40%  1km 89%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [   8.1 s] route exploration
+  [  10.6 s] route exploration
 exploration              15.7 km   0.6 h  coverage 500m 59%  1km 99%  unpaved 2.8 km  ferries 0  unverified 2.8 km
 ok: window 15
 	Command being timed: "python engine/build_region.py window regions/england-nw-scotland-sw/config.json work/england-nw-scotland-sw 15"
-	User time (seconds): 9.46
-	System time (seconds): 0.25
-	Percent of CPU this job got: 108%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:08.95
+	User time (seconds): 11.32
+	System time (seconds): 0.29
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:11.65
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 411028
+	Maximum resident set size (kbytes): 410528
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 104642
-	Voluntary context switches: 189
-	Involuntary context switches: 315
+	Minor (reclaiming a frame) page faults: 104671
+	Voluntary context switches: 117
+	Involuntary context switches: 277
 	Swaps: 0
 	File system inputs: 3120
 	File system outputs: 2040
@@ -847,37 +847,37 @@ exit 0
 == window 16: Workington to Maryport
   [   0.0 s] loaded 17140 ways
   584 km² of estuaries and tidal water count as sea
-  [   0.6 s] shoreline
-  [   2.9 s] graph 67056 nodes, 134755 edges
-  [   4.3 s] 88 possible stops
-  [   4.8 s] route standard
+  [   0.3 s] shoreline
+  [   1.8 s] graph 67056 nodes, 134755 edges
+  [   2.8 s] 88 possible stops
+  [   3.1 s] route standard
 standard                 10.2 km   0.2 h  coverage 500m 75%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [   7.1 s] route coastal_paved_land
+  [   4.3 s] route coastal_paved_land
 coastal_paved_land       10.5 km   0.2 h  coverage 500m 88%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [   7.6 s] route coastal_paved_ferry
+  [   4.6 s] route coastal_paved_ferry
 coastal_paved_ferry      10.5 km   0.2 h  coverage 500m 88%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
-  [   8.1 s] route coastal_gravel_land
+  [   4.9 s] route coastal_gravel_land
 coastal_gravel_land      10.5 km   0.2 h  coverage 500m 88%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [   8.6 s] route coastal_gravel_ferry
+  [   5.1 s] route coastal_gravel_ferry
 coastal_gravel_ferry     10.5 km   0.2 h  coverage 500m 88%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [   9.0 s] route exploration
+  [   5.3 s] route exploration
 exploration              10.6 km   0.2 h  coverage 500m 88%  1km 100%  unpaved 0.3 km  ferries 0  unverified 0.4 km
 ok: window 16
 	Command being timed: "python engine/build_region.py window regions/england-nw-scotland-sw/config.json work/england-nw-scotland-sw 16"
-	User time (seconds): 10.48
-	System time (seconds): 0.32
-	Percent of CPU this job got: 107%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:10.10
+	User time (seconds): 6.69
+	System time (seconds): 0.21
+	Percent of CPU this job got: 113%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:06.05
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 418148
+	Maximum resident set size (kbytes): 418152
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 111838
-	Voluntary context switches: 99
-	Involuntary context switches: 337
+	Minor (reclaiming a frame) page faults: 112494
+	Voluntary context switches: 96
+	Involuntary context switches: 249
 	Swaps: 0
 	File system inputs: 3120
 	File system outputs: 1872
@@ -891,39 +891,39 @@ exit 0
 == window 17: Maryport to Silloth
   [   0.0 s] loaded 23356 ways
   589 km² of estuaries and tidal water count as sea
-  [   1.3 s] shoreline
-  [   3.4 s] graph 98443 nodes, 197210 edges
-  [   5.1 s] 122 possible stops
-  [   5.5 s] route standard
+  [   1.5 s] shoreline
+  [   3.9 s] graph 98443 nodes, 197210 edges
+  [   5.7 s] 122 possible stops
+  [   6.3 s] route standard
 standard                 20.6 km   0.3 h  coverage 500m 81%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [   7.1 s] route coastal_paved_land
+  [   8.3 s] route coastal_paved_land
 coastal_paved_land       20.6 km   0.4 h  coverage 500m 81%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [   7.6 s] route coastal_paved_ferry
+  [   8.9 s] route coastal_paved_ferry
 coastal_paved_ferry      20.6 km   0.4 h  coverage 500m 81%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
-  [   8.0 s] route coastal_gravel_land
+  [   9.4 s] route coastal_gravel_land
 coastal_gravel_land      20.7 km   0.5 h  coverage 500m 84%  1km 100%  unpaved 1.3 km  ferries 0  unverified 0.0 km
-  [   8.4 s] route coastal_gravel_ferry
+  [  10.0 s] route coastal_gravel_ferry
 coastal_gravel_ferry     20.7 km   0.5 h  coverage 500m 84%  1km 100%  unpaved 1.3 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [   8.7 s] route exploration
+  [  10.4 s] route exploration
 exploration              20.7 km   0.5 h  coverage 500m 84%  1km 100%  unpaved 1.3 km  ferries 0  unverified 0.0 km
 ok: window 17
 	Command being timed: "python engine/build_region.py window regions/england-nw-scotland-sw/config.json work/england-nw-scotland-sw 17"
-	User time (seconds): 10.40
-	System time (seconds): 0.20
-	Percent of CPU this job got: 107%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:09.87
+	User time (seconds): 11.82
+	System time (seconds): 0.33
+	Percent of CPU this job got: 105%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:11.52
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 563692
+	Maximum resident set size (kbytes): 563920
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 148875
-	Voluntary context switches: 73
-	Involuntary context switches: 255
+	Minor (reclaiming a frame) page faults: 149485
+	Voluntary context switches: 154
+	Involuntary context switches: 326
 	Swaps: 0
-	File system inputs: 3328
+	File system inputs: 3120
 	File system outputs: 1936
 	Socket messages sent: 0
 	Socket messages received: 0
@@ -935,37 +935,37 @@ exit 0
 == window 18: Silloth to Carlisle
   [   0.0 s] loaded 29407 ways
   389 km² of estuaries and tidal water count as sea
-  [   2.8 s] shoreline
-  [   6.2 s] graph 132236 nodes, 263667 edges
-  [   8.8 s] 156 possible stops
-  [  10.0 s] route standard
+  [   3.2 s] shoreline
+  [   6.8 s] graph 132236 nodes, 263667 edges
+  [   9.4 s] 156 possible stops
+  [  10.6 s] route standard
 standard                 36.6 km   0.6 h  coverage 500m 1%  1km 3%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  12.7 s] route coastal_paved_land
+  [  13.7 s] route coastal_paved_land
 coastal_paved_land       58.8 km   1.1 h  coverage 500m 57%  1km 69%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  13.7 s] route coastal_paved_ferry
+  [  14.8 s] route coastal_paved_ferry
 coastal_paved_ferry      58.8 km   1.1 h  coverage 500m 57%  1km 69%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
-  [  14.7 s] route coastal_gravel_land
+  [  15.8 s] route coastal_gravel_land
 coastal_gravel_land      58.8 km   1.1 h  coverage 500m 57%  1km 69%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  15.7 s] route coastal_gravel_ferry
+  [  16.9 s] route coastal_gravel_ferry
 coastal_gravel_ferry     58.8 km   1.1 h  coverage 500m 57%  1km 69%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [  16.6 s] route exploration
+  [  17.7 s] route exploration
 exploration              58.8 km   1.1 h  coverage 500m 57%  1km 69%  unpaved 0.0 km  ferries 0  unverified 0.0 km
 ok: window 18
 	Command being timed: "python engine/build_region.py window regions/england-nw-scotland-sw/config.json work/england-nw-scotland-sw 18"
-	User time (seconds): 18.34
-	System time (seconds): 0.42
-	Percent of CPU this job got: 104%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:17.96
+	User time (seconds): 19.68
+	System time (seconds): 0.38
+	Percent of CPU this job got: 103%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:19.42
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 692072
+	Maximum resident set size (kbytes): 691872
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 184443
-	Voluntary context switches: 103
-	Involuntary context switches: 261
+	Minor (reclaiming a frame) page faults: 184517
+	Voluntary context switches: 238
+	Involuntary context switches: 427
 	Swaps: 0
 	File system inputs: 3120
 	File system outputs: 2736
@@ -979,37 +979,37 @@ exit 0
 == window 19: Carlisle to Gretna
   [   0.0 s] loaded 23233 ways
   56 km² of estuaries and tidal water count as sea
-  [   0.8 s] shoreline
-  [   3.6 s] graph 115505 nodes, 229953 edges
-  [   5.4 s] 107 possible stops
-  [   5.9 s] route standard
+  [   1.2 s] shoreline
+  [   4.2 s] graph 115505 nodes, 229953 edges
+  [   6.0 s] 107 possible stops
+  [   6.7 s] route standard
 standard                 16.0 km   0.2 h  coverage 500m 6%  1km 42%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [   8.3 s] route coastal_paved_land
+  [   9.4 s] route coastal_paved_land
 coastal_paved_land       19.3 km   0.4 h  coverage 500m 12%  1km 77%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [   8.9 s] route coastal_paved_ferry
+  [  10.3 s] route coastal_paved_ferry
 coastal_paved_ferry      19.3 km   0.4 h  coverage 500m 12%  1km 77%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
-  [   9.6 s] route coastal_gravel_land
+  [  11.2 s] route coastal_gravel_land
 coastal_gravel_land      19.3 km   0.4 h  coverage 500m 12%  1km 77%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  10.3 s] route coastal_gravel_ferry
+  [  12.0 s] route coastal_gravel_ferry
 coastal_gravel_ferry     19.3 km   0.4 h  coverage 500m 12%  1km 77%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [  10.9 s] route exploration
+  [  12.7 s] route exploration
 exploration              20.1 km   0.5 h  coverage 500m 35%  1km 80%  unpaved 1.6 km  ferries 0  unverified 1.6 km
 ok: window 19
 	Command being timed: "python engine/build_region.py window regions/england-nw-scotland-sw/config.json work/england-nw-scotland-sw 19"
-	User time (seconds): 12.61
-	System time (seconds): 0.34
-	Percent of CPU this job got: 107%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:12.11
+	User time (seconds): 14.60
+	System time (seconds): 0.39
+	Percent of CPU this job got: 106%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:14.03
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 565972
+	Maximum resident set size (kbytes): 566040
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 155651
-	Voluntary context switches: 97
-	Involuntary context switches: 277
+	Minor (reclaiming a frame) page faults: 155577
+	Voluntary context switches: 96
+	Involuntary context switches: 303
 	Swaps: 0
 	File system inputs: 3120
 	File system outputs: 2160
@@ -1023,37 +1023,37 @@ exit 0
 == window 20: Gretna to Annan
   [   0.0 s] loaded 20639 ways
   178 km² of estuaries and tidal water count as sea
-  [   3.1 s] shoreline
-  [   5.7 s] graph 99902 nodes, 198529 edges
-  [   7.4 s] 86 possible stops
-  [   7.9 s] route standard
+  [   1.5 s] shoreline
+  [   3.7 s] graph 99902 nodes, 198529 edges
+  [   5.1 s] 86 possible stops
+  [   5.5 s] route standard
 standard                 13.6 km   0.2 h  coverage 500m 0%  1km 3%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  10.1 s] route coastal_paved_land
+  [   7.9 s] route coastal_paved_land
 coastal_paved_land       15.0 km   0.3 h  coverage 500m 8%  1km 29%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  10.8 s] route coastal_paved_ferry
+  [   8.3 s] route coastal_paved_ferry
 coastal_paved_ferry      15.0 km   0.3 h  coverage 500m 8%  1km 29%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
-  [  11.6 s] route coastal_gravel_land
+  [   8.8 s] route coastal_gravel_land
 coastal_gravel_land      15.0 km   0.3 h  coverage 500m 8%  1km 29%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  12.3 s] route coastal_gravel_ferry
+  [   9.3 s] route coastal_gravel_ferry
 coastal_gravel_ferry     15.0 km   0.3 h  coverage 500m 8%  1km 29%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [  12.7 s] route exploration
+  [   9.6 s] route exploration
 exploration              18.5 km   0.8 h  coverage 500m 56%  1km 100%  unpaved 2.7 km  ferries 0  unverified 3.0 km
 ok: window 20
 	Command being timed: "python engine/build_region.py window regions/england-nw-scotland-sw/config.json work/england-nw-scotland-sw 20"
-	User time (seconds): 14.44
-	System time (seconds): 0.36
-	Percent of CPU this job got: 103%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:14.28
+	User time (seconds): 10.20
+	System time (seconds): 0.26
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:10.51
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 513992
+	Maximum resident set size (kbytes): 513840
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 140218
-	Voluntary context switches: 104
-	Involuntary context switches: 197
+	Minor (reclaiming a frame) page faults: 140357
+	Voluntary context switches: 116
+	Involuntary context switches: 301
 	Swaps: 0
 	File system inputs: 3120
 	File system outputs: 1808
@@ -1067,37 +1067,37 @@ exit 0
 == window 21: Annan to Dumfries
   [   0.0 s] loaded 18112 ways
   437 km² of estuaries and tidal water count as sea
-  [   1.3 s] shoreline
-  [   3.6 s] graph 121664 nodes, 243874 edges
-  [   5.0 s] 87 possible stops
-  [   5.5 s] route standard
+  [   2.6 s] shoreline
+  [   5.7 s] graph 121664 nodes, 243874 edges
+  [   7.4 s] 87 possible stops
+  [   8.2 s] route standard
 standard                 26.5 km   0.3 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [   7.6 s] route coastal_paved_land
+  [  11.8 s] route coastal_paved_land
 coastal_paved_land       32.9 km   0.6 h  coverage 500m 18%  1km 43%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [   8.6 s] route coastal_paved_ferry
+  [  13.3 s] route coastal_paved_ferry
 coastal_paved_ferry      32.9 km   0.6 h  coverage 500m 18%  1km 43%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
-  [   9.3 s] route coastal_gravel_land
+  [  14.5 s] route coastal_gravel_land
 coastal_gravel_land      32.9 km   0.6 h  coverage 500m 18%  1km 43%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  10.1 s] route coastal_gravel_ferry
+  [  15.8 s] route coastal_gravel_ferry
 coastal_gravel_ferry     32.9 km   0.6 h  coverage 500m 18%  1km 43%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [  10.5 s] route exploration
+  [  16.5 s] route exploration
 exploration              33.6 km   0.7 h  coverage 500m 25%  1km 47%  unpaved 0.0 km  ferries 0  unverified 0.0 km
 ok: window 21
 	Command being timed: "python engine/build_region.py window regions/england-nw-scotland-sw/config.json work/england-nw-scotland-sw 21"
-	User time (seconds): 11.97
-	System time (seconds): 0.32
+	User time (seconds): 18.21
+	System time (seconds): 0.40
 	Percent of CPU this job got: 105%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:11.60
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:17.72
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 562360
+	Maximum resident set size (kbytes): 562228
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 155431
-	Voluntary context switches: 105
-	Involuntary context switches: 272
+	Minor (reclaiming a frame) page faults: 149205
+	Voluntary context switches: 189
+	Involuntary context switches: 360
 	Swaps: 0
 	File system inputs: 3120
 	File system outputs: 2160
@@ -1111,41 +1111,41 @@ exit 0
 == window 22: Dumfries to Kirkcudbright
   [   0.0 s] loaded 22380 ways
   1001 km² of estuaries and tidal water count as sea
-  [   0.7 s] shoreline
+  [   0.8 s] shoreline
   ferry Threave Castle Ferry: not for motor vehicles
-  [   4.6 s] graph 179401 nodes, 360550 edges
-  [   6.7 s] 88 possible stops
-  [   8.1 s] route standard
+  [   4.9 s] graph 179401 nodes, 360550 edges
+  [   7.0 s] 88 possible stops
+  [   8.4 s] route standard
 standard                 43.8 km   0.6 h  coverage 500m 0%  1km 1%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  15.1 s] route coastal_paved_land
+  [  15.9 s] route coastal_paved_land
 coastal_paved_land       81.5 km   1.4 h  coverage 500m 9%  1km 25%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  19.2 s] route coastal_paved_ferry
+  [  20.1 s] route coastal_paved_ferry
 coastal_paved_ferry      81.5 km   1.4 h  coverage 500m 9%  1km 25%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
-  [  23.4 s] route coastal_gravel_land
+  [  24.6 s] route coastal_gravel_land
 coastal_gravel_land      81.5 km   1.4 h  coverage 500m 9%  1km 25%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  27.8 s] route coastal_gravel_ferry
+  [  29.0 s] route coastal_gravel_ferry
 coastal_gravel_ferry     81.5 km   1.4 h  coverage 500m 9%  1km 25%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [  29.2 s] route exploration
+  [  30.5 s] route exploration
 exploration              85.3 km   2.4 h  coverage 500m 11%  1km 32%  unpaved 9.7 km  ferries 0  unverified 9.7 km
 ok: window 22
 	Command being timed: "python engine/build_region.py window regions/england-nw-scotland-sw/config.json work/england-nw-scotland-sw 22"
-	User time (seconds): 30.74
-	System time (seconds): 0.64
-	Percent of CPU this job got: 102%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:30.51
+	User time (seconds): 31.85
+	System time (seconds): 0.67
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:32.00
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 851872
+	Maximum resident set size (kbytes): 851868
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 302301
-	Voluntary context switches: 303
-	Involuntary context switches: 367
+	Minor (reclaiming a frame) page faults: 302443
+	Voluntary context switches: 175
+	Involuntary context switches: 497
 	Swaps: 0
 	File system inputs: 3120
-	File system outputs: 3144
+	File system outputs: 3136
 	Socket messages sent: 0
 	Socket messages received: 0
 	Signals delivered: 0
@@ -1156,38 +1156,38 @@ exit 0
 == window 23: Kirkcudbright to Gatehouse of Fleet
   [   0.0 s] loaded 5685 ways
   367 km² of estuaries and tidal water count as sea
-  [   0.2 s] shoreline
+  [   0.3 s] shoreline
   ferry Threave Castle Ferry: not for motor vehicles
-  [   1.4 s] graph 62954 nodes, 127072 edges
-  [   1.8 s] 26 possible stops
-  [   1.9 s] route standard
+  [   1.5 s] graph 62954 nodes, 127072 edges
+  [   2.0 s] 26 possible stops
+  [   2.2 s] route standard
 standard                 14.7 km   0.2 h  coverage 500m 0%  1km 3%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [   3.1 s] route coastal_paved_land
+  [   3.7 s] route coastal_paved_land
 coastal_paved_land       25.4 km   0.4 h  coverage 500m 22%  1km 31%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [   3.4 s] route coastal_paved_ferry
+  [   4.2 s] route coastal_paved_ferry
 coastal_paved_ferry      25.4 km   0.4 h  coverage 500m 22%  1km 31%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
-  [   3.8 s] route coastal_gravel_land
+  [   4.6 s] route coastal_gravel_land
 coastal_gravel_land      25.4 km   0.4 h  coverage 500m 22%  1km 31%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [   4.2 s] route coastal_gravel_ferry
+  [   5.1 s] route coastal_gravel_ferry
 coastal_gravel_ferry     25.4 km   0.4 h  coverage 500m 22%  1km 31%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [   4.4 s] route exploration
+  [   5.3 s] route exploration
 exploration              31.0 km   1.1 h  coverage 500m 42%  1km 61%  unpaved 6.4 km  ferries 0  unverified 2.9 km
 ok: window 23
 	Command being timed: "python engine/build_region.py window regions/england-nw-scotland-sw/config.json work/england-nw-scotland-sw 23"
-	User time (seconds): 5.58
-	System time (seconds): 0.19
-	Percent of CPU this job got: 115%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:05.01
+	User time (seconds): 6.39
+	System time (seconds): 0.23
+	Percent of CPU this job got: 109%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:06.03
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 316800
+	Maximum resident set size (kbytes): 316284
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 80254
-	Voluntary context switches: 372
-	Involuntary context switches: 187
+	Minor (reclaiming a frame) page faults: 80365
+	Voluntary context switches: 141
+	Involuntary context switches: 210
 	Swaps: 0
 	File system inputs: 3120
 	File system outputs: 1816
@@ -1201,40 +1201,40 @@ exit 0
 == window 24: Gatehouse of Fleet to Newton Stewart
   [   0.0 s] loaded 8135 ways
   87 km² of estuaries and tidal water count as sea
-  [   0.3 s] shoreline
-  [   2.1 s] graph 90732 nodes, 183113 edges
-  [   2.6 s] 31 possible stops
-  [   2.8 s] route standard
+  [   0.5 s] shoreline
+  [   2.8 s] graph 90732 nodes, 183113 edges
+  [   3.5 s] 31 possible stops
+  [   3.8 s] route standard
 standard                 29.4 km   0.3 h  coverage 500m 74%  1km 93%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [   4.4 s] route coastal_paved_land
+  [   7.0 s] route coastal_paved_land
 coastal_paved_land       30.2 km   0.4 h  coverage 500m 74%  1km 93%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [   4.8 s] route coastal_paved_ferry
+  [   7.5 s] route coastal_paved_ferry
 coastal_paved_ferry      30.2 km   0.4 h  coverage 500m 74%  1km 93%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
-  [   5.1 s] route coastal_gravel_land
+  [   8.0 s] route coastal_gravel_land
 coastal_gravel_land      30.2 km   0.4 h  coverage 500m 74%  1km 93%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [   5.4 s] route coastal_gravel_ferry
+  [   8.5 s] route coastal_gravel_ferry
 coastal_gravel_ferry     30.2 km   0.4 h  coverage 500m 74%  1km 93%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [   5.8 s] route exploration
+  [   9.0 s] route exploration
 exploration              30.2 km   0.4 h  coverage 500m 74%  1km 93%  unpaved 0.0 km  ferries 0  unverified 0.0 km
 ok: window 24
 	Command being timed: "python engine/build_region.py window regions/england-nw-scotland-sw/config.json work/england-nw-scotland-sw 24"
-	User time (seconds): 7.17
-	System time (seconds): 0.19
-	Percent of CPU this job got: 113%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:06.51
+	User time (seconds): 9.46
+	System time (seconds): 0.25
+	Percent of CPU this job got: 96%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:10.06
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 441272
+	Maximum resident set size (kbytes): 440932
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 110660
-	Voluntary context switches: 97
-	Involuntary context switches: 233
+	Minor (reclaiming a frame) page faults: 110722
+	Voluntary context switches: 119
+	Involuntary context switches: 293
 	Swaps: 0
 	File system inputs: 3120
-	File system outputs: 1832
+	File system outputs: 1840
 	Socket messages sent: 0
 	Socket messages received: 0
 	Signals delivered: 0
@@ -1246,38 +1246,38 @@ exit 0
   [   0.0 s] loaded 4754 ways
   15 km² of estuaries and tidal water count as sea
   [   0.1 s] shoreline
-  [   1.0 s] graph 48228 nodes, 97436 edges
-  [   1.3 s] 19 possible stops
-  [   1.4 s] route standard
+  [   1.1 s] graph 48228 nodes, 97436 edges
+  [   1.5 s] 19 possible stops
+  [   1.6 s] route standard
 standard                 11.5 km   0.2 h  coverage 500m 8%  1km 16%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [   2.5 s] route coastal_paved_land
+  [   2.7 s] route coastal_paved_land
 coastal_paved_land       13.4 km   0.3 h  coverage 500m 16%  1km 61%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [   2.7 s] route coastal_paved_ferry
+  [   2.9 s] route coastal_paved_ferry
 coastal_paved_ferry      13.4 km   0.3 h  coverage 500m 16%  1km 61%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
-  [   2.8 s] route coastal_gravel_land
+  [   3.1 s] route coastal_gravel_land
 coastal_gravel_land      13.4 km   0.3 h  coverage 500m 16%  1km 61%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [   2.9 s] route coastal_gravel_ferry
+  [   3.2 s] route coastal_gravel_ferry
 coastal_gravel_ferry     13.4 km   0.3 h  coverage 500m 16%  1km 61%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [   3.0 s] route exploration
+  [   3.4 s] route exploration
 exploration              13.4 km   0.3 h  coverage 500m 16%  1km 61%  unpaved 0.0 km  ferries 0  unverified 0.0 km
 ok: window 25
 	Command being timed: "python engine/build_region.py window regions/england-nw-scotland-sw/config.json work/england-nw-scotland-sw 25"
-	User time (seconds): 4.17
-	System time (seconds): 0.12
-	Percent of CPU this job got: 117%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:03.65
+	User time (seconds): 4.44
+	System time (seconds): 0.19
+	Percent of CPU this job got: 112%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:04.12
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 265808
+	Maximum resident set size (kbytes): 265764
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 65734
-	Voluntary context switches: 73
-	Involuntary context switches: 229
+	Minor (reclaiming a frame) page faults: 65805
+	Voluntary context switches: 98
+	Involuntary context switches: 307
 	Swaps: 0
-	File system inputs: 3328
+	File system inputs: 3120
 	File system outputs: 1520
 	Socket messages sent: 0
 	Socket messages received: 0
@@ -1290,36 +1290,36 @@ exit 0
   [   0.0 s] loaded 4647 ways
   356 km² of estuaries and tidal water count as sea
   [   0.3 s] shoreline
-  [   1.3 s] graph 42839 nodes, 86582 edges
-  [   1.7 s] 20 possible stops
-  [   2.0 s] route standard
+  [   1.4 s] graph 42839 nodes, 86582 edges
+  [   1.8 s] 20 possible stops
+  [   2.1 s] route standard
 standard                 22.7 km   0.3 h  coverage 500m 1%  1km 5%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [   3.3 s] route coastal_paved_land
+  [   3.4 s] route coastal_paved_land
 coastal_paved_land       24.6 km   0.4 h  coverage 500m 8%  1km 44%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [   3.6 s] route coastal_paved_ferry
+  [   3.7 s] route coastal_paved_ferry
 coastal_paved_ferry      24.6 km   0.4 h  coverage 500m 8%  1km 44%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
-  [   3.8 s] route coastal_gravel_land
+  [   4.0 s] route coastal_gravel_land
 coastal_gravel_land      24.6 km   0.4 h  coverage 500m 8%  1km 44%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [   4.1 s] route coastal_gravel_ferry
+  [   4.2 s] route coastal_gravel_ferry
 coastal_gravel_ferry     24.6 km   0.4 h  coverage 500m 8%  1km 44%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [   4.2 s] route exploration
+  [   4.4 s] route exploration
 exploration              24.6 km   0.7 h  coverage 500m 11%  1km 48%  unpaved 3.1 km  ferries 0  unverified 3.1 km
 ok: window 26
 	Command being timed: "python engine/build_region.py window regions/england-nw-scotland-sw/config.json work/england-nw-scotland-sw 26"
-	User time (seconds): 5.55
-	System time (seconds): 0.18
-	Percent of CPU this job got: 111%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:05.14
+	User time (seconds): 5.81
+	System time (seconds): 0.22
+	Percent of CPU this job got: 113%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:05.32
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 255080
+	Maximum resident set size (kbytes): 255000
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 60461
-	Voluntary context switches: 97
-	Involuntary context switches: 302
+	Minor (reclaiming a frame) page faults: 60636
+	Voluntary context switches: 96
+	Involuntary context switches: 298
 	Swaps: 0
 	File system inputs: 3120
 	File system outputs: 1704
@@ -1333,41 +1333,41 @@ exit 0
 == window 27: Isle of Whithorn to Glenluce
   [   0.0 s] loaded 7744 ways
   855 km² of estuaries and tidal water count as sea
-  [   0.5 s] shoreline
-  [   2.0 s] graph 76399 nodes, 154321 edges
+  [   0.4 s] shoreline
+  [   1.8 s] graph 76399 nodes, 154321 edges
   [   2.5 s] 31 possible stops
-  [   2.7 s] route standard
+  [   2.8 s] route standard
 standard                 39.0 km   0.5 h  coverage 500m 47%  1km 53%  unpaved 0.0 km  ferries 0  unverified 0.0 km
   coastal_paved_land: took in a stretch by the sea near (54.68804859836764, -4.381087688760783) (+4.3 km, 2.7 km more by the sea)
-  [   4.2 s] route coastal_paved_land
+  [   4.0 s] route coastal_paved_land
 coastal_paved_land       44.6 km   0.7 h  coverage 500m 59%  1km 69%  unpaved 0.0 km  ferries 0  unverified 0.0 km
   coastal_paved_ferry: took in a stretch by the sea near (54.68804859836764, -4.381087688760783) (+4.3 km, 2.7 km more by the sea)
-  [   4.5 s] route coastal_paved_ferry
+  [   4.3 s] route coastal_paved_ferry
 coastal_paved_ferry      44.6 km   0.7 h  coverage 500m 59%  1km 69%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
   coastal_gravel_land: took in a stretch by the sea near (54.68804859836764, -4.381087688760783) (+4.3 km, 2.7 km more by the sea)
-  [   4.9 s] route coastal_gravel_land
+  [   4.6 s] route coastal_gravel_land
 coastal_gravel_land      44.6 km   0.7 h  coverage 500m 59%  1km 69%  unpaved 0.0 km  ferries 0  unverified 0.0 km
   coastal_gravel_ferry: took in a stretch by the sea near (54.68804859836764, -4.381087688760783) (+4.3 km, 2.7 km more by the sea)
-  [   5.2 s] route coastal_gravel_ferry
+  [   4.9 s] route coastal_gravel_ferry
 coastal_gravel_ferry     44.6 km   0.7 h  coverage 500m 59%  1km 69%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [   5.4 s] route exploration
+  [   5.1 s] route exploration
 exploration              42.4 km   1.1 h  coverage 500m 54%  1km 63%  unpaved 4.3 km  ferries 0  unverified 4.3 km
 ok: window 27
 	Command being timed: "python engine/build_region.py window regions/england-nw-scotland-sw/config.json work/england-nw-scotland-sw 27"
-	User time (seconds): 6.96
-	System time (seconds): 0.17
-	Percent of CPU this job got: 116%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:06.15
+	User time (seconds): 6.52
+	System time (seconds): 0.19
+	Percent of CPU this job got: 115%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:05.82
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 374116
+	Maximum resident set size (kbytes): 374380
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 95720
-	Voluntary context switches: 98
-	Involuntary context switches: 272
+	Minor (reclaiming a frame) page faults: 95784
+	Voluntary context switches: 100
+	Involuntary context switches: 150
 	Swaps: 0
 	File system inputs: 3120
 	File system outputs: 2200
@@ -1381,46 +1381,46 @@ exit 0
 == window 28: Glenluce to Portpatrick
   [   0.0 s] loaded 6030 ways
   480 km² of estuaries and tidal water count as sea
-  [   0.4 s] shoreline
+  [   0.5 s] shoreline
   ferry Belfast - Cairnryan: motor vehicles, 12 boarding points
   ferry Larne - Cairnryan: not for motor vehicles
-  [   1.4 s] graph 51297 nodes, 102784 edges
-  [   1.8 s] 18 possible stops
-  [   1.8 s] waypoint Drummore (285 m from the road)
-  [   2.1 s] route standard
+  [   2.1 s] graph 51297 nodes, 102784 edges
+  [   2.6 s] 18 possible stops
+  [   2.7 s] waypoint Drummore (285 m from the road)
+  [   3.2 s] route standard
 standard                 66.0 km   1.1 h  coverage 500m 22%  1km 37%  unpaved 0.0 km  ferries 0  unverified 0.0 km
   coastal_paved_land: rode the main road instead of town streets in 1 places
-  [   3.9 s] route coastal_paved_land
+  [   5.4 s] route coastal_paved_land
 coastal_paved_land       61.6 km   1.1 h  coverage 500m 23%  1km 41%  unpaved 0.0 km  ferries 0  unverified 0.0 km
   coastal_paved_ferry: rode the main road instead of town streets in 1 places
-  [   4.4 s] route coastal_paved_ferry
+  [   6.0 s] route coastal_paved_ferry
 coastal_paved_ferry      61.6 km   1.1 h  coverage 500m 23%  1km 41%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
   coastal_gravel_land: rode the main road instead of town streets in 1 places
-  [   4.8 s] route coastal_gravel_land
+  [   6.7 s] route coastal_gravel_land
 coastal_gravel_land      61.6 km   1.1 h  coverage 500m 23%  1km 41%  unpaved 0.0 km  ferries 0  unverified 0.0 km
   coastal_gravel_ferry: rode the main road instead of town streets in 1 places
-  [   5.2 s] route coastal_gravel_ferry
+  [   7.3 s] route coastal_gravel_ferry
 coastal_gravel_ferry     61.6 km   1.1 h  coverage 500m 23%  1km 41%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [   5.6 s] route exploration
+  [   8.0 s] route exploration
 exploration              60.1 km   1.5 h  coverage 500m 27%  1km 45%  unpaved 5.2 km  ferries 0  unverified 5.2 km
 ok: window 28
 	Command being timed: "python engine/build_region.py window regions/england-nw-scotland-sw/config.json work/england-nw-scotland-sw 28"
-	User time (seconds): 6.57
-	System time (seconds): 0.12
-	Percent of CPU this job got: 106%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:06.28
+	User time (seconds): 9.59
+	System time (seconds): 0.18
+	Percent of CPU this job got: 108%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:08.98
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 291976
+	Maximum resident set size (kbytes): 292372
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 76229
-	Voluntary context switches: 73
-	Involuntary context switches: 208
+	Minor (reclaiming a frame) page faults: 76964
+	Voluntary context switches: 97
+	Involuntary context switches: 253
 	Swaps: 0
-	File system inputs: 3328
+	File system inputs: 3120
 	File system outputs: 2776
 	Socket messages sent: 0
 	Socket messages received: 0
@@ -1432,39 +1432,39 @@ exit 0
 == window 29: Portpatrick to Stranraer
   [   0.0 s] loaded 5117 ways
   43 km² of estuaries and tidal water count as sea
-  [   0.2 s] shoreline
+  [   0.3 s] shoreline
   ferry Belfast - Cairnryan: motor vehicles, 12 boarding points
   ferry Larne - Cairnryan: not for motor vehicles
-  [   1.0 s] graph 37294 nodes, 74576 edges
-  [   1.3 s] 16 possible stops
-  [   1.5 s] route standard
+  [   1.4 s] graph 37294 nodes, 74576 edges
+  [   1.8 s] 16 possible stops
+  [   1.9 s] route standard
 standard                 10.9 km   0.2 h  coverage 500m 4%  1km 7%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [   3.0 s] route coastal_paved_land
+  [   4.3 s] route coastal_paved_land
 coastal_paved_land       16.8 km   0.3 h  coverage 500m 8%  1km 15%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [   3.7 s] route coastal_paved_ferry
+  [   5.2 s] route coastal_paved_ferry
 coastal_paved_ferry      16.8 km   0.3 h  coverage 500m 8%  1km 15%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
-  [   4.4 s] route coastal_gravel_land
+  [   6.2 s] route coastal_gravel_land
 coastal_gravel_land      16.8 km   0.3 h  coverage 500m 8%  1km 15%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [   5.0 s] route coastal_gravel_ferry
+  [   7.1 s] route coastal_gravel_ferry
 coastal_gravel_ferry     16.8 km   0.3 h  coverage 500m 8%  1km 15%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [   5.3 s] route exploration
+  [   7.4 s] route exploration
 exploration              16.6 km   0.3 h  coverage 500m 8%  1km 15%  unpaved 0.3 km  ferries 0  unverified 0.3 km
 ok: window 29
 	Command being timed: "python engine/build_region.py window regions/england-nw-scotland-sw/config.json work/england-nw-scotland-sw 29"
-	User time (seconds): 6.58
+	User time (seconds): 8.74
 	System time (seconds): 0.14
-	Percent of CPU this job got: 115%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:05.84
+	Percent of CPU this job got: 105%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:08.43
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 257124
+	Maximum resident set size (kbytes): 257256
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 64062
-	Voluntary context switches: 96
-	Involuntary context switches: 132
+	Minor (reclaiming a frame) page faults: 64158
+	Voluntary context switches: 117
+	Involuntary context switches: 276
 	Swaps: 0
 	File system inputs: 3120
 	File system outputs: 1736
@@ -1481,36 +1481,36 @@ exit 0
   [   0.3 s] shoreline
   ferry Belfast - Cairnryan: motor vehicles, 12 boarding points
   ferry Larne - Cairnryan: not for motor vehicles
-  [   1.6 s] graph 41698 nodes, 83378 edges
-  [   2.0 s] 17 possible stops
-  [   2.2 s] route standard
+  [   1.4 s] graph 41698 nodes, 83378 edges
+  [   1.8 s] 17 possible stops
+  [   1.9 s] route standard
 standard                  9.2 km   0.1 h  coverage 500m 100%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [   3.6 s] route coastal_paved_land
+  [   4.1 s] route coastal_paved_land
 coastal_paved_land        9.2 km   0.1 h  coverage 500m 100%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [   3.9 s] route coastal_paved_ferry
+  [   4.3 s] route coastal_paved_ferry
 coastal_paved_ferry       9.2 km   0.1 h  coverage 500m 100%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
-  [   4.1 s] route coastal_gravel_land
+  [   4.4 s] route coastal_gravel_land
 coastal_gravel_land       9.2 km   0.1 h  coverage 500m 100%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [   4.3 s] route coastal_gravel_ferry
+  [   4.6 s] route coastal_gravel_ferry
 coastal_gravel_ferry      9.2 km   0.1 h  coverage 500m 100%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [   4.4 s] route exploration
+  [   4.8 s] route exploration
 exploration               9.2 km   0.1 h  coverage 500m 100%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
 ok: window 30
 	Command being timed: "python engine/build_region.py window regions/england-nw-scotland-sw/config.json work/england-nw-scotland-sw 30"
-	User time (seconds): 6.03
-	System time (seconds): 0.13
-	Percent of CPU this job got: 119%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:05.15
+	User time (seconds): 5.42
+	System time (seconds): 0.14
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:05.41
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 255944
+	Maximum resident set size (kbytes): 256164
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 60051
-	Voluntary context switches: 96
-	Involuntary context switches: 167
+	Minor (reclaiming a frame) page faults: 60054
+	Voluntary context switches: 114
+	Involuntary context switches: 223
 	Swaps: 0
 	File system inputs: 3120
 	File system outputs: 1456
@@ -1524,41 +1524,41 @@ exit 0
 == window 31: Cairnryan to Ballantrae
   [   0.0 s] loaded 6440 ways
   43 km² of estuaries and tidal water count as sea
-  [   0.3 s] shoreline
+  [   0.2 s] shoreline
   ferry Belfast - Cairnryan: motor vehicles, 12 boarding points
   ferry Larne - Cairnryan: not for motor vehicles
-  [   1.4 s] graph 48220 nodes, 96528 edges
-  [   1.8 s] 17 possible stops
-  [   2.0 s] route standard
+  [   1.3 s] graph 48220 nodes, 96528 edges
+  [   1.6 s] 17 possible stops
+  [   1.7 s] route standard
 standard                 18.5 km   0.2 h  coverage 500m 37%  1km 46%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [   3.6 s] route coastal_paved_land
+  [   3.4 s] route coastal_paved_land
 coastal_paved_land       19.5 km   0.3 h  coverage 500m 37%  1km 53%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [   4.0 s] route coastal_paved_ferry
+  [   3.7 s] route coastal_paved_ferry
 coastal_paved_ferry      19.5 km   0.3 h  coverage 500m 37%  1km 53%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
-  [   4.3 s] route coastal_gravel_land
+  [   4.0 s] route coastal_gravel_land
 coastal_gravel_land      19.5 km   0.3 h  coverage 500m 37%  1km 53%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [   4.7 s] route coastal_gravel_ferry
+  [   4.3 s] route coastal_gravel_ferry
 coastal_gravel_ferry     19.5 km   0.3 h  coverage 500m 37%  1km 53%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [   5.0 s] route exploration
+  [   4.5 s] route exploration
 exploration              20.3 km   1.0 h  coverage 500m 40%  1km 70%  unpaved 5.8 km  ferries 0  unverified 5.8 km
 ok: window 31
 	Command being timed: "python engine/build_region.py window regions/england-nw-scotland-sw/config.json work/england-nw-scotland-sw 31"
-	User time (seconds): 6.32
-	System time (seconds): 0.23
-	Percent of CPU this job got: 115%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:05.69
+	User time (seconds): 5.61
+	System time (seconds): 0.14
+	Percent of CPU this job got: 108%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:05.28
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 310308
+	Maximum resident set size (kbytes): 310036
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 90129
-	Voluntary context switches: 113
-	Involuntary context switches: 421
+	Minor (reclaiming a frame) page faults: 90106
+	Voluntary context switches: 73
+	Involuntary context switches: 241
 	Swaps: 0
-	File system inputs: 3120
+	File system inputs: 3328
 	File system outputs: 1856
 	Socket messages sent: 0
 	Socket messages received: 0
@@ -1570,39 +1570,39 @@ exit 0
 == window 32: Ballantrae to Girvan
   [   0.0 s] loaded 7746 ways
   44 km² of estuaries and tidal water count as sea
-  [   0.2 s] shoreline
+  [   0.4 s] shoreline
   ferry Belfast - Cairnryan: motor vehicles, 12 boarding points
   ferry Larne - Cairnryan: not for motor vehicles
-  [   1.4 s] graph 66387 nodes, 132681 edges
-  [   1.8 s] 19 possible stops
-  [   2.0 s] route standard
+  [   2.2 s] graph 66387 nodes, 132681 edges
+  [   2.8 s] 19 possible stops
+  [   3.1 s] route standard
 standard                 19.6 km   0.2 h  coverage 500m 95%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [   2.9 s] route coastal_paved_land
+  [   4.8 s] route coastal_paved_land
 coastal_paved_land       19.6 km   0.2 h  coverage 500m 95%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [   3.1 s] route coastal_paved_ferry
+  [   5.1 s] route coastal_paved_ferry
 coastal_paved_ferry      19.6 km   0.2 h  coverage 500m 95%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
-  [   3.3 s] route coastal_gravel_land
+  [   5.4 s] route coastal_gravel_land
 coastal_gravel_land      19.6 km   0.2 h  coverage 500m 95%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [   3.5 s] route coastal_gravel_ferry
+  [   5.8 s] route coastal_gravel_ferry
 coastal_gravel_ferry     19.6 km   0.2 h  coverage 500m 95%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [   3.7 s] route exploration
+  [   6.0 s] route exploration
 exploration              19.9 km   0.6 h  coverage 500m 95%  1km 100%  unpaved 3.9 km  ferries 0  unverified 3.9 km
 ok: window 32
 	Command being timed: "python engine/build_region.py window regions/england-nw-scotland-sw/config.json work/england-nw-scotland-sw 32"
-	User time (seconds): 4.91
-	System time (seconds): 0.18
-	Percent of CPU this job got: 117%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:04.34
+	User time (seconds): 7.63
+	System time (seconds): 0.23
+	Percent of CPU this job got: 113%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:06.91
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 325980
+	Maximum resident set size (kbytes): 327308
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 83360
-	Voluntary context switches: 98
-	Involuntary context switches: 260
+	Minor (reclaiming a frame) page faults: 83409
+	Voluntary context switches: 96
+	Involuntary context switches: 372
 	Swaps: 0
 	File system inputs: 3120
 	File system outputs: 1800
@@ -1616,39 +1616,39 @@ exit 0
 == window 33: Girvan to Turnberry
   [   0.0 s] loaded 6265 ways
   1 km² of estuaries and tidal water count as sea
-  [   0.1 s] shoreline
-  [   1.1 s] graph 53479 nodes, 107251 edges
-  [   1.4 s] 17 possible stops
-  [   1.6 s] route standard
+  [   0.2 s] shoreline
+  [   1.6 s] graph 53479 nodes, 107251 edges
+  [   2.1 s] 17 possible stops
+  [   2.3 s] route standard
 standard                  9.0 km   0.1 h  coverage 500m 88%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [   2.8 s] route coastal_paved_land
+  [   3.8 s] route coastal_paved_land
 coastal_paved_land        9.3 km   0.1 h  coverage 500m 100%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [   3.0 s] route coastal_paved_ferry
+  [   4.0 s] route coastal_paved_ferry
 coastal_paved_ferry       9.3 km   0.1 h  coverage 500m 100%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
-  [   3.2 s] route coastal_gravel_land
+  [   4.3 s] route coastal_gravel_land
 coastal_gravel_land       9.3 km   0.1 h  coverage 500m 100%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [   3.4 s] route coastal_gravel_ferry
+  [   4.6 s] route coastal_gravel_ferry
 coastal_gravel_ferry      9.3 km   0.1 h  coverage 500m 100%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [   3.5 s] route exploration
+  [   4.8 s] route exploration
 exploration              10.1 km   0.4 h  coverage 500m 100%  1km 100%  unpaved 2.1 km  ferries 0  unverified 2.1 km
 ok: window 33
 	Command being timed: "python engine/build_region.py window regions/england-nw-scotland-sw/config.json work/england-nw-scotland-sw 33"
-	User time (seconds): 4.44
-	System time (seconds): 0.12
-	Percent of CPU this job got: 111%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:04.11
+	User time (seconds): 6.25
+	System time (seconds): 0.22
+	Percent of CPU this job got: 113%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:05.68
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 284092
+	Maximum resident set size (kbytes): 284008
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 71810
-	Voluntary context switches: 81
-	Involuntary context switches: 297
+	Minor (reclaiming a frame) page faults: 71908
+	Voluntary context switches: 97
+	Involuntary context switches: 203
 	Swaps: 0
-	File system inputs: 3328
+	File system inputs: 3120
 	File system outputs: 1592
 	Socket messages sent: 0
 	Socket messages received: 0
@@ -1660,39 +1660,37 @@ exit 0
 == window 34: Turnberry to Ayr
   [   0.0 s] loaded 30544 ways
   1 km² of estuaries and tidal water count as sea
-  [   0.5 s] shoreline
-  ferry Ardrossan - Brodick: motor vehicles, 12 boarding points
-  ferry Troon - Brodick: motor vehicles, 12 boarding points
-  [   4.4 s] graph 143214 nodes, 282422 edges
-  [   7.2 s] 57 possible stops
-  [   8.0 s] route standard
+  [   0.8 s] shoreline
+  [   5.3 s] graph 143197 nodes, 282342 edges
+  [   8.0 s] 57 possible stops
+  [   9.1 s] route standard
 standard                 25.1 km   0.3 h  coverage 500m 0%  1km 7%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  10.7 s] route coastal_paved_land
+  [  12.4 s] route coastal_paved_land
 coastal_paved_land       28.1 km   0.4 h  coverage 500m 23%  1km 80%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  11.5 s] route coastal_paved_ferry
+  [  13.4 s] route coastal_paved_ferry
 coastal_paved_ferry      28.1 km   0.4 h  coverage 500m 23%  1km 80%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
-  [  12.3 s] route coastal_gravel_land
+  [  14.5 s] route coastal_gravel_land
 coastal_gravel_land      28.1 km   0.4 h  coverage 500m 23%  1km 80%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  13.1 s] route coastal_gravel_ferry
+  [  15.6 s] route coastal_gravel_ferry
 coastal_gravel_ferry     28.1 km   0.4 h  coverage 500m 23%  1km 80%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [  13.8 s] route exploration
+  [  16.5 s] route exploration
 exploration              28.7 km   1.0 h  coverage 500m 32%  1km 91%  unpaved 4.9 km  ferries 0  unverified 4.9 km
 ok: window 34
 	Command being timed: "python engine/build_region.py window regions/england-nw-scotland-sw/config.json work/england-nw-scotland-sw 34"
-	User time (seconds): 15.46
-	System time (seconds): 0.39
-	Percent of CPU this job got: 104%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:15.14
+	User time (seconds): 18.12
+	System time (seconds): 0.50
+	Percent of CPU this job got: 103%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:17.97
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 693364
+	Maximum resident set size (kbytes): 693360
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 194554
-	Voluntary context switches: 176
-	Involuntary context switches: 310
+	Minor (reclaiming a frame) page faults: 195262
+	Voluntary context switches: 125
+	Involuntary context switches: 389
 	Swaps: 0
 	File system inputs: 3120
 	File system outputs: 2152
@@ -1706,39 +1704,37 @@ exit 0
 == window 35: Ayr to Troon
   [   0.0 s] loaded 32577 ways
   1 km² of estuaries and tidal water count as sea
-  [   0.7 s] shoreline
-  ferry Ardrossan - Brodick: motor vehicles, 12 boarding points
-  ferry Troon - Brodick: motor vehicles, 12 boarding points
-  [   5.2 s] graph 141915 nodes, 279580 edges
-  [   8.0 s] 64 possible stops
-  [   8.9 s] route standard
+  [   0.4 s] shoreline
+  [   4.1 s] graph 141898 nodes, 279500 edges
+  [   6.7 s] 64 possible stops
+  [   7.4 s] route standard
 standard                 12.8 km   0.2 h  coverage 500m 38%  1km 92%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  12.5 s] route coastal_paved_land
+  [  10.4 s] route coastal_paved_land
 coastal_paved_land       13.9 km   0.2 h  coverage 500m 45%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  13.5 s] route coastal_paved_ferry
+  [  11.1 s] route coastal_paved_ferry
 coastal_paved_ferry      13.9 km   0.2 h  coverage 500m 45%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
-  [  14.5 s] route coastal_gravel_land
+  [  11.8 s] route coastal_gravel_land
 coastal_gravel_land      13.9 km   0.2 h  coverage 500m 45%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  15.5 s] route coastal_gravel_ferry
+  [  12.5 s] route coastal_gravel_ferry
 coastal_gravel_ferry     13.9 km   0.2 h  coverage 500m 45%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [  16.1 s] route exploration
+  [  13.1 s] route exploration
 exploration              13.9 km   0.2 h  coverage 500m 45%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
 ok: window 35
 	Command being timed: "python engine/build_region.py window regions/england-nw-scotland-sw/config.json work/england-nw-scotland-sw 35"
-	User time (seconds): 17.90
-	System time (seconds): 0.36
+	User time (seconds): 14.40
+	System time (seconds): 0.34
 	Percent of CPU this job got: 103%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:17.61
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:14.22
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 689640
+	Maximum resident set size (kbytes): 689364
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 189101
-	Voluntary context switches: 99
-	Involuntary context switches: 317
+	Minor (reclaiming a frame) page faults: 189029
+	Voluntary context switches: 112
+	Involuntary context switches: 381
 	Swaps: 0
 	File system inputs: 3120
 	File system outputs: 1904
@@ -1752,39 +1748,37 @@ exit 0
 == window 36: Troon to Irvine
   [   0.0 s] loaded 34626 ways
   1 km² of estuaries and tidal water count as sea
-  [   0.8 s] shoreline
-  ferry Ardrossan - Brodick: motor vehicles, 12 boarding points
-  ferry Troon - Brodick: motor vehicles, 12 boarding points
-  [   5.8 s] graph 143446 nodes, 282816 edges
-  [   8.7 s] 63 possible stops
-  [   9.6 s] route standard
+  [   0.7 s] shoreline
+  [   5.2 s] graph 143429 nodes, 282736 edges
+  [   8.3 s] 63 possible stops
+  [   9.2 s] route standard
 standard                 11.8 km   0.2 h  coverage 500m 31%  1km 47%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  13.0 s] route coastal_paved_land
+  [  12.2 s] route coastal_paved_land
 coastal_paved_land       13.8 km   0.3 h  coverage 500m 50%  1km 74%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  14.0 s] route coastal_paved_ferry
+  [  13.1 s] route coastal_paved_ferry
 coastal_paved_ferry      13.8 km   0.3 h  coverage 500m 50%  1km 74%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
-  [  14.9 s] route coastal_gravel_land
+  [  14.0 s] route coastal_gravel_land
 coastal_gravel_land      13.8 km   0.3 h  coverage 500m 50%  1km 74%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  15.9 s] route coastal_gravel_ferry
+  [  14.9 s] route coastal_gravel_ferry
 coastal_gravel_ferry     13.8 km   0.3 h  coverage 500m 50%  1km 74%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [  16.6 s] route exploration
+  [  15.7 s] route exploration
 exploration              13.8 km   0.3 h  coverage 500m 50%  1km 74%  unpaved 0.0 km  ferries 0  unverified 0.0 km
 ok: window 36
 	Command being timed: "python engine/build_region.py window regions/england-nw-scotland-sw/config.json work/england-nw-scotland-sw 36"
-	User time (seconds): 18.29
-	System time (seconds): 0.47
-	Percent of CPU this job got: 103%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:18.21
+	User time (seconds): 17.48
+	System time (seconds): 0.46
+	Percent of CPU this job got: 105%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:17.08
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 710356
+	Maximum resident set size (kbytes): 710520
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 195764
-	Voluntary context switches: 96
-	Involuntary context switches: 377
+	Minor (reclaiming a frame) page faults: 195315
+	Voluntary context switches: 182
+	Involuntary context switches: 306
 	Swaps: 0
 	File system inputs: 3120
 	File system outputs: 1880
@@ -1798,47 +1792,41 @@ exit 0
 == window 37: Irvine to Ardrossan
   [   0.0 s] loaded 35900 ways
   3 km² of estuaries and tidal water count as sea
-  [   1.1 s] shoreline
+  [   1.6 s] shoreline
   ferry Largs - Cumbrae Slip: motor vehicles, 24 boarding points
-  ferry Ardrossan - Brodick: motor vehicles, 12 boarding points
-  ferry Troon - Brodick: motor vehicles, 12 boarding points
-  [   4.5 s] graph 141117 nodes, 278376 edges
-  [   6.9 s] 57 possible stops
-  [   7.5 s] route standard
+  [   6.3 s] graph 141100 nodes, 278296 edges
+  [   9.5 s] 57 possible stops
+  [  10.5 s] route standard
 standard                 12.6 km   0.2 h  coverage 500m 9%  1km 24%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  10.9 s] route coastal_paved_land
+  [  15.0 s] route coastal_paved_land
 coastal_paved_land       12.6 km   0.2 h  coverage 500m 31%  1km 43%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  coastal_paved_ferry: took in a stretch by the sea near (55.63426139935157, -4.787599388808887) (+6.6 km, 4.5 km more by the sea)
-  coastal_paved_ferry: smoothed 1 short detours off the road
-  [  12.3 s] route coastal_paved_ferry
-coastal_paved_ferry      72.4 km   4.3 h  coverage 500m 26%  1km 42%  unpaved 0.0 km  ferries 1  unverified 0.0 km
-  [  13.8 s] route coastal_gravel_land
+  [  17.2 s] route coastal_paved_ferry
+coastal_paved_ferry      12.6 km   0.2 h  coverage 500m 31%  1km 43%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  19.3 s] route coastal_gravel_land
 coastal_gravel_land      12.6 km   0.2 h  coverage 500m 31%  1km 43%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  coastal_gravel_ferry: took in a stretch by the sea near (55.63426139935157, -4.787599388808887) (+6.6 km, 4.5 km more by the sea)
-  coastal_gravel_ferry: smoothed 1 short detours off the road
-  [  15.2 s] route coastal_gravel_ferry
-coastal_gravel_ferry     72.4 km   4.3 h  coverage 500m 26%  1km 42%  unpaved 0.0 km  ferries 1  unverified 0.0 km
-  [  16.4 s] route exploration
+  [  22.0 s] route coastal_gravel_ferry
+coastal_gravel_ferry     12.6 km   0.2 h  coverage 500m 31%  1km 43%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  23.3 s] route exploration
 exploration              14.7 km   0.3 h  coverage 500m 36%  1km 72%  unpaved 0.0 km  ferries 0  unverified 0.1 km
 ok: window 37
 	Command being timed: "python engine/build_region.py window regions/england-nw-scotland-sw/config.json work/england-nw-scotland-sw 37"
-	User time (seconds): 17.79
-	System time (seconds): 0.30
-	Percent of CPU this job got: 103%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:17.57
+	User time (seconds): 24.94
+	System time (seconds): 0.65
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:24.95
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 847076
+	Maximum resident set size (kbytes): 846372
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 235468
-	Voluntary context switches: 73
-	Involuntary context switches: 300
+	Minor (reclaiming a frame) page faults: 253755
+	Voluntary context switches: 170
+	Involuntary context switches: 347
 	Swaps: 0
-	File system inputs: 3328
-	File system outputs: 2488
+	File system inputs: 3120
+	File system outputs: 2024
 	Socket messages sent: 0
 	Socket messages received: 0
 	Signals delivered: 0
@@ -1849,52 +1837,50 @@ exit 0
 == window 38: Ardrossan to Largs
   [   0.0 s] loaded 29920 ways
   7 km² of estuaries and tidal water count as sea
-  [   2.4 s] shoreline
+  [   2.7 s] shoreline
   ferry Hunter's Quay - McInroy's Point: motor vehicles, 24 boarding points
   ferry Rothesay - Wemyss Bay: motor vehicles, 24 boarding points
   ferry Largs - Cumbrae Slip: motor vehicles, 24 boarding points
   ferry Gourock to Dunoon (Passenger Only): not for motor vehicles
   ferry Gourock to Kilcreggan (Passenger Only): not for motor vehicles
-  ferry Ardrossan - Brodick: motor vehicles, 12 boarding points
   ferry Hunter's Quay - McInroy's Point: motor vehicles, 24 boarding points
-  ferry Troon - Brodick: motor vehicles, 12 boarding points
-  [   6.4 s] graph 121779 nodes, 240151 edges
-  [   8.1 s] 52 possible stops
-  [   8.7 s] route standard
+  [   6.9 s] graph 121762 nodes, 240071 edges
+  [   8.8 s] 52 possible stops
+  [   9.5 s] route standard
 standard                 19.9 km   0.3 h  coverage 500m 48%  1km 68%  unpaved 0.0 km  ferries 0  unverified 0.0 km
   coastal_paved_land: smoothed 1 short detours off the road
-  [  14.7 s] route coastal_paved_land
+  [  16.4 s] route coastal_paved_land
 coastal_paved_land       19.9 km   0.3 h  coverage 500m 48%  1km 68%  unpaved 0.0 km  ferries 0  unverified 0.0 km
   coastal_paved_ferry: smoothed 1 short detours off the road
-  [  18.2 s] route coastal_paved_ferry
+  [  19.8 s] route coastal_paved_ferry
 coastal_paved_ferry      19.9 km   0.3 h  coverage 500m 48%  1km 68%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
   coastal_gravel_land: smoothed 1 short detours off the road
-  [  21.2 s] route coastal_gravel_land
+  [  23.1 s] route coastal_gravel_land
 coastal_gravel_land      19.9 km   0.3 h  coverage 500m 48%  1km 68%  unpaved 0.0 km  ferries 0  unverified 0.0 km
   coastal_gravel_ferry: smoothed 1 short detours off the road
-  [  24.8 s] route coastal_gravel_ferry
+  [  26.4 s] route coastal_gravel_ferry
 coastal_gravel_ferry     19.9 km   0.3 h  coverage 500m 48%  1km 68%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [  25.3 s] route exploration
+  [  27.1 s] route exploration
 exploration              20.9 km   0.3 h  coverage 500m 52%  1km 75%  unpaved 0.0 km  ferries 0  unverified 0.2 km
 ok: window 38
 	Command being timed: "python engine/build_region.py window regions/england-nw-scotland-sw/config.json work/england-nw-scotland-sw 38"
-	User time (seconds): 26.47
-	System time (seconds): 0.54
-	Percent of CPU this job got: 102%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:26.42
+	User time (seconds): 28.04
+	System time (seconds): 0.73
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:28.49
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 961616
+	Maximum resident set size (kbytes): 959648
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 364201
-	Voluntary context switches: 76
-	Involuntary context switches: 323
+	Minor (reclaiming a frame) page faults: 363107
+	Voluntary context switches: 249
+	Involuntary context switches: 316
 	Swaps: 0
-	File system inputs: 3328
-	File system outputs: 2168
+	File system inputs: 3120
+	File system outputs: 2176
 	Socket messages sent: 0
 	Socket messages received: 0
 	Signals delivered: 0
@@ -1905,44 +1891,43 @@ exit 0
 == window 39: Largs to Wemyss Bay
   [   0.0 s] loaded 22219 ways
   20 km² of estuaries and tidal water count as sea
-  [   2.7 s] shoreline
+  [   2.2 s] shoreline
   ferry Hunter's Quay - McInroy's Point: motor vehicles, 24 boarding points
   ferry Rothesay - Wemyss Bay: motor vehicles, 24 boarding points
   ferry Largs - Cumbrae Slip: motor vehicles, 24 boarding points
   ferry Gourock to Dunoon (Passenger Only): not for motor vehicles
   ferry Gourock to Kilcreggan (Passenger Only): not for motor vehicles
-  ferry Ardrossan - Brodick: motor vehicles, 12 boarding points
   ferry Hunter's Quay - McInroy's Point: motor vehicles, 24 boarding points
-  [   5.8 s] graph 96747 nodes, 191942 edges
-  [   7.2 s] 48 possible stops
-  [   7.6 s] route standard
+  [   5.1 s] graph 96739 nodes, 191904 edges
+  [   6.6 s] 48 possible stops
+  [   7.0 s] route standard
 standard                  9.9 km   0.2 h  coverage 500m 100%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  11.2 s] route coastal_paved_land
+  [  10.4 s] route coastal_paved_land
 coastal_paved_land       10.0 km   0.2 h  coverage 500m 93%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  11.6 s] route coastal_paved_ferry
+  [  10.8 s] route coastal_paved_ferry
 coastal_paved_ferry      10.0 km   0.2 h  coverage 500m 93%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
-  [  12.1 s] route coastal_gravel_land
+  [  11.2 s] route coastal_gravel_land
 coastal_gravel_land      10.0 km   0.2 h  coverage 500m 93%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  12.6 s] route coastal_gravel_ferry
+  [  11.6 s] route coastal_gravel_ferry
 coastal_gravel_ferry     10.0 km   0.2 h  coverage 500m 93%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [  13.0 s] route exploration
+  [  11.9 s] route exploration
 exploration              10.0 km   0.2 h  coverage 500m 93%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
 ok: window 39
 	Command being timed: "python engine/build_region.py window regions/england-nw-scotland-sw/config.json work/england-nw-scotland-sw 39"
-	User time (seconds): 13.69
-	System time (seconds): 0.35
+	User time (seconds): 12.64
+	System time (seconds): 0.24
 	Percent of CPU this job got: 100%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:13.95
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:12.85
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 528748
+	Maximum resident set size (kbytes): 529180
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 137969
-	Voluntary context switches: 138
-	Involuntary context switches: 347
+	Minor (reclaiming a frame) page faults: 138022
+	Voluntary context switches: 116
+	Involuntary context switches: 317
 	Swaps: 0
 	File system inputs: 3120
 	File system outputs: 1600
@@ -1956,7 +1941,7 @@ exit 0
 == window 40: Wemyss Bay to Gourock
   [   0.0 s] loaded 19964 ways
   20 km² of estuaries and tidal water count as sea
-  [   2.7 s] shoreline
+  [   1.7 s] shoreline
   ferry Hunter's Quay - McInroy's Point: motor vehicles, 24 boarding points
   ferry Rothesay - Wemyss Bay: motor vehicles, 24 boarding points
   ferry Largs - Cumbrae Slip: motor vehicles, 24 boarding points
@@ -1969,38 +1954,38 @@ exit 0
   ferry Luss - Inchcailloch: not for motor vehicles
   ferry Balloch - Luss: not for motor vehicles
   ferry Hunter's Quay - McInroy's Point: motor vehicles, 24 boarding points
-  [   5.6 s] graph 103931 nodes, 207534 edges
-  [   7.2 s] 53 possible stops
-  [   7.7 s] route standard
+  [   3.6 s] graph 103931 nodes, 207534 edges
+  [   4.7 s] 53 possible stops
+  [   5.0 s] route standard
 standard                 12.7 km   0.2 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  13.9 s] route coastal_paved_land
+  [   9.4 s] route coastal_paved_land
 coastal_paved_land       12.1 km   0.3 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  17.8 s] route coastal_paved_ferry
+  [  12.0 s] route coastal_paved_ferry
 coastal_paved_ferry      12.1 km   0.3 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
-  [  21.6 s] route coastal_gravel_land
+  [  14.7 s] route coastal_gravel_land
 coastal_gravel_land      12.1 km   0.3 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  25.6 s] route coastal_gravel_ferry
+  [  17.4 s] route coastal_gravel_ferry
 coastal_gravel_ferry     12.1 km   0.3 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [  26.1 s] route exploration
+  [  17.7 s] route exploration
 exploration              12.6 km   0.3 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.1 km
 ok: window 40
 	Command being timed: "python engine/build_region.py window regions/england-nw-scotland-sw/config.json work/england-nw-scotland-sw 40"
-	User time (seconds): 27.40
-	System time (seconds): 0.71
+	User time (seconds): 18.60
+	System time (seconds): 0.52
 	Percent of CPU this job got: 102%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:27.37
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:18.62
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 573488
+	Maximum resident set size (kbytes): 573428
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 307026
-	Voluntary context switches: 192
-	Involuntary context switches: 415
+	Minor (reclaiming a frame) page faults: 427581
+	Voluntary context switches: 287
+	Involuntary context switches: 247
 	Swaps: 0
-	File system inputs: 3120
+	File system inputs: 3328
 	File system outputs: 1776
 	Socket messages sent: 0
 	Socket messages received: 0
@@ -2012,7 +1997,7 @@ exit 0
 == window 41: Gourock to Greenock
   [   0.0 s] loaded 20362 ways
   20 km² of estuaries and tidal water count as sea
-  [   1.3 s] shoreline
+  [   0.9 s] shoreline
   ferry Hunter's Quay - McInroy's Point: motor vehicles, 24 boarding points
   ferry Rothesay - Wemyss Bay: motor vehicles, 12 boarding points
   ferry Largs - Cumbrae Slip: motor vehicles, 24 boarding points
@@ -2025,39 +2010,39 @@ exit 0
   ferry Luss - Inchcailloch: not for motor vehicles
   ferry Balloch - Luss: not for motor vehicles
   ferry Hunter's Quay - McInroy's Point: motor vehicles, 24 boarding points
-  [   3.7 s] graph 99290 nodes, 197354 edges
-  [   5.1 s] 50 possible stops
-  [   5.5 s] route standard
+  [   2.9 s] graph 99290 nodes, 197354 edges
+  [   4.1 s] 50 possible stops
+  [   4.4 s] route standard
 standard                  5.7 km   0.1 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  23.7 s] route coastal_paved_land
+  [  20.0 s] route coastal_paved_land
 coastal_paved_land        5.8 km   0.1 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  41.1 s] route coastal_paved_ferry
+  [  33.8 s] route coastal_paved_ferry
 coastal_paved_ferry       5.8 km   0.1 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
-  [  58.9 s] route coastal_gravel_land
+  [  48.2 s] route coastal_gravel_land
 coastal_gravel_land       5.8 km   0.1 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  76.5 s] route coastal_gravel_ferry
+  [  62.0 s] route coastal_gravel_ferry
 coastal_gravel_ferry      5.8 km   0.1 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [  77.0 s] route exploration
+  [  62.3 s] route exploration
 exploration               5.8 km   0.1 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
 ok: window 41
 	Command being timed: "python engine/build_region.py window regions/england-nw-scotland-sw/config.json work/england-nw-scotland-sw 41"
-	User time (seconds): 74.31
-	System time (seconds): 4.24
-	Percent of CPU this job got: 100%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:18.13
+	User time (seconds): 60.46
+	System time (seconds): 3.42
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:03.24
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 685792
+	Maximum resident set size (kbytes): 685540
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 2074128
-	Voluntary context switches: 1457
-	Involuntary context switches: 554
+	Minor (reclaiming a frame) page faults: 2188451
+	Voluntary context switches: 1343
+	Involuntary context switches: 656
 	Swaps: 0
 	File system inputs: 3120
-	File system outputs: 1704
+	File system outputs: 1696
 	Socket messages sent: 0
 	Socket messages received: 0
 	Signals delivered: 0
@@ -2068,7 +2053,7 @@ exit 0
 == window 42: Greenock to Dumbarton
   [   0.0 s] loaded 45989 ways
   23 km² of estuaries and tidal water count as sea
-  [   2.0 s] shoreline
+  [   1.3 s] shoreline
   ferry Hunter's Quay - McInroy's Point: motor vehicles, 24 boarding points
   ferry Rothesay - Wemyss Bay: motor vehicles, 12 boarding points
   ferry Largs - Cumbrae Slip: motor vehicles, 24 boarding points
@@ -2081,43 +2066,43 @@ exit 0
   ferry Luss - Inchcailloch: not for motor vehicles
   ferry Balloch - Luss: not for motor vehicles
   ferry Hunter's Quay - McInroy's Point: motor vehicles, 24 boarding points
-  [   7.4 s] graph 184732 nodes, 362164 edges
-  [  11.1 s] 77 possible stops
-  [  12.5 s] route standard
+  [   5.7 s] graph 184732 nodes, 362164 edges
+  [   9.2 s] 77 possible stops
+  [  10.3 s] route standard
 standard                 31.4 km   0.4 h  coverage 500m 84%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
   coastal_paved_land: smoothed 2 short detours off the road
-  [  17.2 s] route coastal_paved_land
+  [  13.8 s] route coastal_paved_land
 coastal_paved_land       31.3 km   0.5 h  coverage 500m 80%  1km 99%  unpaved 0.0 km  ferries 0  unverified 0.0 km
   coastal_paved_ferry: smoothed 2 short detours off the road
-  [  19.1 s] route coastal_paved_ferry
+  [  15.1 s] route coastal_paved_ferry
 coastal_paved_ferry      31.3 km   0.5 h  coverage 500m 80%  1km 99%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
   coastal_gravel_land: smoothed 2 short detours off the road
-  [  20.9 s] route coastal_gravel_land
+  [  16.5 s] route coastal_gravel_land
 coastal_gravel_land      31.3 km   0.5 h  coverage 500m 80%  1km 99%  unpaved 0.0 km  ferries 0  unverified 0.0 km
   coastal_gravel_ferry: smoothed 2 short detours off the road
-  [  23.0 s] route coastal_gravel_ferry
+  [  18.4 s] route coastal_gravel_ferry
 coastal_gravel_ferry     31.3 km   0.5 h  coverage 500m 80%  1km 99%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [  24.4 s] route exploration
+  [  19.6 s] route exploration
 exploration              31.7 km   0.5 h  coverage 500m 84%  1km 99%  unpaved 0.0 km  ferries 0  unverified 0.0 km
 ok: window 42
 	Command being timed: "python engine/build_region.py window regions/england-nw-scotland-sw/config.json work/england-nw-scotland-sw 42"
-	User time (seconds): 26.41
-	System time (seconds): 0.63
-	Percent of CPU this job got: 103%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:26.21
+	User time (seconds): 21.43
+	System time (seconds): 0.47
+	Percent of CPU this job got: 104%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:21.02
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 1024712
+	Maximum resident set size (kbytes): 1025408
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 292784
-	Voluntary context switches: 222
-	Involuntary context switches: 446
+	Minor (reclaiming a frame) page faults: 292901
+	Voluntary context switches: 171
+	Involuntary context switches: 346
 	Swaps: 0
 	File system inputs: 3120
-	File system outputs: 2864
+	File system outputs: 2856
 	Socket messages sent: 0
 	Socket messages received: 0
 	Signals delivered: 0
@@ -2235,11 +2220,9 @@ window 35: removed 1.0 km out and back at Ayr
 window 35: removed 1.0 km out and back at Ayr
 window 37: removed 1.7 km out and back at Irvine
 window 37: removed 2.0 km out and back at Irvine
-window 37: removed 3.4 km out and back at Irvine
 window 37: removed 2.0 km out and back at Irvine
-window 37: removed 3.4 km out and back at Irvine
-window 38: removed 2.6 km out and back at Ardrossan
-window 38: removed 2.6 km out and back at Ardrossan
+window 37: removed 2.0 km out and back at Irvine
+window 37: removed 2.0 km out and back at Irvine
 window 40: removed 0.1 km out and back at Wemyss Bay
 window 40: removed 0.1 km out and back at Wemyss Bay
 window 40: removed 0.1 km out and back at Wemyss Bay
@@ -2247,10 +2230,10 @@ window 40: removed 0.1 km out and back at Wemyss Bay
 window 40: removed 0.1 km out and back at Wemyss Bay
 standard                 918.1 km   13.8 h  1km 28%  ferries 0  stops 271
 coastal_paved_land      1079.0 km   19.4 h  1km 52%  ferries 0  stops 276
-coastal_paved_ferry     1138.8 km   23.5 h  1km 52%  ferries 1  stops 275
+coastal_paved_ferry     1079.0 km   19.4 h  1km 52%  ferries 0  stops 276  (same)
 coastal_gravel_land     1083.4 km   20.0 h  1km 52%  ferries 0  stops 276
-coastal_gravel_ferry    1143.2 km   24.1 h  1km 52%  ferries 1  stops 275
+coastal_gravel_ferry    1083.4 km   20.0 h  1km 52%  ferries 0  stops 276  (same)
 exploration             1091.9 km   28.2 h  1km 57%  ferries 0  stops -
 windows failed: []
-wrote outputs/england-nw-scotland-sw/map.html (5833 KB)
-wrote site/data/england-nw-scotland-sw.json (1475 KB)
+wrote outputs/england-nw-scotland-sw/map.html (5520 KB)
+wrote site/data/england-nw-scotland-sw.json (733 KB)
