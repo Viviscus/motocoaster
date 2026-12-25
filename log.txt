@@ -1,0 +1,99 @@
+== window 08: Olderdalen to Burfjord
+  [   0.0 s] loaded 10420 ways
+  20 km² of estuaries and tidal water count as sea
+  [   5.3 s] shoreline
+  ferry Lyngseidet - Olderdalen: motor vehicles, 24 boarding points
+  ferry Øksfjord - Tverrfjord: motor vehicles, 12 boarding points
+  ferry Sør-Tverrfjord - Bergsfjord - Tverrfjord - Øksfjord: motor vehicles, 24 boarding points
+  ferry LoppaXpressen: not for motor vehicles
+  ferry 122386716: not for motor vehicles
+  ferry Hurtigruten: not for motor vehicles
+  ferry 122388338: not for motor vehicles
+  ferry Havnnes - Rotsund: motor vehicles, 24 boarding points
+  ferry Rotsund - Uløybukt: motor vehicles, 24 boarding points
+  ferry Havnnes - Uløybukt: motor vehicles, 24 boarding points
+  ferry Nikkeby - Storstein: motor vehicles, 24 boarding points
+  ferry Storstein - Lauksundskaret: motor vehicles, 24 boarding points
+  ferry Hurtigruten: not for motor vehicles
+  ferry LoppaXpressen: not for motor vehicles
+  ferry Kystruten: not for motor vehicles
+  ferry Nikkeby - Lauksundskaret: motor vehicles, 24 boarding points
+  ferry 1093910066: not for motor vehicles
+  ferry 1093910067: not for motor vehicles
+  ferry 1093910068: not for motor vehicles
+  ferry 1093910069: not for motor vehicles
+  ferry 1093910070: not for motor vehicles
+  ferry 1093910071: not for motor vehicles
+  ferry 1093910072: not for motor vehicles
+  ferry 1093910075: not for motor vehicles
+  ferry 1093910076: not for motor vehicles
+  ferry 1093910077: not for motor vehicles
+  ferry 1093910078: not for motor vehicles
+  ferry 1093910079: not for motor vehicles
+  ferry 1093910080: not for motor vehicles
+  ferry 1093936907: not for motor vehicles
+  ferry 1093936909: not for motor vehicles
+  ferry 1093936910: not for motor vehicles
+  ferry 1093936912: not for motor vehicles
+  ferry 1093936913: not for motor vehicles
+  ferry 1093936914: not for motor vehicles
+  ferry 1093936915: not for motor vehicles
+  ferry 1093936916: not for motor vehicles
+  ferry 1093936917: not for motor vehicles
+  ferry 1093936918: not for motor vehicles
+  ferry 1093936919: not for motor vehicles
+  ferry 1093936922: not for motor vehicles
+  ferry 1093936923: not for motor vehicles
+  ferry 1093936924: not for motor vehicles
+  ferry 1093936925: not for motor vehicles
+  ferry 1093936926: not for motor vehicles
+  ferry 1093936927: not for motor vehicles
+  ferry 1093936928: not for motor vehicles
+  ferry 1093936930: not for motor vehicles
+  ferry 1093936931: not for motor vehicles
+  ferry 1093936932: not for motor vehicles
+  ferry Øksfjord - Tverrfjord: motor vehicles, 12 boarding points
+  ferry Sør-Tverrfjord - Bergsfjord: motor vehicles, 24 boarding points
+  [   7.9 s] graph 66736 nodes, 133880 edges
+  [   8.9 s] 28 possible stops
+  [  10.1 s] route standard
+standard                124.0 km   1.8 h  coverage 500m 32%  1km 36%  unpaved 2.2 km  ferries 0  unverified 0.0 km
+  coastal_paved_land: smoothed 1 short detours off the road
+  [  20.6 s] route coastal_paved_land
+coastal_paved_land      129.0 km   2.0 h  coverage 500m 34%  1km 39%  unpaved 2.2 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: smoothed 1 short detours off the road
+  [  29.5 s] route coastal_paved_ferry
+coastal_paved_ferry     129.0 km   2.0 h  coverage 500m 34%  1km 39%  unpaved 2.2 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: smoothed 2 short detours off the road
+  [  38.5 s] route coastal_gravel_land
+coastal_gravel_land     129.0 km   2.0 h  coverage 500m 34%  1km 39%  unpaved 2.2 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: smoothed 2 short detours off the road
+  [  47.4 s] route coastal_gravel_ferry
+coastal_gravel_ferry    129.0 km   2.0 h  coverage 500m 34%  1km 39%  unpaved 2.2 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  48.7 s] route exploration
+exploration             129.6 km   2.0 h  coverage 500m 34%  1km 39%  unpaved 2.4 km  ferries 0  unverified 0.1 km
+ok: window 08
+	Command being timed: "python engine/build_region.py window regions/norway-north/config.json work/norway-north 08"
+	User time (seconds): 50.56
+	System time (seconds): 0.49
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:50.13
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 798112
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 213111
+	Voluntary context switches: 113
+	Involuntary context switches: 496
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 5856
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
