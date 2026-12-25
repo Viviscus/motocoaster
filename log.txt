@@ -1,0 +1,51 @@
+== window 15: Boltenhagen to Wismar
+  [   0.0 s] loaded 28151 ways
+  112 km² of estuaries and tidal water count as sea
+  [   0.6 s] shoreline
+  ferry Travemünde (D) – Liepāja (LV): motor vehicles, 0 boarding points
+  ferry Kirchdorf-Wismar: not for motor vehicles
+  ferry Travemünde (D) – Trelleborg (SE): motor vehicles, 0 boarding points
+  ferry Travemünde – Rostock: motor vehicles, 0 boarding points
+  ferry Travemünde (D) – Helsinki (FIN): motor vehicles, 0 boarding points
+  ferry Travemünde (D) – Turku (FIN): not for motor vehicles
+  ferry Travemünde (D) – Malmö (SE): motor vehicles, 0 boarding points
+  ferry Travemünde (D) - Klaipėda (LT): motor vehicles, 0 boarding points
+  [   2.8 s] graph 87053 nodes, 173581 edges
+  [   4.2 s] 108 possible stops
+  [   4.8 s] route standard
+standard                 26.2 km   0.5 h  coverage 500m 19%  1km 29%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   7.2 s] route coastal_paved_land
+coastal_paved_land       28.4 km   0.7 h  coverage 500m 32%  1km 60%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   7.8 s] route coastal_paved_ferry
+coastal_paved_ferry      28.4 km   0.7 h  coverage 500m 32%  1km 60%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [   8.3 s] route coastal_gravel_land
+coastal_gravel_land      28.4 km   0.7 h  coverage 500m 32%  1km 60%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   9.1 s] route coastal_gravel_ferry
+coastal_gravel_ferry     28.4 km   0.7 h  coverage 500m 32%  1km 60%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [   9.6 s] route exploration
+exploration              31.6 km   1.0 h  coverage 500m 39%  1km 68%  unpaved 2.2 km  ferries 0  unverified 2.1 km
+ok: window 15
+	Command being timed: "python engine/build_region.py window regions/germany-baltic/config.json work/germany-baltic 15"
+	User time (seconds): 10.65
+	System time (seconds): 0.33
+	Percent of CPU this job got: 103%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:10.62
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 464804
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 124369
+	Voluntary context switches: 96
+	Involuntary context switches: 232
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2528
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
