@@ -43,7 +43,9 @@ SETTINGS = {
     "pull_candidates": 30,          # places tried per round
     "pull_max_per_window": 8,
     "ferry_max_km": 35,             # longer ferry routes are voyages along the coast, not crossings
-    "prune_inland_m": 4000,         # town streets, driveways and parking aisles further from the sea are left out
+    "prune_inland_m": 4000,
+    "big_graph_edges": 1500000,     # above this, also service roads, tracks and unclassified roads ...
+    "prune_inland_big_m": 6000,     # ... further inland than this are left out         # town streets, driveways and parking aisles further from the sea are left out
     "dewiggle_m": 2000,             # clean-up: a detour off a road and back onto it within this distance is ridden straight
     "town_detour_max_m": 10000,     # clean-up: a detour off a main road through town streets and back onto it ...
     "town_detour_share": 0.6,       # ... that is at least this share town streets ...
@@ -405,11 +407,16 @@ def build_graph(ways, barrier_nodes, proj, shore, ferry_ways=()):
                if n.get("tags", {}).get("barrier") in BARRIER_UNCLEAR and access_value(n["tags"]) not in ALLOWING}
     mids = shapely.points(np.array([e["mid"] for e in edges]))
     dists = nearest_distance(mids, shore)
+    big = len(edges) > SETTINGS["big_graph_edges"]
+    if big:
+        print(f"  large window ({len(edges)} road pieces): small roads more than {SETTINGS['prune_inland_big_m'] // 1000} km inland are left out", flush=True)
     for e, d in zip(edges, dists):
         if e["u"] in blocked or e["v"] in blocked:
             continue
         if d > SETTINGS["prune_inland_m"] and (e["cls"] in INLAND_PRUNE or (e.get("tags") or {}).get("service")):
             continue  # town streets, driveways and parking aisles far inland: never part of a coastal route
+        if big and d > SETTINGS["prune_inland_big_m"] and e["cls"] in {"service", "track", "unclassified"}:
+            continue  # very large windows (fjords): small roads well inland are left out too, to fit in memory
         if (e["u"] in unclear or e["v"] in unclear) and e["status"] == "public":
             e = dict(e, status="unverified", reason="gate or chain on this road")
         e["coast_d"] = float(d)
@@ -1063,6 +1070,11 @@ def main():
                 # this version takes the ferry here, and says so
                 print(f"  {variant}: no road round within reach: takes the ferry on this stretch", flush=True)
                 spec = dict(spec, ferry=True)
+                w0 = edge_cost(spec, set())
+            if not reachable(z) and "unverified" not in spec["allowed"]:
+                # the only road there is one the map does not confirm as open to traffic (Grense Jakobselv)
+                print(f"  {variant}: only unconfirmed roads lead on: uses them on this stretch", flush=True)
+                spec = dict(spec, allowed=spec["allowed"] | {"unverified"})
                 w0 = edge_cost(spec, set())
             for n, w in via_nodes:
                 if not reachable(n):
