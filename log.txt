@@ -1,0 +1,44 @@
+== window 66: L'Escala to Roses
+  [   0.0 s] loaded 41169 ways
+  133 km² of estuaries and tidal water count as sea
+  [  79.9 s] shoreline
+  ferry Alcúdia – Sete: motor vehicles, 0 boarding points
+  [  87.0 s] graph 248341 nodes, 485208 edges
+  [  89.7 s] 95 possible stops
+  [  90.8 s] route standard
+standard                 32.2 km   0.5 h  coverage 500m 12%  1km 18%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [ 100.5 s] route coastal_paved_land
+coastal_paved_land       33.9 km   0.7 h  coverage 500m 34%  1km 58%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [ 101.9 s] route coastal_paved_ferry
+coastal_paved_ferry      33.9 km   0.7 h  coverage 500m 34%  1km 58%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [ 103.3 s] route coastal_gravel_land
+coastal_gravel_land      33.8 km   0.8 h  coverage 500m 43%  1km 62%  unpaved 0.9 km  ferries 0  unverified 0.0 km
+  [ 104.7 s] route coastal_gravel_ferry
+coastal_gravel_ferry     33.8 km   0.8 h  coverage 500m 43%  1km 62%  unpaved 0.9 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [ 105.7 s] route exploration
+exploration              35.3 km   1.8 h  coverage 500m 44%  1km 69%  unpaved 11.1 km  ferries 0  unverified 10.4 km
+ok: window 66
+	Command being timed: "python engine/build_region.py window regions/spain-south/config.json work/spain-south 66"
+	User time (seconds): 107.75
+	System time (seconds): 0.99
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:47.88
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1169044
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 475883
+	Voluntary context switches: 321
+	Involuntary context switches: 829
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 3192
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
