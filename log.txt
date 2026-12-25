@@ -1,0 +1,98 @@
+== window 17: Zandvoort to IJmuiden
+  [   0.0 s] loaded 172651 ways
+  8 km² of estuaries and tidal water count as sea
+  [   0.5 s] shoreline
+  ferry Buitenhuizerpont: motor vehicles, 24 boarding points
+  ferry Rijnsaterwoude-Oude Wetering: motor vehicles, 24 boarding points
+  ferry DFDS: Newcastle-IJmuiden: not for motor vehicles
+  ferry Zwanburgerpolder-Tengnagel: not for motor vehicles
+  ferry Velserpont: motor vehicles, 23 boarding points
+  ferry Valkenburg - Rijnsburg: not for motor vehicles
+  ferry Aderpolder: not for motor vehicles
+  ferry De Zijlboot: not for motor vehicles
+  ferry Oud Ade - Kaag: not for motor vehicles
+  ferry 144824035: not for motor vehicles
+  ferry de Woude-Starnmeer: motor vehicles, 24 boarding points
+  ferry Voetveer Oostknollendam - Starnmeerdijk: not for motor vehicles
+  ferry Stroomboot: not for motor vehicles
+  ferry Spaarneveer: not for motor vehicles
+  ferry Pont Akersloot-Zuidschermer: motor vehicles, 24 boarding points
+  ferry Aderpolder: not for motor vehicles
+  ferry Watertaxi IJmuiden - Velsen Noord: not for motor vehicles
+  ferry Watertaxi IJmuiden - Velsen Noord: not for motor vehicles
+  ferry Newcastle - IJmuiden: motor vehicles, 12 boarding points
+  ferry Pontje Alkmaar: not for motor vehicles
+  ferry Woubrugge - Roelofarendsveen: motor vehicles, 24 boarding points
+  ferry trekvlot naar Eiland Patmos: not for motor vehicles
+  ferry Buurterpolder: not for motor vehicles
+  ferry Koudenhoorn-Zwanburgerpolder: not for motor vehicles
+  ferry Kaag - Buitenkaag: motor vehicles, 24 boarding points
+  ferry 375934254: not for motor vehicles
+  ferry 408050732: not for motor vehicles
+  ferry 411696513: not for motor vehicles
+  ferry 416793775: not for motor vehicles
+  ferry 431515764: not for motor vehicles
+  ferry Woubrugge - Roelofarendsveen: not for motor vehicles
+  ferry 457327515: not for motor vehicles
+  ferry 549600535: not for motor vehicles
+  ferry 587917134: not for motor vehicles
+  ferry 641008232: not for motor vehicles
+  ferry 641237013: not for motor vehicles
+  ferry 687974568: not for motor vehicles
+  ferry 823003809: not for motor vehicles
+  ferry 833149110: not for motor vehicles
+  ferry Spijkereiland: not for motor vehicles
+  ferry 896262568: not for motor vehicles
+  ferry Aalsmeer - Rijsenhout: not for motor vehicles
+  ferry 1001138303: not for motor vehicles
+  ferry 1001138304: not for motor vehicles
+  ferry 1001138305: not for motor vehicles
+  ferry Sweilandveer: not for motor vehicles
+  ferry 1048128835: not for motor vehicles
+  ferry 1168962335: not for motor vehicles
+  ferry Molletjesveer: not for motor vehicles
+  ferry 1195051568: not for motor vehicles
+  ferry 1291352274: not for motor vehicles
+  ferry pontje Meermond: not for motor vehicles
+  ferry 1429491978: not for motor vehicles
+  ferry Pontje Scheepswerf Klaas Hennepoel: not for motor vehicles
+  ferry Voetveer Woudhaven: not for motor vehicles
+  [   9.4 s] graph 284539 nodes, 522579 edges
+  [  17.1 s] 100 possible stops
+  [  18.9 s] route standard
+standard                 18.5 km   0.4 h  coverage 500m 0%  1km 5%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  27.4 s] route coastal_paved_land
+coastal_paved_land       19.4 km   0.4 h  coverage 500m 26%  1km 29%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  30.5 s] route coastal_paved_ferry
+coastal_paved_ferry      19.4 km   0.4 h  coverage 500m 26%  1km 29%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  33.8 s] route coastal_gravel_land
+coastal_gravel_land      19.4 km   0.4 h  coverage 500m 26%  1km 29%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  36.9 s] route coastal_gravel_ferry
+coastal_gravel_ferry     19.4 km   0.4 h  coverage 500m 26%  1km 29%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  38.3 s] route exploration
+exploration              19.4 km   0.4 h  coverage 500m 26%  1km 29%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 17
+	Command being timed: "python engine/build_region.py window regions/netherlands/config.json work/netherlands 17"
+	User time (seconds): 41.40
+	System time (seconds): 0.96
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:41.63
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1680124
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 562074
+	Voluntary context switches: 163
+	Involuntary context switches: 1575
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 3096
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
