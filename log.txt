@@ -1,0 +1,51 @@
+== window 01: A Guarda to Baiona
+  [   0.0 s] loaded 64498 ways
+  22 km² of estuaries and tidal water count as sea
+  4 km² of water behind road bridges does not count as sea
+  [   2.2 s] shoreline
+  ferry Vigo - Illas Cíes: not for motor vehicles
+  ferry Vigo - Cangas de Morrazo: not for motor vehicles
+  ferry Vigo - Moaña: not for motor vehicles
+  ferry Baiona - Illas Cíes: not for motor vehicles
+  ferry A Guarda - Caminha: not for motor vehicles
+  ferry Cangas de Morrazo - Illas Cíes: not for motor vehicles
+  ferry Santradán - San Simón: not for motor vehicles
+  [  15.1 s] graph 443983 nodes, 869102 edges
+  [  27.5 s] 256 possible stops
+  [  30.2 s] route standard
+standard                 30.4 km   0.4 h  coverage 500m 90%  1km 99%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  40.2 s] route coastal_paved_land
+coastal_paved_land       30.6 km   0.4 h  coverage 500m 90%  1km 99%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  42.7 s] route coastal_paved_ferry
+coastal_paved_ferry      30.6 km   0.4 h  coverage 500m 90%  1km 99%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  45.0 s] route coastal_gravel_land
+coastal_gravel_land      30.6 km   0.4 h  coverage 500m 90%  1km 99%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  47.5 s] route coastal_gravel_ferry
+coastal_gravel_ferry     30.6 km   0.4 h  coverage 500m 90%  1km 99%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  49.3 s] route exploration
+exploration              30.9 km   1.1 h  coverage 500m 91%  1km 99%  unpaved 6.0 km  ferries 0  unverified 6.0 km
+ok: window 01
+	Command being timed: "python engine/build_region.py window regions/spain-north/config.json work/spain-north 01"
+	User time (seconds): 51.59
+	System time (seconds): 1.72
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:52.63
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2866560
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 839964
+	Voluntary context switches: 310
+	Involuntary context switches: 535
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 3320
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
