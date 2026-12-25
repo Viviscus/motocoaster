@@ -1,0 +1,60 @@
+== window 00: Kintai to Dreverna
+  [   0.0 s] loaded 19899 ways
+  11 km² of estuaries and tidal water count as sea
+  [   0.6 s] shoreline
+  ferry Klaipėda – Smiltynė (Naujoji perkėla): motor vehicles, 24 boarding points
+  ferry Karlshamn (S) - Klaipėda (LT): motor vehicles, 1 boarding points
+  ferry Klaipėda – Smiltynė (Naujoji perkėla): motor vehicles, 24 boarding points
+  ferry Klaipėda – Smiltynė (Senoji perkėla): not for motor vehicles
+  ferry Klaipėda – Lietuvos jūrų muziejus: not for motor vehicles
+  ferry Minija-Uostadvaris-Nida (sezoninis): not for motor vehicles
+  ferry Minija-Uostadvaris-Nida (sezoninis): not for motor vehicles
+  ferry Klaipėda – Juodkrantė – Nida: not for motor vehicles
+  ferry Klaipėda – Jūrų muziejus – Smiltynė: not for motor vehicles
+  ferry Ventainė - Nida (sezoninis): not for motor vehicles
+  ferry Naujoji perkėla – Jachtklubas – Senoji perkėla: not for motor vehicles
+  ferry Dreverna - Juodkrantė: not for motor vehicles
+  ferry Klaipėda (LT) – Kiel (D): motor vehicles, 1 boarding points
+  ferry Nida - Šilutė (sezoninis): not for motor vehicles
+  ferry Fredericia (DK) - Klaipėda (LT): not for motor vehicles
+  ferry Karlshamn (S) - Klaipėda (LT): motor vehicles, 1 boarding points
+  ferry Travemünde (D) - Klaipėda (LT): motor vehicles, 1 boarding points
+  [   2.0 s] graph 52659 nodes, 105632 edges
+  [   3.0 s] 159 possible stops
+  [   3.2 s] route standard
+standard                 13.3 km   0.4 h  coverage 500m 14%  1km 66%  unpaved 8.1 km  ferries 0  unverified 0.0 km
+  [   4.5 s] route coastal_paved_land
+coastal_paved_land       23.7 km   0.4 h  coverage 500m 0%  1km 22%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   4.8 s] route coastal_paved_ferry
+coastal_paved_ferry      23.7 km   0.4 h  coverage 500m 0%  1km 22%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [   5.1 s] route coastal_gravel_land
+coastal_gravel_land      12.8 km   0.5 h  coverage 500m 22%  1km 68%  unpaved 10.6 km  ferries 0  unverified 0.0 km
+  [   5.4 s] route coastal_gravel_ferry
+coastal_gravel_ferry     12.8 km   0.5 h  coverage 500m 22%  1km 68%  unpaved 10.6 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [   5.6 s] route exploration
+exploration              13.3 km   0.5 h  coverage 500m 32%  1km 68%  unpaved 11.0 km  ferries 0  unverified 0.9 km
+ok: window 00
+	Command being timed: "python engine/build_region.py window regions/lithuania/config.json work/lithuania 00"
+	User time (seconds): 7.02
+	System time (seconds): 0.23
+	Percent of CPU this job got: 111%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:06.49
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 350236
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 88732
+	Voluntary context switches: 100
+	Involuntary context switches: 269
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 1688
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
