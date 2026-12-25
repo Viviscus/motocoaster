@@ -1,0 +1,236 @@
+== window 01: Knarvik to Førde
+  [   0.0 s] loaded 218797 ways
+  21 km² of estuaries and tidal water count as sea
+  414 km² of water behind road bridges does not count as sea
+  [ 142.0 s] shoreline
+  ferry Breistein–Valestrandsfossen: motor vehicles, 24 boarding points
+  ferry Lavik - Oppedal: motor vehicles, 24 boarding points
+  ferry Kvanndal - Utne: motor vehicles, 24 boarding points
+  ferry Fodnes - Mannheller: motor vehicles, 24 boarding points
+  ferry Anda - Lote: motor vehicles, 13 boarding points
+  ferry Hella - Vangsnes: motor vehicles, 24 boarding points
+  ferry Beffen: not for motor vehicles
+  ferry Vangsnes - Hella - Dragsvik: motor vehicles, 24 boarding points
+  ferry Rutledal - Rysjedalsvika: motor vehicles, 24 boarding points
+  ferry Leirvåg - Sløvåg: motor vehicles, 24 boarding points
+  ferry Solvorn - Ornes: motor vehicles, 24 boarding points
+  ferry Fure - Værlandet: not for motor vehicles
+  ferry Hufthammar - Krokeide: motor vehicles, 12 boarding points
+  ferry Jondal - Tørvikbygd: motor vehicles, 24 boarding points
+  ferry Hatvik - Venjaneset: motor vehicles, 24 boarding points
+  ferry Utne - Kinsarvik: motor vehicles, 24 boarding points
+  ferry Dragsvik - Hella: motor vehicles, 24 boarding points
+  ferry Masfjordnes - Duesund: motor vehicles, 24 boarding points
+  ferry Halhjem - Våge: motor vehicles, 12 boarding points
+  ferry Lerøy - Klokkarvik: not for motor vehicles
+  ferry Bjelkarøy - Hjellestad: not for motor vehicles
+  ferry Snarveien til Akvariet: not for motor vehicles
+  ferry Krakhella - Rutledal: motor vehicles, 24 boarding points
+  ferry 66684146: not for motor vehicles
+  ferry 69354347: not for motor vehicles
+  ferry Halnekongen: not for motor vehicles
+  ferry Balestrand - Fjærland: not for motor vehicles
+  ferry Bjelkarøy - Lerøy: not for motor vehicles
+  ferry Buena - Lysøen: not for motor vehicles
+  ferry Måren - Ortnevik: not for motor vehicles
+  ferry Nordeide - Måren: motor vehicles, 24 boarding points
+  ferry 136439310: not for motor vehicles
+  ferry Vetlesand - Sylvarnes: motor vehicles, 22 boarding points
+  ferry Mjømna - Nåra: not for motor vehicles
+  ferry Flesland–Os: not for motor vehicles
+  ferry Os–Malkenes: motor vehicles, 12 boarding points
+  ferry Nordeide - Høyanger: motor vehicles, 24 boarding points
+  ferry Fure - Askvoll: not for motor vehicles
+  ferry Askvoll - Gjervik: not for motor vehicles
+  ferry Askvoll - Værlandet: not for motor vehicles
+  ferry Gjervik - Fure: not for motor vehicles
+  ferry Halnekongen: not for motor vehicles
+  ferry 256994306: not for motor vehicles
+  ferry 319700346: not for motor vehicles
+  ferry Florø - Veiesund - Askrova - Stavang - Svanøy: not for motor vehicles
+  ferry Stavang - Svanøybukt: not for motor vehicles
+  ferry Veiesund - Askrova: not for motor vehicles
+  ferry Ålvora - Svanøybukt: not for motor vehicles
+  ferry 322793292: not for motor vehicles
+  ferry 322793293: not for motor vehicles
+  ferry 322793294: not for motor vehicles
+  ferry 322793295: not for motor vehicles
+  ferry 322793296: not for motor vehicles
+  ferry 322793297: not for motor vehicles
+  ferry 322793298: not for motor vehicles
+  ferry Askrova - Florø: not for motor vehicles
+  ferry Florø - Stavang: not for motor vehicles
+  ferry Florø - Stavang: not for motor vehicles
+  ferry Florø - Veiesund: not for motor vehicles
+  ferry Florø - Ålvora - Stavang: not for motor vehicles
+  ferry Florø - Ålvora: not for motor vehicles
+  ferry Svanøybukt - Askrova: not for motor vehicles
+  ferry Svanøybukt - Florø: not for motor vehicles
+  ferry Ålvora - Svanøybukt: not for motor vehicles
+  ferry Hufthammar - Flesland: not for motor vehicles
+  ferry Hufthammar - Sandtorv: not for motor vehicles
+  ferry Sandtorv - Storebø: not for motor vehicles
+  ferry 323047166: not for motor vehicles
+  ferry 323047168: not for motor vehicles
+  ferry 324362823: not for motor vehicles
+  ferry 324362824: not for motor vehicles
+  ferry 324362825: not for motor vehicles
+  ferry 324362827: not for motor vehicles
+  ferry 324362828: not for motor vehicles
+  ferry 324362830: not for motor vehicles
+  ferry 324362832: not for motor vehicles
+  ferry 324362834: not for motor vehicles
+  ferry Kjendal II: not for motor vehicles
+  ferry Mjånes - Hisarøy: not for motor vehicles
+  ferry 362012600: not for motor vehicles
+  ferry Bergen - Sogn - Flåm - Bergen: not for motor vehicles
+  ferry Bergen - Sogn - Flåm - Bergen: not for motor vehicles
+  ferry Bergen - Sogn - Flåm - Bergen: not for motor vehicles
+  ferry Bergen - Sogn - Flåm - Bergen: not for motor vehicles
+  ferry Bergen - Sogn - Flåm -B ergen: not for motor vehicles
+  ferry Bergen - Sogn - Flåm - Bergen: not for motor vehicles
+  ferry 367801833: not for motor vehicles
+  ferry 367801835: not for motor vehicles
+  ferry Florø - Rognaldsvåg - Kinn: not for motor vehicles
+  ferry Florø - Rognaldsvåg - Kinn: not for motor vehicles
+  ferry Florø - Rognaldsvåg - Kinn: not for motor vehicles
+  ferry Florø - Rognaldsvåg - Kinn: not for motor vehicles
+  ferry Florø - Rognaldsvåg - Kinn: not for motor vehicles
+  ferry Florø - Rognaldsvåg - Kinn: not for motor vehicles
+  ferry 367810246: not for motor vehicles
+  ferry 367810249: not for motor vehicles
+  ferry 367810251: not for motor vehicles
+  ferry 367810254: not for motor vehicles
+  ferry Fanøy - (Vevlingen) - (Nærøy) - Villevik: not for motor vehicles
+  ferry Florø - Barekstad: not for motor vehicles
+  ferry Florø - (Vevlingen) - Fanøy: not for motor vehicles
+  ferry 367869249: not for motor vehicles
+  ferry 367869250: not for motor vehicles
+  ferry 367869251: not for motor vehicles
+  ferry 367869252: not for motor vehicles
+  ferry 367869254: not for motor vehicles
+  ferry 367869271: not for motor vehicles
+  ferry 367869275: not for motor vehicles
+  ferry 367869276: not for motor vehicles
+  ferry 368694855: not for motor vehicles
+  ferry 368694856: not for motor vehicles
+  ferry 368694857: not for motor vehicles
+  ferry 368694858: not for motor vehicles
+  ferry 368694860: not for motor vehicles
+  ferry 368694861: not for motor vehicles
+  ferry 368694862: not for motor vehicles
+  ferry 368694863: not for motor vehicles
+  ferry 368694865: not for motor vehicles
+  ferry 368694868: not for motor vehicles
+  ferry 368694869: not for motor vehicles
+  ferry 368694870: not for motor vehicles
+  ferry 368694871: not for motor vehicles
+  ferry 368694872: not for motor vehicles
+  ferry Florø - Rognaldsvåg - Kinn: not for motor vehicles
+  ferry Florø - Rognaldsvåg - Kinn: not for motor vehicles
+  ferry Florø/Villevik - (Nærøy) - Barekstad: not for motor vehicles
+  ferry 422423967: not for motor vehicles
+  ferry Krakhella - Losna: not for motor vehicles
+  ferry Losna - Rutledal: not for motor vehicles
+  ferry 492386822: not for motor vehicles
+  ferry 492386824: not for motor vehicles
+  ferry 492386826: not for motor vehicles
+  ferry 492386827: not for motor vehicles
+  ferry 492386828: not for motor vehicles
+  ferry 492386829: not for motor vehicles
+  ferry 492386830: not for motor vehicles
+  ferry 492386831: not for motor vehicles
+  ferry 492386832: not for motor vehicles
+  ferry Nordeide - Måren - Ortnevik: not for motor vehicles
+  ferry 674477616: not for motor vehicles
+  ferry Bergen - Selje: not for motor vehicles
+  ferry 713292315: not for motor vehicles
+  ferry Snarveien til Akvariet: not for motor vehicles
+  ferry Snarveien til Akvariet: not for motor vehicles
+  ferry 720419772: not for motor vehicles
+  ferry 720419773: not for motor vehicles
+  ferry Snarveien til Akvariet: not for motor vehicles
+  ferry Snarveien til Akvariet: not for motor vehicles
+  ferry Snarveien til Akvariet: not for motor vehicles
+  ferry Snarveien til Akvariet: not for motor vehicles
+  ferry Beffen: not for motor vehicles
+  ferry Beffen: not for motor vehicles
+  ferry 724572539: not for motor vehicles
+  ferry Halhjem - Sandvikvåg: motor vehicles, 12 boarding points
+  ferry 984848069: not for motor vehicles
+  ferry Lavik - Oppedal: motor vehicles, 24 boarding points
+  ferry Frønningen - Kaupanger: not for motor vehicles
+  ferry Geithus - Otterskred: motor vehicles, 24 boarding points
+  ferry Vetlesand - Ortnevik: motor vehicles, 24 boarding points
+  ferry Vollevik - Sylvarnes: motor vehicles, 22 boarding points
+  ferry Vollevik - Finden: motor vehicles, 24 boarding points
+  ferry Finden - Findabotnen: motor vehicles, 24 boarding points
+  ferry Geithus - Findabotnen: motor vehicles, 24 boarding points
+  ferry Vik - Otterskred: motor vehicles, 24 boarding points
+  ferry 1207257304: not for motor vehicles
+  ferry 1207878775: not for motor vehicles
+  ferry 1207878778: not for motor vehicles
+  ferry 1207878779: not for motor vehicles
+  ferry 1207878780: not for motor vehicles
+  ferry 1207878781: not for motor vehicles
+  ferry 1207878782: not for motor vehicles
+  ferry Beffen Sandsvikruten: not for motor vehicles
+  ferry Beffen Sandsviksruten: not for motor vehicles
+  ferry Beffen Sandsviksruten: not for motor vehicles
+  ferry Beffen Sandsviksruten: not for motor vehicles
+  ferry 1311908383: not for motor vehicles
+  ferry 1311908384: not for motor vehicles
+  ferry 1311908385: not for motor vehicles
+  ferry 1311908386: not for motor vehicles
+  ferry 1311908387: not for motor vehicles
+  ferry 1311908388: not for motor vehicles
+  ferry Vangsnes - Hella - Dragsvik: motor vehicles, 24 boarding points
+  ferry Lokal båtrute Gulen: not for motor vehicles
+  ferry 1419969150: not for motor vehicles
+  ferry 1420121080: not for motor vehicles
+  ferry 1420121081: not for motor vehicles
+  ferry 1420121082: not for motor vehicles
+  ferry 1420121083: not for motor vehicles
+  ferry 1420123069: not for motor vehicles
+  large window (1567814 road pieces): small roads more than 6 km inland are left out
+  [ 173.9 s] graph 525401 nodes, 1033591 edges
+  [ 182.3 s] 234 possible stops
+  [ 203.1 s] route standard
+standard                455.7 km   6.4 h  coverage 500m 6%  1km 7%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_land: smoothed 2 short detours off the road
+  [ 370.9 s] route coastal_paved_land
+coastal_paved_land      499.0 km   7.5 h  coverage 500m 7%  1km 8%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [ 456.4 s] route coastal_paved_ferry
+coastal_paved_ferry     259.0 km   5.6 h  coverage 500m 7%  1km 10%  unpaved 0.0 km  ferries 2  unverified 0.0 km
+  coastal_gravel_land: smoothed 2 short detours off the road
+  [ 576.6 s] route coastal_gravel_land
+coastal_gravel_land     500.8 km   7.6 h  coverage 500m 7%  1km 8%  unpaved 1.4 km  ferries 0  unverified 0.0 km
+  [ 666.0 s] route coastal_gravel_ferry
+coastal_gravel_ferry    259.0 km   5.6 h  coverage 500m 7%  1km 10%  unpaved 0.0 km  ferries 2  unverified 0.0 km
+  [ 754.1 s] route exploration
+exploration             508.4 km   8.1 h  coverage 500m 7%  1km 8%  unpaved 10.7 km  ferries 0  unverified 2.7 km
+ok: window 01
+	Command being timed: "python engine/build_region.py window regions/norway-west-2/config.json work/norway-west-2 01"
+	User time (seconds): 572.14
+	System time (seconds): 43.84
+	Percent of CPU this job got: 78%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 13:07.19
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 15433336
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2022311
+	Minor (reclaiming a frame) page faults: 20607435
+	Voluntary context switches: 2123980
+	Involuntary context switches: 3028
+	Swaps: 0
+	File system inputs: 59867656
+	File system outputs: 25608
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
