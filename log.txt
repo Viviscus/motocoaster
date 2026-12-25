@@ -1,0 +1,47 @@
+== window 17: Söderhamn to Gävle
+  [   0.0 s] loaded 25118 ways
+  3 km² of estuaries and tidal water count as sea
+  [  24.4 s] shoreline
+  [  27.9 s] graph 129919 nodes, 258997 edges
+  [  29.8 s] 31 possible stops
+  [  31.1 s] route standard
+standard                 79.8 km   0.9 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_land: smoothed 1 short detours off the road
+  [  40.9 s] route coastal_paved_land
+coastal_paved_land       94.1 km   1.9 h  coverage 500m 5%  1km 11%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: smoothed 1 short detours off the road
+  [  46.6 s] route coastal_paved_ferry
+coastal_paved_ferry      94.1 km   1.9 h  coverage 500m 5%  1km 11%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: smoothed 1 short detours off the road
+  [  56.5 s] route coastal_gravel_land
+coastal_gravel_land     103.1 km   2.4 h  coverage 500m 6%  1km 13%  unpaved 18.9 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: smoothed 1 short detours off the road
+  [  66.3 s] route coastal_gravel_ferry
+coastal_gravel_ferry    103.1 km   2.4 h  coverage 500m 6%  1km 13%  unpaved 18.9 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  67.7 s] route exploration
+exploration             104.8 km   4.1 h  coverage 500m 8%  1km 18%  unpaved 38.2 km  ferries 0  unverified 16.9 km
+ok: window 17
+	Command being timed: "python engine/build_region.py window regions/sweden/config.json work/sweden 17"
+	User time (seconds): 69.56
+	System time (seconds): 0.43
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:09.40
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 934936
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 252593
+	Voluntary context switches: 242
+	Involuntary context switches: 774
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 4216
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
