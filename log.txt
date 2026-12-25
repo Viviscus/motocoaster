@@ -1,0 +1,43 @@
+== window 15: Policoro to Metaponto
+  [   0.0 s] loaded 15168 ways
+  8 km² of estuaries and tidal water count as sea
+  [   0.2 s] shoreline
+  [   4.2 s] graph 126412 nodes, 249531 edges
+  [   5.6 s] 26 possible stops
+  [   6.2 s] route standard
+standard                 23.2 km   0.3 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  11.9 s] route coastal_paved_land
+coastal_paved_land       38.2 km   0.7 h  coverage 500m 0%  1km 27%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  14.9 s] route coastal_paved_ferry
+coastal_paved_ferry      38.2 km   0.7 h  coverage 500m 0%  1km 27%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  17.9 s] route coastal_gravel_land
+coastal_gravel_land      38.2 km   0.7 h  coverage 500m 0%  1km 27%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  20.8 s] route coastal_gravel_ferry
+coastal_gravel_ferry     38.2 km   0.7 h  coverage 500m 0%  1km 27%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  21.7 s] route exploration
+exploration              38.3 km   0.9 h  coverage 500m 4%  1km 27%  unpaved 1.6 km  ferries 0  unverified 1.7 km
+ok: window 15
+	Command being timed: "python engine/build_region.py window regions/italy-east/config.json work/italy-east 15"
+	User time (seconds): 22.28
+	System time (seconds): 0.47
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:22.82
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 620304
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 273697
+	Voluntary context switches: 109
+	Involuntary context switches: 438
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 1984
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
