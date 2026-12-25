@@ -1,0 +1,74 @@
+== window 09: Salo to Turku
+  [   0.0 s] loaded 116337 ways
+  38 km² of estuaries and tidal water count as sea
+  [  39.5 s] shoreline
+  ferry Prostvik-Lillmälö: motor vehicles, 24 boarding points
+  ferry Våno: motor vehicles, 24 boarding points
+  ferry Föri: not for motor vehicles
+  ferry 57934864: not for motor vehicles
+  ferry Prostvik-Lillmälö: motor vehicles, 24 boarding points
+  ferry Haverö färja: motor vehicles, 24 boarding points
+  ferry 174307363: not for motor vehicles
+  ferry Turku - Vepsä: not for motor vehicles
+  ferry Kokkilan lossi: motor vehicles, 15 boarding points
+  ferry Kalasuntin köysilossi: not for motor vehicles
+  ferry Kalasuntin köysilossi: not for motor vehicles
+  ferry 593102975: not for motor vehicles
+  ferry 687420849: motor vehicles, 2 boarding points
+  ferry 693946870: not for motor vehicles
+  ferry 693946871: not for motor vehicles
+  ferry 694016948: not for motor vehicles
+  ferry 694016949: not for motor vehicles
+  ferry 697625089: not for motor vehicles
+  ferry 876613769: not for motor vehicles
+  ferry 876613771: not for motor vehicles
+  ferry Turku-Naantali: not for motor vehicles
+  ferry 913164608: not for motor vehicles
+  ferry 913164610: not for motor vehicles
+  ferry 918233214: not for motor vehicles
+  ferry 1025466364: not for motor vehicles
+  ferry Travemünde (D) – Turku (FIN): not for motor vehicles
+  ferry 1075501060: not for motor vehicles
+  ferry 1075501061: not for motor vehicles
+  ferry Turku-Seili: not for motor vehicles
+  ferry Turku–Kaarina: not for motor vehicles
+  ferry Pikkuföri: not for motor vehicles
+  [  51.9 s] graph 454060 nodes, 898474 edges
+  [  58.4 s] 108 possible stops
+  [  62.7 s] route standard
+standard                 59.0 km   0.6 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  76.0 s] route coastal_paved_land
+coastal_paved_land       55.4 km   1.0 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  80.1 s] route coastal_paved_ferry
+coastal_paved_ferry      55.4 km   1.0 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  90.0 s] route coastal_gravel_land
+coastal_gravel_land      57.8 km   1.2 h  coverage 500m 0%  1km 1%  unpaved 8.7 km  ferries 0  unverified 0.0 km
+  [ 100.6 s] route coastal_gravel_ferry
+coastal_gravel_ferry     57.8 km   1.2 h  coverage 500m 0%  1km 1%  unpaved 8.7 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [ 104.1 s] route exploration
+exploration              57.6 km   1.5 h  coverage 500m 0%  1km 1%  unpaved 12.2 km  ferries 0  unverified 2.1 km
+ok: window 09
+	Command being timed: "python engine/build_region.py window regions/finland/config.json work/finland 09"
+	User time (seconds): 106.97
+	System time (seconds): 1.48
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:47.71
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2216896
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 688221
+	Voluntary context switches: 663
+	Involuntary context switches: 866
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 3536
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
