@@ -1,0 +1,158 @@
+cut the region out of ireland-and-northern-ireland-latest.osm.pbf
+extreme points: 10601 coastline ways, 747325 road points within 1 km of the sea
+  Malin Head: Northernmost point of the island of Ireland you can ride to (55.381015, -7.373705)
+  Torr Head: North-easternmost point of the island of Ireland you can ride to (55.195296, -6.064991)
+  Burr Point: Easternmost point of the island of Ireland you can ride to (54.488763, -5.434637)
+  The Giant's Oven: South-easternmost point of the island of Ireland you can ride to (52.174587, -6.362076)
+  Mizen Head: Southernmost point of the island of Ireland you can ride to (51.451568, -9.810926)
+  Foilnamuck: South-westernmost point of the island of Ireland you can ride to (51.603229, -10.166799)
+  Gob an Bhranda: Westernmost point of the island of Ireland you can ride to (52.109414, -10.467023)
+  An Chorrchloch: North-westernmost point of the island of Ireland you can ride to (54.268332, -10.075124)
+cut windows 00, 01 (14 s)
+cut windows 02, 03 (27 s)
+cut windows 04, 05 (38 s)
+cut windows 06, 07 (49 s)
+cut windows 08, 09 (59 s)
+cut windows 10, 11 (71 s)
+cut windows 12, 13 (81 s)
+cut windows 14, 15 (93 s)
+cut windows 16, 17 (105 s)
+cut windows 18, 19 (116 s)
+cut windows 20, 21 (126 s)
+cut windows 22, 23 (137 s)
+cut windows 24, 25 (148 s)
+cut windows 26, 27 (158 s)
+cut windows 28, 29 (169 s)
+cut windows 30, 31 (180 s)
+cut windows 32, 33 (191 s)
+cut windows 34, 35 (203 s)
+cut windows 36, 37 (213 s)
+cut windows 38, 39 (224 s)
+cut windows 40, 41 (236 s)
+cut windows 42, 43 (247 s)
+cut windows 44, 45 (257 s)
+cut windows 46, 47 (268 s)
+cut windows 48, 49 (278 s)
+cut windows 50, 51 (289 s)
+cut windows 52, 53 (299 s)
+cut windows 54, 55 (309 s)
+cut windows 56, 57 (319 s)
+cut windows 58, 59 (331 s)
+cut windows 60, 61 (341 s)
+cut windows 62, 63 (351 s)
+cut windows 64, 65 (361 s)
+cut windows 66, 67 (372 s)
+cut windows 68, 69 (383 s)
+cut windows 70, 71 (394 s)
+cut windows 72, 73 (405 s)
+cut windows 74, 75 (416 s)
+cut windows 76, 77 (426 s)
+cut windows 78, 79 (437 s)
+cut windows 80, 81 (449 s)
+cut windows 82, 83 (461 s)
+cut windows 84, 85 (473 s)
+cut windows 86, 87 (484 s)
+cut windows 88, 89 (495 s)
+cut windows 90, 91 (507 s)
+cut windows 92, 93 (518 s)
+cut windows 94, 95 (530 s)
+cut windows 96, 97 (544 s)
+window 00 Dublin -> Dún Laoghaire: 192952 ways
+window 01 Dún Laoghaire -> Bray: 124306 ways
+window 02 Bray -> Greystones: 98968 ways
+window 03 Greystones -> Wicklow: 71967 ways
+window 04 Wicklow -> Arklow: 30255 ways
+window 05 Arklow -> Courtown: 24376 ways
+window 06 Courtown -> Wexford: 43278 ways
+window 07 Wexford -> Rosslare: 24176 ways
+window 08 Rosslare -> Kilmore Quay via The Giant's Oven: 22790 ways
+window 09 Kilmore Quay -> Fethard-on-Sea: 27401 ways
+window 10 Fethard-on-Sea -> Dunmore East: 37932 ways
+window 11 Dunmore East -> Tramore: 25643 ways
+window 12 Tramore -> Dungarvan: 39467 ways
+window 13 Dungarvan -> Ardmore: 15934 ways
+window 14 Ardmore -> Youghal: 14678 ways
+window 15 Youghal -> Cork: 110962 ways
+window 16 Cork -> Kinsale: 94185 ways
+window 17 Kinsale -> Clonakilty: 88012 ways
+window 18 Clonakilty -> Rosscarbery: 29715 ways
+window 19 Rosscarbery -> Skibbereen: 34049 ways
+window 20 Skibbereen -> Schull: 28105 ways
+window 21 Schull -> Bantry: 22334 ways
+window 22 Bantry -> Glengarriff: 23151 ways
+window 23 Glengarriff -> Castletownbere via Mizen Head, Foilnamuck: 30103 ways
+window 24 Castletownbere -> Kenmare: 29797 ways
+window 25 Kenmare -> Sneem: 20800 ways
+window 26 Sneem -> Waterville: 12823 ways
+window 27 Waterville -> Cahersiveen: 10546 ways
+window 28 Cahersiveen -> Glenbeigh: 18559 ways
+window 29 Glenbeigh -> Castlemaine: 23399 ways
+window 30 Castlemaine -> Dingle via Gob an Bhranda: 28315 ways
+window 31 Dingle -> Tralee: 29486 ways
+window 32 Tralee -> Ballyheigue: 19303 ways
+window 33 Ballyheigue -> Ballybunion: 19998 ways
+window 34 Ballybunion -> Tarbert: 17090 ways
+window 35 Tarbert -> Kilrush: 54815 ways
+window 36 Kilrush -> Kilkee: 11213 ways
+window 37 Kilkee -> Lahinch: 17550 ways
+window 38 Lahinch -> Doolin: 7126 ways
+window 39 Doolin -> Ballyvaughan: 32644 ways
+window 40 Ballyvaughan -> Kinvara: 32921 ways
+window 41 Kinvara -> Galway: 34087 ways
+window 42 Galway -> Spiddal: 30873 ways
+window 43 Spiddal -> Carraroe: 15427 ways
+window 44 Carraroe -> Roundstone: 12724 ways
+window 45 Roundstone -> Clifden: 7236 ways
+window 46 Clifden -> Letterfrack: 7719 ways
+window 47 Letterfrack -> Leenane: 11952 ways
+window 48 Leenane -> Louisburgh: 15445 ways
+window 49 Louisburgh -> Westport: 19126 ways
+window 50 Westport -> Newport: 13705 ways
+window 51 Newport -> Mulranny: 17760 ways
+window 52 Mulranny -> Bangor Erris: 14958 ways
+window 53 Bangor Erris -> Belmullet: 11121 ways
+window 54 Belmullet -> Ballycastle (Mayo) via An Chorrchloch: 12561 ways
+window 55 Ballycastle (Mayo) -> Killala: 8939 ways
+window 56 Killala -> Ballina: 11213 ways
+window 57 Ballina -> Enniscrone: 11344 ways
+window 58 Enniscrone -> Sligo: 24475 ways
+window 59 Sligo -> Bundoran: 25136 ways
+window 60 Bundoran -> Donegal: 14929 ways
+window 61 Donegal -> Killybegs: 12365 ways
+window 62 Killybegs -> Glencolumbkille: 8550 ways
+window 63 Glencolumbkille -> Ardara: 8298 ways
+window 64 Ardara -> Dungloe: 12157 ways
+window 65 Dungloe -> Bunbeg: 8446 ways
+window 66 Bunbeg -> Dunfanaghy: 11789 ways
+window 67 Dunfanaghy -> Letterkenny: 22496 ways
+window 68 Letterkenny -> Rathmullan: 30372 ways
+window 69 Rathmullan -> Buncrana: 25716 ways
+window 70 Buncrana -> Malin via Malin Head: 23885 ways
+window 71 Malin -> Moville: 21757 ways
+window 72 Moville -> Derry: 34158 ways
+window 73 Derry -> Limavady: 33970 ways
+window 74 Limavady -> Coleraine: 28943 ways
+window 75 Coleraine -> Portrush: 17728 ways
+window 76 Portrush -> Ballycastle: 20851 ways
+window 77 Ballycastle -> Cushendall via Torr Head: 12723 ways
+window 78 Cushendall -> Carnlough: 14352 ways
+window 79 Carnlough -> Larne: 35725 ways
+window 80 Larne -> Carrickfergus: 79654 ways
+window 81 Carrickfergus -> Belfast: 104376 ways
+window 82 Belfast -> Bangor: 107864 ways
+window 83 Bangor -> Donaghadee: 40047 ways
+window 84 Donaghadee -> Portaferry via Burr Point: 32001 ways
+window 85 Portaferry -> Strangford: 58810 ways
+window 86 Strangford -> Ardglass: 20073 ways
+window 87 Ardglass -> Newcastle: 35491 ways
+window 88 Newcastle -> Kilkeel: 33715 ways
+window 89 Kilkeel -> Warrenpoint: 47172 ways
+window 90 Warrenpoint -> Newry: 47673 ways
+window 91 Newry -> Carlingford: 53360 ways
+window 92 Carlingford -> Dundalk: 46364 ways
+window 93 Dundalk -> Drogheda: 69030 ways
+window 94 Drogheda -> Balbriggan: 69949 ways
+window 95 Balbriggan -> Skerries: 57040 ways
+window 96 Skerries -> Malahide: 127764 ways
+window 97 Malahide -> Dublin: 196754 ways
+exit 0
