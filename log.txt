@@ -1,0 +1,46 @@
+== window 07: Carrapateira to Odeceixe
+  [   0.0 s] loaded 41887 ways
+  19 km² of estuaries and tidal water count as sea
+  [   2.3 s] shoreline
+  ferry Pedestrian boat crossing: not for motor vehicles
+  ferry 765942796: not for motor vehicles
+  ferry 1382006821: not for motor vehicles
+  [  12.4 s] graph 343187 nodes, 681625 edges
+  [  14.8 s] 53 possible stops
+  [  15.7 s] route standard
+standard                 35.4 km   0.5 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  27.3 s] route coastal_paved_land
+coastal_paved_land       37.0 km   0.6 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  30.5 s] route coastal_paved_ferry
+coastal_paved_ferry      37.0 km   0.6 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  35.4 s] route coastal_gravel_land
+coastal_gravel_land      41.7 km   0.8 h  coverage 500m 0%  1km 2%  unpaved 4.4 km  ferries 0  unverified 0.0 km
+  [  39.8 s] route coastal_gravel_ferry
+coastal_gravel_ferry     41.7 km   0.8 h  coverage 500m 0%  1km 2%  unpaved 4.4 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  41.3 s] route exploration
+exploration              54.4 km   3.4 h  coverage 500m 16%  1km 38%  unpaved 27.8 km  ferries 0  unverified 24.2 km
+ok: window 07
+	Command being timed: "python engine/build_region.py window regions/portugal/config.json work/portugal 07"
+	User time (seconds): 43.16
+	System time (seconds): 0.74
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:42.99
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1447356
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 474748
+	Voluntary context switches: 155
+	Involuntary context switches: 487
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2592
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
