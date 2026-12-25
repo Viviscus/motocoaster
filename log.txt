@@ -1,0 +1,65 @@
+== window 00: Copenhagen to Køge
+  [   0.0 s] loaded 244763 ways
+  349 km² of estuaries and tidal water count as sea
+  14 km² of water behind road bridges does not count as sea
+  [   4.8 s] shoreline
+  ferry Opera vandbus: not for motor vehicles
+  ferry Havnebussen: not for motor vehicles
+  ferry Havnebussen: not for motor vehicles
+  ferry Nyhavn - Flakfortet: not for motor vehicles
+  ferry Køge - Rønne: motor vehicles, 12 boarding points
+  ferry Trækfærge på Kornerup Å: not for motor vehicles
+  ferry København (DK) - Hven (SE): not for motor vehicles
+  ferry Lyngby - Bagsværd: not for motor vehicles
+  ferry Lyngby - Frederiksdal: not for motor vehicles
+  ferry Østskov - Eskilsø: not for motor vehicles
+  ferry Nyhavn - Middelgrundsfortet: not for motor vehicles
+  ferry København (DK) – Oslo (N): not for motor vehicles
+  ferry Kastrup Strandpark (Barakkebroen): not for motor vehicles
+  ferry Havnebussen: not for motor vehicles
+  ferry Trækflode: not for motor vehicles
+  ferry 1069084090: not for motor vehicles
+  ferry Świnoujście (PL) - Malmö (SE): motor vehicles, 0 boarding points
+  ferry Travemünde (D) – Malmö (SE): motor vehicles, 0 boarding points
+  ferry Fredericia (DK) - Klaipėda (LT): not for motor vehicles
+  ferry 1315522428: not for motor vehicles
+  ferry Havnebussen: not for motor vehicles
+  [  18.3 s] graph 395137 nodes, 757853 edges
+  [  28.4 s] 144 possible stops
+  [  32.9 s] route standard
+standard                 42.7 km   0.5 h  coverage 500m 0%  1km 1%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  62.9 s] route coastal_paved_land
+coastal_paved_land       47.0 km   0.9 h  coverage 500m 24%  1km 42%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  82.9 s] route coastal_paved_ferry
+coastal_paved_ferry      47.0 km   0.9 h  coverage 500m 24%  1km 42%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [ 103.7 s] route coastal_gravel_land
+coastal_gravel_land      47.0 km   0.9 h  coverage 500m 24%  1km 42%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [ 123.6 s] route coastal_gravel_ferry
+coastal_gravel_ferry     47.0 km   0.9 h  coverage 500m 24%  1km 42%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [ 128.2 s] route exploration
+exploration              47.0 km   0.9 h  coverage 500m 24%  1km 42%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 00
+	Command being timed: "python engine/build_region.py window regions/zealand/config.json work/zealand 00"
+	User time (seconds): 131.51
+	System time (seconds): 2.02
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:12.95
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2654888
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 961767
+	Voluntary context switches: 599
+	Involuntary context switches: 1568
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 3840
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
