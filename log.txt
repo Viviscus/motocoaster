@@ -1,0 +1,66 @@
+== window 39: Plymouth to Looe
+  [   0.0 s] loaded 60523 ways
+  19 km² of estuaries and tidal water count as sea
+  [  12.1 s] shoreline
+  ferry Torpoint Ferry: motor vehicles, 24 boarding points
+  ferry Cremyll Ferry: not for motor vehicles
+  ferry Noss Mayo, Newton Ferrers and Wembury Ferry (Seasonal): not for motor vehicles
+  ferry 30620876: not for motor vehicles
+  ferry Torpoint Ferry: motor vehicles, 24 boarding points
+  ferry Torpoint Ferry: motor vehicles, 24 boarding points
+  ferry Fowey - Mevagissey Ferry: not for motor vehicles
+  ferry Mount Batten Ferry: not for motor vehicles
+  ferry Plymouth (UK) – Roscoff (F): motor vehicles, 12 boarding points
+  ferry Cawsand Ferry: not for motor vehicles
+  ferry Bodinnick Ferry: motor vehicles, 24 boarding points
+  ferry 427980097: not for motor vehicles
+  ferry Looe Ferry: not for motor vehicles
+  ferry Plymouth (UK) - Santander (E): motor vehicles, 12 boarding points
+  ferry The Barbican & Royal William Yard: not for motor vehicles
+  ferry Royal William Yard & Mount Edgcumbe Ferry: not for motor vehicles
+  ferry Noss Mayo, Newton Ferrers and Wembury Ferry (Seasonal): not for motor vehicles
+  ferry Noss Mayo, Newton Ferrers and Wembury Ferry (Seasonal): not for motor vehicles
+  ferry Saltash & Royal William Yard Ferry: not for motor vehicles
+  [  17.3 s] graph 215104 nodes, 425531 edges
+  [  21.8 s] 116 possible stops
+  [  24.1 s] route standard
+standard                 35.6 km   0.5 h  coverage 500m 2%  1km 6%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_land: took in a stretch by the sea near (50.40040919447776, -4.2344587903551325) (+2.5 km, 1.6 km more by the sea)
+  [ 607.0 s] route coastal_paved_land
+coastal_paved_land       46.0 km   1.0 h  coverage 500m 17%  1km 37%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: took in a stretch by the sea near (50.36446139444972, -4.235821290372385) (+7.0 km, 5.2 km more by the sea)
+  [ 637.8 s] route coastal_paved_ferry
+coastal_paved_ferry      37.0 km   1.3 h  coverage 500m 26%  1km 50%  unpaved 0.0 km  ferries 1  unverified 0.0 km
+  coastal_gravel_land: took in a stretch by the sea near (50.40040919447776, -4.2344587903551325) (+2.5 km, 1.6 km more by the sea)
+  [1222.4 s] route coastal_gravel_land
+coastal_gravel_land      46.0 km   1.0 h  coverage 500m 17%  1km 37%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: took in a stretch by the sea near (50.36446139444972, -4.235821290372385) (+7.0 km, 5.2 km more by the sea)
+  [1253.9 s] route coastal_gravel_ferry
+coastal_gravel_ferry     37.0 km   1.3 h  coverage 500m 26%  1km 50%  unpaved 0.0 km  ferries 1  unverified 0.0 km
+  [1256.4 s] route exploration
+exploration              43.5 km   0.9 h  coverage 500m 16%  1km 30%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 39
+	Command being timed: "python engine/build_region.py window regions/england-south/config.json work/england-south 39"
+	User time (seconds): 1254.54
+	System time (seconds): 3.74
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 20:58.30
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1804324
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 2784159
+	Voluntary context switches: 1280
+	Involuntary context switches: 7647
+	Swaps: 0
+	File system inputs: 3328
+	File system outputs: 5344
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
