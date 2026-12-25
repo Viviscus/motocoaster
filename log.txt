@@ -1,0 +1,109 @@
+== window 04: Porvoo to Helsinki
+  [   0.0 s] loaded 334724 ways
+  70 km² of estuaries and tidal water count as sea
+  [ 103.8 s] shoreline
+  ferry Otaniemi-Haukilahti: not for motor vehicles
+  ferry Haukilahti-Nokkala: not for motor vehicles
+  ferry Nokkala-Iso Vasikkasaari: not for motor vehicles
+  ferry Gåsgrund-Rövaren: not for motor vehicles
+  ferry Gåsgrund-Otaniemi: not for motor vehicles
+  ferry Kauppatori-Korkeasaari: not for motor vehicles
+  ferry 37597228: not for motor vehicles
+  ferry Vuosaari - Kaunissaari: not for motor vehicles
+  ferry Harakan lautta: not for motor vehicles
+  ferry Vartiosaari - Kivisaari: not for motor vehicles
+  ferry Laajasalo - Vartiosaari: not for motor vehicles
+  ferry Iiluoto - Leikosaari: not for motor vehicles
+  ferry Merisatama - Pihlajasaari: not for motor vehicles
+  ferry Mustasaaren lautta: not for motor vehicles
+  ferry Ravintola Saariston lautta: not for motor vehicles
+  ferry Ravintola NJK:n lautta: not for motor vehicles
+  ferry Tallinn (Muuga) - Helsinki (Vuosaari): motor vehicles, 11 boarding points
+  ferry Kauppatori-Suomenlinna: motor vehicles, 24 boarding points
+  ferry Kauppatori-Söderskär: not for motor vehicles
+  ferry Helsinki (FIN) – Tallinn (EST): motor vehicles, 12 boarding points
+  ferry Helsinki (FIN) – Tallinn (EST): motor vehicles, 12 boarding points
+  ferry Ruoholahti - Pihlajasaari: not for motor vehicles
+  ferry Helsinki (FIN) – Tallinn (EST): motor vehicles, 12 boarding points
+  ferry Harakan lautta: not for motor vehicles
+  ferry Ravintola Saaren lautta: not for motor vehicles
+  ferry Katajanokka-Suomenlinna huoltolautta: motor vehicles, 24 boarding points
+  ferry 273633132: not for motor vehicles
+  ferry Vallisaari-Kauppatori: not for motor vehicles
+  ferry 693999229: not for motor vehicles
+  ferry Leikosaari - Vuosaari: not for motor vehicles
+  ferry Satamasaari - Iiluoto: not for motor vehicles
+  ferry Kivisaari - Satamasaari: not for motor vehicles
+  ferry Herttoniemi - Laajasalo: not for motor vehicles
+  ferry Travemünde (D) – Helsinki (FIN): motor vehicles, 12 boarding points
+  ferry Suomenoja - Iso Vasikkasaari: not for motor vehicles
+  ferry Stora Herrö - Suomenoja: not for motor vehicles
+  ferry Uunisaari-Liuskasaari: not for motor vehicles
+  ferry Merisatama-Liuskaluoto: not for motor vehicles
+  ferry Liuskasaari-Liuskaluoto: not for motor vehicles
+  ferry Tykistölahti-Kuninkaanportti: motor vehicles, 24 boarding points
+  ferry Lonna-Tykistölahti: motor vehicles, 13 boarding points
+  ferry Kalasatama–Herttoniemi: not for motor vehicles
+  ferry Torpedolahti-Tykistölahti: not for motor vehicles
+  ferry Haukilahti-Iso Vasikkasaari: not for motor vehicles
+  ferry Suinonsalmi-Gåsgrund: not for motor vehicles
+  ferry Meritullintori–Kruunuvuorenranta: not for motor vehicles
+  ferry Kauppatori-Vallisaari: not for motor vehicles
+  ferry Luotsipiha-Torpedolahti: not for motor vehicles
+  ferry Helsinki–Porvoo: not for motor vehicles
+  ferry Kuninkaanportti-Lonna: not for motor vehicles
+  ferry Kauppatori-Lonna: not for motor vehicles
+  ferry Lonna-Haukilahti: not for motor vehicles
+  ferry Kruunuvuorenranta-Vallisaari: not for motor vehicles
+  ferry Kalasatama–Kruunuvuorenranta: not for motor vehicles
+  ferry Merisatama-Uunisaari: not for motor vehicles
+  ferry Meritullintori-Katajanokanluoto: not for motor vehicles
+  ferry Tallinn (EST) - Helsinki (FIN): motor vehicles, 12 boarding points
+  ferry Tallinn (Muuga) - Helsinki (Vuosaari): motor vehicles, 11 boarding points
+  [ 116.6 s] graph 514970 nodes, 977738 edges
+  [ 126.8 s] 96 possible stops
+  [ 130.6 s] route standard
+standard                 51.8 km   0.6 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_land: took in a stretch by the sea near (60.2111517, 25.1727494) (+5.3 km, 3.3 km more by the sea)
+  coastal_paved_land: smoothed 1 short detours off the road
+  [ 157.4 s] route coastal_paved_land
+coastal_paved_land       71.6 km   1.5 h  coverage 500m 0%  1km 2%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: took in a stretch by the sea near (60.2111517, 25.1727494) (+5.3 km, 3.3 km more by the sea)
+  coastal_paved_ferry: smoothed 1 short detours off the road
+  [ 179.3 s] route coastal_paved_ferry
+coastal_paved_ferry      71.6 km   1.5 h  coverage 500m 0%  1km 2%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: took in a stretch by the sea near (60.2111517, 25.1727494) (+5.3 km, 3.3 km more by the sea)
+  coastal_gravel_land: smoothed 1 short detours off the road
+  [ 210.4 s] route coastal_gravel_land
+coastal_gravel_land      72.2 km   1.7 h  coverage 500m 0%  1km 2%  unpaved 6.7 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: took in a stretch by the sea near (60.2111517, 25.1727494) (+5.3 km, 3.3 km more by the sea)
+  coastal_gravel_ferry: smoothed 1 short detours off the road
+  [ 241.3 s] route coastal_gravel_ferry
+coastal_gravel_ferry     72.2 km   1.7 h  coverage 500m 0%  1km 2%  unpaved 6.7 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [ 245.5 s] route exploration
+exploration              74.3 km   2.4 h  coverage 500m 1%  1km 5%  unpaved 11.2 km  ferries 0  unverified 8.3 km
+ok: window 04
+	Command being timed: "python engine/build_region.py window regions/finland/config.json work/finland 04"
+	User time (seconds): 251.43
+	System time (seconds): 1.54
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 4:12.49
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 3891452
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 1154968
+	Voluntary context switches: 525
+	Involuntary context switches: 1405
+	Swaps: 0
+	File system inputs: 3328
+	File system outputs: 7352
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
