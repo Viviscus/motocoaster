@@ -1,0 +1,10 @@
+cut the region out of norway-latest.osm.pbf
+cut windows 00, 01 (8 s)
+cut windows 02, 03 (15 s)
+cut windows 04 (19 s)
+window 00 Namsos -> Brønnøysund: 55317 ways
+window 01 Brønnøysund -> Sandnessjøen: 45871 ways
+window 02 Sandnessjøen -> Nesna: 41710 ways
+window 03 Nesna -> Ørnes: 63486 ways
+window 04 Ørnes -> Bodø: 25161 ways
+exit 0
