@@ -294,5 +294,8 @@
    "area": "Firth of Clyde"
   }
  ],
- "cache_from": "england-west-wales"
+ "cache_from": [
+  "england-west-wales",
+  "scotland-highlands"
+ ]
 }
