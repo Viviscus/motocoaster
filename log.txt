@@ -1,0 +1,82 @@
+== window 23: Harlingen to Holwerd
+  [   0.0 s] loaded 103152 ways
+  650 km² of estuaries and tidal water count as sea
+  [   4.1 s] shoreline
+  ferry Warten–Alde Feanen: not for motor vehicles
+  ferry Holwert - Ameland: motor vehicles, 24 boarding points
+  ferry Pont Langweer: motor vehicles, 20 boarding points
+  ferry 25061129: motor vehicles, 24 boarding points
+  ferry Akkrum - Nije Schouw: not for motor vehicles
+  ferry Gaastmeer - Nijhuizum: not for motor vehicles
+  ferry Pont Jeltsje: not for motor vehicles
+  ferry Broek - Blokslootpolder: not for motor vehicles
+  ferry De Wynser Oerset: not for motor vehicles
+  ferry De Snoekcbears: not for motor vehicles
+  ferry Grietman Eco (Hooidammen): not for motor vehicles
+  ferry Zonnepont Schalkediep: not for motor vehicles
+  ferry Harlingen - Terschelling: motor vehicles, 13 boarding points
+  ferry Veerpont Goingarijp Jachthaven: not for motor vehicles
+  ferry 72734503: not for motor vehicles
+  ferry 96590690: not for motor vehicles
+  ferry Eernewoude - It Wiid: not for motor vehicles
+  ferry Goengahuizen: not for motor vehicles
+  ferry Yn 'e Lijte - De Burd: motor vehicles, 24 boarding points
+  ferry Fietspont Keimpetille: not for motor vehicles
+  ferry 203160295: not for motor vehicles
+  ferry 349545283: not for motor vehicles
+  ferry 349545284: not for motor vehicles
+  ferry Hellingshaven - Yn'e Lijte: not for motor vehicles
+  ferry Trekpont Sippen-finnen: not for motor vehicles
+  ferry 398384602: not for motor vehicles
+  ferry 413441848: not for motor vehicles
+  ferry 413441849: not for motor vehicles
+  ferry Terhernster Veer: not for motor vehicles
+  ferry Noordersingel-Prinsentuin: not for motor vehicles
+  ferry Zonnepont Jonge Seun: not for motor vehicles
+  ferry Zonnepont Jonge Seun: not for motor vehicles
+  ferry Zonnepont Jonge Seun: not for motor vehicles
+  ferry 816139684: not for motor vehicles
+  ferry Harlingen - Vlieland: not for motor vehicles
+  ferry 1063357513: not for motor vehicles
+  ferry 1216401080: not for motor vehicles
+  ferry Harlingen - Terschelling snelboot: not for motor vehicles
+  ferry 1410410784: not for motor vehicles
+  [  13.7 s] graph 277747 nodes, 536617 edges
+  [  20.6 s] 275 possible stops
+  [  24.1 s] route standard
+standard                 48.4 km   0.6 h  coverage 500m 0%  1km 2%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  33.7 s] route coastal_paved_land
+coastal_paved_land       48.7 km   1.1 h  coverage 500m 29%  1km 50%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  36.0 s] route coastal_paved_ferry
+coastal_paved_ferry      48.7 km   1.1 h  coverage 500m 29%  1km 50%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  38.2 s] route coastal_gravel_land
+coastal_gravel_land      48.7 km   1.1 h  coverage 500m 29%  1km 50%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  40.5 s] route coastal_gravel_ferry
+coastal_gravel_ferry     48.7 km   1.1 h  coverage 500m 29%  1km 50%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  42.1 s] route exploration
+exploration              48.7 km   1.2 h  coverage 500m 29%  1km 50%  unpaved 0.2 km  ferries 0  unverified 0.2 km
+ok: window 23
+	Command being timed: "python engine/build_region.py window regions/netherlands/config.json work/netherlands 23"
+	User time (seconds): 44.83
+	System time (seconds): 0.90
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:45.12
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1742432
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 557369
+	Voluntary context switches: 158
+	Involuntary context switches: 618
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 3488
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
