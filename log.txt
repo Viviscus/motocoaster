@@ -1,0 +1,68 @@
+== window 39: Sarzeau to Vannes
+  [   0.0 s] loaded 47901 ways
+  90 km² of estuaries and tidal water count as sea
+  [   7.1 s] shoreline
+  ferry Port Blanc - Île aux Moines: not for motor vehicles
+  ferry Larmor-Baden - Gavrinis: not for motor vehicles
+  ferry Gavrinis - Larmor-Baden: not for motor vehicles
+  ferry Île-aux-Moines - Locmariaquer: not for motor vehicles
+  ferry Vannes - Barrarac'h: not for motor vehicles
+  ferry Barrarac'h - Arz: not for motor vehicles
+  ferry Le Petit Passeur: not for motor vehicles
+  ferry Port Navalo - Île aux Moines: not for motor vehicles
+  ferry Quiberon/Houat-Hoëdic: motor vehicles, 12 boarding points
+  ferry Tour de l'Île d'Arz: not for motor vehicles
+  ferry Quiberon/Houat-Hoëdic: not for motor vehicles
+  ferry 175157294: not for motor vehicles
+  ferry La Turballe - Le Palais (Belle-Île-en-Mer): not for motor vehicles
+  ferry Locmariaquer - Port Navalo: not for motor vehicles
+  ferry Hœdic - Houat: not for motor vehicles
+  ferry La Turballe - Hœdic: not for motor vehicles
+  ferry Port Navalo - Hœdic: not for motor vehicles
+  ferry Port Navalo - Le Palais (Belle-Île-en-Mer): not for motor vehicles
+  ferry Le Passeur du Lenn: not for motor vehicles
+  ferry Kerners - Île Aux Moines: not for motor vehicles
+  ferry Barrarach' - Conleau: not for motor vehicles
+  ferry Conleau - Arz (Hiver seulement): not for motor vehicles
+  ferry Port Navalo - Gavrinis: not for motor vehicles
+  ferry Port Navalo - Kerners: not for motor vehicles
+  ferry La Turballe - Le Palais (Belle-Île-en-Mer): not for motor vehicles
+  [  11.1 s] graph 187186 nodes, 356800 edges
+  [  15.2 s] 179 possible stops
+  [  17.0 s] route standard
+standard                 22.3 km   0.4 h  coverage 500m 8%  1km 16%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [ 109.5 s] route coastal_paved_land
+coastal_paved_land       23.2 km   0.5 h  coverage 500m 12%  1km 33%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [ 199.7 s] route coastal_paved_ferry
+coastal_paved_ferry      23.2 km   0.5 h  coverage 500m 12%  1km 33%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [ 289.2 s] route coastal_gravel_land
+coastal_gravel_land      23.2 km   0.5 h  coverage 500m 12%  1km 33%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [ 379.2 s] route coastal_gravel_ferry
+coastal_gravel_ferry     23.2 km   0.5 h  coverage 500m 12%  1km 33%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [ 380.7 s] route exploration
+exploration              23.2 km   0.5 h  coverage 500m 12%  1km 33%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 39
+	Command being timed: "python engine/build_region.py window regions/france-atlantic/config.json work/france-atlantic 39"
+	User time (seconds): 382.45
+	System time (seconds): 0.80
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 6:22.36
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1638764
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 502936
+	Voluntary context switches: 167
+	Involuntary context switches: 3579
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 3032
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
