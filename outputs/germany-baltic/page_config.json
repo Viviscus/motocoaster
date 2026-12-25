@@ -1,0 +1,25 @@
+{
+ "id": "germany-baltic",
+ "name": "Germany Baltic coast: Kollund to Świnoujście",
+ "start": {
+  "name": "Kollund",
+  "lat": 54.835,
+  "lon": 9.465,
+  "area": "Flensburg Fjord",
+  "margin_deg": 0.2
+ },
+ "end": {
+  "name": "Świnoujście",
+  "lat": 53.91,
+  "lon": 14.25,
+  "area": "Usedom",
+  "margin_deg": 0.2
+ },
+ "projected_crs": "EPSG:25833",
+ "bbox": {
+  "south": 53.49,
+  "north": 55.235,
+  "west": 8.835,
+  "east": 14.85
+ }
+}

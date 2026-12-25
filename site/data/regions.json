@@ -54,6 +54,15 @@
   "island": false
  },
  {
+  "id": "germany-baltic",
+  "name": "Germany Baltic coast",
+  "file": "germany-baltic.json",
+  "km": 790,
+  "stops": 315,
+  "updated": "2026-12-25",
+  "island": false
+ },
+ {
   "id": "germany-north-sea",
   "name": "Germany North Sea coast",
   "file": "germany-north-sea.json",

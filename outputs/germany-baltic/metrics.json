@@ -1,0 +1,358 @@
+{
+ "standard": {
+  "variant": "standard",
+  "length_km": 697.9,
+  "riding_time_h": 11.39,
+  "average_speed_kmh": 61.3,
+  "shoreline_coverage": {
+   "within_500m": 0.059,
+   "within_1km": 0.145,
+   "shore_points": 7607
+  },
+  "km_unpaved": 0.9,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 697.5,
+   "confirmed": 0.4
+  },
+  "stops": 299
+ },
+ "coastal_paved_land": {
+  "variant": "coastal_paved_land",
+  "length_km": 817.6,
+  "riding_time_h": 17.35,
+  "average_speed_kmh": 47.1,
+  "shoreline_coverage": {
+   "within_500m": 0.208,
+   "within_1km": 0.418,
+   "shore_points": 7607
+  },
+  "km_unpaved": 0.9,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 815.6,
+   "confirmed": 2.1
+  },
+  "stops": 315
+ },
+ "coastal_paved_ferry": {
+  "variant": "coastal_paved_ferry",
+  "length_km": 777.6,
+  "riding_time_h": 17.67,
+  "average_speed_kmh": 44.0,
+  "shoreline_coverage": {
+   "within_500m": 0.216,
+   "within_1km": 0.427,
+   "shore_points": 7607
+  },
+  "km_unpaved": 0.9,
+  "ferry_crossings": 2,
+  "km_by_access_status": {
+   "public": 775.6,
+   "confirmed": 2.1
+  },
+  "stops": 305
+ },
+ "coastal_gravel_land": {
+  "variant": "coastal_gravel_land",
+  "length_km": 813.5,
+  "riding_time_h": 17.41,
+  "average_speed_kmh": 46.7,
+  "shoreline_coverage": {
+   "within_500m": 0.209,
+   "within_1km": 0.418,
+   "shore_points": 7607
+  },
+  "km_unpaved": 4.4,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 810.3,
+   "confirmed": 3.3
+  },
+  "stops": 315,
+  "inland_stretches": [
+   {
+    "km": 50.4,
+    "max_distance_m": 11363,
+    "roads": [
+     "Travemünde to Boltenhagen",
+     "Am Katzbach",
+     "B 104",
+     "B 105",
+     "B 75"
+    ]
+   },
+   {
+    "km": 27.8,
+    "max_distance_m": 5457,
+    "roads": [
+     "Warnemünde to Graal-Müritz",
+     "Am Heidenholt",
+     "Am Seehafen",
+     "B 103",
+     "B 105"
+    ]
+   },
+   {
+    "km": 27.4,
+    "max_distance_m": 3420,
+    "roads": [
+     "Barth to Stralsund",
+     "Am Park",
+     "Bergstraße",
+     "Bisdorfer Weg",
+     "Dorfplatz"
+    ]
+   },
+   {
+    "km": 26.2,
+    "max_distance_m": 6716,
+    "roads": [
+     "Heiligenhafen to Grömitz",
+     "Alte Schulstraße",
+     "B 501",
+     "Bergmühle",
+     "Eichthaler Weg"
+    ]
+   },
+   {
+    "km": 17.9,
+    "max_distance_m": 6701,
+    "roads": [
+     "Kappeln to Damp",
+     "Arnisser Straße",
+     "B 203",
+     "Drasberger Weg",
+     "Feldstraße"
+    ]
+   },
+   {
+    "km": 16.6,
+    "max_distance_m": 2782,
+    "roads": [
+     "Damp to Eckernförde",
+     "L 26",
+     "Prinzenstraße",
+     "Schwastrum Mühle",
+     "Waabser Chaussee"
+    ]
+   },
+   {
+    "km": 15.8,
+    "max_distance_m": 3101,
+    "roads": [
+     "Stralsund to Greifswald",
+     "An der Feuerwehr",
+     "Brandshäger Straße",
+     "Dorfallee",
+     "Dorfstraße"
+    ]
+   },
+   {
+    "km": 12.4,
+    "max_distance_m": 8349,
+    "roads": [
+     "Graal-Müritz to Ahrenshoop",
+     "Eulenweg",
+     "L 21",
+     "L 22",
+     "Zur Eselswiese"
+    ]
+   },
+   {
+    "km": 12.4,
+    "max_distance_m": 2287,
+    "roads": [
+     "Greifswald to Wolgast",
+     "Gahlkower Straße",
+     "Gahlkower Weg",
+     "Hafenstraße",
+     "K 21"
+    ]
+   },
+   {
+    "km": 12.3,
+    "max_distance_m": 5157,
+    "roads": [
+     "Hohwacht to Heiligenhafen",
+     "Am Schuppenberg",
+     "Burgtorstraße",
+     "K 41",
+     "K 48"
+    ]
+   },
+   {
+    "km": 11.9,
+    "max_distance_m": 21639,
+    "roads": [
+     "Gelting to Kappeln",
+     "B 199",
+     "B 203",
+     "Feldstraße",
+     "Georg-Asmussen-Weg"
+    ]
+   },
+   {
+    "km": 10.4,
+    "max_distance_m": 8362,
+    "roads": [
+     "Zinnowitz to Heringsdorf",
+     "B 111",
+     "Delbrückstraße",
+     "Friedenstraße",
+     "Hafenstraße"
+    ]
+   },
+   {
+    "km": 9.9,
+    "max_distance_m": 8830,
+    "roads": [
+     "Greifswald to Wolgast",
+     "Bahnhofstraße",
+     "Feldstraße",
+     "Kosegartenweg",
+     "L 262"
+    ]
+   },
+   {
+    "km": 9.7,
+    "max_distance_m": 3435,
+    "roads": [
+     "Laboe to Hohwacht",
+     "B 502",
+     "K 15",
+     "K 44"
+    ]
+   },
+   {
+    "km": 9.2,
+    "max_distance_m": 2661,
+    "roads": [
+     "Stralsund to Greifswald",
+     "B 105",
+     "Hof Levin",
+     "K 1",
+     "K 2"
+    ]
+   },
+   {
+    "km": 8.6,
+    "max_distance_m": 3661,
+    "roads": [
+     "Heiligenhafen to Grömitz",
+     "B 501",
+     "K 51",
+     "Langenredder"
+    ]
+   },
+   {
+    "km": 8.5,
+    "max_distance_m": 2455,
+    "roads": [
+     "Wismar to Rerik",
+     "L 12"
+    ]
+   },
+   {
+    "km": 8.4,
+    "max_distance_m": 1976,
+    "roads": [
+     "Laboe to Hohwacht",
+     "K 50",
+     "L 165",
+     "Ostseering"
+    ]
+   },
+   {
+    "km": 7.9,
+    "max_distance_m": 4088,
+    "roads": [
+     "Prerow to Zingst",
+     "L 21",
+     "Mühlenstraße",
+     "Strandstraße",
+     "Wiecker Weg"
+    ]
+   },
+   {
+    "km": 7.6,
+    "max_distance_m": 2020,
+    "roads": [
+     "Laboe to Hohwacht",
+     "Ecksoll",
+     "K 26",
+     "K 35"
+    ]
+   }
+  ]
+ },
+ "coastal_gravel_ferry": {
+  "variant": "coastal_gravel_ferry",
+  "length_km": 773.5,
+  "riding_time_h": 17.73,
+  "average_speed_kmh": 43.6,
+  "shoreline_coverage": {
+   "within_500m": 0.216,
+   "within_1km": 0.427,
+   "shore_points": 7607
+  },
+  "km_unpaved": 4.4,
+  "ferry_crossings": 2,
+  "km_by_access_status": {
+   "public": 770.3,
+   "confirmed": 3.3
+  },
+  "stops": 305
+ },
+ "exploration": {
+  "variant": "exploration",
+  "length_km": 852.6,
+  "riding_time_h": 26.85,
+  "average_speed_kmh": 31.8,
+  "shoreline_coverage": {
+   "within_500m": 0.28,
+   "within_1km": 0.497,
+   "shore_points": 7607
+  },
+  "km_unpaved": 84.4,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 758.4,
+   "unverified": 85.2,
+   "confirmed": 9.2
+  }
+ },
+ "settings": {
+  "shore_sample_spacing_m": 100
+ },
+ "windows": {
+  "total": 31,
+  "computed": 31,
+  "failed": []
+ },
+ "benchmark": {
+  "id": "germany-baltic",
+  "name": "Germany Baltic coast: Kollund to Świnoujście",
+  "start": {
+   "name": "Kollund",
+   "lat": 54.835,
+   "lon": 9.465,
+   "area": "Flensburg Fjord",
+   "margin_deg": 0.2
+  },
+  "end": {
+   "name": "Świnoujście",
+   "lat": 53.91,
+   "lon": 14.25,
+   "area": "Usedom",
+   "margin_deg": 0.2
+  },
+  "projected_crs": "EPSG:25833",
+  "bbox": {
+   "south": 53.49,
+   "north": 55.235,
+   "west": 8.835,
+   "east": 14.85
+  }
+ }
+}
