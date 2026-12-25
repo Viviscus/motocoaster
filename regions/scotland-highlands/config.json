@@ -11,7 +11,7 @@
   "western",
   "northern"
  ],
- "notes": "Great Britain's coast, fourth stretch: from the Clyde round the sea lochs of Argyll, through Lochaber and Ardnamurchan (Great Britain's westernmost point), up Wester Ross and Sutherland and along the north coast to John o' Groats (Dunnet Head, the northernmost point, on the way). Long dead-end peninsulas such as Kintyre and the road to Mallaig are left out, as everywhere. Cape Wrath has no public road from the mainland, so north-west is not marked. Windows are clipped at 58.70° N, so that the Orkney islands south of Scapa Flow do not count as the mainland coast. The window from Salen reaches out to Ardnamurchan Point through window_include, so the extreme-point finder sees it (otherwise a point on Skye, beyond the Skye bridge, was taken as the westernmost).",
+ "notes": "Great Britain's coast, fourth stretch: from the Clyde round the sea lochs of Argyll, through Lochaber and Ardnamurchan (Great Britain's westernmost point), up Wester Ross and Sutherland and along the north coast to John o' Groats (Dunnet Head, the northernmost point, on the way). Long dead-end peninsulas such as Kintyre and the road to Mallaig are left out, as everywhere. Cape Wrath has no public road from the mainland, so north-west is not marked. Windows are clipped at 58.70° N, so that the Orkney islands south of Scapa Flow do not count as the mainland coast. The window from Salen reaches out to Ardnamurchan Point through window_include, so the extreme-point finder sees it (otherwise a point on Skye, beyond the Skye bridge, was taken as the westernmost). The Isle of Mull, whose coast the windows cut open, is excluded from the extreme-point search (extreme_exclude).",
  "anchors": [
   {
    "name": "Dumbarton",
@@ -209,5 +209,13 @@
  ],
  "clip": {
   "north": 58.7
- }
+ },
+ "extreme_exclude": [
+  [
+   -7.0,
+   56.2,
+   -5.95,
+   56.69
+  ]
+ ]
 }

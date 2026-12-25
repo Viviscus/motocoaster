@@ -107,6 +107,11 @@ def find_extremes(cfg, pbf, work):
     road = xy(h.road)
     near = cKDTree(coast).query(road, distance_upper_bound=1000)[0] < 1000
     road, road_ll = road[near], np.array(h.road)[near]
+    # extreme_exclude: boxes [west, south, east, north] of islands whose coast the window cut open, so that it
+    # looks like mainland coast (Mull, the German Wadden islands): their roads are never extreme points
+    for w_, s_, e_, n_ in cfg.get("extreme_exclude", []):
+        keep = ~((road_ll[:, 1] >= w_) & (road_ll[:, 1] <= e_) & (road_ll[:, 0] >= s_) & (road_ll[:, 0] <= n_))
+        road, road_ll = road[keep], road_ll[keep]
     print(f"extreme points: {len(h.coast)} coastline ways, {near.sum()} road points within 1 km of the sea", flush=True)
     a, z = cfg["anchors"][0], cfg["anchors"][-1]
     found = []
