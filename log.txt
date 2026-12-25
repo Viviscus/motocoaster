@@ -1,0 +1,59 @@
+== window 49: Positano to Amalfi
+  [   0.0 s] loaded 44133 ways
+  0 km² of estuaries and tidal water count as sea
+  [   1.5 s] shoreline
+  ferry Salerno - Amalfi - Positano: not for motor vehicles
+  ferry Capri-Amalfi: not for motor vehicles
+  ferry Sorrento-Capri: not for motor vehicles
+  ferry Messina - Salerno: motor vehicles, 9 boarding points
+  ferry Palermo - Salerno: not for motor vehicles
+  ferry Catania - Napoli: not for motor vehicles
+  ferry Salerno - Tunisi: motor vehicles, 9 boarding points
+  ferry Napoli - Stromboli: not for motor vehicles
+  ferry Capri-Sorrento: not for motor vehicles
+  ferry Linea per Sorrento - Capri: motor vehicles, 12 boarding points
+  ferry Capri-Seiano: not for motor vehicles
+  ferry Capri-Positano: not for motor vehicles
+  ferry Amalfi-Grotta dello Smeraldo: not for motor vehicles
+  ferry Traghetto Amalfi - Minori: not for motor vehicles
+  ferry Traghetto Salerno - Vietri - Cetara - Maiori - Minori - Amalfi: not for motor vehicles
+  ferry Napoli - Sorrento: not for motor vehicles
+  [   6.9 s] graph 213524 nodes, 400114 edges
+  [  12.6 s] 166 possible stops
+  [  13.7 s] route standard
+standard                 16.3 km   0.3 h  coverage 500m 100%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  19.7 s] route coastal_paved_land
+coastal_paved_land       16.3 km   0.3 h  coverage 500m 100%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  21.4 s] route coastal_paved_ferry
+coastal_paved_ferry      16.3 km   0.3 h  coverage 500m 100%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  23.1 s] route coastal_gravel_land
+coastal_gravel_land      16.3 km   0.3 h  coverage 500m 100%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  24.8 s] route coastal_gravel_ferry
+coastal_gravel_ferry     16.3 km   0.3 h  coverage 500m 100%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  25.7 s] route exploration
+exploration              16.3 km   0.3 h  coverage 500m 100%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 49
+	Command being timed: "python engine/build_region.py window regions/italy-west/config.json work/italy-west 49"
+	User time (seconds): 27.35
+	System time (seconds): 0.71
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:27.58
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1309344
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 358370
+	Voluntary context switches: 99
+	Involuntary context switches: 358
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 3536
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
