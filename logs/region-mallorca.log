@@ -1,8 +1,8 @@
 ##### work/mallorca/00/out/log.txt
 == window 00: Palma to Port d'Andratx
-  [   0.0 s] loaded 45106 ways
+  [   0.0 s] loaded 45135 ways
   0 km² of estuaries and tidal water count as sea
-  [   2.6 s] shoreline
+  [   1.8 s] shoreline
   ferry Port d’Andratx - Sa Dragonera: not for motor vehicles
   ferry Dénia - Palma: motor vehicles, 12 boarding points
   ferry Sant Elm - Sa Dragonera: not for motor vehicles
@@ -11,44 +11,44 @@
   ferry Palma - Eivissa: motor vehicles, 12 boarding points
   ferry Barcelona – Palma: motor vehicles, 12 boarding points
   ferry Marseille - وهران: not for motor vehicles
-  [   8.5 s] graph 199962 nodes, 364373 edges
-  [  11.1 s] 75 possible stops
-  [  11.6 s] waypoint Far de la Mola (0 m from the road)
-  [  13.0 s] route standard
-standard                 39.3 km   0.6 h  coverage 500m 14%  1km 34%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   7.2 s] graph 199928 nodes, 364247 edges
+  [  10.0 s] 75 possible stops
+  [  10.4 s] waypoint Far de la Mola (0 m from the road)
+  [  11.9 s] route standard
+standard                 39.0 km   0.7 h  coverage 500m 10%  1km 23%  unpaved 0.0 km  ferries 0  unverified 0.0 km
   coastal_paved_land: smoothed 1 short detours off the road
-  [  21.9 s] route coastal_paved_land
-coastal_paved_land       49.3 km   1.0 h  coverage 500m 38%  1km 63%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  20.6 s] route coastal_paved_land
+coastal_paved_land       49.3 km   1.2 h  coverage 500m 38%  1km 63%  unpaved 0.0 km  ferries 0  unverified 0.0 km
   coastal_paved_ferry: smoothed 1 short detours off the road
-  [  26.4 s] route coastal_paved_ferry
-coastal_paved_ferry      49.3 km   1.0 h  coverage 500m 38%  1km 63%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  25.2 s] route coastal_paved_ferry
+coastal_paved_ferry      49.3 km   1.2 h  coverage 500m 38%  1km 63%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
   coastal_gravel_land: smoothed 1 short detours off the road
-  [  30.1 s] route coastal_gravel_land
-coastal_gravel_land      49.3 km   1.0 h  coverage 500m 38%  1km 63%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  29.1 s] route coastal_gravel_land
+coastal_gravel_land      49.3 km   1.2 h  coverage 500m 38%  1km 63%  unpaved 0.0 km  ferries 0  unverified 0.0 km
   coastal_gravel_ferry: smoothed 1 short detours off the road
-  [  33.5 s] route coastal_gravel_ferry
-coastal_gravel_ferry     49.3 km   1.0 h  coverage 500m 38%  1km 63%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [  35.5 s] route exploration
-exploration              49.7 km   1.0 h  coverage 500m 38%  1km 63%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  32.6 s] route coastal_gravel_ferry
+coastal_gravel_ferry     49.3 km   1.2 h  coverage 500m 38%  1km 63%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  34.8 s] route exploration
+exploration              49.7 km   1.2 h  coverage 500m 38%  1km 63%  unpaved 0.0 km  ferries 0  unverified 0.0 km
 ok: window 00
 	Command being timed: "python engine/build_region.py window regions/mallorca/config.json work/mallorca 00"
-	User time (seconds): 37.29
-	System time (seconds): 0.65
-	Percent of CPU this job got: 102%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:37.19
+	User time (seconds): 36.53
+	System time (seconds): 0.57
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:36.62
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 1061236
+	Maximum resident set size (kbytes): 1060496
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 319623
-	Voluntary context switches: 142
-	Involuntary context switches: 455
+	Minor (reclaiming a frame) page faults: 304110
+	Voluntary context switches: 144
+	Involuntary context switches: 443
 	Swaps: 0
 	File system inputs: 3120
-	File system outputs: 4784
+	File system outputs: 4776
 	Socket messages sent: 0
 	Socket messages received: 0
 	Signals delivered: 0
@@ -57,9 +57,9 @@ ok: window 00
 exit 0
 ##### work/mallorca/01/out/log.txt
 == window 01: Port d'Andratx to Estellencs
-  [   0.0 s] loaded 27913 ways
+  [   0.0 s] loaded 27920 ways
   0 km² of estuaries and tidal water count as sea
-  [   2.0 s] shoreline
+  [   1.5 s] shoreline
   ferry Port d’Andratx - Sa Dragonera: not for motor vehicles
   ferry Dénia - Palma: motor vehicles, 12 boarding points
   ferry Sant Elm - Sa Dragonera: not for motor vehicles
@@ -68,39 +68,39 @@ exit 0
   ferry Palma - Eivissa: motor vehicles, 12 boarding points
   ferry Barcelona – Palma: motor vehicles, 12 boarding points
   ferry Marseille - وهران: not for motor vehicles
-  [   5.8 s] graph 124113 nodes, 227034 edges
-  [   7.5 s] 38 possible stops
-  [   8.1 s] route standard
+  [   4.7 s] graph 124029 nodes, 226862 edges
+  [   6.3 s] 38 possible stops
+  [   6.8 s] route standard
 standard                 22.6 km   0.4 h  coverage 500m 12%  1km 35%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  13.3 s] route coastal_paved_land
+  [  10.9 s] route coastal_paved_land
 coastal_paved_land       22.4 km   0.5 h  coverage 500m 12%  1km 35%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  14.6 s] route coastal_paved_ferry
+  [  12.1 s] route coastal_paved_ferry
 coastal_paved_ferry      22.4 km   0.5 h  coverage 500m 12%  1km 35%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
-  [  15.8 s] route coastal_gravel_land
+  [  13.7 s] route coastal_gravel_land
 coastal_gravel_land      22.4 km   0.5 h  coverage 500m 12%  1km 35%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  17.1 s] route coastal_gravel_ferry
+  [  14.8 s] route coastal_gravel_ferry
 coastal_gravel_ferry     22.4 km   0.5 h  coverage 500m 12%  1km 35%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [  18.3 s] route exploration
+  [  15.9 s] route exploration
 exploration              27.8 km   1.5 h  coverage 500m 13%  1km 41%  unpaved 10.4 km  ferries 0  unverified 10.8 km
 ok: window 01
 	Command being timed: "python engine/build_region.py window regions/mallorca/config.json work/mallorca 01"
-	User time (seconds): 19.74
-	System time (seconds): 0.61
-	Percent of CPU this job got: 103%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:19.71
+	User time (seconds): 17.20
+	System time (seconds): 0.59
+	Percent of CPU this job got: 104%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:17.01
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 979996
+	Maximum resident set size (kbytes): 980064
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 307931
-	Voluntary context switches: 325
-	Involuntary context switches: 296
+	Minor (reclaiming a frame) page faults: 350721
+	Voluntary context switches: 250
+	Involuntary context switches: 249
 	Swaps: 0
 	File system inputs: 3120
-	File system outputs: 2816
+	File system outputs: 2808
 	Socket messages sent: 0
 	Socket messages received: 0
 	Signals delivered: 0
@@ -109,9 +109,9 @@ ok: window 01
 exit 0
 ##### work/mallorca/02/out/log.txt
 == window 02: Estellencs to Deià
-  [   0.0 s] loaded 46242 ways
+  [   0.0 s] loaded 46271 ways
   0 km² of estuaries and tidal water count as sea
-  [   3.2 s] shoreline
+  [   3.6 s] shoreline
   ferry Port de Sóller - Sa Calobra: not for motor vehicles
   ferry Port d’Andratx - Sa Dragonera: not for motor vehicles
   ferry Dénia - Palma: motor vehicles, 12 boarding points
@@ -121,36 +121,36 @@ exit 0
   ferry Palma - Eivissa: motor vehicles, 12 boarding points
   ferry Barcelona – Palma: motor vehicles, 12 boarding points
   ferry Marseille - وهران: not for motor vehicles
-  [  10.4 s] graph 209533 nodes, 383303 edges
-  [  13.4 s] 73 possible stops
-  [  14.4 s] route standard
+  [  11.6 s] graph 209499 nodes, 383177 edges
+  [  14.7 s] 73 possible stops
+  [  15.8 s] route standard
 standard                 32.0 km   0.6 h  coverage 500m 28%  1km 72%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  23.0 s] route coastal_paved_land
+  [  24.8 s] route coastal_paved_land
 coastal_paved_land       32.0 km   0.6 h  coverage 500m 28%  1km 72%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  24.7 s] route coastal_paved_ferry
+  [  26.8 s] route coastal_paved_ferry
 coastal_paved_ferry      32.0 km   0.6 h  coverage 500m 28%  1km 72%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
-  [  26.3 s] route coastal_gravel_land
+  [  28.8 s] route coastal_gravel_land
 coastal_gravel_land      32.0 km   0.6 h  coverage 500m 28%  1km 72%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  27.9 s] route coastal_gravel_ferry
+  [  30.8 s] route coastal_gravel_ferry
 coastal_gravel_ferry     32.0 km   0.6 h  coverage 500m 28%  1km 72%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [  29.3 s] route exploration
+  [  32.3 s] route exploration
 exploration              34.5 km   1.1 h  coverage 500m 34%  1km 87%  unpaved 5.1 km  ferries 0  unverified 5.2 km
 ok: window 02
 	Command being timed: "python engine/build_region.py window regions/mallorca/config.json work/mallorca 02"
-	User time (seconds): 31.52
-	System time (seconds): 0.62
-	Percent of CPU this job got: 103%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:31.17
+	User time (seconds): 34.50
+	System time (seconds): 0.74
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:34.34
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 1026700
+	Maximum resident set size (kbytes): 1027048
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 334745
-	Voluntary context switches: 135
-	Involuntary context switches: 467
+	Minor (reclaiming a frame) page faults: 332722
+	Voluntary context switches: 216
+	Involuntary context switches: 459
 	Swaps: 0
 	File system inputs: 3120
 	File system outputs: 3648
@@ -162,7 +162,7 @@ ok: window 02
 exit 0
 ##### work/mallorca/03/out/log.txt
 == window 03: Deià to Sóller
-  [   0.0 s] loaded 36244 ways
+  [   0.0 s] loaded 36261 ways
   0 km² of estuaries and tidal water count as sea
   [   0.6 s] shoreline
   ferry Port de Sóller - Sa Calobra: not for motor vehicles
@@ -171,39 +171,39 @@ exit 0
   ferry València – Palma: motor vehicles, 12 boarding points
   ferry Palma - Eivissa: motor vehicles, 12 boarding points
   ferry Barcelona – Palma: motor vehicles, 12 boarding points
-  [   6.0 s] graph 172766 nodes, 320466 edges
-  [   8.3 s] 52 possible stops
-  [   9.0 s] route standard
+  [   6.0 s] graph 172814 nodes, 320525 edges
+  [   8.4 s] 52 possible stops
+  [   9.1 s] route standard
 standard                 10.7 km   0.2 h  coverage 500m 35%  1km 47%  unpaved 0.0 km  ferries 0  unverified 0.0 km
   [  16.0 s] route coastal_paved_land
 coastal_paved_land       10.7 km   0.2 h  coverage 500m 35%  1km 47%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  18.4 s] route coastal_paved_ferry
+  [  18.7 s] route coastal_paved_ferry
 coastal_paved_ferry      10.7 km   0.2 h  coverage 500m 35%  1km 47%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
-  [  21.2 s] route coastal_gravel_land
+  [  21.8 s] route coastal_gravel_land
 coastal_gravel_land      10.7 km   0.2 h  coverage 500m 35%  1km 47%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  23.7 s] route coastal_gravel_ferry
+  [  24.6 s] route coastal_gravel_ferry
 coastal_gravel_ferry     10.7 km   0.2 h  coverage 500m 35%  1km 47%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [  24.3 s] route exploration
+  [  25.2 s] route exploration
 exploration              10.7 km   0.2 h  coverage 500m 35%  1km 47%  unpaved 0.0 km  ferries 0  unverified 0.0 km
 ok: window 03
 	Command being timed: "python engine/build_region.py window regions/mallorca/config.json work/mallorca 03"
-	User time (seconds): 25.91
-	System time (seconds): 0.47
-	Percent of CPU this job got: 101%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:25.89
+	User time (seconds): 27.29
+	System time (seconds): 0.49
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:26.99
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 816292
+	Maximum resident set size (kbytes): 815464
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 216793
-	Voluntary context switches: 263
-	Involuntary context switches: 419
+	Minor (reclaiming a frame) page faults: 216909
+	Voluntary context switches: 99
+	Involuntary context switches: 416
 	Swaps: 0
 	File system inputs: 3120
-	File system outputs: 2056
+	File system outputs: 2048
 	Socket messages sent: 0
 	Socket messages received: 0
 	Signals delivered: 0
@@ -212,48 +212,48 @@ ok: window 03
 exit 0
 ##### work/mallorca/04/out/log.txt
 == window 04: Sóller to Pollença
-  [   0.0 s] loaded 51860 ways
+  [   0.0 s] loaded 51864 ways
   78 km² of estuaries and tidal water count as sea
-  [   1.7 s] shoreline
+  [   1.4 s] shoreline
   ferry Port de Sóller - Sa Calobra: not for motor vehicles
   ferry Barcelona – Alcúdia: motor vehicles, 12 boarding points
   ferry Ciutadella - Alcúdia: motor vehicles, 12 boarding points
   ferry 305776945: not for motor vehicles
   ferry Toulon - Alcúdia: motor vehicles, 12 boarding points
   ferry Alcúdia – Sete: motor vehicles, 12 boarding points
-  [   8.7 s] graph 234227 nodes, 442788 edges
-  [  11.9 s] 73 possible stops
-  [  14.7 s] route standard
-standard                 60.1 km   0.7 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  21.9 s] route coastal_paved_land
-coastal_paved_land       53.0 km   0.8 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  25.0 s] route coastal_paved_ferry
-coastal_paved_ferry      53.0 km   0.8 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
-  [  28.2 s] route coastal_gravel_land
-coastal_gravel_land      53.0 km   0.8 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  31.4 s] route coastal_gravel_ferry
-coastal_gravel_ferry     53.0 km   0.8 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [  33.8 s] route exploration
+  [   7.9 s] graph 234237 nodes, 442808 edges
+  [  10.9 s] 73 possible stops
+  [  13.5 s] route standard
+standard                 62.4 km   0.8 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  20.3 s] route coastal_paved_land
+coastal_paved_land       53.0 km   0.9 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  23.3 s] route coastal_paved_ferry
+coastal_paved_ferry      53.0 km   0.9 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  26.3 s] route coastal_gravel_land
+coastal_gravel_land      53.0 km   0.9 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  29.3 s] route coastal_gravel_ferry
+coastal_gravel_ferry     53.0 km   0.9 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  31.1 s] route exploration
 exploration              52.2 km   1.0 h  coverage 500m 0%  1km 0%  unpaved 1.4 km  ferries 0  unverified 1.3 km
 ok: window 04
 	Command being timed: "python engine/build_region.py window regions/mallorca/config.json work/mallorca 04"
-	User time (seconds): 35.44
-	System time (seconds): 1.33
-	Percent of CPU this job got: 101%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:36.17
+	User time (seconds): 33.09
+	System time (seconds): 0.93
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:33.35
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 1308600
+	Maximum resident set size (kbytes): 1309756
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 639812
-	Voluntary context switches: 502
-	Involuntary context switches: 515
+	Minor (reclaiming a frame) page faults: 542563
+	Voluntary context switches: 136
+	Involuntary context switches: 491
 	Swaps: 0
 	File system inputs: 3120
-	File system outputs: 3792
+	File system outputs: 3824
 	Socket messages sent: 0
 	Socket messages received: 0
 	Signals delivered: 0
@@ -262,52 +262,52 @@ ok: window 04
 exit 0
 ##### work/mallorca/05/out/log.txt
 == window 05: Pollença to Port de Pollença
-  [   0.0 s] loaded 21202 ways
+  [   0.0 s] loaded 21203 ways
   78 km² of estuaries and tidal water count as sea
-  [   0.5 s] shoreline
+  [   1.2 s] shoreline
   ferry Barcelona – Alcúdia: motor vehicles, 12 boarding points
   ferry Ciutadella - Alcúdia: motor vehicles, 12 boarding points
   ferry 305776945: not for motor vehicles
   ferry Toulon - Alcúdia: motor vehicles, 12 boarding points
   ferry Alcúdia – Sete: motor vehicles, 12 boarding points
-  [   2.2 s] graph 87543 nodes, 167597 edges
-  [   3.2 s] 27 possible stops
-  [   3.4 s] route standard
+  [   3.6 s] graph 87546 nodes, 167603 edges
+  [   4.7 s] 27 possible stops
+  [   5.1 s] route standard
 standard                  7.4 km   0.1 h  coverage 500m 2%  1km 5%  unpaved 0.0 km  ferries 0  unverified 0.0 km
   coastal_paved_land: took in a stretch by the sea near (39.9112289, 3.0876034999999997) (+4.9 km, 3.3 km more by the sea)
   coastal_paved_land: smoothed 1 short detours off the road
-  [   5.5 s] route coastal_paved_land
+  [   8.7 s] route coastal_paved_land
 coastal_paved_land       13.8 km   0.3 h  coverage 500m 6%  1km 9%  unpaved 0.0 km  ferries 0  unverified 0.0 km
   coastal_paved_ferry: took in a stretch by the sea near (39.9112289, 3.0876034999999997) (+4.9 km, 3.3 km more by the sea)
   coastal_paved_ferry: smoothed 1 short detours off the road
-  [   6.4 s] route coastal_paved_ferry
+  [  10.6 s] route coastal_paved_ferry
 coastal_paved_ferry      13.8 km   0.3 h  coverage 500m 6%  1km 9%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
   coastal_gravel_land: took in a stretch by the sea near (39.9112289, 3.0876034999999997) (+4.9 km, 3.3 km more by the sea)
   coastal_gravel_land: smoothed 1 short detours off the road
-  [   7.4 s] route coastal_gravel_land
+  [  12.6 s] route coastal_gravel_land
 coastal_gravel_land      13.8 km   0.3 h  coverage 500m 6%  1km 9%  unpaved 0.0 km  ferries 0  unverified 0.0 km
   coastal_gravel_ferry: took in a stretch by the sea near (39.9112289, 3.0876034999999997) (+4.9 km, 3.3 km more by the sea)
   coastal_gravel_ferry: smoothed 1 short detours off the road
-  [   8.5 s] route coastal_gravel_ferry
+  [  14.5 s] route coastal_gravel_ferry
 coastal_gravel_ferry     13.8 km   0.3 h  coverage 500m 6%  1km 9%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [   8.7 s] route exploration
+  [  14.9 s] route exploration
 exploration               9.3 km   0.2 h  coverage 500m 3%  1km 5%  unpaved 0.0 km  ferries 0  unverified 0.0 km
 ok: window 05
 	Command being timed: "python engine/build_region.py window regions/mallorca/config.json work/mallorca 05"
-	User time (seconds): 10.20
-	System time (seconds): 0.22
-	Percent of CPU this job got: 109%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:09.53
+	User time (seconds): 16.63
+	System time (seconds): 0.33
+	Percent of CPU this job got: 105%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:16.04
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 461328
+	Maximum resident set size (kbytes): 461184
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 119713
-	Voluntary context switches: 96
-	Involuntary context switches: 291
+	Minor (reclaiming a frame) page faults: 120515
+	Voluntary context switches: 99
+	Involuntary context switches: 329
 	Swaps: 0
 	File system inputs: 3120
 	File system outputs: 2032
@@ -319,45 +319,45 @@ ok: window 05
 exit 0
 ##### work/mallorca/06/out/log.txt
 == window 06: Port de Pollença to Alcúdia
-  [   0.0 s] loaded 22603 ways
+  [   0.0 s] loaded 22604 ways
   269 km² of estuaries and tidal water count as sea
-  [   1.4 s] shoreline
+  [   0.8 s] shoreline
   ferry Barcelona – Alcúdia: motor vehicles, 12 boarding points
   ferry Ciutadella - Alcúdia: motor vehicles, 12 boarding points
   ferry 305776945: not for motor vehicles
   ferry Toulon - Alcúdia: motor vehicles, 12 boarding points
   ferry Alcúdia – Sete: motor vehicles, 12 boarding points
-  [   4.0 s] graph 95638 nodes, 184277 edges
-  [   5.2 s] 27 possible stops
-  [   5.4 s] waypoint Cap de Formentor (0 m from the road)
-  [   6.0 s] route standard
-standard                 48.1 km   0.8 h  coverage 500m 91%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [   8.9 s] route coastal_paved_land
-coastal_paved_land       48.1 km   0.8 h  coverage 500m 91%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [   9.9 s] route coastal_paved_ferry
-coastal_paved_ferry      48.1 km   0.8 h  coverage 500m 91%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
-  [  11.2 s] route coastal_gravel_land
-coastal_gravel_land      48.1 km   0.8 h  coverage 500m 91%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  12.2 s] route coastal_gravel_ferry
-coastal_gravel_ferry     48.1 km   0.8 h  coverage 500m 91%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [  12.7 s] route exploration
+  [   2.8 s] graph 95641 nodes, 184283 edges
+  [   3.8 s] 27 possible stops
+  [   4.0 s] waypoint Cap de Formentor (0 m from the road)
+  [   4.4 s] route standard
+standard                 48.1 km   0.9 h  coverage 500m 91%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   7.4 s] route coastal_paved_land
+coastal_paved_land       48.1 km   0.9 h  coverage 500m 91%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   8.1 s] route coastal_paved_ferry
+coastal_paved_ferry      48.1 km   0.9 h  coverage 500m 91%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [   9.1 s] route coastal_gravel_land
+coastal_gravel_land      48.1 km   0.9 h  coverage 500m 91%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   9.8 s] route coastal_gravel_ferry
+coastal_gravel_ferry     48.1 km   0.9 h  coverage 500m 91%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  10.2 s] route exploration
 exploration              49.8 km   1.2 h  coverage 500m 91%  1km 100%  unpaved 2.8 km  ferries 0  unverified 2.9 km
 ok: window 06
 	Command being timed: "python engine/build_region.py window regions/mallorca/config.json work/mallorca 06"
-	User time (seconds): 14.61
-	System time (seconds): 0.23
-	Percent of CPU this job got: 106%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:13.93
+	User time (seconds): 10.75
+	System time (seconds): 0.28
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:11.14
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 489604
+	Maximum resident set size (kbytes): 491052
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 127691
-	Voluntary context switches: 96
-	Involuntary context switches: 396
+	Minor (reclaiming a frame) page faults: 130903
+	Voluntary context switches: 238
+	Involuntary context switches: 278
 	Swaps: 0
 	File system inputs: 3120
 	File system outputs: 4064
@@ -369,44 +369,44 @@ ok: window 06
 exit 0
 ##### work/mallorca/07/out/log.txt
 == window 07: Alcúdia to Can Picafort
-  [   0.0 s] loaded 25139 ways
+  [   0.0 s] loaded 25140 ways
   269 km² of estuaries and tidal water count as sea
-  [   1.0 s] shoreline
+  [   1.4 s] shoreline
   ferry Barcelona – Alcúdia: motor vehicles, 12 boarding points
   ferry Ciutadella - Alcúdia: motor vehicles, 12 boarding points
   ferry 305776945: not for motor vehicles
   ferry Toulon - Alcúdia: motor vehicles, 12 boarding points
   ferry Alcúdia – Sete: motor vehicles, 12 boarding points
-  [   3.7 s] graph 112063 nodes, 218808 edges
-  [   4.8 s] 34 possible stops
-  [   5.2 s] route standard
+  [   4.9 s] graph 112064 nodes, 218810 edges
+  [   6.3 s] 34 possible stops
+  [   6.9 s] route standard
 standard                 12.1 km   0.2 h  coverage 500m 28%  1km 30%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [   8.7 s] route coastal_paved_land
-coastal_paved_land       12.1 km   0.2 h  coverage 500m 28%  1km 30%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  10.5 s] route coastal_paved_ferry
-coastal_paved_ferry      12.1 km   0.2 h  coverage 500m 28%  1km 30%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
-  [  12.4 s] route coastal_gravel_land
-coastal_gravel_land      12.1 km   0.2 h  coverage 500m 28%  1km 30%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  14.2 s] route coastal_gravel_ferry
-coastal_gravel_ferry     12.1 km   0.2 h  coverage 500m 28%  1km 30%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [  14.6 s] route exploration
-exploration              12.1 km   0.2 h  coverage 500m 28%  1km 30%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  12.0 s] route coastal_paved_land
+coastal_paved_land       12.1 km   0.3 h  coverage 500m 28%  1km 30%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  15.2 s] route coastal_paved_ferry
+coastal_paved_ferry      12.1 km   0.3 h  coverage 500m 28%  1km 30%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  18.3 s] route coastal_gravel_land
+coastal_gravel_land      12.1 km   0.3 h  coverage 500m 28%  1km 30%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  21.6 s] route coastal_gravel_ferry
+coastal_gravel_ferry     12.1 km   0.3 h  coverage 500m 28%  1km 30%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  22.1 s] route exploration
+exploration              12.1 km   0.3 h  coverage 500m 28%  1km 30%  unpaved 0.0 km  ferries 0  unverified 0.0 km
 ok: window 07
 	Command being timed: "python engine/build_region.py window regions/mallorca/config.json work/mallorca 07"
-	User time (seconds): 16.27
-	System time (seconds): 0.23
-	Percent of CPU this job got: 106%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:15.54
+	User time (seconds): 23.93
+	System time (seconds): 0.35
+	Percent of CPU this job got: 103%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:23.38
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 541448
+	Maximum resident set size (kbytes): 541384
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 142943
-	Voluntary context switches: 96
-	Involuntary context switches: 290
+	Minor (reclaiming a frame) page faults: 142963
+	Voluntary context switches: 101
+	Involuntary context switches: 356
 	Swaps: 0
 	File system inputs: 3120
 	File system outputs: 2136
@@ -418,9 +418,9 @@ ok: window 07
 exit 0
 ##### work/mallorca/08/out/log.txt
 == window 08: Can Picafort to Artà
-  [   0.0 s] loaded 34118 ways
+  [   0.0 s] loaded 34119 ways
   269 km² of estuaries and tidal water count as sea
-  [   3.9 s] shoreline
+  [   2.5 s] shoreline
   ferry Barcelona – Alcúdia: motor vehicles, 12 boarding points
   ferry Ciutadella - Alcúdia: motor vehicles, 12 boarding points
   ferry 184428615: not for motor vehicles
@@ -430,38 +430,38 @@ exit 0
   ferry 305776945: not for motor vehicles
   ferry Toulon - Alcúdia: motor vehicles, 12 boarding points
   ferry Alcúdia – Sete: motor vehicles, 12 boarding points
-  [   9.1 s] graph 152892 nodes, 299412 edges
-  [  11.2 s] 49 possible stops
-  [  11.9 s] route standard
+  [   6.2 s] graph 152893 nodes, 299414 edges
+  [   7.8 s] 49 possible stops
+  [   8.3 s] route standard
 standard                 22.4 km   0.3 h  coverage 500m 8%  1km 11%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  17.0 s] route coastal_paved_land
+  [  12.2 s] route coastal_paved_land
 coastal_paved_land       22.5 km   0.3 h  coverage 500m 8%  1km 11%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  18.5 s] route coastal_paved_ferry
+  [  13.3 s] route coastal_paved_ferry
 coastal_paved_ferry      22.5 km   0.3 h  coverage 500m 8%  1km 11%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
-  [  20.2 s] route coastal_gravel_land
+  [  14.7 s] route coastal_gravel_land
 coastal_gravel_land      22.5 km   0.3 h  coverage 500m 8%  1km 11%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  21.6 s] route coastal_gravel_ferry
+  [  15.8 s] route coastal_gravel_ferry
 coastal_gravel_ferry     22.5 km   0.3 h  coverage 500m 8%  1km 11%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [  22.9 s] route exploration
-exploration              22.8 km   0.5 h  coverage 500m 9%  1km 13%  unpaved 2.0 km  ferries 0  unverified 2.0 km
+  [  16.8 s] route exploration
+exploration              22.8 km   0.6 h  coverage 500m 9%  1km 13%  unpaved 2.0 km  ferries 0  unverified 2.0 km
 ok: window 08
 	Command being timed: "python engine/build_region.py window regions/mallorca/config.json work/mallorca 08"
-	User time (seconds): 24.81
-	System time (seconds): 0.60
-	Percent of CPU this job got: 103%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:24.51
+	User time (seconds): 18.09
+	System time (seconds): 0.33
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:17.98
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 884696
+	Maximum resident set size (kbytes): 884948
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 267709
-	Voluntary context switches: 209
-	Involuntary context switches: 401
+	Minor (reclaiming a frame) page faults: 268087
+	Voluntary context switches: 95
+	Involuntary context switches: 252
 	Swaps: 0
-	File system inputs: 3120
+	File system inputs: 3328
 	File system outputs: 2056
 	Socket messages sent: 0
 	Socket messages received: 0
@@ -473,7 +473,7 @@ exit 0
 == window 09: Artà to Cala Rajada
   [   0.0 s] loaded 15634 ways
   0 km² of estuaries and tidal water count as sea
-  [   1.0 s] shoreline
+  [   1.6 s] shoreline
   ferry Barcelona – Alcúdia: motor vehicles, 1 boarding points
   ferry Ciutadella - Alcúdia: motor vehicles, 1 boarding points
   ferry 184428615: not for motor vehicles
@@ -482,39 +482,39 @@ exit 0
   ferry 304396798: not for motor vehicles
   ferry Toulon - Alcúdia: motor vehicles, 1 boarding points
   ferry Alcúdia – Sete: motor vehicles, 1 boarding points
-  [   3.0 s] graph 71038 nodes, 139377 edges
-  [   3.6 s] 24 possible stops
-  [   3.8 s] route standard
-standard                 10.5 km   0.1 h  coverage 500m 2%  1km 4%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [   5.8 s] route coastal_paved_land
+  [   3.9 s] graph 71038 nodes, 139377 edges
+  [   4.7 s] 24 possible stops
+  [   5.0 s] route standard
+standard                 10.6 km   0.2 h  coverage 500m 2%  1km 4%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   7.7 s] route coastal_paved_land
 coastal_paved_land       10.9 km   0.2 h  coverage 500m 2%  1km 4%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [   6.2 s] route coastal_paved_ferry
+  [   8.2 s] route coastal_paved_ferry
 coastal_paved_ferry      10.9 km   0.2 h  coverage 500m 2%  1km 4%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
-  [   6.6 s] route coastal_gravel_land
+  [   8.7 s] route coastal_gravel_land
 coastal_gravel_land      10.9 km   0.2 h  coverage 500m 2%  1km 4%  unpaved 1.1 km  ferries 0  unverified 0.0 km
-  [   6.9 s] route coastal_gravel_ferry
+  [   9.2 s] route coastal_gravel_ferry
 coastal_gravel_ferry     10.9 km   0.2 h  coverage 500m 2%  1km 4%  unpaved 1.1 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [   7.2 s] route exploration
+  [   9.6 s] route exploration
 exploration              15.0 km   0.7 h  coverage 500m 2%  1km 4%  unpaved 5.2 km  ferries 0  unverified 4.0 km
 ok: window 09
 	Command being timed: "python engine/build_region.py window regions/mallorca/config.json work/mallorca 09"
-	User time (seconds): 8.55
-	System time (seconds): 0.25
-	Percent of CPU this job got: 110%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:07.95
+	User time (seconds): 10.89
+	System time (seconds): 0.30
+	Percent of CPU this job got: 106%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:10.55
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 401900
+	Maximum resident set size (kbytes): 402340
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 121378
-	Voluntary context switches: 97
-	Involuntary context switches: 208
+	Minor (reclaiming a frame) page faults: 121209
+	Voluntary context switches: 113
+	Involuntary context switches: 331
 	Swaps: 0
 	File system inputs: 3120
-	File system outputs: 1824
+	File system outputs: 1848
 	Socket messages sent: 0
 	Socket messages received: 0
 	Signals delivered: 0
@@ -523,9 +523,9 @@ ok: window 09
 exit 0
 ##### work/mallorca/10/out/log.txt
 == window 10: Cala Rajada to Porto Cristo
-  [   0.0 s] loaded 22099 ways
+  [   0.0 s] loaded 22105 ways
   0 km² of estuaries and tidal water count as sea
-  [   2.1 s] shoreline
+  [   3.8 s] shoreline
   ferry Barcelona – Alcúdia: motor vehicles, 12 boarding points
   ferry Ciutadella - Alcúdia: motor vehicles, 12 boarding points
   ferry 184428615: not for motor vehicles
@@ -534,48 +534,48 @@ exit 0
   ferry 304396798: not for motor vehicles
   ferry Toulon - Alcúdia: motor vehicles, 12 boarding points
   ferry Alcúdia – Sete: motor vehicles, 12 boarding points
-  [   5.2 s] graph 104933 nodes, 205416 edges
-  [   6.5 s] 41 possible stops
-  [   6.7 s] waypoint Punta de Capdepera (0 m from the road)
-  [   7.1 s] route standard
+  [   8.1 s] graph 104932 nodes, 205407 edges
+  [   9.4 s] 41 possible stops
+  [   9.7 s] waypoint Punta de Capdepera (0 m from the road)
+  [  10.3 s] route standard
 standard                 30.0 km   0.5 h  coverage 500m 3%  1km 9%  unpaved 0.0 km  ferries 0  unverified 0.0 km
   coastal_paved_land: rode the main road instead of town streets in 1 places
   coastal_paved_land: smoothed 1 short detours off the road
-  [  12.2 s] route coastal_paved_land
+  [  18.5 s] route coastal_paved_land
 coastal_paved_land       34.4 km   0.8 h  coverage 500m 29%  1km 46%  unpaved 0.0 km  ferries 0  unverified 0.0 km
   coastal_paved_ferry: rode the main road instead of town streets in 1 places
   coastal_paved_ferry: smoothed 1 short detours off the road
-  [  13.7 s] route coastal_paved_ferry
+  [  20.8 s] route coastal_paved_ferry
 coastal_paved_ferry      34.4 km   0.8 h  coverage 500m 29%  1km 46%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
   coastal_gravel_land: rode the main road instead of town streets in 1 places
   coastal_gravel_land: smoothed 1 short detours off the road
-  [  15.3 s] route coastal_gravel_land
+  [  23.3 s] route coastal_gravel_land
 coastal_gravel_land      34.4 km   0.8 h  coverage 500m 29%  1km 46%  unpaved 0.0 km  ferries 0  unverified 0.0 km
   coastal_gravel_ferry: rode the main road instead of town streets in 1 places
   coastal_gravel_ferry: smoothed 1 short detours off the road
-  [  17.2 s] route coastal_gravel_ferry
+  [  26.0 s] route coastal_gravel_ferry
 coastal_gravel_ferry     34.4 km   0.8 h  coverage 500m 29%  1km 46%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [  17.8 s] route exploration
-exploration              37.1 km   1.2 h  coverage 500m 36%  1km 55%  unpaved 5.4 km  ferries 0  unverified 3.6 km
+  [  26.9 s] route exploration
+exploration              37.1 km   1.3 h  coverage 500m 36%  1km 55%  unpaved 5.4 km  ferries 0  unverified 3.6 km
 ok: window 10
 	Command being timed: "python engine/build_region.py window regions/mallorca/config.json work/mallorca 10"
-	User time (seconds): 19.33
-	System time (seconds): 0.33
-	Percent of CPU this job got: 104%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:18.83
+	User time (seconds): 28.71
+	System time (seconds): 0.39
+	Percent of CPU this job got: 103%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:28.18
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 553356
+	Maximum resident set size (kbytes): 558220
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 184884
-	Voluntary context switches: 97
-	Involuntary context switches: 393
+	Minor (reclaiming a frame) page faults: 144970
+	Voluntary context switches: 100
+	Involuntary context switches: 342
 	Swaps: 0
 	File system inputs: 3120
-	File system outputs: 3056
+	File system outputs: 3064
 	Socket messages sent: 0
 	Socket messages received: 0
 	Signals delivered: 0
@@ -584,50 +584,50 @@ ok: window 10
 exit 0
 ##### work/mallorca/11/out/log.txt
 == window 11: Porto Cristo to Portocolom
-  [   0.0 s] loaded 24534 ways
+  [   0.0 s] loaded 24540 ways
   0 km² of estuaries and tidal water count as sea
-  [   1.8 s] shoreline
+  [   2.7 s] shoreline
   ferry 184428615: not for motor vehicles
   ferry 184428616: not for motor vehicles
   ferry 184428617: not for motor vehicles
   ferry Palma - Maó: motor vehicles, 0 boarding points
   ferry 304396798: not for motor vehicles
-  [   4.5 s] graph 127493 nodes, 252022 edges
-  [   5.7 s] 45 possible stops
-  [   6.1 s] route standard
+  [   6.2 s] graph 127493 nodes, 252015 edges
+  [   7.8 s] 45 possible stops
+  [   8.4 s] route standard
 standard                 20.0 km   0.3 h  coverage 500m 1%  1km 17%  unpaved 0.0 km  ferries 0  unverified 0.0 km
   coastal_paved_land: rode the main road instead of town streets in 1 places
-  [   9.8 s] route coastal_paved_land
+  [  13.4 s] route coastal_paved_land
 coastal_paved_land       23.4 km   0.4 h  coverage 500m 1%  1km 26%  unpaved 0.0 km  ferries 0  unverified 0.0 km
   coastal_paved_ferry: rode the main road instead of town streets in 1 places
-  [  10.4 s] route coastal_paved_ferry
+  [  14.2 s] route coastal_paved_ferry
 coastal_paved_ferry      23.4 km   0.4 h  coverage 500m 1%  1km 26%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
   coastal_gravel_land: rode the main road instead of town streets in 1 places
-  [  11.0 s] route coastal_gravel_land
+  [  15.1 s] route coastal_gravel_land
 coastal_gravel_land      23.4 km   0.4 h  coverage 500m 1%  1km 26%  unpaved 0.0 km  ferries 0  unverified 0.0 km
   coastal_gravel_ferry: rode the main road instead of town streets in 1 places
-  [  11.6 s] route coastal_gravel_ferry
+  [  15.9 s] route coastal_gravel_ferry
 coastal_gravel_ferry     23.4 km   0.4 h  coverage 500m 1%  1km 26%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [  12.1 s] route exploration
+  [  16.7 s] route exploration
 exploration              24.1 km   0.7 h  coverage 500m 2%  1km 37%  unpaved 2.1 km  ferries 0  unverified 1.2 km
 ok: window 11
 	Command being timed: "python engine/build_region.py window regions/mallorca/config.json work/mallorca 11"
-	User time (seconds): 13.48
-	System time (seconds): 0.25
+	User time (seconds): 18.40
+	System time (seconds): 0.41
 	Percent of CPU this job got: 104%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:13.16
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:18.00
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 621736
+	Maximum resident set size (kbytes): 622220
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 188846
-	Voluntary context switches: 138
-	Involuntary context switches: 303
+	Minor (reclaiming a frame) page faults: 162941
+	Voluntary context switches: 179
+	Involuntary context switches: 440
 	Swaps: 0
-	File system inputs: 3328
+	File system inputs: 3120
 	File system outputs: 2120
 	Socket messages sent: 0
 	Socket messages received: 0
@@ -637,43 +637,43 @@ ok: window 11
 exit 0
 ##### work/mallorca/12/out/log.txt
 == window 12: Portocolom to Cala d'Or
-  [   0.0 s] loaded 17609 ways
+  [   0.0 s] loaded 17617 ways
   0 km² of estuaries and tidal water count as sea
-  [   1.8 s] shoreline
+  [   1.1 s] shoreline
   ferry 184428615: not for motor vehicles
   ferry 184428617: not for motor vehicles
   ferry Palma - Maó: motor vehicles, 0 boarding points
   ferry 304396798: not for motor vehicles
-  [   4.7 s] graph 94158 nodes, 185888 edges
-  [   5.9 s] 32 possible stops
-  [   6.4 s] route standard
+  [   3.4 s] graph 94158 nodes, 185881 edges
+  [   4.6 s] 32 possible stops
+  [   4.9 s] route standard
 standard                 11.3 km   0.2 h  coverage 500m 0%  1km 24%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [   8.4 s] route coastal_paved_land
+  [   6.3 s] route coastal_paved_land
 coastal_paved_land       12.1 km   0.3 h  coverage 500m 16%  1km 74%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [   8.9 s] route coastal_paved_ferry
+  [   6.7 s] route coastal_paved_ferry
 coastal_paved_ferry      12.1 km   0.3 h  coverage 500m 16%  1km 74%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
-  [   9.3 s] route coastal_gravel_land
+  [   7.0 s] route coastal_gravel_land
 coastal_gravel_land      12.1 km   0.3 h  coverage 500m 16%  1km 74%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  10.0 s] route coastal_gravel_ferry
+  [   7.6 s] route coastal_gravel_ferry
 coastal_gravel_ferry     12.1 km   0.3 h  coverage 500m 16%  1km 74%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [  10.4 s] route exploration
+  [   7.9 s] route exploration
 exploration              12.1 km   0.3 h  coverage 500m 16%  1km 74%  unpaved 0.0 km  ferries 0  unverified 0.0 km
 ok: window 12
 	Command being timed: "python engine/build_region.py window regions/mallorca/config.json work/mallorca 12"
-	User time (seconds): 12.05
-	System time (seconds): 0.38
-	Percent of CPU this job got: 108%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:11.48
+	User time (seconds): 9.44
+	System time (seconds): 0.29
+	Percent of CPU this job got: 110%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:08.83
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 472696
+	Maximum resident set size (kbytes): 492952
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 137837
-	Voluntary context switches: 166
-	Involuntary context switches: 240
+	Minor (reclaiming a frame) page faults: 126296
+	Voluntary context switches: 97
+	Involuntary context switches: 192
 	Swaps: 0
 	File system inputs: 3120
 	File system outputs: 1696
@@ -685,47 +685,47 @@ ok: window 12
 exit 0
 ##### work/mallorca/13/out/log.txt
 == window 13: Cala d'Or to Colònia de Sant Jordi
-  [   0.0 s] loaded 20566 ways
+  [   0.0 s] loaded 20588 ways
   0 km² of estuaries and tidal water count as sea
-  [   1.8 s] shoreline
+  [   2.9 s] shoreline
   ferry Cabrera - Colònia de Sant Jordi: not for motor vehicles
   ferry Palma - Maó: motor vehicles, 0 boarding points
   ferry 304396798: not for motor vehicles
-  [   4.8 s] graph 126861 nodes, 248393 edges
-  [   6.0 s] 37 possible stops
-  [   6.3 s] waypoint punta de sa Torre (0 m from the road)
-  [   6.4 s] waypoint Cap de ses Salines (3 m from the road)
-  [   6.8 s] route standard
-standard                 48.1 km   0.9 h  coverage 500m 12%  1km 25%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  10.4 s] route coastal_paved_land
-coastal_paved_land       56.3 km   1.1 h  coverage 500m 15%  1km 38%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  12.0 s] route coastal_paved_ferry
-coastal_paved_ferry      56.3 km   1.1 h  coverage 500m 15%  1km 38%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
-  [  13.7 s] route coastal_gravel_land
-coastal_gravel_land      57.5 km   1.3 h  coverage 500m 15%  1km 38%  unpaved 1.9 km  ferries 0  unverified 0.0 km
-  [  15.1 s] route coastal_gravel_ferry
-coastal_gravel_ferry     57.5 km   1.3 h  coverage 500m 15%  1km 38%  unpaved 1.9 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [  15.8 s] route exploration
+  [   6.7 s] graph 126868 nodes, 248400 edges
+  [   8.0 s] 37 possible stops
+  [   8.3 s] waypoint punta de sa Torre (0 m from the road)
+  [   8.5 s] waypoint Cap de ses Salines (3 m from the road)
+  [   9.1 s] route standard
+standard                 48.5 km   0.9 h  coverage 500m 12%  1km 25%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  14.7 s] route coastal_paved_land
+coastal_paved_land       56.3 km   1.2 h  coverage 500m 15%  1km 38%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  16.9 s] route coastal_paved_ferry
+coastal_paved_ferry      56.3 km   1.2 h  coverage 500m 15%  1km 38%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  19.2 s] route coastal_gravel_land
+coastal_gravel_land      57.5 km   1.4 h  coverage 500m 15%  1km 38%  unpaved 1.9 km  ferries 0  unverified 0.0 km
+  [  21.3 s] route coastal_gravel_ferry
+coastal_gravel_ferry     57.5 km   1.4 h  coverage 500m 15%  1km 38%  unpaved 1.9 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  22.3 s] route exploration
 exploration              64.2 km   2.4 h  coverage 500m 15%  1km 38%  unpaved 11.9 km  ferries 0  unverified 9.9 km
 ok: window 13
 	Command being timed: "python engine/build_region.py window regions/mallorca/config.json work/mallorca 13"
-	User time (seconds): 17.23
-	System time (seconds): 0.38
-	Percent of CPU this job got: 103%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:17.03
+	User time (seconds): 23.10
+	System time (seconds): 0.46
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:23.62
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 642948
+	Maximum resident set size (kbytes): 584828
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 166703
-	Voluntary context switches: 99
-	Involuntary context switches: 658
+	Minor (reclaiming a frame) page faults: 183423
+	Voluntary context switches: 116
+	Involuntary context switches: 369
 	Swaps: 0
 	File system inputs: 3120
-	File system outputs: 3104
+	File system outputs: 3128
 	Socket messages sent: 0
 	Socket messages received: 0
 	Signals delivered: 0
@@ -734,49 +734,49 @@ ok: window 13
 exit 0
 ##### work/mallorca/14/out/log.txt
 == window 14: Colònia de Sant Jordi to S'Arenal
-  [   0.0 s] loaded 47459 ways
+  [   0.0 s] loaded 47501 ways
   0 km² of estuaries and tidal water count as sea
-  [   1.4 s] shoreline
+  [   1.9 s] shoreline
   ferry Cabrera - Colònia de Sant Jordi: not for motor vehicles
   ferry Dénia - Palma: motor vehicles, 12 boarding points
   ferry Palma - Maó: motor vehicles, 1 boarding points
   ferry València – Palma: motor vehicles, 12 boarding points
   ferry Palma - Eivissa: motor vehicles, 12 boarding points
   ferry Barcelona – Palma: motor vehicles, 12 boarding points
-  [   6.7 s] graph 232150 nodes, 434519 edges
-  [   9.6 s] 75 possible stops
-  [  10.7 s] route standard
-standard                 40.3 km   0.5 h  coverage 500m 2%  1km 6%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   7.8 s] graph 232204 nodes, 434573 edges
+  [  10.8 s] 75 possible stops
+  [  12.2 s] route standard
+standard                 40.3 km   0.6 h  coverage 500m 2%  1km 6%  unpaved 0.0 km  ferries 0  unverified 0.0 km
   coastal_paved_land: rode the main road instead of town streets in 1 places
-  [  14.9 s] route coastal_paved_land
+  [  16.2 s] route coastal_paved_land
 coastal_paved_land       57.7 km   1.1 h  coverage 500m 34%  1km 60%  unpaved 0.0 km  ferries 0  unverified 0.0 km
   coastal_paved_ferry: rode the main road instead of town streets in 1 places
-  [  15.9 s] route coastal_paved_ferry
+  [  18.0 s] route coastal_paved_ferry
 coastal_paved_ferry      57.7 km   1.1 h  coverage 500m 34%  1km 60%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
   coastal_gravel_land: rode the main road instead of town streets in 1 places
-  [  16.8 s] route coastal_gravel_land
+  [  19.2 s] route coastal_gravel_land
 coastal_gravel_land      57.7 km   1.1 h  coverage 500m 34%  1km 60%  unpaved 0.0 km  ferries 0  unverified 0.0 km
   coastal_gravel_ferry: rode the main road instead of town streets in 1 places
-  [  17.8 s] route coastal_gravel_ferry
+  [  20.5 s] route coastal_gravel_ferry
 coastal_gravel_ferry     57.7 km   1.1 h  coverage 500m 34%  1km 60%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [  18.6 s] route exploration
+  [  21.6 s] route exploration
 exploration              63.1 km   2.5 h  coverage 500m 47%  1km 75%  unpaved 13.4 km  ferries 0  unverified 13.4 km
 ok: window 14
 	Command being timed: "python engine/build_region.py window regions/mallorca/config.json work/mallorca 14"
-	User time (seconds): 20.39
-	System time (seconds): 0.52
+	User time (seconds): 23.55
+	System time (seconds): 0.66
 	Percent of CPU this job got: 103%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:20.27
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:23.35
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 1043224
+	Maximum resident set size (kbytes): 1043744
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 301891
-	Voluntary context switches: 130
-	Involuntary context switches: 313
+	Minor (reclaiming a frame) page faults: 301779
+	Voluntary context switches: 95
+	Involuntary context switches: 346
 	Swaps: 0
 	File system inputs: 3120
 	File system outputs: 2904
@@ -788,46 +788,46 @@ ok: window 14
 exit 0
 ##### work/mallorca/15/out/log.txt
 == window 15: S'Arenal to Palma
-  [   0.0 s] loaded 49303 ways
+  [   0.0 s] loaded 49337 ways
   0 km² of estuaries and tidal water count as sea
-  [   1.3 s] shoreline
+  [   1.5 s] shoreline
   ferry Dénia - Palma: motor vehicles, 12 boarding points
   ferry Palma - Maó: motor vehicles, 1 boarding points
   ferry València – Palma: motor vehicles, 12 boarding points
   ferry Palma - Eivissa: motor vehicles, 12 boarding points
   ferry Barcelona – Palma: motor vehicles, 12 boarding points
-  [   6.5 s] graph 222778 nodes, 407154 edges
-  [   9.2 s] 82 possible stops
-  [  10.0 s] route standard
-standard                 18.7 km   0.2 h  coverage 500m 24%  1km 75%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  15.2 s] route coastal_paved_land
+  [   7.2 s] graph 222733 nodes, 407006 edges
+  [  10.1 s] 82 possible stops
+  [  11.1 s] route standard
+standard                 18.7 km   0.3 h  coverage 500m 24%  1km 75%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  16.7 s] route coastal_paved_land
 coastal_paved_land       15.1 km   0.4 h  coverage 500m 76%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  16.0 s] route coastal_paved_ferry
+  [  17.6 s] route coastal_paved_ferry
 coastal_paved_ferry      15.1 km   0.4 h  coverage 500m 76%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
-  [  16.8 s] route coastal_gravel_land
+  [  18.5 s] route coastal_gravel_land
 coastal_gravel_land      15.1 km   0.4 h  coverage 500m 76%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  17.6 s] route coastal_gravel_ferry
+  [  19.4 s] route coastal_gravel_ferry
 coastal_gravel_ferry     15.1 km   0.4 h  coverage 500m 76%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [  18.2 s] route exploration
+  [  20.1 s] route exploration
 exploration              15.1 km   0.4 h  coverage 500m 76%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
 ok: window 15
 	Command being timed: "python engine/build_region.py window regions/mallorca/config.json work/mallorca 15"
-	User time (seconds): 20.15
-	System time (seconds): 0.38
-	Percent of CPU this job got: 103%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:19.88
+	User time (seconds): 21.93
+	System time (seconds): 0.58
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:21.87
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 1000832
+	Maximum resident set size (kbytes): 1001120
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 290064
-	Voluntary context switches: 80
-	Involuntary context switches: 325
+	Minor (reclaiming a frame) page faults: 289923
+	Voluntary context switches: 104
+	Involuntary context switches: 443
 	Swaps: 0
-	File system inputs: 3328
+	File system inputs: 3120
 	File system outputs: 2328
 	Socket messages sent: 0
 	Socket messages received: 0
@@ -868,12 +868,12 @@ window 14: removed 1.5 km out and back at Colònia de Sant Jordi
 window 14: removed 1.5 km out and back at Colònia de Sant Jordi
 window 14: removed 1.5 km out and back at Colònia de Sant Jordi
 window 14: removed 1.5 km out and back at Colònia de Sant Jordi
-standard                 433.6 km    6.7 h  1km 23%  ferries 0  stops 81
-coastal_paved_land       473.8 km    9.0 h  1km 39%  ferries 0  stops 90
-coastal_paved_ferry      473.8 km    9.0 h  1km 39%  ferries 0  stops 90  (same)
-coastal_gravel_land      475.0 km    9.2 h  1km 39%  ferries 0  stops 90
-coastal_gravel_ferry     475.0 km    9.2 h  1km 39%  ferries 0  stops 90  (same)
-exploration              499.6 km   15.3 h  1km 42%  ferries 0  stops -
+standard                 436.1 km    7.1 h  1km 22%  ferries 0  stops 82
+coastal_paved_land       473.8 km    9.5 h  1km 39%  ferries 0  stops 90
+coastal_paved_ferry      473.8 km    9.5 h  1km 39%  ferries 0  stops 90  (same)
+coastal_gravel_land      475.0 km    9.8 h  1km 39%  ferries 0  stops 90
+coastal_gravel_ferry     475.0 km    9.8 h  1km 39%  ferries 0  stops 90  (same)
+exploration              499.6 km   15.8 h  1km 42%  ferries 0  stops -
 windows failed: []
-wrote outputs/mallorca/map.html (2245 KB)
+wrote outputs/mallorca/map.html (2248 KB)
 wrote site/data/mallorca.json (343 KB)
