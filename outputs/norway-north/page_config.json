@@ -1,0 +1,25 @@
+{
+ "id": "norway-north",
+ "name": "Norway north coast: Bodø to Alta",
+ "start": {
+  "name": "Bodø",
+  "lat": 67.28,
+  "lon": 14.4,
+  "area": "Salten",
+  "margin_deg": 0.15
+ },
+ "end": {
+  "name": "Alta",
+  "lat": 69.97,
+  "lon": 23.27,
+  "area": "West Finnmark",
+  "margin_deg": 0.15
+ },
+ "projected_crs": "EPSG:25833",
+ "bbox": {
+  "south": 66.86,
+  "north": 70.37,
+  "west": 13.8,
+  "east": 23.87
+ }
+}

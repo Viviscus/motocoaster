@@ -1,0 +1,332 @@
+{
+ "standard": {
+  "variant": "standard",
+  "length_km": 875.6,
+  "riding_time_h": 12.9,
+  "average_speed_kmh": 67.9,
+  "shoreline_coverage": {
+   "within_500m": 0.132,
+   "within_1km": 0.155,
+   "shore_points": 21398
+  },
+  "km_unpaved": 4.5,
+  "ferry_crossings": 1,
+  "km_by_access_status": {
+   "public": 875.7
+  },
+  "stops": 52
+ },
+ "coastal_paved_land": {
+  "variant": "coastal_paved_land",
+  "length_km": 947.3,
+  "riding_time_h": 15.45,
+  "average_speed_kmh": 61.3,
+  "shoreline_coverage": {
+   "within_500m": 0.166,
+   "within_1km": 0.195,
+   "shore_points": 21398
+  },
+  "km_unpaved": 4.5,
+  "ferry_crossings": 1,
+  "km_by_access_status": {
+   "public": 947.3
+  },
+  "stops": 57
+ },
+ "coastal_paved_ferry": {
+  "variant": "coastal_paved_ferry",
+  "length_km": 1061.8,
+  "riding_time_h": 19.71,
+  "average_speed_kmh": 53.9,
+  "shoreline_coverage": {
+   "within_500m": 0.159,
+   "within_1km": 0.19,
+   "shore_points": 21398
+  },
+  "km_unpaved": 4.5,
+  "ferry_crossings": 3,
+  "km_by_access_status": {
+   "public": 1061.8
+  },
+  "stops": 57
+ },
+ "coastal_gravel_land": {
+  "variant": "coastal_gravel_land",
+  "length_km": 953.6,
+  "riding_time_h": 15.9,
+  "average_speed_kmh": 60.0,
+  "shoreline_coverage": {
+   "within_500m": 0.167,
+   "within_1km": 0.196,
+   "shore_points": 21398
+  },
+  "km_unpaved": 21.5,
+  "ferry_crossings": 1,
+  "km_by_access_status": {
+   "public": 953.6
+  },
+  "stops": 57,
+  "inland_stretches": [
+   {
+    "km": 125.8,
+    "max_distance_m": 65900,
+    "roads": [
+     "Gratangen to Finnsnes",
+     "7806",
+     "7808",
+     "7836",
+     "7840"
+    ]
+   },
+   {
+    "km": 110.9,
+    "max_distance_m": 66874,
+    "roads": [
+     "Fauske to Narvik",
+     "7478",
+     "Bremsebakken",
+     "E 6",
+     "Gyltvikveien"
+    ]
+   },
+   {
+    "km": 51.4,
+    "max_distance_m": 13137,
+    "roads": [
+     "Finnsnes to Nordkjosbotn",
+     "7834",
+     "854",
+     "855",
+     "86"
+    ]
+   },
+   {
+    "km": 36.4,
+    "max_distance_m": 17270,
+    "roads": [
+     "Bodø to Fauske",
+     "80",
+     "E 6"
+    ]
+   },
+   {
+    "km": 24.9,
+    "max_distance_m": 6442,
+    "roads": [
+     "Fauske to Narvik",
+     "7562",
+     "E 6",
+     "Kjeldemarkveien"
+    ]
+   },
+   {
+    "km": 24.6,
+    "max_distance_m": 16812,
+    "roads": [
+     "Burfjord to Alta",
+     "7962",
+     "E 6",
+     "Gárgu",
+     "Kvitebergveien"
+    ]
+   },
+   {
+    "km": 23.5,
+    "max_distance_m": 15761,
+    "roads": [
+     "Bjerkvik to Gratangen",
+     "7806",
+     "825",
+     "E 6",
+     "Nordmoveien"
+    ]
+   },
+   {
+    "km": 20.6,
+    "max_distance_m": 15150,
+    "roads": [
+     "Nordkjosbotn to Skibotn",
+     "868",
+     "E 6;E 8",
+     "E 8",
+     "Elvekroknes"
+    ]
+   },
+   {
+    "km": 15.8,
+    "max_distance_m": 26785,
+    "roads": [
+     "Narvik to Bjerkvik",
+     "E 6",
+     "E 6;E 10"
+    ]
+   },
+   {
+    "km": 13.9,
+    "max_distance_m": 5468,
+    "roads": [
+     "Fauske to Narvik",
+     "827",
+     "E 6"
+    ]
+   },
+   {
+    "km": 13.0,
+    "max_distance_m": 5325,
+    "roads": [
+     "Fauske to Narvik",
+     "827"
+    ]
+   },
+   {
+    "km": 12.4,
+    "max_distance_m": 5183,
+    "roads": [
+     "Olderdalen to Burfjord",
+     "E 6",
+     "Fosnes",
+     "Straumfjordnes"
+    ]
+   },
+   {
+    "km": 10.7,
+    "max_distance_m": 5437,
+    "roads": [
+     "Finnsnes to Nordkjosbotn",
+     "7834",
+     "858"
+    ]
+   },
+   {
+    "km": 10.5,
+    "max_distance_m": 5701,
+    "roads": [
+     "Olderdalen to Burfjord",
+     "E 6",
+     "Kvænangsveien",
+     "Oksfjordveien"
+    ]
+   },
+   {
+    "km": 8.3,
+    "max_distance_m": 3948,
+    "roads": [
+     "Olderdalen to Burfjord",
+     "E 6"
+    ]
+   },
+   {
+    "km": 5.0,
+    "max_distance_m": 2790,
+    "roads": [
+     "Skibotn to Olderdalen",
+     "E 6"
+    ]
+   },
+   {
+    "km": 4.6,
+    "max_distance_m": 2321,
+    "roads": [
+     "Olderdalen to Burfjord",
+     "E 6"
+    ]
+   },
+   {
+    "km": 3.7,
+    "max_distance_m": 2303,
+    "roads": [
+     "Nordkjosbotn to Skibotn",
+     "E 6",
+     "E 6;E 8",
+     "Gammelveien"
+    ]
+   },
+   {
+    "km": 3.5,
+    "max_distance_m": 1467,
+    "roads": [
+     "Bodø to Fauske",
+     "80",
+     "834",
+     "Gamle riksvei",
+     "Hålogalandsgata"
+    ]
+   },
+   {
+    "km": 3.3,
+    "max_distance_m": 1948,
+    "roads": [
+     "Olderdalen to Burfjord",
+     "E 6"
+    ]
+   }
+  ]
+ },
+ "coastal_gravel_ferry": {
+  "variant": "coastal_gravel_ferry",
+  "length_km": 1068.3,
+  "riding_time_h": 20.14,
+  "average_speed_kmh": 53.0,
+  "shoreline_coverage": {
+   "within_500m": 0.16,
+   "within_1km": 0.191,
+   "shore_points": 21398
+  },
+  "km_unpaved": 20.6,
+  "ferry_crossings": 3,
+  "km_by_access_status": {
+   "public": 1068.2
+  },
+  "stops": 57
+ },
+ "exploration": {
+  "variant": "exploration",
+  "length_km": 954.0,
+  "riding_time_h": 16.14,
+  "average_speed_kmh": 59.1,
+  "shoreline_coverage": {
+   "within_500m": 0.172,
+   "within_1km": 0.199,
+   "shore_points": 21398
+  },
+  "km_unpaved": 23.9,
+  "ferry_crossings": 1,
+  "km_by_access_status": {
+   "public": 951.3,
+   "unverified": 2.7
+  }
+ },
+ "settings": {
+  "shore_sample_spacing_m": 100
+ },
+ "windows": {
+  "total": 10,
+  "computed": 10,
+  "failed": []
+ },
+ "benchmark": {
+  "id": "norway-north",
+  "name": "Norway north coast: Bodø to Alta",
+  "start": {
+   "name": "Bodø",
+   "lat": 67.28,
+   "lon": 14.4,
+   "area": "Salten",
+   "margin_deg": 0.15
+  },
+  "end": {
+   "name": "Alta",
+   "lat": 69.97,
+   "lon": 23.27,
+   "area": "West Finnmark",
+   "margin_deg": 0.15
+  },
+  "projected_crs": "EPSG:25833",
+  "bbox": {
+   "south": 66.86,
+   "north": 70.37,
+   "west": 13.8,
+   "east": 23.87
+  }
+ }
+}

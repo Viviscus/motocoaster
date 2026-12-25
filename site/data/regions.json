@@ -135,11 +135,11 @@
   "island": false
  },
  {
-  "id": "norway-helgeland",
-  "name": "Norway Helgeland coast",
-  "file": "norway-helgeland.json",
-  "km": 1188,
-  "stops": 43,
+  "id": "norway-north",
+  "name": "Norway north coast",
+  "file": "norway-north.json",
+  "km": 937,
+  "stops": 57,
   "updated": "2026-12-25",
   "island": false
  },
