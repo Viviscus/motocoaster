@@ -1,0 +1,25 @@
+{
+ "id": "norway-south",
+ "name": "Norway south coast: Strömstad to Stavanger",
+ "start": {
+  "name": "Strömstad",
+  "lat": 58.94,
+  "lon": 11.17,
+  "area": "Østfold",
+  "margin_deg": 0.2
+ },
+ "end": {
+  "name": "Stavanger",
+  "lat": 58.97,
+  "lon": 5.73,
+  "area": "Dalane and Jæren",
+  "margin_deg": 0.15
+ },
+ "projected_crs": "EPSG:25832",
+ "bbox": {
+  "south": 57.63,
+  "north": 59.835,
+  "west": 5.050000000000001,
+  "east": 11.99
+ }
+}

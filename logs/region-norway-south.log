@@ -1,0 +1,1261 @@
+##### work/norway-south/00/out/log.txt
+  ferry 176633019: not for motor vehicles
+  ferry 176633020: not for motor vehicles
+  ferry Sellebakk - Lisleby: not for motor vehicles
+  ferry Kosterbåtarna Strömstad-Koster: not for motor vehicles
+  ferry Färja 899 Strömstad - Kosteröarna: not for motor vehicles
+  ferry Färja 899 Strömstad - Kosteröarna: not for motor vehicles
+  ferry Färja 899 Strömstad - Kosteröarna: not for motor vehicles
+  ferry Färja 899 Strömstad - Kosteröarna: not for motor vehicles
+  ferry Färja 899 Strömstad - Kosteröarna: not for motor vehicles
+  ferry Färja 899 Strömstad - Kosteröarna: not for motor vehicles
+  ferry Färja 899 Strömstad - Kosteröarna: not for motor vehicles
+  ferry Färja 899 Strömstad - Kosteröarna: not for motor vehicles
+  ferry Färja 899 Strömstad - Kosteröarna: not for motor vehicles
+  ferry Färja 899 Norra Hamnen - Långegärde: not for motor vehicles
+  ferry Färja 899 Strömstad - Kosteröarna: not for motor vehicles
+  ferry 864976692: not for motor vehicles
+  ferry 864977589: not for motor vehicles
+  [ 115.8 s] graph 150092 nodes, 291843 edges
+  [ 118.4 s] 25 possible stops
+  [ 119.5 s] route standard
+standard                 32.0 km   0.4 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_land: smoothed 1 short detours off the road
+  [ 138.8 s] route coastal_paved_land
+coastal_paved_land       40.0 km   0.8 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: smoothed 1 short detours off the road
+  [ 153.9 s] route coastal_paved_ferry
+coastal_paved_ferry      40.0 km   0.8 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: smoothed 1 short detours off the road
+  [ 173.5 s] route coastal_gravel_land
+coastal_gravel_land      40.0 km   0.8 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: smoothed 1 short detours off the road
+  [ 192.8 s] route coastal_gravel_ferry
+coastal_gravel_ferry     40.0 km   0.8 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [ 194.0 s] route exploration
+exploration              40.3 km   0.8 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 00
+	Command being timed: "python engine/build_region.py window regions/norway-south/config.json work/norway-south 00"
+	User time (seconds): 195.64
+	System time (seconds): 2.02
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 3:17.14
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 3246332
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 979733
+	Voluntary context switches: 367
+	Involuntary context switches: 1499
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 3808
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/norway-south/01/out/log.txt
+  ferry 111481589: not for motor vehicles
+  ferry Färja 899 Strömstad - Kosteröarna: not for motor vehicles
+  ferry Färja 899 Strömstad - Kosteröarna: not for motor vehicles
+  ferry 173777063: not for motor vehicles
+  ferry 176633013: not for motor vehicles
+  ferry 176633014: not for motor vehicles
+  ferry 176633019: not for motor vehicles
+  ferry 176633020: not for motor vehicles
+  ferry Sellebakk - Lisleby: not for motor vehicles
+  ferry Hankøferga: not for motor vehicles
+  ferry Färja 899 Strömstad - Kosteröarna: not for motor vehicles
+  ferry Färja 899 Strömstad - Kosteröarna: not for motor vehicles
+  ferry Färja 899 Strömstad - Kosteröarna: not for motor vehicles
+  ferry Färja 899 Strömstad - Kosteröarna: not for motor vehicles
+  ferry Färja 899 Strömstad - Kosteröarna: not for motor vehicles
+  ferry Färja 899 Strömstad - Kosteröarna: not for motor vehicles
+  ferry Hankøferga: not for motor vehicles
+  ferry Hankøferga: not for motor vehicles
+  ferry 864976692: not for motor vehicles
+  ferry 864977589: not for motor vehicles
+  ferry Bekkhus - Vaterland: not for motor vehicles
+  [ 134.0 s] graph 198950 nodes, 389345 edges
+  [ 137.4 s] 43 possible stops
+  [ 139.2 s] route standard
+standard                 34.9 km   0.5 h  coverage 500m 0%  1km 2%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [ 156.0 s] route coastal_paved_land
+coastal_paved_land       43.5 km   0.8 h  coverage 500m 1%  1km 4%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [ 168.1 s] route coastal_paved_ferry
+coastal_paved_ferry      43.5 km   0.8 h  coverage 500m 1%  1km 4%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [ 183.8 s] route coastal_gravel_land
+coastal_gravel_land      45.5 km   0.8 h  coverage 500m 3%  1km 6%  unpaved 1.0 km  ferries 0  unverified 0.0 km
+  [ 200.0 s] route coastal_gravel_ferry
+coastal_gravel_ferry     45.5 km   0.8 h  coverage 500m 3%  1km 6%  unpaved 1.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [ 202.3 s] route exploration
+exploration              45.6 km   0.9 h  coverage 500m 2%  1km 5%  unpaved 0.9 km  ferries 0  unverified 0.5 km
+ok: window 01
+	Command being timed: "python engine/build_region.py window regions/norway-south/config.json work/norway-south 01"
+	User time (seconds): 203.28
+	System time (seconds): 2.97
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 3:26.11
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 4967236
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 1478615
+	Voluntary context switches: 359
+	Involuntary context switches: 1612
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 4224
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/norway-south/02/out/log.txt
+  ferry 176633020: not for motor vehicles
+  ferry Sellebakk - Lisleby: not for motor vehicles
+  ferry Horten - Moss: motor vehicles, 24 boarding points
+  ferry København (DK) – Oslo (N): not for motor vehicles
+  ferry Kiel (D) – Oslo (N): motor vehicles, 0 boarding points
+  ferry Hankøferga: not for motor vehicles
+  ferry Ole III: not for motor vehicles
+  ferry Hankøferga: not for motor vehicles
+  ferry Hankøferga: not for motor vehicles
+  ferry B21: not for motor vehicles
+  ferry B21: not for motor vehicles
+  ferry 864976692: not for motor vehicles
+  ferry 864977589: not for motor vehicles
+  ferry Husvik-Bolærne-Arås: not for motor vehicles
+  ferry Arås-Bolærne-Husvik: not for motor vehicles
+  ferry Husvik-Bolærne-Arås: not for motor vehicles
+  ferry Bekkhus - Vaterland: not for motor vehicles
+  [  99.0 s] graph 222483 nodes, 436361 edges
+  [ 102.7 s] 51 possible stops
+  [ 104.7 s] route standard
+standard                 37.5 km   0.5 h  coverage 500m 0%  1km 2%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_land: smoothed 1 short detours off the road
+  [ 133.2 s] route coastal_paved_land
+coastal_paved_land       69.7 km   1.3 h  coverage 500m 7%  1km 13%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: smoothed 1 short detours off the road
+  [ 157.0 s] route coastal_paved_ferry
+coastal_paved_ferry      69.7 km   1.3 h  coverage 500m 7%  1km 13%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: smoothed 1 short detours off the road
+  [ 181.7 s] route coastal_gravel_land
+coastal_gravel_land      69.0 km   1.4 h  coverage 500m 8%  1km 14%  unpaved 1.8 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: smoothed 1 short detours off the road
+  [ 206.1 s] route coastal_gravel_ferry
+coastal_gravel_ferry     69.0 km   1.4 h  coverage 500m 8%  1km 14%  unpaved 1.8 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [ 209.6 s] route exploration
+exploration              68.4 km   2.0 h  coverage 500m 8%  1km 14%  unpaved 7.7 km  ferries 0  unverified 5.5 km
+ok: window 02
+	Command being timed: "python engine/build_region.py window regions/norway-south/config.json work/norway-south 02"
+	User time (seconds): 211.69
+	System time (seconds): 1.87
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 3:32.92
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 4368720
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 1303603
+	Voluntary context switches: 163
+	Involuntary context switches: 1952
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 5448
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/norway-south/03/out/log.txt
+  ferry Husvik-Bolærne-Arås: not for motor vehicles
+  ferry Lindøya vest - Hovedøya: not for motor vehicles
+  ferry Hovedøya - Gressholmen: not for motor vehicles
+  ferry Gressholmen - Langøyene: not for motor vehicles
+  ferry 1394179402: not for motor vehicles
+  ferry 1394179403: not for motor vehicles
+  ferry 1394179404: not for motor vehicles
+  ferry 1394179405: not for motor vehicles
+  ferry Oslofjord Harbour Sightseeing Cruise: not for motor vehicles
+  ferry Oslofjord Harbour Sightseeing Cruise: not for motor vehicles
+  ferry 1500800466: not for motor vehicles
+  ferry 1500800467: not for motor vehicles
+  ferry 1500800468: not for motor vehicles
+  ferry 1500800470: not for motor vehicles
+  ferry 1500866618: not for motor vehicles
+  ferry 1500866619: not for motor vehicles
+  ferry 1500866620: not for motor vehicles
+  ferry 1500866621: not for motor vehicles
+  ferry 1500972992: not for motor vehicles
+  [  68.4 s] graph 694350 nodes, 1332315 edges
+  [  80.9 s] 131 possible stops
+  [  93.9 s] route standard
+standard                135.2 km   1.6 h  coverage 500m 2%  1km 5%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_land: smoothed 2 short detours off the road
+  [ 815.8 s] route coastal_paved_land
+coastal_paved_land      152.2 km   2.9 h  coverage 500m 16%  1km 28%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [ 826.6 s] route coastal_paved_ferry
+coastal_paved_ferry      12.7 km   1.3 h  coverage 500m 0%  1km 1%  unpaved 0.0 km  ferries 1  unverified 0.0 km
+  coastal_gravel_land: smoothed 2 short detours off the road
+  [1782.8 s] route coastal_gravel_land
+coastal_gravel_land     152.6 km   2.9 h  coverage 500m 16%  1km 28%  unpaved 0.4 km  ferries 0  unverified 0.0 km
+  [1794.5 s] route coastal_gravel_ferry
+coastal_gravel_ferry     12.7 km   1.3 h  coverage 500m 0%  1km 1%  unpaved 0.0 km  ferries 1  unverified 0.0 km
+  [1807.1 s] route exploration
+exploration             154.5 km   3.3 h  coverage 500m 17%  1km 29%  unpaved 3.3 km  ferries 0  unverified 2.9 km
+ok: window 03
+	Command being timed: "python engine/build_region.py window regions/norway-south/config.json work/norway-south 03"
+	User time (seconds): 1752.18
+	System time (seconds): 46.35
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 30:13.43
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 9937228
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 32941754
+	Voluntary context switches: 21052
+	Involuntary context switches: 14303
+	Swaps: 0
+	File system inputs: 3080
+	File system outputs: 10104
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/norway-south/04/out/log.txt
+== window 04: Horten to Tønsberg
+  [   0.0 s] loaded 52522 ways
+  1 km² of estuaries and tidal water count as sea
+  [  24.4 s] shoreline
+  ferry Strömstad - Sandefjord: motor vehicles, 12 boarding points
+  ferry 54060101: not for motor vehicles
+  ferry 60092932: not for motor vehicles
+  ferry 175699254: not for motor vehicles
+  ferry Vestgården - Engø: not for motor vehicles
+  ferry Horten - Moss: motor vehicles, 24 boarding points
+  ferry København (DK) – Oslo (N): not for motor vehicles
+  ferry Kiel (D) – Oslo (N): motor vehicles, 0 boarding points
+  ferry Engø - Tangen: not for motor vehicles
+  ferry Svelvik - Verket: motor vehicles, 17 boarding points
+  ferry Ole III: not for motor vehicles
+  ferry B21: not for motor vehicles
+  ferry B21: not for motor vehicles
+  ferry Husvik-Bolærne-Arås: not for motor vehicles
+  ferry Arås-Bolærne-Husvik: not for motor vehicles
+  ferry Husvik-Bolærne-Arås: not for motor vehicles
+  [  32.9 s] graph 188547 nodes, 371331 edges
+  [  36.3 s] 40 possible stops
+  [  37.7 s] route standard
+standard                 23.0 km   0.3 h  coverage 500m 10%  1km 19%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  46.3 s] route coastal_paved_land
+coastal_paved_land       30.4 km   0.7 h  coverage 500m 62%  1km 90%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  47.9 s] route coastal_paved_ferry
+coastal_paved_ferry      30.4 km   0.7 h  coverage 500m 62%  1km 90%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  50.0 s] route coastal_gravel_land
+coastal_gravel_land      30.4 km   0.8 h  coverage 500m 62%  1km 90%  unpaved 1.2 km  ferries 0  unverified 0.0 km
+  [  51.6 s] route coastal_gravel_ferry
+coastal_gravel_ferry     30.4 km   0.8 h  coverage 500m 62%  1km 90%  unpaved 1.2 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  52.7 s] route exploration
+exploration              29.9 km   1.0 h  coverage 500m 67%  1km 92%  unpaved 4.0 km  ferries 0  unverified 2.6 km
+ok: window 04
+	Command being timed: "python engine/build_region.py window regions/norway-south/config.json work/norway-south 04"
+	User time (seconds): 54.85
+	System time (seconds): 0.84
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:54.90
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1372860
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 381014
+	Voluntary context switches: 196
+	Involuntary context switches: 468
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 3136
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/norway-south/05/out/log.txt
+  [  12.3 s] shoreline
+  ferry Strömstad - Sandefjord: motor vehicles, 12 boarding points
+  ferry Hirtshals - Larvik: motor vehicles, 12 boarding points
+  ferry 54060101: not for motor vehicles
+  ferry 175699254: not for motor vehicles
+  ferry Vestgården - Engø: not for motor vehicles
+  ferry Horten - Moss: motor vehicles, 12 boarding points
+  ferry København (DK) – Oslo (N): not for motor vehicles
+  ferry Kiel (D) – Oslo (N): motor vehicles, 0 boarding points
+  ferry Engø - Tangen: not for motor vehicles
+  ferry Ole III: not for motor vehicles
+  ferry Stavern - Malmøya: not for motor vehicles
+  ferry Malmøya - Svenner: not for motor vehicles
+  ferry Svenner - Stavern: not for motor vehicles
+  ferry Husvik-Bolærne-Arås: not for motor vehicles
+  ferry Arås-Bolærne-Husvik: not for motor vehicles
+  ferry Husvik-Bolærne-Arås: not for motor vehicles
+  [  20.3 s] graph 207734 nodes, 409112 edges
+  [  23.7 s] 41 possible stops
+  [  25.0 s] route standard
+standard                 28.0 km   0.3 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_land: smoothed 1 short detours off the road
+  [  83.5 s] route coastal_paved_land
+coastal_paved_land       28.2 km   0.5 h  coverage 500m 0%  1km 2%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: smoothed 1 short detours off the road
+  [ 136.9 s] route coastal_paved_ferry
+coastal_paved_ferry      28.2 km   0.5 h  coverage 500m 0%  1km 2%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: smoothed 1 short detours off the road
+  [ 191.6 s] route coastal_gravel_land
+coastal_gravel_land      28.2 km   0.5 h  coverage 500m 0%  1km 2%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: smoothed 1 short detours off the road
+  [ 248.2 s] route coastal_gravel_ferry
+coastal_gravel_ferry     28.2 km   0.5 h  coverage 500m 0%  1km 2%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [ 250.9 s] route exploration
+exploration              29.0 km   0.6 h  coverage 500m 0%  1km 3%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 05
+	Command being timed: "python engine/build_region.py window regions/norway-south/config.json work/norway-south 05"
+	User time (seconds): 251.06
+	System time (seconds): 2.29
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 4:12.75
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2584624
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 1532353
+	Voluntary context switches: 807
+	Involuntary context switches: 2263
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 3488
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/norway-south/06/out/log.txt
+== window 06: Sandefjord to Larvik
+  [   0.0 s] loaded 41875 ways
+  5 km² of estuaries and tidal water count as sea
+  [  17.7 s] shoreline
+  ferry Strömstad - Sandefjord: motor vehicles, 12 boarding points
+  ferry Hirtshals - Larvik: motor vehicles, 12 boarding points
+  ferry 54060101: not for motor vehicles
+  ferry 175699254: not for motor vehicles
+  ferry Vestgården - Engø: not for motor vehicles
+  ferry Engø - Tangen: not for motor vehicles
+  ferry Helgeroa - Langesund: not for motor vehicles
+  ferry Stavern - Malmøya: not for motor vehicles
+  ferry Malmøya - Svenner: not for motor vehicles
+  ferry Svenner - Stavern: not for motor vehicles
+  [  23.9 s] graph 164851 nodes, 323569 edges
+  [  26.7 s] 27 possible stops
+  [  28.3 s] route standard
+standard                 21.1 km   0.3 h  coverage 500m 2%  1km 3%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [ 119.6 s] route coastal_paved_land
+coastal_paved_land       23.4 km   0.5 h  coverage 500m 4%  1km 13%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [ 207.0 s] route coastal_paved_ferry
+coastal_paved_ferry      23.4 km   0.5 h  coverage 500m 4%  1km 13%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [ 299.8 s] route coastal_gravel_land
+coastal_gravel_land      23.4 km   0.5 h  coverage 500m 4%  1km 13%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [ 390.9 s] route coastal_gravel_ferry
+coastal_gravel_ferry     23.4 km   0.5 h  coverage 500m 4%  1km 13%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [ 393.0 s] route exploration
+exploration              23.4 km   0.5 h  coverage 500m 4%  1km 13%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 06
+	Command being timed: "python engine/build_region.py window regions/norway-south/config.json work/norway-south 06"
+	User time (seconds): 394.17
+	System time (seconds): 1.64
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 6:35.05
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1516152
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 805977
+	Voluntary context switches: 399
+	Involuntary context switches: 3225
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 3136
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/norway-south/07/out/log.txt
+  ferry Malmøya - Svenner: not for motor vehicles
+  ferry Svenner - Stavern: not for motor vehicles
+  ferry 1188944716: not for motor vehicles
+  ferry 1188944717: not for motor vehicles
+  ferry Skåtøyroa - Tangane: not for motor vehicles
+  ferry Stabbestad - Skåtøyroa: not for motor vehicles
+  ferry Kragerø - Tåtøy: not for motor vehicles
+  ferry Immingham - Brevik: not for motor vehicles
+  ferry Sykehusbrygga- Gumøyveien: not for motor vehicles
+  [  94.8 s] graph 239240 nodes, 469697 edges
+  [  98.2 s] 31 possible stops
+  [ 100.9 s] route standard
+standard                 68.9 km   0.9 h  coverage 500m 3%  1km 7%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_land: took in a stretch by the sea near (59.005077899999996, 9.7359064) (+6.0 km, 5.0 km more by the sea)
+  coastal_paved_land: rode the main road instead of town streets in 1 places
+  coastal_paved_land: smoothed 1 short detours off the road
+  [ 139.7 s] route coastal_paved_land
+coastal_paved_land      113.4 km   2.1 h  coverage 500m 11%  1km 22%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: took in a stretch by the sea near (59.005077899999996, 9.7359064) (+6.0 km, 5.0 km more by the sea)
+  coastal_paved_ferry: rode the main road instead of town streets in 1 places
+  coastal_paved_ferry: smoothed 1 short detours off the road
+  [ 173.5 s] route coastal_paved_ferry
+coastal_paved_ferry     113.4 km   2.1 h  coverage 500m 11%  1km 22%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: took in a stretch by the sea near (59.005077899999996, 9.7359064) (+6.0 km, 5.0 km more by the sea)
+  coastal_gravel_land: rode the main road instead of town streets in 1 places
+  coastal_gravel_land: smoothed 1 short detours off the road
+  [ 207.8 s] route coastal_gravel_land
+coastal_gravel_land     113.4 km   2.1 h  coverage 500m 11%  1km 22%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: took in a stretch by the sea near (59.005077899999996, 9.7359064) (+6.0 km, 5.0 km more by the sea)
+  coastal_gravel_ferry: rode the main road instead of town streets in 1 places
+  coastal_gravel_ferry: smoothed 1 short detours off the road
+  [ 241.9 s] route coastal_gravel_ferry
+coastal_gravel_ferry    113.4 km   2.1 h  coverage 500m 11%  1km 22%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [ 245.1 s] route exploration
+exploration             112.9 km   2.8 h  coverage 500m 12%  1km 23%  unpaved 9.8 km  ferries 0  unverified 6.2 km
+ok: window 07
+	Command being timed: "python engine/build_region.py window regions/norway-south/config.json work/norway-south 07"
+	User time (seconds): 246.91
+	System time (seconds): 1.51
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 4:07.94
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2510992
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 1223467
+	Voluntary context switches: 166
+	Involuntary context switches: 1652
+	Swaps: 0
+	File system inputs: 3328
+	File system outputs: 8184
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/norway-south/08/out/log.txt
+  ferry Kragerø - Bærø: not for motor vehicles
+  ferry Risør - Øysang: motor vehicles, 24 boarding points
+  ferry Kragerø - Skåtøyroa: not for motor vehicles
+  ferry Kragerø - Tåtøy: not for motor vehicles
+  ferry Tåtøy - Stabbestad: not for motor vehicles
+  ferry Kragerø - Tåtøy: not for motor vehicles
+  ferry 389095614: motor vehicles, 24 boarding points
+  ferry Stangholmbåten: not for motor vehicles
+  ferry 483736413: not for motor vehicles
+  ferry Kragerø - Langøy: not for motor vehicles
+  ferry 583202751: not for motor vehicles
+  ferry 583202752: not for motor vehicles
+  ferry 583202753: not for motor vehicles
+  ferry 1188944716: not for motor vehicles
+  ferry 1188944717: not for motor vehicles
+  ferry Skåtøyroa - Tangane: not for motor vehicles
+  ferry Stabbestad - Skåtøyroa: not for motor vehicles
+  ferry Kragerø - Tåtøy: not for motor vehicles
+  ferry Immingham - Brevik: not for motor vehicles
+  ferry 1547960835: not for motor vehicles
+  ferry Sykehusbrygga- Gumøyveien: not for motor vehicles
+  [  56.1 s] graph 84877 nodes, 167479 edges
+  [  57.1 s] 19 possible stops
+  [  57.9 s] route standard
+standard                 51.2 km   0.7 h  coverage 500m 1%  1km 4%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  60.9 s] route coastal_paved_land
+coastal_paved_land       82.2 km   1.3 h  coverage 500m 12%  1km 29%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  62.5 s] route coastal_paved_ferry
+coastal_paved_ferry      54.4 km   1.6 h  coverage 500m 14%  1km 29%  unpaved 0.0 km  ferries 1  unverified 0.0 km
+  [  64.4 s] route coastal_gravel_land
+coastal_gravel_land      82.0 km   1.3 h  coverage 500m 12%  1km 29%  unpaved 0.3 km  ferries 0  unverified 0.0 km
+  [  66.0 s] route coastal_gravel_ferry
+coastal_gravel_ferry     54.4 km   1.6 h  coverage 500m 14%  1km 29%  unpaved 0.0 km  ferries 1  unverified 0.0 km
+  [  67.0 s] route exploration
+exploration              82.6 km   1.5 h  coverage 500m 12%  1km 29%  unpaved 2.5 km  ferries 0  unverified 1.4 km
+ok: window 08
+	Command being timed: "python engine/build_region.py window regions/norway-south/config.json work/norway-south 08"
+	User time (seconds): 68.72
+	System time (seconds): 0.55
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:08.40
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1409900
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 368498
+	Voluntary context switches: 249
+	Involuntary context switches: 591
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 5160
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/norway-south/09/out/log.txt
+  ferry Kragerø - Tangane: not for motor vehicles
+  ferry Kragerø - Bærø: not for motor vehicles
+  ferry Arendal - Gullsnmedenga: not for motor vehicles
+  ferry Risør - Øysang: motor vehicles, 24 boarding points
+  ferry Kragerø - Skåtøyroa: not for motor vehicles
+  ferry Arendal - Merdø: not for motor vehicles
+  ferry Arendal - Skilsø: not for motor vehicles
+  ferry Kragerø - Tåtøy: not for motor vehicles
+  ferry Tåtøy - Stabbestad: not for motor vehicles
+  ferry Kragerø - Tåtøy: not for motor vehicles
+  ferry Gullsmedenga - Norodden: not for motor vehicles
+  ferry Kolbjørnsvik - Norodden: not for motor vehicles
+  ferry Arendal - Kolbjørnsvik: not for motor vehicles
+  ferry Stangholmbåten: not for motor vehicles
+  ferry Kragerø - Langøy: not for motor vehicles
+  ferry 1188944716: not for motor vehicles
+  ferry 1188944717: not for motor vehicles
+  ferry Stabbestad - Skåtøyroa: not for motor vehicles
+  ferry Kragerø - Tåtøy: not for motor vehicles
+  ferry 1547960835: not for motor vehicles
+  ferry Sykehusbrygga- Gumøyveien: not for motor vehicles
+  [  42.1 s] graph 106606 nodes, 208007 edges
+  [  43.6 s] 40 possible stops
+  [  44.1 s] route standard
+standard                 28.0 km   0.5 h  coverage 500m 0%  1km 3%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  52.1 s] route coastal_paved_land
+coastal_paved_land       36.3 km   0.6 h  coverage 500m 2%  1km 6%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  67.7 s] route coastal_paved_ferry
+coastal_paved_ferry      36.3 km   0.6 h  coverage 500m 2%  1km 6%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  74.8 s] route coastal_gravel_land
+coastal_gravel_land      36.3 km   0.6 h  coverage 500m 2%  1km 6%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  91.8 s] route coastal_gravel_ferry
+coastal_gravel_ferry     36.3 km   0.6 h  coverage 500m 2%  1km 6%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  92.2 s] route exploration
+exploration              37.1 km   0.6 h  coverage 500m 2%  1km 8%  unpaved 0.3 km  ferries 0  unverified 0.1 km
+ok: window 09
+	Command being timed: "python engine/build_region.py window regions/norway-south/config.json work/norway-south 09"
+	User time (seconds): 93.44
+	System time (seconds): 0.81
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:33.61
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1874856
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 507576
+	Voluntary context switches: 254
+	Involuntary context switches: 1082
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 3176
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/norway-south/10/out/log.txt
+== window 10: Tvedestrand to Arendal
+  [   0.0 s] loaded 29735 ways
+  2 km² of estuaries and tidal water count as sea
+  [  28.4 s] shoreline
+  ferry Arendal - Gullsnmedenga: not for motor vehicles
+  ferry Arendal - Merdø: not for motor vehicles
+  ferry Arendal - Skilsø: not for motor vehicles
+  ferry Gullsmedenga - Norodden: not for motor vehicles
+  ferry Kolbjørnsvik - Norodden: not for motor vehicles
+  ferry Arendal - Kolbjørnsvik: not for motor vehicles
+  ferry 1547960835: not for motor vehicles
+  [  31.8 s] graph 117020 nodes, 228917 edges
+  [  33.6 s] 41 possible stops
+  [  34.1 s] route standard
+standard                 26.5 km   0.3 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  70.7 s] route coastal_paved_land
+coastal_paved_land       32.9 km   0.6 h  coverage 500m 3%  1km 9%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [ 104.9 s] route coastal_paved_ferry
+coastal_paved_ferry      32.9 km   0.6 h  coverage 500m 3%  1km 9%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [ 141.3 s] route coastal_gravel_land
+coastal_gravel_land      32.9 km   0.6 h  coverage 500m 3%  1km 9%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [ 178.0 s] route coastal_gravel_ferry
+coastal_gravel_ferry     32.9 km   0.6 h  coverage 500m 3%  1km 9%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [ 178.8 s] route exploration
+exploration              33.0 km   0.6 h  coverage 500m 3%  1km 9%  unpaved 0.1 km  ferries 0  unverified 0.1 km
+ok: window 10
+	Command being timed: "python engine/build_region.py window regions/norway-south/config.json work/norway-south 10"
+	User time (seconds): 180.15
+	System time (seconds): 0.55
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 3:00.15
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1628904
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 429926
+	Voluntary context switches: 134
+	Involuntary context switches: 1297
+	Swaps: 0
+	File system inputs: 3328
+	File system outputs: 3544
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/norway-south/11/out/log.txt
+== window 11: Arendal to Grimstad
+  [   0.0 s] loaded 28835 ways
+  1 km² of estuaries and tidal water count as sea
+  [  33.6 s] shoreline
+  ferry Arendal - Gullsnmedenga: not for motor vehicles
+  ferry Arendal - Merdø: not for motor vehicles
+  ferry Arendal - Skilsø: not for motor vehicles
+  ferry Gullsmedenga - Norodden: not for motor vehicles
+  ferry Kolbjørnsvik - Norodden: not for motor vehicles
+  ferry Arendal - Kolbjørnsvik: not for motor vehicles
+  [  37.3 s] graph 105477 nodes, 205355 edges
+  [  39.3 s] 31 possible stops
+  [  40.3 s] route standard
+standard                 22.6 km   0.3 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  44.9 s] route coastal_paved_land
+coastal_paved_land       25.3 km   0.5 h  coverage 500m 4%  1km 13%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  47.5 s] route coastal_paved_ferry
+coastal_paved_ferry      25.3 km   0.5 h  coverage 500m 4%  1km 13%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  51.7 s] route coastal_gravel_land
+coastal_gravel_land      25.5 km   0.5 h  coverage 500m 4%  1km 13%  unpaved 0.5 km  ferries 0  unverified 0.0 km
+  [  56.0 s] route coastal_gravel_ferry
+coastal_gravel_ferry     25.5 km   0.5 h  coverage 500m 4%  1km 13%  unpaved 0.5 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  56.9 s] route exploration
+exploration              27.8 km   0.7 h  coverage 500m 6%  1km 18%  unpaved 0.9 km  ferries 0  unverified 0.5 km
+ok: window 11
+	Command being timed: "python engine/build_region.py window regions/norway-south/config.json work/norway-south 11"
+	User time (seconds): 58.59
+	System time (seconds): 0.76
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:58.48
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1334208
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 352717
+	Voluntary context switches: 233
+	Involuntary context switches: 523
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 3200
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/norway-south/12/out/log.txt
+== window 12: Grimstad to Lillesand
+  [   0.0 s] loaded 27813 ways
+  1 km² of estuaries and tidal water count as sea
+  [  17.3 s] shoreline
+  ferry Arendal - Gullsnmedenga: not for motor vehicles
+  ferry Arendal - Merdø: not for motor vehicles
+  ferry Arendal - Skilsø: not for motor vehicles
+  ferry Gullsmedenga - Norodden: not for motor vehicles
+  ferry Kolbjørnsvik - Norodden: not for motor vehicles
+  ferry Arendal - Kolbjørnsvik: not for motor vehicles
+  ferry Blindleia M/S Øya: not for motor vehicles
+  [  19.8 s] graph 96613 nodes, 188935 edges
+  [  21.0 s] 20 possible stops
+  [  21.6 s] route standard
+standard                 19.0 km   0.2 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  24.2 s] route coastal_paved_land
+coastal_paved_land       23.8 km   0.5 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  24.9 s] route coastal_paved_ferry
+coastal_paved_ferry      23.8 km   0.5 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: took in a stretch by the sea near (58.2626688, 8.5014123) (+3.5 km, 2.9 km more by the sea)
+  [  25.6 s] route coastal_gravel_land
+coastal_gravel_land      27.3 km   0.6 h  coverage 500m 4%  1km 13%  unpaved 2.6 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: took in a stretch by the sea near (58.2626688, 8.5014123) (+3.5 km, 2.9 km more by the sea)
+  [  26.6 s] route coastal_gravel_ferry
+coastal_gravel_ferry     27.3 km   0.6 h  coverage 500m 4%  1km 13%  unpaved 2.6 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  27.1 s] route exploration
+exploration              23.8 km   0.5 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 12
+	Command being timed: "python engine/build_region.py window regions/norway-south/config.json work/norway-south 12"
+	User time (seconds): 27.78
+	System time (seconds): 0.42
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:28.21
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1053976
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 275439
+	Voluntary context switches: 191
+	Involuntary context switches: 447
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2848
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/norway-south/13/out/log.txt
+== window 13: Lillesand to Kristiansand
+  [   0.0 s] loaded 40441 ways
+  4 km² of estuaries and tidal water count as sea
+  8 km² of water behind road bridges does not count as sea
+  [  28.6 s] shoreline
+  ferry Kristiansand - Hirtshals: motor vehicles, 12 boarding points
+  ferry Hirtshals - Kristiansand: motor vehicles, 12 boarding points
+  ferry 293428474: not for motor vehicles
+  ferry Forsvar av Abra Havn: not for motor vehicles
+  ferry Frokost med sjørøvere: not for motor vehicles
+  ferry Høllen - Ny-Hellesund: not for motor vehicles
+  ferry 1265144048: not for motor vehicles
+  ferry Kongshavn - Randøyana: not for motor vehicles
+  ferry Kongshavn - Randøyana: not for motor vehicles
+  ferry Kongshavn - Randøyana: not for motor vehicles
+  ferry Kongshavn - Randøyana: not for motor vehicles
+  ferry Blindleia M/S Øya: not for motor vehicles
+  ferry 1547847293: not for motor vehicles
+  [  33.1 s] graph 166485 nodes, 323142 edges
+  [  35.3 s] 27 possible stops
+  [  36.7 s] route standard
+standard                 30.5 km   0.4 h  coverage 500m 2%  1km 5%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  45.8 s] route coastal_paved_land
+coastal_paved_land       49.1 km   0.8 h  coverage 500m 3%  1km 16%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  52.5 s] route coastal_paved_ferry
+coastal_paved_ferry      49.1 km   0.8 h  coverage 500m 3%  1km 16%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  60.1 s] route coastal_gravel_land
+coastal_gravel_land      49.1 km   0.8 h  coverage 500m 3%  1km 16%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  67.5 s] route coastal_gravel_ferry
+coastal_gravel_ferry     49.1 km   0.8 h  coverage 500m 3%  1km 16%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  68.8 s] route exploration
+exploration              51.0 km   0.9 h  coverage 500m 6%  1km 19%  unpaved 0.2 km  ferries 0  unverified 0.5 km
+ok: window 13
+	Command being timed: "python engine/build_region.py window regions/norway-south/config.json work/norway-south 13"
+	User time (seconds): 70.69
+	System time (seconds): 0.58
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:10.50
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1246456
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 334561
+	Voluntary context switches: 136
+	Involuntary context switches: 604
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 4584
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/norway-south/14/out/log.txt
+  8 km² of water behind road bridges does not count as sea
+  [  45.8 s] shoreline
+  ferry Kristiansand - Hirtshals: motor vehicles, 12 boarding points
+  ferry Hirtshals - Kristiansand: motor vehicles, 12 boarding points
+  ferry 293428474: not for motor vehicles
+  ferry Forsvar av Abra Havn: not for motor vehicles
+  ferry Frokost med sjørøvere: not for motor vehicles
+  ferry Høllen - Ny-Hellesund: not for motor vehicles
+  ferry Hirtshals - Stavanger: motor vehicles, 0 boarding points
+  ferry 1265144048: not for motor vehicles
+  ferry Kongshavn - Randøyana: not for motor vehicles
+  ferry Kongshavn - Randøyana: not for motor vehicles
+  ferry Kongshavn - Randøyana: not for motor vehicles
+  ferry Kongshavn - Randøyana: not for motor vehicles
+  ferry Blindleia M/S Øya: not for motor vehicles
+  ferry 1547847293: not for motor vehicles
+  [  52.2 s] graph 192542 nodes, 375124 edges
+  [  56.0 s] 30 possible stops
+  [  56.5 s] waypoint Våodden (0 m from the road)
+  [  59.8 s] route standard
+standard                 61.3 km   0.9 h  coverage 500m 3%  1km 10%  unpaved 0.6 km  ferries 0  unverified 0.0 km
+  coastal_paved_land: smoothed 1 short detours off the road
+  [  74.4 s] route coastal_paved_land
+coastal_paved_land       74.7 km   1.4 h  coverage 500m 9%  1km 27%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: smoothed 1 short detours off the road
+  [  85.2 s] route coastal_paved_ferry
+coastal_paved_ferry      74.7 km   1.4 h  coverage 500m 9%  1km 27%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: smoothed 1 short detours off the road
+  [  97.6 s] route coastal_gravel_land
+coastal_gravel_land      75.1 km   1.4 h  coverage 500m 9%  1km 27%  unpaved 0.6 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: smoothed 1 short detours off the road
+  [ 110.2 s] route coastal_gravel_ferry
+coastal_gravel_ferry     75.1 km   1.4 h  coverage 500m 9%  1km 27%  unpaved 0.6 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [ 115.6 s] route exploration
+exploration              75.2 km   1.4 h  coverage 500m 9%  1km 28%  unpaved 0.6 km  ferries 0  unverified 0.1 km
+ok: window 14
+	Command being timed: "python engine/build_region.py window regions/norway-south/config.json work/norway-south 14"
+	User time (seconds): 117.18
+	System time (seconds): 1.46
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:57.99
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1661844
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 783403
+	Voluntary context switches: 426
+	Involuntary context switches: 1169
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 5944
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/norway-south/15/out/log.txt
+== window 15: Mandal to Spangereid
+  [   0.0 s] loaded 15722 ways
+  9 km² of estuaries and tidal water count as sea
+  [  16.9 s] shoreline
+  ferry Usnes: not for motor vehicles
+  ferry Hirtshals - Stavanger: motor vehicles, 0 boarding points
+  ferry 1265144048: not for motor vehicles
+  [  19.0 s] graph 94461 nodes, 186620 edges
+  [  20.1 s] 19 possible stops
+  [  20.7 s] route standard
+standard                 28.4 km   0.5 h  coverage 500m 7%  1km 14%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  39.1 s] route coastal_paved_land
+coastal_paved_land       34.5 km   0.6 h  coverage 500m 10%  1km 23%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  55.7 s] route coastal_paved_ferry
+coastal_paved_ferry      34.5 km   0.6 h  coverage 500m 10%  1km 23%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  96.7 s] route coastal_gravel_land
+coastal_gravel_land      35.5 km   0.7 h  coverage 500m 10%  1km 25%  unpaved 3.5 km  ferries 0  unverified 0.0 km
+  [ 137.4 s] route coastal_gravel_ferry
+coastal_gravel_ferry     35.5 km   0.7 h  coverage 500m 10%  1km 25%  unpaved 3.5 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [ 138.6 s] route exploration
+exploration              35.3 km   0.7 h  coverage 500m 10%  1km 25%  unpaved 3.6 km  ferries 0  unverified 0.1 km
+ok: window 15
+	Command being timed: "python engine/build_region.py window regions/norway-south/config.json work/norway-south 15"
+	User time (seconds): 139.61
+	System time (seconds): 0.63
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:19.66
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1298412
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 455432
+	Voluntary context switches: 165
+	Involuntary context switches: 1022
+	Swaps: 0
+	File system inputs: 3328
+	File system outputs: 3648
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/norway-south/16/out/log.txt
+== window 16: Spangereid to Farsund
+  [   0.0 s] loaded 17905 ways
+  8 km² of estuaries and tidal water count as sea
+  [  34.7 s] shoreline
+  ferry Andabeløy - Abelnes: not for motor vehicles
+  ferry Launes - Kvellandstrand: not for motor vehicles
+  ferry Usnes: not for motor vehicles
+  [  37.8 s] graph 91381 nodes, 180722 edges
+  [  39.4 s] 19 possible stops
+  [  40.2 s] route standard
+standard                 33.2 km   0.5 h  coverage 500m 4%  1km 8%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  51.5 s] route coastal_paved_land
+coastal_paved_land       38.3 km   0.7 h  coverage 500m 6%  1km 10%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  60.9 s] route coastal_paved_ferry
+coastal_paved_ferry      38.3 km   0.7 h  coverage 500m 6%  1km 10%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  82.1 s] route coastal_gravel_land
+coastal_gravel_land      48.7 km   0.9 h  coverage 500m 10%  1km 19%  unpaved 9.3 km  ferries 0  unverified 0.0 km
+  [ 103.2 s] route coastal_gravel_ferry
+coastal_gravel_ferry     48.7 km   0.9 h  coverage 500m 10%  1km 19%  unpaved 9.3 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [ 104.1 s] route exploration
+exploration              48.7 km   0.9 h  coverage 500m 10%  1km 19%  unpaved 9.4 km  ferries 0  unverified 0.1 km
+ok: window 16
+	Command being timed: "python engine/build_region.py window regions/norway-south/config.json work/norway-south 16"
+	User time (seconds): 105.92
+	System time (seconds): 0.60
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:45.68
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 824460
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 271891
+	Voluntary context switches: 142
+	Involuntary context switches: 793
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 4432
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/norway-south/17/out/log.txt
+== window 17: Farsund to Flekkefjord
+  [   0.0 s] loaded 16280 ways
+  1 km² of estuaries and tidal water count as sea
+  [  17.6 s] shoreline
+  ferry Andabeløy - Abelnes: not for motor vehicles
+  ferry Launes - Kvellandstrand: not for motor vehicles
+  [  20.3 s] graph 87412 nodes, 172830 edges
+  [  21.6 s] 22 possible stops
+  [  22.7 s] route standard
+standard                 40.5 km   0.6 h  coverage 500m 1%  1km 3%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  29.0 s] route coastal_paved_land
+coastal_paved_land       45.6 km   0.7 h  coverage 500m 2%  1km 5%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  34.1 s] route coastal_paved_ferry
+coastal_paved_ferry      45.6 km   0.7 h  coverage 500m 2%  1km 5%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: smoothed 1 short detours off the road
+  [  36.1 s] route coastal_gravel_land
+coastal_gravel_land      68.5 km   1.3 h  coverage 500m 10%  1km 30%  unpaved 15.5 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: smoothed 1 short detours off the road
+  [  38.3 s] route coastal_gravel_ferry
+coastal_gravel_ferry     68.5 km   1.3 h  coverage 500m 10%  1km 30%  unpaved 15.5 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  39.2 s] route exploration
+exploration              69.7 km   1.6 h  coverage 500m 10%  1km 32%  unpaved 19.0 km  ferries 0  unverified 3.0 km
+ok: window 17
+	Command being timed: "python engine/build_region.py window regions/norway-south/config.json work/norway-south 17"
+	User time (seconds): 40.49
+	System time (seconds): 0.74
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:40.34
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 701116
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 350681
+	Voluntary context switches: 412
+	Involuntary context switches: 441
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 4416
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/norway-south/18/out/log.txt
+== window 18: Flekkefjord to Egersund
+  [   0.0 s] loaded 22115 ways
+  1 km² of estuaries and tidal water count as sea
+  [  20.6 s] shoreline
+  ferry Andabeløy - Abelnes: not for motor vehicles
+  ferry Launes - Kvellandstrand: not for motor vehicles
+  [  25.3 s] graph 130370 nodes, 258686 edges
+  [  27.5 s] 32 possible stops
+  [  29.5 s] route standard
+standard                 63.6 km   0.9 h  coverage 500m 1%  1km 7%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_land: smoothed 1 short detours off the road
+  [  35.0 s] route coastal_paved_land
+coastal_paved_land       70.5 km   1.3 h  coverage 500m 4%  1km 13%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: smoothed 1 short detours off the road
+  [  38.6 s] route coastal_paved_ferry
+coastal_paved_ferry      70.5 km   1.3 h  coverage 500m 4%  1km 13%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: smoothed 1 short detours off the road
+  [  42.6 s] route coastal_gravel_land
+coastal_gravel_land      70.5 km   1.3 h  coverage 500m 4%  1km 13%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: smoothed 1 short detours off the road
+  [  46.8 s] route coastal_gravel_ferry
+coastal_gravel_ferry     70.5 km   1.3 h  coverage 500m 4%  1km 13%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  48.7 s] route exploration
+exploration              71.2 km   1.4 h  coverage 500m 4%  1km 14%  unpaved 1.4 km  ferries 0  unverified 0.9 km
+ok: window 18
+	Command being timed: "python engine/build_region.py window regions/norway-south/config.json work/norway-south 18"
+	User time (seconds): 49.71
+	System time (seconds): 1.42
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:50.39
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1190236
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 735363
+	Voluntary context switches: 411
+	Involuntary context switches: 790
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 5592
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/norway-south/19/out/log.txt
+== window 19: Egersund to Bryne
+  [   0.0 s] loaded 68052 ways
+  3 km² of estuaries and tidal water count as sea
+  [  11.4 s] shoreline
+  ferry Lauvvik - Oanes: motor vehicles, 24 boarding points
+  ferry Byøyene: not for motor vehicles
+  ferry 492386823: motor vehicles, 12 boarding points
+  ferry Hirtshals - Stavanger: motor vehicles, 12 boarding points
+  ferry 712461888: motor vehicles, 12 boarding points
+  ferry 771870622: not for motor vehicles
+  ferry Byøyene: not for motor vehicles
+  ferry 1163362363: motor vehicles, 24 boarding points
+  ferry 1212698417: motor vehicles, 12 boarding points
+  ferry Lauvvik-Forsand: motor vehicles, 24 boarding points
+  ferry Forsand-Bratteli: motor vehicles, 12 boarding points
+  [  20.3 s] graph 153908 nodes, 294687 edges
+  [  22.6 s] 35 possible stops
+  [  25.2 s] route standard
+standard                 54.1 km   0.8 h  coverage 500m 15%  1km 38%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_land: smoothed 1 short detours off the road
+  [  89.2 s] route coastal_paved_land
+coastal_paved_land       58.7 km   0.9 h  coverage 500m 17%  1km 40%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: smoothed 1 short detours off the road
+  [ 148.0 s] route coastal_paved_ferry
+coastal_paved_ferry      58.7 km   0.9 h  coverage 500m 17%  1km 40%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: smoothed 1 short detours off the road
+  [ 209.4 s] route coastal_gravel_land
+coastal_gravel_land      61.2 km   1.0 h  coverage 500m 17%  1km 40%  unpaved 1.0 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: smoothed 1 short detours off the road
+  [ 272.1 s] route coastal_gravel_ferry
+coastal_gravel_ferry     61.2 km   1.0 h  coverage 500m 17%  1km 40%  unpaved 1.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [ 273.4 s] route exploration
+exploration              65.9 km   1.6 h  coverage 500m 23%  1km 44%  unpaved 5.4 km  ferries 0  unverified 4.4 km
+ok: window 19
+	Command being timed: "python engine/build_region.py window regions/norway-south/config.json work/norway-south 19"
+	User time (seconds): 271.64
+	System time (seconds): 4.24
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 4:35.56
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1464532
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 2232599
+	Voluntary context switches: 1040
+	Involuntary context switches: 2348
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 4264
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/norway-south/20/out/log.txt
+  ferry 1419097157: motor vehicles, 19 boarding points
+  ferry 1419097158: motor vehicles, 19 boarding points
+  ferry 1419097159: motor vehicles, 24 boarding points
+  ferry 1419110848: motor vehicles, 12 boarding points
+  ferry 1419110850: motor vehicles, 12 boarding points
+  ferry 1419110851: motor vehicles, 24 boarding points
+  ferry 1419110852: motor vehicles, 19 boarding points
+  ferry 1419110853: motor vehicles, 24 boarding points
+  ferry 1419136602: motor vehicles, 24 boarding points
+  ferry 1419136603: motor vehicles, 24 boarding points
+  ferry 1419136604: motor vehicles, 19 boarding points
+  ferry 1419136605: motor vehicles, 19 boarding points
+  ferry 1419136607: motor vehicles, 12 boarding points
+  ferry 1419147149: not for motor vehicles
+  ferry 1419147150: not for motor vehicles
+  ferry 1419154528: not for motor vehicles
+  ferry 1419154529: not for motor vehicles
+  ferry 1419154530: not for motor vehicles
+  ferry 1419154531: not for motor vehicles
+  ferry 1419154532: not for motor vehicles
+  ferry 1419154533: not for motor vehicles
+  [  37.7 s] graph 222092 nodes, 425723 edges
+  [  42.0 s] 30 possible stops
+  [  44.4 s] route standard
+standard                 31.4 km   0.5 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  70.9 s] route coastal_paved_land
+coastal_paved_land       63.3 km   1.2 h  coverage 500m 16%  1km 39%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  89.0 s] route coastal_paved_ferry
+coastal_paved_ferry      63.3 km   1.2 h  coverage 500m 16%  1km 39%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [ 106.7 s] route coastal_gravel_land
+coastal_gravel_land      62.1 km   1.2 h  coverage 500m 16%  1km 38%  unpaved 1.0 km  ferries 0  unverified 0.0 km
+  [ 123.4 s] route coastal_gravel_ferry
+coastal_gravel_ferry     62.1 km   1.2 h  coverage 500m 16%  1km 38%  unpaved 1.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [ 127.2 s] route exploration
+exploration              78.6 km   1.8 h  coverage 500m 26%  1km 57%  unpaved 3.2 km  ferries 0  unverified 0.8 km
+ok: window 20
+	Command being timed: "python engine/build_region.py window regions/norway-south/config.json work/norway-south 20"
+	User time (seconds): 129.44
+	System time (seconds): 1.20
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:09.80
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1790492
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 569014
+	Voluntary context switches: 236
+	Involuntary context switches: 991
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 4688
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+window 01: removed 10.0 km out and back at Halden
+window 01: removed 10.0 km out and back at Halden
+window 01: removed 10.0 km out and back at Halden
+window 01: removed 10.0 km out and back at Halden
+window 01: removed 10.0 km out and back at Halden
+window 03: removed 0.6 km out and back at Moss
+window 03: removed 0.3 km out and back at Moss
+window 03: removed 0.3 km out and back at Moss
+window 04: removed 10.1 km out and back at Horten
+window 04: removed 1.6 km out and back at Horten
+window 04: removed 1.6 km out and back at Horten
+window 05: removed 1.4 km out and back at Tønsberg
+window 07: removed 4.3 km out and back at Larvik
+window 07: removed 0.9 km out and back at Larvik
+window 07: removed 0.9 km out and back at Larvik
+window 07: removed 0.9 km out and back at Larvik
+window 07: removed 0.9 km out and back at Larvik
+window 08: removed 9.9 km out and back at Kragerø
+window 08: removed 9.9 km out and back at Kragerø
+window 08: removed 9.9 km out and back at Kragerø
+window 08: removed 9.9 km out and back at Kragerø
+window 08: removed 9.9 km out and back at Kragerø
+window 09: removed 10.0 km out and back at Risør
+window 09: removed 0.9 km out and back at Risør
+window 09: removed 0.9 km out and back at Risør
+window 10: removed 3.3 km out and back at Tvedestrand
+window 10: removed 1.3 km out and back at Tvedestrand
+window 10: removed 1.3 km out and back at Tvedestrand
+window 10: removed 1.3 km out and back at Tvedestrand
+window 10: removed 1.3 km out and back at Tvedestrand
+window 11: removed 1.2 km out and back at Arendal
+window 12: removed 0.4 km out and back at Grimstad
+window 12: removed 0.4 km out and back at Grimstad
+window 12: removed 0.4 km out and back at Grimstad
+window 12: removed 0.4 km out and back at Grimstad
+window 14: removed 0.2 km out and back at Kristiansand
+window 14: removed 0.2 km out and back at Kristiansand
+window 14: removed 0.2 km out and back at Kristiansand
+window 14: removed 0.2 km out and back at Kristiansand
+window 15: removed 0.1 km out and back at Mandal
+window 15: removed 0.1 km out and back at Mandal
+window 15: removed 0.1 km out and back at Mandal
+window 15: removed 0.1 km out and back at Mandal
+window 16: removed 1.7 km out and back at Spangereid
+window 16: removed 1.7 km out and back at Spangereid
+window 16: removed 1.7 km out and back at Spangereid
+window 16: removed 1.7 km out and back at Spangereid
+window 16: removed 1.7 km out and back at Spangereid
+window 17: removed 0.3 km out and back at Farsund
+window 17: removed 0.3 km out and back at Farsund
+window 17: removed 0.3 km out and back at Farsund
+window 18: removed 0.1 km out and back at Flekkefjord
+window 18: removed 0.1 km out and back at Flekkefjord
+window 18: removed 0.1 km out and back at Flekkefjord
+window 18: removed 0.1 km out and back at Flekkefjord
+window 19: removed 0.1 km out and back at Egersund
+window 19: removed 0.1 km out and back at Egersund
+window 19: removed 0.1 km out and back at Egersund
+window 19: removed 0.1 km out and back at Egersund
+window 19: removed 0.1 km out and back at Egersund
+window 20: removed 1.3 km out and back at Bryne
+window 20: removed 10.0 km out and back at Bryne
+window 20: removed 10.0 km out and back at Bryne
+window 20: removed 10.0 km out and back at Bryne
+window 20: removed 10.0 km out and back at Bryne
+standard                 870.9 km   12.0 h  1km 6%  ferries 0  stops 94
+coastal_paved_land      1136.0 km   20.6 h  1km 19%  ferries 0  stops 147
+coastal_paved_ferry      968.7 km   19.2 h  1km 15%  ferries 2  stops 122
+coastal_gravel_land     1177.2 km   22.0 h  1km 21%  ferries 0  stops 151
+coastal_gravel_ferry    1009.7 km   20.6 h  1km 17%  ferries 2  stops 126
+exploration             1203.9 km   25.9 h  1km 22%  ferries 0  stops -
+windows failed: []
+wrote outputs/norway-south/map.html (8117 KB)
+wrote site/data/norway-south.json (1715 KB)

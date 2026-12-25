@@ -1,0 +1,356 @@
+{
+ "standard": {
+  "variant": "standard",
+  "length_km": 870.9,
+  "riding_time_h": 12.01,
+  "average_speed_kmh": 72.5,
+  "shoreline_coverage": {
+   "within_500m": 0.021,
+   "within_1km": 0.058,
+   "shore_points": 20638
+  },
+  "km_unpaved": 0.6,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 871.1
+  },
+  "stops": 94
+ },
+ "coastal_paved_land": {
+  "variant": "coastal_paved_land",
+  "length_km": 1136.0,
+  "riding_time_h": 20.61,
+  "average_speed_kmh": 55.1,
+  "shoreline_coverage": {
+   "within_500m": 0.086,
+   "within_1km": 0.19,
+   "shore_points": 20638
+  },
+  "km_unpaved": 0.0,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 1136.2
+  },
+  "stops": 147
+ },
+ "coastal_paved_ferry": {
+  "variant": "coastal_paved_ferry",
+  "length_km": 968.7,
+  "riding_time_h": 19.25,
+  "average_speed_kmh": 50.3,
+  "shoreline_coverage": {
+   "within_500m": 0.065,
+   "within_1km": 0.152,
+   "shore_points": 20638
+  },
+  "km_unpaved": 0.0,
+  "ferry_crossings": 2,
+  "km_by_access_status": {
+   "public": 968.9
+  },
+  "stops": 122
+ },
+ "coastal_gravel_land": {
+  "variant": "coastal_gravel_land",
+  "length_km": 1177.2,
+  "riding_time_h": 21.97,
+  "average_speed_kmh": 53.6,
+  "shoreline_coverage": {
+   "within_500m": 0.093,
+   "within_1km": 0.209,
+   "shore_points": 20638
+  },
+  "km_unpaved": 38.5,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 1177.1
+  },
+  "stops": 151,
+  "inland_stretches": [
+   {
+    "km": 43.8,
+    "max_distance_m": 10125,
+    "roads": [
+     "Kragerø to Risør",
+     "3446",
+     "3454",
+     "3456",
+     "351"
+    ]
+   },
+   {
+    "km": 42.5,
+    "max_distance_m": 16560,
+    "roads": [
+     "Moss to Horten",
+     "1436",
+     "167",
+     "2704",
+     "2714"
+    ]
+   },
+   {
+    "km": 40.0,
+    "max_distance_m": 10271,
+    "roads": [
+     "Strömstad to Halden",
+     "118",
+     "204",
+     "220",
+     "Bakbanken"
+    ]
+   },
+   {
+    "km": 39.2,
+    "max_distance_m": 4885,
+    "roads": [
+     "Flekkefjord to Egersund",
+     "4246",
+     "4248",
+     "4250",
+     "44"
+    ]
+   },
+   {
+    "km": 34.5,
+    "max_distance_m": 6654,
+    "roads": [
+     "Risør to Tvedestrand",
+     "3454",
+     "411",
+     "416"
+    ]
+   },
+   {
+    "km": 28.6,
+    "max_distance_m": 5401,
+    "roads": [
+     "Fredrikstad to Moss",
+     "108",
+     "1094",
+     "1098",
+     "110"
+    ]
+   },
+   {
+    "km": 21.8,
+    "max_distance_m": 4636,
+    "roads": [
+     "Lillesand to Kristiansand",
+     "3670",
+     "3672",
+     "401",
+     "420"
+    ]
+   },
+   {
+    "km": 20.3,
+    "max_distance_m": 6356,
+    "roads": [
+     "Halden to Fredrikstad",
+     "107",
+     "108",
+     "108;110",
+     "110"
+    ]
+   },
+   {
+    "km": 20.2,
+    "max_distance_m": 7086,
+    "roads": [
+     "Tønsberg to Sandefjord",
+     "300",
+     "303",
+     "308",
+     "3120"
+    ]
+   },
+   {
+    "km": 17.3,
+    "max_distance_m": 2654,
+    "roads": [
+     "Kragerø to Risør",
+     "3370",
+     "351",
+     "363",
+     "38"
+    ]
+   },
+   {
+    "km": 16.6,
+    "max_distance_m": 10271,
+    "roads": [
+     "Halden to Fredrikstad",
+     "104",
+     "118",
+     "204",
+     "220"
+    ]
+   },
+   {
+    "km": 16.4,
+    "max_distance_m": 3804,
+    "roads": [
+     "Kristiansand to Mandal",
+     "3966",
+     "3968",
+     "3972",
+     "3975"
+    ]
+   },
+   {
+    "km": 15.3,
+    "max_distance_m": 5064,
+    "roads": [
+     "Mandal to Spangereid",
+     "3990",
+     "3994",
+     "460",
+     "E 39"
+    ]
+   },
+   {
+    "km": 15.2,
+    "max_distance_m": 4513,
+    "roads": [
+     "Tvedestrand to Arendal",
+     "3494",
+     "3528",
+     "409;410",
+     "410"
+    ]
+   },
+   {
+    "km": 13.5,
+    "max_distance_m": 4007,
+    "roads": [
+     "Larvik to Kragerø",
+     "2962",
+     "2980",
+     "3260"
+    ]
+   },
+   {
+    "km": 13.5,
+    "max_distance_m": 5334,
+    "roads": [
+     "Egersund to Bryne",
+     "426;44",
+     "44",
+     "Christen Mølbachs gate",
+     "Johan Feyers gate"
+    ]
+   },
+   {
+    "km": 13.3,
+    "max_distance_m": 2551,
+    "roads": [
+     "Grimstad to Lillesand",
+     "3608",
+     "3610",
+     "3622",
+     "420"
+    ]
+   },
+   {
+    "km": 12.3,
+    "max_distance_m": 4646,
+    "roads": [
+     "Larvik to Kragerø",
+     "3360",
+     "3362"
+    ]
+   },
+   {
+    "km": 12.0,
+    "max_distance_m": 6626,
+    "roads": [
+     "Tvedestrand to Arendal",
+     "3494",
+     "3504",
+     "410",
+     "411"
+    ]
+   },
+   {
+    "km": 12.0,
+    "max_distance_m": 4174,
+    "roads": [
+     "Farsund to Flekkefjord",
+     "4160",
+     "44",
+     "E 39",
+     "Kildegaten"
+    ]
+   }
+  ]
+ },
+ "coastal_gravel_ferry": {
+  "variant": "coastal_gravel_ferry",
+  "length_km": 1009.7,
+  "riding_time_h": 20.58,
+  "average_speed_kmh": 49.1,
+  "shoreline_coverage": {
+   "within_500m": 0.072,
+   "within_1km": 0.171,
+   "shore_points": 20638
+  },
+  "km_unpaved": 37.8,
+  "ferry_crossings": 2,
+  "km_by_access_status": {
+   "public": 1009.7
+  },
+  "stops": 126
+ },
+ "exploration": {
+  "variant": "exploration",
+  "length_km": 1203.9,
+  "riding_time_h": 25.9,
+  "average_speed_kmh": 46.5,
+  "shoreline_coverage": {
+   "within_500m": 0.106,
+   "within_1km": 0.224,
+   "shore_points": 20638
+  },
+  "km_unpaved": 72.3,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 1173.9,
+   "unverified": 29.6,
+   "confirmed": 0.2
+  }
+ },
+ "settings": {
+  "shore_sample_spacing_m": 100
+ },
+ "windows": {
+  "total": 21,
+  "computed": 21,
+  "failed": []
+ },
+ "benchmark": {
+  "id": "norway-south",
+  "name": "Norway south coast: Strömstad to Stavanger",
+  "start": {
+   "name": "Strömstad",
+   "lat": 58.94,
+   "lon": 11.17,
+   "area": "Østfold",
+   "margin_deg": 0.2
+  },
+  "end": {
+   "name": "Stavanger",
+   "lat": 58.97,
+   "lon": 5.73,
+   "area": "Dalane and Jæren",
+   "margin_deg": 0.15
+  },
+  "projected_crs": "EPSG:25832",
+  "bbox": {
+   "south": 57.63,
+   "north": 59.835,
+   "west": 5.050000000000001,
+   "east": 11.99
+  }
+ }
+}
