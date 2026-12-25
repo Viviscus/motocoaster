@@ -1,0 +1,43 @@
+== window 31: Saint-Brevin-les-Pins to Saint-Nazaire
+  [   0.0 s] loaded 43543 ways
+  66 km² of estuaries and tidal water count as sea
+  [   1.5 s] shoreline
+  [   5.5 s] graph 182036 nodes, 345588 edges
+  [   8.6 s] 60 possible stops
+  [   9.4 s] route standard
+standard                 13.5 km   0.2 h  coverage 500m 20%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  13.3 s] route coastal_paved_land
+coastal_paved_land       12.9 km   0.3 h  coverage 500m 92%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  14.1 s] route coastal_paved_ferry
+coastal_paved_ferry      12.9 km   0.3 h  coverage 500m 92%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  14.9 s] route coastal_gravel_land
+coastal_gravel_land      12.9 km   0.3 h  coverage 500m 92%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  15.8 s] route coastal_gravel_ferry
+coastal_gravel_ferry     12.9 km   0.3 h  coverage 500m 92%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  16.5 s] route exploration
+exploration              12.8 km   0.3 h  coverage 500m 92%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.1 km
+ok: window 31
+	Command being timed: "python engine/build_region.py window regions/france-atlantic/config.json work/france-atlantic 31"
+	User time (seconds): 18.19
+	System time (seconds): 0.47
+	Percent of CPU this job got: 104%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:17.82
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 916348
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 280986
+	Voluntary context switches: 198
+	Involuntary context switches: 328
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2328
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
