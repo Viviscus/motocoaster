@@ -1,0 +1,51 @@
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0  0      0   0      0   0      0      0      0           00:01              0
+curl: (7) Failed to connect to download.geofabrik.de port 443 after 1067 ms: Could not connect to server
+download attempt 1 stopped, trying again in 60 s
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0  0      0   0      0   0      0      0      0           00:01              0
+curl: (7) Failed to connect to download.geofabrik.de port 443 after 1019 ms: Could not connect to server
+download attempt 2 stopped, trying again in 120 s
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0  0      0   0      0   0      0      0      0           00:01              0
+curl: (7) Failed to connect to download.geofabrik.de port 443 after 1016 ms: Could not connect to server
+download attempt 3 stopped, trying again in 180 s
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0  0      0   0      0   0      0      0      0           00:01              0
+curl: (7) Failed to connect to download.geofabrik.de port 443 after 1022 ms: Could not connect to server
+download attempt 4 stopped, trying again in 240 s
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0  0      0   0      0   0      0      0      0           00:01              0
+curl: (7) Failed to connect to download.geofabrik.de port 443 after 1021 ms: Could not connect to server
+download attempt 5 stopped, trying again in 300 s
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0  0      0   0      0   0      0      0      0           00:01              0
+curl: (7) Failed to connect to download.geofabrik.de port 443 after 1256 ms: Could not connect to server
+download attempt 6 stopped, trying again in 360 s
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0  0      0   0      0   0      0      0      0           00:01              0
+curl: (7) Failed to connect to download.geofabrik.de port 443 after 1028 ms: Could not connect to server
+download attempt 7 stopped, trying again in 420 s
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0  0      0   0      0   0      0      0      0           00:01              0
+curl: (7) Failed to connect to download.geofabrik.de port 443 after 1190 ms: Could not connect to server
+download attempt 8 stopped, trying again in 480 s
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0  0      0   0      0   0      0      0      0           00:01              0
+curl: (7) Failed to connect to download.geofabrik.de port 443 after 1024 ms: Could not connect to server
+download attempt 9 stopped, trying again in 540 s
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0  0      0   0      0   0      0      0      0           00:01              0
+curl: (7) Failed to connect to download.geofabrik.de port 443 after 1020 ms: Could not connect to server
+download attempt 10 stopped, trying again in 600 s
+exit 1
