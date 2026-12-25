@@ -1,0 +1,81 @@
+== window 09: Burfjord to Alta
+  [   0.0 s] loaded 13639 ways
+  7 km² of estuaries and tidal water count as sea
+  [   2.3 s] shoreline
+  ferry Øksfjord - Tverrfjord: motor vehicles, 24 boarding points
+  ferry Sør-Tverrfjord - Bergsfjord - Tverrfjord - Øksfjord: motor vehicles, 24 boarding points
+  ferry Øksfjord - Hasvik: motor vehicles, 12 boarding points
+  ferry LoppaXpressen: not for motor vehicles
+  ferry LoppaXpressen: not for motor vehicles
+  ferry Hurtigruten: not for motor vehicles
+  ferry Øksfjord - Stjernøya (Lillebukt): not for motor vehicles
+  ferry Kongshus - Mikkelsby: motor vehicles, 24 boarding points
+  ferry Nyvoll - Korsfjord: not for motor vehicles
+  ferry Alta - Isnestoften - Stjernøya (Lillebukt): not for motor vehicles
+  ferry VargsundXpressen: not for motor vehicles
+  ferry Hurtigruten: not for motor vehicles
+  ferry VargsundXpressen: not for motor vehicles
+  ferry Skoleruta i Rognsundet: not for motor vehicles
+  ferry Skoleruta i Rognsundet: not for motor vehicles
+  ferry Skoleruta i Rognsundet: not for motor vehicles
+  ferry AltafjordXpressen: motor vehicles, 72 boarding points
+  ferry LoppaXpressen: not for motor vehicles
+  ferry LoppaXpressen: not for motor vehicles
+  ferry Hurtigruten: not for motor vehicles
+  ferry Kystruten: not for motor vehicles
+  ferry 1093910067: not for motor vehicles
+  ferry 1093910068: not for motor vehicles
+  ferry 1093910069: not for motor vehicles
+  ferry 1093910070: not for motor vehicles
+  ferry 1093910071: not for motor vehicles
+  ferry 1093910072: not for motor vehicles
+  ferry 1093910075: not for motor vehicles
+  ferry 1093910077: not for motor vehicles
+  ferry 1093910078: not for motor vehicles
+  ferry 1093910079: not for motor vehicles
+  ferry 1093910080: not for motor vehicles
+  ferry Øksfjord - Tverrfjord: motor vehicles, 24 boarding points
+  ferry Sør-Tverrfjord - Bergsfjord: motor vehicles, 24 boarding points
+  [   3.7 s] graph 65227 nodes, 130524 edges
+  [   4.2 s] 17 possible stops
+  [   4.9 s] route standard
+standard                 95.5 km   1.3 h  coverage 500m 72%  1km 81%  unpaved 2.2 km  ferries 0  unverified 0.0 km
+  coastal_paved_land: smoothed 1 short detours off the road
+  [   6.6 s] route coastal_paved_land
+coastal_paved_land       99.4 km   1.4 h  coverage 500m 79%  1km 89%  unpaved 2.2 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: smoothed 1 short detours off the road
+  [   7.2 s] route coastal_paved_ferry
+coastal_paved_ferry      99.4 km   1.4 h  coverage 500m 79%  1km 89%  unpaved 2.2 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: smoothed 1 short detours off the road
+  [   7.8 s] route coastal_gravel_land
+coastal_gravel_land      99.4 km   1.4 h  coverage 500m 79%  1km 89%  unpaved 2.2 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: smoothed 1 short detours off the road
+  [   8.3 s] route coastal_gravel_ferry
+coastal_gravel_ferry     99.4 km   1.4 h  coverage 500m 79%  1km 89%  unpaved 2.2 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [   8.8 s] route exploration
+exploration             100.3 km   1.6 h  coverage 500m 79%  1km 89%  unpaved 3.1 km  ferries 0  unverified 0.9 km
+ok: window 09
+	Command being timed: "python engine/build_region.py window regions/norway-north/config.json work/norway-north 09"
+	User time (seconds): 10.05
+	System time (seconds): 0.22
+	Percent of CPU this job got: 106%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:09.68
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 594436
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 161663
+	Voluntary context switches: 73
+	Involuntary context switches: 242
+	Swaps: 0
+	File system inputs: 3328
+	File system outputs: 4440
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
