@@ -1,0 +1,362 @@
+{
+ "standard": {
+  "variant": "standard",
+  "length_km": 2036.7,
+  "riding_time_h": 26.4,
+  "average_speed_kmh": 77.1,
+  "shoreline_coverage": {
+   "within_500m": 0.118,
+   "within_1km": 0.255,
+   "shore_points": 23344
+  },
+  "km_unpaved": 0.3,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 2036.7
+  },
+  "stops": 731
+ },
+ "coastal_paved_land": {
+  "variant": "coastal_paved_land",
+  "length_km": 2366.2,
+  "riding_time_h": 39.37,
+  "average_speed_kmh": 60.1,
+  "shoreline_coverage": {
+   "within_500m": 0.283,
+   "within_1km": 0.518,
+   "shore_points": 23344
+  },
+  "km_unpaved": 0.3,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 2366.4
+  },
+  "stops": 746
+ },
+ "coastal_paved_ferry": {
+  "variant": "coastal_paved_ferry",
+  "length_km": 2366.2,
+  "riding_time_h": 39.37,
+  "average_speed_kmh": 60.1,
+  "shoreline_coverage": {
+   "within_500m": 0.283,
+   "within_1km": 0.518,
+   "shore_points": 23344
+  },
+  "km_unpaved": 0.3,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 2366.4
+  },
+  "same_as": "coastal_paved_land",
+  "stops": 746
+ },
+ "coastal_gravel_land": {
+  "variant": "coastal_gravel_land",
+  "length_km": 2373.4,
+  "riding_time_h": 41.36,
+  "average_speed_kmh": 57.4,
+  "shoreline_coverage": {
+   "within_500m": 0.288,
+   "within_1km": 0.523,
+   "shore_points": 23344
+  },
+  "km_unpaved": 19.0,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 2355.0,
+   "confirmed": 18.2
+  },
+  "stops": 745,
+  "inland_stretches": [
+   {
+    "km": 39.9,
+    "max_distance_m": 11732,
+    "roads": [
+     "Burnham-on-Crouch to Southend-on-Sea",
+     "A1245",
+     "A127",
+     "A129",
+     "A13"
+    ]
+   },
+   {
+    "km": 39.8,
+    "max_distance_m": 11400,
+    "roads": [
+     "Aldeburgh to Woodbridge",
+     "A1094",
+     "A1152",
+     "B1069",
+     "B1079"
+    ]
+   },
+   {
+    "km": 29.3,
+    "max_distance_m": 6051,
+    "roads": [
+     "Nairn to Lossiemouth",
+     "A96",
+     "B9011",
+     "B9089",
+     "Benromach Way"
+    ]
+   },
+   {
+    "km": 29.2,
+    "max_distance_m": 4316,
+    "roads": [
+     "Skegness to Boston",
+     "A52",
+     "Boston Road",
+     "Hall End Road",
+     "Hall Lane"
+    ]
+   },
+   {
+    "km": 28.4,
+    "max_distance_m": 7711,
+    "roads": [
+     "Colchester to Maldon",
+     "A134",
+     "Abberton Road",
+     "B1025",
+     "B1026"
+    ]
+   },
+   {
+    "km": 27.3,
+    "max_distance_m": 6008,
+    "roads": [
+     "Lossiemouth to Buckie",
+     "A96",
+     "B9015",
+     "B9103",
+     "B9104"
+    ]
+   },
+   {
+    "km": 25.8,
+    "max_distance_m": 5633,
+    "roads": [
+     "Boston to King's Lynn",
+     "A148",
+     "A17",
+     "Anchor Road",
+     "Bridge Road"
+    ]
+   },
+   {
+    "km": 25.5,
+    "max_distance_m": 3909,
+    "roads": [
+     "Boston to King's Lynn",
+     "A17",
+     "Barge Road",
+     "Bucklegate Lane",
+     "Church Street"
+    ]
+   },
+   {
+    "km": 25.2,
+    "max_distance_m": 7012,
+    "roads": [
+     "Hartlepool to Redcar",
+     "A1032",
+     "A1046",
+     "A1053",
+     "A1085"
+    ]
+   },
+   {
+    "km": 23.9,
+    "max_distance_m": 7823,
+    "roads": [
+     "Clacton-on-Sea to Colchester",
+     "A133",
+     "A134",
+     "Alresford Road",
+     "B1027"
+    ]
+   },
+   {
+    "km": 23.5,
+    "max_distance_m": 4808,
+    "roads": [
+     "Cleethorpes to Mablethorpe",
+     "A1031",
+     "Fleet Way",
+     "Lock Road",
+     "North Coates Road"
+    ]
+   },
+   {
+    "km": 22.7,
+    "max_distance_m": 5364,
+    "roads": [
+     "Hull to Cleethorpes",
+     "A1077",
+     "A1173",
+     "A160",
+     "B1402"
+    ]
+   },
+   {
+    "km": 22.3,
+    "max_distance_m": 5981,
+    "roads": [
+     "King's Lynn to Hunstanton",
+     "A1078",
+     "A148",
+     "A149",
+     "Albion Street"
+    ]
+   },
+   {
+    "km": 21.7,
+    "max_distance_m": 3453,
+    "roads": [
+     "Rochester to Faversham",
+     "B2005",
+     "B2040",
+     "Bysing Wood Road",
+     "Church Road"
+    ]
+   },
+   {
+    "km": 21.2,
+    "max_distance_m": 4191,
+    "roads": [
+     "Harwich to Clacton-on-Sea",
+     "B1032",
+     "B1033",
+     "B1034",
+     "B1414"
+    ]
+   },
+   {
+    "km": 20.2,
+    "max_distance_m": 4848,
+    "roads": [
+     "Southend-on-Sea to Grays",
+     "A1014",
+     "A13",
+     "A176",
+     "B1006"
+    ]
+   },
+   {
+    "km": 18.9,
+    "max_distance_m": 3930,
+    "roads": [
+     "Fraserburgh to Peterhead",
+     "A90",
+     "B9033",
+     "The Row"
+    ]
+   },
+   {
+    "km": 17.6,
+    "max_distance_m": 4295,
+    "roads": [
+     "Maldon to Burnham-on-Crouch",
+     "B1010",
+     "B1018",
+     "B1021",
+     "Dairy Farm Road"
+    ]
+   },
+   {
+    "km": 17.2,
+    "max_distance_m": 4129,
+    "roads": [
+     "Whitby to Scarborough",
+     "A171",
+     "Blacksmith Hill",
+     "Bridge Holm Lane",
+     "Brown Rigg Road"
+    ]
+   },
+   {
+    "km": 14.9,
+    "max_distance_m": 4427,
+    "roads": [
+     "Withernsea to Hull",
+     "B1445",
+     "Channel Road",
+     "Church Road",
+     "East Bank Road"
+    ]
+   }
+  ]
+ },
+ "coastal_gravel_ferry": {
+  "variant": "coastal_gravel_ferry",
+  "length_km": 2373.4,
+  "riding_time_h": 41.36,
+  "average_speed_kmh": 57.4,
+  "shoreline_coverage": {
+   "within_500m": 0.288,
+   "within_1km": 0.523,
+   "shore_points": 23344
+  },
+  "km_unpaved": 19.0,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 2355.0,
+   "confirmed": 18.2
+  },
+  "same_as": "coastal_gravel_land",
+  "stops": 745
+ },
+ "exploration": {
+  "variant": "exploration",
+  "length_km": 2487.0,
+  "riding_time_h": 63.48,
+  "average_speed_kmh": 39.2,
+  "shoreline_coverage": {
+   "within_500m": 0.333,
+   "within_1km": 0.584,
+   "shore_points": 23344
+  },
+  "km_unpaved": 214.2,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 2271.7,
+   "unverified": 194.5,
+   "confirmed": 20.6
+  }
+ },
+ "settings": {
+  "shore_sample_spacing_m": 100
+ },
+ "windows": {
+  "total": 76,
+  "computed": 76,
+  "failed": []
+ },
+ "benchmark": {
+  "id": "east-scotland-england",
+  "name": "East coast of Scotland and England: John o' Groats to Dover",
+  "start": {
+   "name": "John o' Groats",
+   "lat": 58.64,
+   "lon": -3.07,
+   "area": "Caithness and the Moray Firth",
+   "margin_deg": 0.15
+  },
+  "end": {
+   "name": "Dover",
+   "lat": 51.125,
+   "lon": 1.315,
+   "area": "North Kent"
+  },
+  "projected_crs": "EPSG:27700",
+  "bbox": {
+   "south": 50.725,
+   "north": 59.04,
+   "west": -4.824999999999999,
+   "east": 2.35
+  }
+ }
+}

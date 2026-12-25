@@ -9,6 +9,15 @@
   "island": false
  },
  {
+  "id": "east-scotland-england",
+  "name": "East coast of Scotland and England",
+  "file": "east-scotland-england.json",
+  "km": 2342,
+  "stops": 745,
+  "updated": "2026-12-25",
+  "island": false
+ },
+ {
   "id": "england-south",
   "name": "England south coast",
   "file": "england-south.json",
