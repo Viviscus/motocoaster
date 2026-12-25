@@ -1,0 +1,50 @@
+cut the region out of scotland-latest.osm.pbf
+extreme points: 5437 coastline ways, 184184 road points within 1 km of the sea
+  Easter Head: Northernmost point of mainland Great Britain you can ride to (58.670597, -3.376241)
+  Ardnamurchan Point: Westernmost point of mainland Great Britain you can ride to (56.726828, -6.225639)
+cut windows 00, 01 (6 s)
+cut windows 02, 03 (11 s)
+cut windows 04, 05 (17 s)
+cut windows 06, 07 (22 s)
+cut windows 08, 09 (27 s)
+cut windows 10, 11 (33 s)
+cut windows 12, 13 (38 s)
+cut windows 14, 15 (43 s)
+cut windows 16, 17 (48 s)
+cut windows 18, 19 (53 s)
+cut windows 20, 21 (58 s)
+cut windows 22, 23 (62 s)
+cut windows 24, 25 (67 s)
+cut windows 26, 27 (71 s)
+cut windows 28, 29 (75 s)
+window 00 Dumbarton -> Helensburgh: 47184 ways
+window 01 Helensburgh -> Garelochhead: 20550 ways
+window 02 Garelochhead -> Arrochar: 17792 ways
+window 03 Arrochar -> Inveraray: 8950 ways
+window 04 Inveraray -> Lochgilphead: 11521 ways
+window 05 Lochgilphead -> Oban: 8842 ways
+window 06 Oban -> Ballachulish: 14185 ways
+window 07 Ballachulish -> Fort William: 7594 ways
+window 08 Fort William -> Strontian: 10306 ways
+window 09 Strontian -> Salen: 3911 ways
+window 10 Salen -> Lochailort via Ardnamurchan Point: 6490 ways
+window 11 Lochailort -> Invergarry: 14355 ways
+window 12 Invergarry -> Shiel Bridge: 7054 ways
+window 13 Shiel Bridge -> Kyle of Lochalsh: 6065 ways
+window 14 Kyle of Lochalsh -> Lochcarron: 6216 ways
+window 15 Lochcarron -> Applecross: 5771 ways
+window 16 Applecross -> Shieldaig: 4810 ways
+window 17 Shieldaig -> Torridon: 3478 ways
+window 18 Torridon -> Kinlochewe: 3498 ways
+window 19 Kinlochewe -> Gairloch: 5140 ways
+window 20 Gairloch -> Poolewe: 2605 ways
+window 21 Poolewe -> Ullapool: 5024 ways
+window 22 Ullapool -> Lochinver: 3979 ways
+window 23 Lochinver -> Kylesku: 3212 ways
+window 24 Kylesku -> Scourie: 2679 ways
+window 25 Scourie -> Durness: 3129 ways
+window 26 Durness -> Tongue: 1817 ways
+window 27 Tongue -> Bettyhill: 1512 ways
+window 28 Bettyhill -> Thurso: 5837 ways
+window 29 Thurso -> John o' Groats via Easter Head: 6541 ways
+exit 0
