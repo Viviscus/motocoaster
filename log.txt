@@ -1,0 +1,52 @@
+== window 108: Gravelines to Dunkerque
+  [   0.0 s] loaded 41127 ways
+  17 km² of estuaries and tidal water count as sea
+  [   0.4 s] shoreline
+  ferry Dover (UK) - Dunkerque (F): motor vehicles, 12 boarding points
+  ferry La Canote: not for motor vehicles
+  ferry Bac Piétons vélos: not for motor vehicles
+  ferry Rosslare (IRL) - Dunkerque (F): motor vehicles, 12 boarding points
+  ferry Bac à chaînes Gérard Van Meckeren: not for motor vehicles
+  [  10.5 s] graph 409376 nodes, 756256 edges
+  [  20.4 s] 111 possible stops
+  [  23.6 s] route standard
+standard                 23.4 km   0.4 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_land: smoothed 1 short detours off the road
+  [  36.1 s] route coastal_paved_land
+coastal_paved_land       34.0 km   0.7 h  coverage 500m 2%  1km 20%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: smoothed 1 short detours off the road
+  [  43.0 s] route coastal_paved_ferry
+coastal_paved_ferry      34.0 km   0.7 h  coverage 500m 2%  1km 20%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: smoothed 1 short detours off the road
+  [  51.1 s] route coastal_gravel_land
+coastal_gravel_land      34.0 km   0.7 h  coverage 500m 2%  1km 20%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: smoothed 1 short detours off the road
+  [  57.9 s] route coastal_gravel_ferry
+coastal_gravel_ferry     34.0 km   0.7 h  coverage 500m 2%  1km 20%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  60.7 s] route exploration
+exploration              34.2 km   0.7 h  coverage 500m 2%  1km 20%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 108
+	Command being timed: "python engine/build_region.py window regions/france-atlantic/config.json work/france-atlantic 108"
+	User time (seconds): 61.66
+	System time (seconds): 2.28
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:03.34
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2622524
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 1246207
+	Voluntary context switches: 676
+	Involuntary context switches: 636
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 4072
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
