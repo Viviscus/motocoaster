@@ -1,0 +1,57 @@
+== window 36: Santa Teresa di Riva to Messina
+  [   0.0 s] loaded 32885 ways
+  0 km² of estuaries and tidal water count as sea
+  [   0.6 s] shoreline
+  ferry Messina - Villa San Giovanni: motor vehicles, 12 boarding points
+  ferry Milazzo - Stromboli: not for motor vehicles
+  ferry Tremestieri- Villa San Giovanni: not for motor vehicles
+  ferry Messina - Reggio di Calabria: not for motor vehicles
+  ferry Messina - Villa San Giovanni: not for motor vehicles
+  ferry Messina - Salerno: motor vehicles, 12 boarding points
+  ferry Tremestieri - Reggio di Calabria: motor vehicles, 12 boarding points
+  ferry Milazzo - Vulcano: motor vehicles, 12 boarding points
+  ferry Catania - Napoli: not for motor vehicles
+  ferry Messina - Stromboli: not for motor vehicles
+  ferry Lipari-Milazzo: not for motor vehicles
+  ferry Messina - Villa San Giovanni: not for motor vehicles
+  ferry Vulcano - Messina: not for motor vehicles
+  ferry Vulcano - Reggio Calabria: not for motor vehicles
+  [  12.5 s] graph 378596 nodes, 739200 edges
+  [  17.3 s] 150 possible stops
+  [  19.3 s] route standard
+standard                 34.7 km   0.4 h  coverage 500m 76%  1km 93%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  30.8 s] route coastal_paved_land
+coastal_paved_land       35.5 km   0.6 h  coverage 500m 80%  1km 95%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  32.8 s] route coastal_paved_ferry
+coastal_paved_ferry      35.5 km   0.6 h  coverage 500m 80%  1km 95%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  35.4 s] route coastal_gravel_land
+coastal_gravel_land      35.5 km   0.6 h  coverage 500m 80%  1km 95%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  37.4 s] route coastal_gravel_ferry
+coastal_gravel_ferry     35.5 km   0.6 h  coverage 500m 80%  1km 95%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  38.8 s] route exploration
+exploration              35.5 km   0.6 h  coverage 500m 80%  1km 95%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 36
+	Command being timed: "python engine/build_region.py window regions/sicily/config.json work/sicily 36"
+	User time (seconds): 40.54
+	System time (seconds): 0.96
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:40.78
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1716916
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 486671
+	Voluntary context switches: 165
+	Involuntary context switches: 485
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 3512
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
