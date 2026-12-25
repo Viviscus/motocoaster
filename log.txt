@@ -1,0 +1,56 @@
+== window 55: Stenungsund to Uddevalla
+  [   0.0 s] loaded 43815 ways
+  38 km² of estuaries and tidal water count as sea
+  5 km² of water behind road bridges does not count as sea
+  [  36.8 s] shoreline
+  ferry Svanesundsleden: motor vehicles, 24 boarding points
+  ferry 322327632: not for motor vehicles
+  ferry Dyrön-Rökan: not for motor vehicles
+  ferry Rökan-Älgön: not for motor vehicles
+  ferry Älgön-Brattön västra: not for motor vehicles
+  ferry Brattön västra-Lövön: not for motor vehicles
+  ferry Lövön-Brattön östra: not for motor vehicles
+  ferry Brattön östra-Rörtången: not for motor vehicles
+  ferry Dyrön-Risön: not for motor vehicles
+  ferry Risön-Krokholmen: not for motor vehicles
+  ferry Krokholmen-Hättan: not for motor vehicles
+  ferry 1536116634: not for motor vehicles
+  [  44.3 s] graph 318286 nodes, 628364 edges
+  [  48.5 s] 47 possible stops
+  [  50.6 s] route standard
+standard                 48.2 km   0.5 h  coverage 500m 4%  1km 12%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  68.6 s] route coastal_paved_land
+coastal_paved_land       48.9 km   0.9 h  coverage 500m 18%  1km 50%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [ 187.1 s] route coastal_paved_ferry
+coastal_paved_ferry      58.7 km   1.7 h  coverage 500m 5%  1km 14%  unpaved 0.0 km  ferries 1  unverified 0.0 km
+  [ 213.4 s] route coastal_gravel_land
+coastal_gravel_land      49.0 km   0.9 h  coverage 500m 18%  1km 50%  unpaved 0.1 km  ferries 0  unverified 0.0 km
+  [ 350.8 s] route coastal_gravel_ferry
+coastal_gravel_ferry     59.9 km   1.7 h  coverage 500m 5%  1km 14%  unpaved 2.1 km  ferries 1  unverified 0.0 km
+  [ 352.5 s] route exploration
+exploration              79.9 km   1.8 h  coverage 500m 0%  1km 1%  unpaved 7.9 km  ferries 0  unverified 1.9 km
+ok: window 55
+	Command being timed: "python engine/build_region.py window regions/sweden/config.json work/sweden 55"
+	User time (seconds): 353.78
+	System time (seconds): 1.12
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 5:54.45
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2081644
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 850646
+	Voluntary context switches: 385
+	Involuntary context switches: 2176
+	Swaps: 0
+	File system inputs: 3328
+	File system outputs: 4616
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
