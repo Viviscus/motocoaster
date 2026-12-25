@@ -1,0 +1,57 @@
+== window 01: St Just to St Ives
+  [   0.0 s] loaded 19603 ways
+  4 km² of estuaries and tidal water count as sea
+  [   4.3 s] shoreline
+  ferry Rosslare (IRL) - Cherbourg-en-Cotentin (F): motor vehicles, 0 boarding points
+  ferry Roscoff (F) - Cork (IRL): motor vehicles, 0 boarding points
+  ferry Penzance - St Mary's (low tide): motor vehicles, 6 boarding points
+  ferry Dublin (IRL) - Cherbourg-en-Cotentin (F): motor vehicles, 0 boarding points
+  ferry Rosslare (IRL) - Dunkerque (F): motor vehicles, 0 boarding points
+  ferry Rosslare (IRL) - Bilbao (E): motor vehicles, 0 boarding points
+  ferry 1077547471: not for motor vehicles
+  ferry 1077547472: not for motor vehicles
+  ferry 1077547473: not for motor vehicles
+  ferry Penzance - St Mary's (high tide): motor vehicles, 6 boarding points
+  [   6.1 s] graph 76580 nodes, 152952 edges
+  [   7.6 s] 77 possible stops
+  [   8.0 s] route standard
+standard                 22.0 km   0.4 h  coverage 500m 7%  1km 34%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_land: smoothed 1 short detours off the road
+  [  10.5 s] route coastal_paved_land
+coastal_paved_land       22.4 km   0.4 h  coverage 500m 7%  1km 37%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: smoothed 1 short detours off the road
+  [  11.0 s] route coastal_paved_ferry
+coastal_paved_ferry      22.4 km   0.4 h  coverage 500m 7%  1km 37%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: smoothed 1 short detours off the road
+  [  11.5 s] route coastal_gravel_land
+coastal_gravel_land      23.7 km   0.5 h  coverage 500m 10%  1km 44%  unpaved 1.3 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: smoothed 1 short detours off the road
+  [  12.0 s] route coastal_gravel_ferry
+coastal_gravel_ferry     23.7 km   0.5 h  coverage 500m 10%  1km 44%  unpaved 1.3 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  12.3 s] route exploration
+exploration              24.1 km   0.6 h  coverage 500m 10%  1km 44%  unpaved 1.3 km  ferries 0  unverified 0.0 km
+ok: window 01
+	Command being timed: "python engine/build_region.py window regions/england-west-wales/config.json work/england-west-wales 01"
+	User time (seconds): 13.65
+	System time (seconds): 0.35
+	Percent of CPU this job got: 106%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:13.17
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 820816
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 214625
+	Voluntary context switches: 100
+	Involuntary context switches: 765
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2640
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
