@@ -1,0 +1,60 @@
+== window 18: Royan to Marennes
+  [   0.0 s] loaded 61709 ways
+  265 km² of estuaries and tidal water count as sea
+  237 km² of water behind road bridges does not count as sea
+  [   5.9 s] shoreline
+  ferry Pont transbordeur du Martrou: not for motor vehicles
+  ferry Rochefort á Soubise navette: not for motor vehicles
+  ferry Liaison Maritime La Rochelle - Oléron (Boyardville): not for motor vehicles
+  ferry Bac Le Verdon-Royan: motor vehicles, 24 boarding points
+  ferry Liaison Maritime Fouras - Île d'Aix: not for motor vehicles
+  ferry Liaison Maritime La Rochelle - Île d'Aix: not for motor vehicles
+  ferry Liaison Maritime Fouras - Île d'Aix: not for motor vehicles
+  ferry Liaison Maritime Boyardville → Escale île d’Aix avec tour de Fort Boyard: not for motor vehicles
+  ferry Liaison Maritime île d’Aix → Boyardville: not for motor vehicles
+  ferry Passeur - Le Balusot: not for motor vehicles
+  ferry Passeur - Le Vauban: not for motor vehicles
+  ferry Passeur-Le Vauban: not for motor vehicles
+  ferry Ancienne navette entre Rochefort et Échillais: not for motor vehicles
+  ferry Liaison Maritime Saint-Denis - Ford Boyard - Île d'Aix: not for motor vehicles
+  [  13.4 s] graph 237069 nodes, 461627 edges
+  [  19.3 s] 169 possible stops
+  [  21.3 s] route standard
+standard                 30.6 km   0.5 h  coverage 500m 4%  1km 13%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  38.5 s] route coastal_paved_land
+coastal_paved_land       45.0 km   0.9 h  coverage 500m 19%  1km 30%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  49.2 s] route coastal_paved_ferry
+coastal_paved_ferry      45.0 km   0.9 h  coverage 500m 19%  1km 30%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: took in a stretch by the sea near (45.8195311, -1.1102799) (+7.7 km, 4.7 km more by the sea)
+  [  60.1 s] route coastal_gravel_land
+coastal_gravel_land      52.7 km   1.1 h  coverage 500m 23%  1km 35%  unpaved 1.6 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: took in a stretch by the sea near (45.8195311, -1.1102799) (+7.7 km, 4.7 km more by the sea)
+  [  71.9 s] route coastal_gravel_ferry
+coastal_gravel_ferry     52.7 km   1.1 h  coverage 500m 23%  1km 35%  unpaved 1.6 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  73.8 s] route exploration
+exploration              48.6 km   2.2 h  coverage 500m 25%  1km 38%  unpaved 13.1 km  ferries 0  unverified 13.1 km
+ok: window 18
+	Command being timed: "python engine/build_region.py window regions/france-atlantic/config.json work/france-atlantic 18"
+	User time (seconds): 76.34
+	System time (seconds): 0.79
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:16.53
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1625816
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 474867
+	Voluntary context switches: 176
+	Involuntary context switches: 781
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 4272
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
