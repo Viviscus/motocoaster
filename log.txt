@@ -1,0 +1,44 @@
+== window 00: John o' Groats to Wick
+  [   0.0 s] loaded 3050 ways
+  275 km² of estuaries and tidal water count as sea
+  [   1.0 s] shoreline
+  ferry Gills Bay - St Margaret's Hope ferry: motor vehicles, 12 boarding points
+  [   1.3 s] graph 11901 nodes, 24159 edges
+  [   1.4 s] 17 possible stops
+  [   1.5 s] route standard
+standard                 26.8 km   0.4 h  coverage 500m 13%  1km 44%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   2.3 s] route coastal_paved_land
+coastal_paved_land       30.3 km   0.5 h  coverage 500m 14%  1km 50%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   2.7 s] route coastal_paved_ferry
+coastal_paved_ferry      30.3 km   0.5 h  coverage 500m 14%  1km 50%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [   3.0 s] route coastal_gravel_land
+coastal_gravel_land      30.3 km   0.5 h  coverage 500m 14%  1km 50%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   3.4 s] route coastal_gravel_ferry
+coastal_gravel_ferry     30.3 km   0.5 h  coverage 500m 14%  1km 50%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [   3.5 s] route exploration
+exploration              35.2 km   0.9 h  coverage 500m 29%  1km 64%  unpaved 3.1 km  ferries 0  unverified 3.1 km
+ok: window 00
+	Command being timed: "python engine/build_region.py window regions/east-scotland-england/config.json work/east-scotland-england 00"
+	User time (seconds): 4.83
+	System time (seconds): 0.12
+	Percent of CPU this job got: 121%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:04.07
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 207352
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 47222
+	Voluntary context switches: 99
+	Involuntary context switches: 213
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 1784
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
