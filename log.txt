@@ -1,0 +1,49 @@
+== window 64: Burnham-on-Crouch to Southend-on-Sea
+  [   0.0 s] loaded 70349 ways
+  283 km² of estuaries and tidal water count as sea
+  [  53.5 s] shoreline
+  ferry Brightlingsea Foot Ferry: not for motor vehicles
+  ferry Burnham Ferry: not for motor vehicles
+  [  59.6 s] graph 233426 nodes, 449711 edges
+  [  65.8 s] 139 possible stops
+  [  67.7 s] route standard
+standard                 39.6 km   0.6 h  coverage 500m 0%  1km 3%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_land: took in a stretch by the sea near (51.53041379542713, 0.731357812864939) (+5.1 km, 3.6 km more by the sea)
+  [ 268.9 s] route coastal_paved_land
+coastal_paved_land       50.4 km   1.0 h  coverage 500m 6%  1km 9%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: took in a stretch by the sea near (51.53041379542713, 0.731357812864939) (+5.1 km, 3.6 km more by the sea)
+  [ 466.6 s] route coastal_paved_ferry
+coastal_paved_ferry      50.4 km   1.0 h  coverage 500m 6%  1km 9%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: took in a stretch by the sea near (51.53041379542713, 0.731357812864939) (+5.1 km, 3.6 km more by the sea)
+  [ 658.1 s] route coastal_gravel_land
+coastal_gravel_land      52.1 km   1.1 h  coverage 500m 6%  1km 9%  unpaved 1.5 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: took in a stretch by the sea near (51.53041379542713, 0.731357812864939) (+5.1 km, 3.6 km more by the sea)
+  [ 858.5 s] route coastal_gravel_ferry
+coastal_gravel_ferry     52.1 km   1.1 h  coverage 500m 6%  1km 9%  unpaved 1.5 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [ 861.5 s] route exploration
+exploration              47.0 km   1.0 h  coverage 500m 0%  1km 4%  unpaved 1.5 km  ferries 0  unverified 0.0 km
+ok: window 64
+	Command being timed: "python engine/build_region.py window regions/east-scotland-england/config.json work/east-scotland-england 64"
+	User time (seconds): 863.42
+	System time (seconds): 1.25
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 14:24.20
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2180972
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 639004
+	Voluntary context switches: 193
+	Involuntary context switches: 5608
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 3952
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
