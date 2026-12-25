@@ -1,0 +1,52 @@
+== window 11: Isola delle Femmine to Terrasini
+  [   0.0 s] loaded 35279 ways
+  [   0.5 s] shoreline
+  ferry Cagliari - Palermo: motor vehicles, 12 boarding points
+  ferry Palermo - Alicudi: not for motor vehicles
+  ferry Napoli - Palermo: not for motor vehicles
+  ferry Genova-Palermo: motor vehicles, 12 boarding points
+  ferry Palermo - تونس: motor vehicles, 12 boarding points
+  ferry Palermo - Salerno: not for motor vehicles
+  ferry Livorno - Palermo: motor vehicles, 12 boarding points
+  ferry Palermo - Ustica: not for motor vehicles
+  ferry Napoli - Palermo: not for motor vehicles
+  ferry Palermo - Ustica: not for motor vehicles
+  [   4.9 s] graph 196959 nodes, 380411 edges
+  [   7.9 s] 40 possible stops
+  [   8.6 s] route standard
+standard                 19.8 km   0.3 h  coverage 500m 38%  1km 67%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  12.1 s] route coastal_paved_land
+coastal_paved_land       20.3 km   0.5 h  coverage 500m 52%  1km 79%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  13.0 s] route coastal_paved_ferry
+coastal_paved_ferry      20.3 km   0.5 h  coverage 500m 52%  1km 79%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  13.9 s] route coastal_gravel_land
+coastal_gravel_land      20.3 km   0.5 h  coverage 500m 52%  1km 79%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  14.9 s] route coastal_gravel_ferry
+coastal_gravel_ferry     20.3 km   0.5 h  coverage 500m 52%  1km 79%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  15.6 s] route exploration
+exploration              20.3 km   0.5 h  coverage 500m 52%  1km 79%  unpaved 0.1 km  ferries 0  unverified 0.1 km
+ok: window 11
+	Command being timed: "python engine/build_region.py window regions/sicily/config.json work/sicily 11"
+	User time (seconds): 17.16
+	System time (seconds): 0.38
+	Percent of CPU this job got: 104%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:16.79
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 871676
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 239160
+	Voluntary context switches: 172
+	Involuntary context switches: 264
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 1952
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
