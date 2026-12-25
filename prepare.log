@@ -1,0 +1,47 @@
+cut the region out of finland-latest.osm.pbf
+cut the region out of sweden-latest.osm.pbf
+merged the country files (newest version of each object)
+extreme points: 44933 coastline ways, 354120 road points within 1 km of the sea
+  Gustavsvärnin majakka: Southernmost point of mainland Finland you can ride to (59.808913, 22.913401)
+cut windows 00, 01 (10 s)
+cut windows 02, 03 (19 s)
+cut windows 04, 05 (33 s)
+cut windows 06, 07 (43 s)
+cut windows 08, 09 (55 s)
+cut windows 10, 11 (66 s)
+cut windows 12, 13 (76 s)
+cut windows 14, 15 (85 s)
+cut windows 16, 17 (95 s)
+cut windows 18, 19 (104 s)
+cut windows 20, 21 (114 s)
+cut windows 22, 23 (124 s)
+cut windows 24, 25 (133 s)
+cut windows 26 (141 s)
+window 00 Vaalimaa -> Hamina: 17580 ways
+window 01 Hamina -> Kotka: 25951 ways
+window 02 Kotka -> Loviisa: 24720 ways
+window 03 Loviisa -> Porvoo: 29016 ways
+window 04 Porvoo -> Helsinki: 334724 ways
+window 05 Helsinki -> Kirkkonummi: 342119 ways
+window 06 Kirkkonummi -> Inkoo: 58193 ways
+window 07 Inkoo -> Ekenäs: 29371 ways
+window 08 Ekenäs -> Salo via Gustavsvärnin majakka: 50222 ways
+window 09 Salo -> Turku: 116337 ways
+window 10 Turku -> Naantali: 93615 ways
+window 11 Naantali -> Uusikaupunki: 66720 ways
+window 12 Uusikaupunki -> Rauma: 31750 ways
+window 13 Rauma -> Pori: 43678 ways
+window 14 Pori -> Kristinestad: 36982 ways
+window 15 Kristinestad -> Kaskinen: 7906 ways
+window 16 Kaskinen -> Vaasa: 52956 ways
+window 17 Vaasa -> Nykarleby: 57417 ways
+window 18 Nykarleby -> Jakobstad: 11340 ways
+window 19 Jakobstad -> Kokkola: 21244 ways
+window 20 Kokkola -> Kalajoki: 25878 ways
+window 21 Kalajoki -> Raahe: 19784 ways
+window 22 Raahe -> Oulu: 81067 ways
+window 23 Oulu -> Ii: 68545 ways
+window 24 Ii -> Kemi: 28585 ways
+window 25 Kemi -> Tornio: 22908 ways
+window 26 Tornio -> Haparanda: 7834 ways
+exit 0
