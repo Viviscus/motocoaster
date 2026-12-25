@@ -1,0 +1,55 @@
+== window 61: Jesolo to Caorle
+  [   0.0 s] loaded 51959 ways
+  9 km² of estuaries and tidal water count as sea
+  [   0.5 s] shoreline
+  ferry Traghetto Caronte: motor vehicles, 24 boarding points
+  ferry Burano - Treporti: not for motor vehicles
+  ferry Treporti - Punta Sabbioni: not for motor vehicles
+  ferry Punta Vela - Treporti: not for motor vehicles
+  ferry 296901692: not for motor vehicles
+  ferry 300382403: not for motor vehicles
+  ferry Piran/Pirano - Venezia: not for motor vehicles
+  ferry Caorle-San Gaetano: not for motor vehicles
+  ferry Caorle-Vallevecchia: not for motor vehicles
+  ferry 1446870128: not for motor vehicles
+  ferry Lio Piccolo - Lio Maggiore: not for motor vehicles
+  ferry X Lagoon Caorle-Vallevecchia-Bibione: not for motor vehicles
+  [   5.5 s] graph 162147 nodes, 297631 edges
+  [   8.7 s] 108 possible stops
+  [   9.6 s] route standard
+standard                 26.6 km   0.5 h  coverage 500m 22%  1km 87%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  13.7 s] route coastal_paved_land
+coastal_paved_land       27.4 km   0.5 h  coverage 500m 42%  1km 87%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  14.6 s] route coastal_paved_ferry
+coastal_paved_ferry      26.4 km   1.1 h  coverage 500m 53%  1km 89%  unpaved 0.0 km  ferries 1  unverified 0.0 km
+  [  15.5 s] route coastal_gravel_land
+coastal_gravel_land      27.4 km   0.5 h  coverage 500m 42%  1km 87%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  16.4 s] route coastal_gravel_ferry
+coastal_gravel_ferry     26.4 km   1.1 h  coverage 500m 53%  1km 89%  unpaved 0.0 km  ferries 1  unverified 0.0 km
+  [  17.1 s] route exploration
+exploration              27.9 km   0.7 h  coverage 500m 50%  1km 87%  unpaved 1.4 km  ferries 0  unverified 1.4 km
+ok: window 61
+	Command being timed: "python engine/build_region.py window regions/italy-east/config.json work/italy-east 61"
+	User time (seconds): 18.90
+	System time (seconds): 0.32
+	Percent of CPU this job got: 103%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:18.58
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 916320
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 249028
+	Voluntary context switches: 83
+	Involuntary context switches: 344
+	Swaps: 0
+	File system inputs: 3328
+	File system outputs: 3544
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
