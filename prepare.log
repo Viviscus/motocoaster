@@ -1,0 +1,116 @@
+cut the region out of sud-latest.osm.pbf
+cut the region out of centro-latest.osm.pbf
+cut the region out of nord-est-latest.osm.pbf
+cut the region out of slovenia-latest.osm.pbf
+merged the country files (newest version of each object)
+extreme points: 1033 coastline ways, 609548 road points within 1 km of the sea
+  Monfalcone: Northernmost point of mainland Italy you can ride to (45.812667, 13.529098)
+  Borgo San Nazario: North-easternmost point of mainland Italy you can ride to (45.701188, 13.743115)
+  Punta Palascìa: Easternmost point of mainland Italy you can ride to (40.107822, 18.517479)
+  Capo Spartivento: South-easternmost and southernmost point of mainland Italy you can ride to (37.9267, 16.065362)
+cut windows 00, 01 (19 s)
+cut windows 02, 03 (34 s)
+cut windows 04, 05 (48 s)
+cut windows 06, 07 (63 s)
+cut windows 08, 09 (83 s)
+cut windows 10, 11 (99 s)
+cut windows 12, 13 (113 s)
+cut windows 14, 15 (126 s)
+cut windows 16, 17 (141 s)
+cut windows 18, 19 (155 s)
+cut windows 20, 21 (169 s)
+cut windows 22, 23 (182 s)
+cut windows 24, 25 (196 s)
+cut windows 26, 27 (210 s)
+cut windows 28, 29 (224 s)
+cut windows 30, 31 (237 s)
+cut windows 32, 33 (250 s)
+cut windows 34, 35 (264 s)
+cut windows 36, 37 (279 s)
+cut windows 38, 39 (292 s)
+cut windows 40, 41 (306 s)
+cut windows 42, 43 (321 s)
+cut windows 44, 45 (335 s)
+cut windows 46, 47 (350 s)
+cut windows 48, 49 (363 s)
+cut windows 50, 51 (377 s)
+cut windows 52, 53 (391 s)
+cut windows 54, 55 (406 s)
+cut windows 56, 57 (419 s)
+cut windows 58, 59 (434 s)
+cut windows 60, 61 (449 s)
+cut windows 62, 63 (462 s)
+cut windows 64, 65 (477 s)
+cut windows 66, 67 (492 s)
+cut windows 68, 69 (506 s)
+window 00 Reggio Calabria -> Melito di Porto Salvo: 17015 ways
+window 01 Melito di Porto Salvo -> Bova Marina: 11639 ways
+window 02 Bova Marina -> Brancaleone via Capo Spartivento: 7348 ways
+window 03 Brancaleone -> Bianco: 9011 ways
+window 04 Bianco -> Locri: 22706 ways
+window 05 Locri -> Roccella Ionica: 29914 ways
+window 06 Roccella Ionica -> Soverato: 43302 ways
+window 07 Soverato -> Catanzaro Lido: 25410 ways
+window 08 Catanzaro Lido -> Le Castella: 28497 ways
+window 09 Le Castella -> Crotone: 11810 ways
+window 10 Crotone -> Cirò Marina: 12101 ways
+window 11 Cirò Marina -> Cariati: 8236 ways
+window 12 Cariati -> Schiavonea: 20889 ways
+window 13 Schiavonea -> Trebisacce: 16945 ways
+window 14 Trebisacce -> Policoro: 19442 ways
+window 15 Policoro -> Metaponto: 15168 ways
+window 16 Metaponto -> Taranto: 32884 ways
+window 17 Taranto -> Porto Cesareo: 78463 ways
+window 18 Porto Cesareo -> Gallipoli: 62831 ways
+window 19 Gallipoli -> Torre San Giovanni: 55412 ways
+window 20 Torre San Giovanni -> Santa Maria di Leuca: 50540 ways
+window 21 Santa Maria di Leuca -> Castro: 46202 ways
+window 22 Castro -> Otranto via Punta Palascìa: 39812 ways
+window 23 Otranto -> San Foca: 35032 ways
+window 24 San Foca -> Brindisi: 76328 ways
+window 25 Brindisi -> Villanova di Ostuni: 43438 ways
+window 26 Villanova di Ostuni -> Monopoli: 41745 ways
+window 27 Monopoli -> Bari: 71493 ways
+window 28 Bari -> Molfetta: 52239 ways
+window 29 Molfetta -> Trani: 35045 ways
+window 30 Trani -> Barletta: 24538 ways
+window 31 Barletta -> Margherita di Savoia: 19678 ways
+window 32 Margherita di Savoia -> Manfredonia: 27288 ways
+window 33 Manfredonia -> Mattinata: 10454 ways
+window 34 Mattinata -> Vieste: 8387 ways
+window 35 Vieste -> Peschici: 6303 ways
+window 36 Peschici -> Rodi Garganico: 5663 ways
+window 37 Rodi Garganico -> Lesina: 15385 ways
+window 38 Lesina -> Termoli: 16844 ways
+window 39 Termoli -> Vasto: 26509 ways
+window 40 Vasto -> Ortona: 57923 ways
+window 41 Ortona -> Pescara: 76419 ways
+window 42 Pescara -> Giulianova: 101026 ways
+window 43 Giulianova -> San Benedetto del Tronto: 46533 ways
+window 44 San Benedetto del Tronto -> Porto San Giorgio: 56649 ways
+window 45 Porto San Giorgio -> Porto Recanati: 64539 ways
+window 46 Porto Recanati -> Sirolo: 56115 ways
+window 47 Sirolo -> Ancona: 38015 ways
+window 48 Ancona -> Senigallia: 50225 ways
+window 49 Senigallia -> Fano: 49966 ways
+window 50 Fano -> Pesaro: 39978 ways
+window 51 Pesaro -> Cattolica: 51996 ways
+window 52 Cattolica -> Rimini: 59665 ways
+window 53 Rimini -> Cesenatico: 61803 ways
+window 54 Cesenatico -> Marina di Ravenna: 60326 ways
+window 55 Marina di Ravenna -> Comacchio: 59478 ways
+window 56 Comacchio -> Goro: 46158 ways
+window 57 Goro -> Porto Viro: 40603 ways
+window 58 Porto Viro -> Rosolina Mare: 57226 ways
+window 59 Rosolina Mare -> Chioggia: 18672 ways
+window 60 Chioggia -> Jesolo: 115011 ways
+window 61 Jesolo -> Caorle: 51959 ways
+window 62 Caorle -> Bibione: 36249 ways
+window 63 Bibione -> Marano Lagunare: 44772 ways
+window 64 Marano Lagunare -> Grado: 52611 ways
+window 65 Grado -> Monfalcone via Monfalcone: 63113 ways
+window 66 Monfalcone -> Duino: 64427 ways
+window 67 Duino -> Trieste via Borgo San Nazario: 97212 ways
+window 68 Trieste -> Muggia: 60022 ways
+window 69 Muggia -> Ankaran: 56892 ways
+exit 0
