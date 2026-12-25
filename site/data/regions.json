@@ -18,6 +18,15 @@
   "island": false
  },
  {
+  "id": "italy-east",
+  "name": "Italy Ionian and Adriatic coast",
+  "file": "italy-east.json",
+  "km": 2436,
+  "stops": 499,
+  "updated": "2026-12-25",
+  "island": false
+ },
+ {
   "id": "portugal",
   "name": "Portugal",
   "file": "portugal.json",

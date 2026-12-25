@@ -1,0 +1,25 @@
+{
+ "id": "italy-east",
+ "name": "Italy Ionian and Adriatic coast: Reggio Calabria to Ankaran",
+ "start": {
+  "name": "Reggio Calabria",
+  "lat": 38.111,
+  "lon": 15.647,
+  "area": "Ionian Calabria",
+  "margin_deg": 0.12
+ },
+ "end": {
+  "name": "Ankaran",
+  "lat": 45.578,
+  "lon": 13.737,
+  "area": "Gulf of Trieste",
+  "margin_deg": 0.2
+ },
+ "projected_crs": "EPSG:3035",
+ "bbox": {
+  "south": 37.52,
+  "north": 46.21,
+  "west": 11.58,
+  "east": 19.09
+ }
+}

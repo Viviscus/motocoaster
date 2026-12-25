@@ -1,0 +1,360 @@
+{
+ "standard": {
+  "variant": "standard",
+  "length_km": 2146.9,
+  "riding_time_h": 28.94,
+  "average_speed_kmh": 74.2,
+  "shoreline_coverage": {
+   "within_500m": 0.235,
+   "within_1km": 0.392,
+   "shore_points": 22690
+  },
+  "km_unpaved": 0.0,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 2147.1
+  },
+  "stops": 456
+ },
+ "coastal_paved_land": {
+  "variant": "coastal_paved_land",
+  "length_km": 2450.1,
+  "riding_time_h": 43.46,
+  "average_speed_kmh": 56.4,
+  "shoreline_coverage": {
+   "within_500m": 0.554,
+   "within_1km": 0.723,
+   "shore_points": 22690
+  },
+  "km_unpaved": 0.0,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 2450.0
+  },
+  "stops": 501
+ },
+ "coastal_paved_ferry": {
+  "variant": "coastal_paved_ferry",
+  "length_km": 2428.5,
+  "riding_time_h": 44.22,
+  "average_speed_kmh": 54.9,
+  "shoreline_coverage": {
+   "within_500m": 0.555,
+   "within_1km": 0.724,
+   "shore_points": 22690
+  },
+  "km_unpaved": 0.0,
+  "ferry_crossings": 2,
+  "km_by_access_status": {
+   "public": 2428.4
+  },
+  "stops": 501
+ },
+ "coastal_gravel_land": {
+  "variant": "coastal_gravel_land",
+  "length_km": 2453.5,
+  "riding_time_h": 44.48,
+  "average_speed_kmh": 55.2,
+  "shoreline_coverage": {
+   "within_500m": 0.558,
+   "within_1km": 0.729,
+   "shore_points": 22690
+  },
+  "km_unpaved": 16.5,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 2448.4,
+   "confirmed": 5.0
+  },
+  "stops": 499,
+  "inland_stretches": [
+   {
+    "km": 47.5,
+    "max_distance_m": 12939,
+    "roads": [
+     "Caorle to Bibione",
+     "Corso del Sole",
+     "SP42",
+     "SP70",
+     "SR59"
+    ]
+   },
+   {
+    "km": 38.9,
+    "max_distance_m": 12325,
+    "roads": [
+     "Chioggia to Jesolo",
+     "Cavalcaferrovia San Giuliano",
+     "SP27",
+     "SP42",
+     "SP43"
+    ]
+   },
+   {
+    "km": 29.0,
+    "max_distance_m": 8616,
+    "roads": [
+     "Marano Lagunare to Grado",
+     "Località Arrodola Nuova",
+     "Località Fornelli di Sotto",
+     "Ponte Zuina",
+     "SP3"
+    ]
+   },
+   {
+    "km": 25.5,
+    "max_distance_m": 6990,
+    "roads": [
+     "Goro to Porto Viro",
+     "Località Cà Pisani",
+     "Località Scanarello",
+     "Località Val Pisani",
+     "SP35"
+    ]
+   },
+   {
+    "km": 24.0,
+    "max_distance_m": 6158,
+    "roads": [
+     "Lesina to Termoli",
+     "SP35",
+     "SP37",
+     "SS16",
+     "Viale Campania"
+    ]
+   },
+   {
+    "km": 23.3,
+    "max_distance_m": 11095,
+    "roads": [
+     "Porto Viro to Rosolina Mare",
+     "Corso Risorgimento",
+     "SP45",
+     "SP65",
+     "SS309"
+    ]
+   },
+   {
+    "km": 23.0,
+    "max_distance_m": 3309,
+    "roads": [
+     "Metaponto to Taranto",
+     "Complanare",
+     "SC",
+     "SP12",
+     "SP13"
+    ]
+   },
+   {
+    "km": 23.0,
+    "max_distance_m": 3875,
+    "roads": [
+     "Chioggia to Jesolo",
+     "SS309",
+     "Via Bastie",
+     "Via Corte Fogolana",
+     "Via Valcittadella"
+    ]
+   },
+   {
+    "km": 22.7,
+    "max_distance_m": 6219,
+    "roads": [
+     "Bibione to Marano Lagunare",
+     "Largo del Donatore",
+     "SP121",
+     "SP124",
+     "SP3"
+    ]
+   },
+   {
+    "km": 22.5,
+    "max_distance_m": 5516,
+    "roads": [
+     "Rodi Garganico to Lesina",
+     "SP37",
+     "SP40",
+     "SP40bis",
+     "Viale Campania"
+    ]
+   },
+   {
+    "km": 21.2,
+    "max_distance_m": 6399,
+    "roads": [
+     "Marina di Ravenna to Comacchio",
+     "Ponte mobile Ravenna",
+     "Rotonda Belgio",
+     "Rotonda Finlandia",
+     "Rotonda degli Scaricatori"
+    ]
+   },
+   {
+    "km": 19.4,
+    "max_distance_m": 6311,
+    "roads": [
+     "Cesenatico to Marina di Ravenna",
+     "SP113",
+     "SS16",
+     "Via Bevanella",
+     "Via Bosca"
+    ]
+   },
+   {
+    "km": 16.3,
+    "max_distance_m": 4237,
+    "roads": [
+     "Trebisacce to Policoro",
+     "Corso Pandosia",
+     "NSA698",
+     "SP67",
+     "SP91"
+    ]
+   },
+   {
+    "km": 16.2,
+    "max_distance_m": 6148,
+    "roads": [
+     "Rosolina Mare to Chioggia",
+     "SP65",
+     "SS309",
+     "Via Adige",
+     "Via Cà Diedo"
+    ]
+   },
+   {
+    "km": 15.1,
+    "max_distance_m": 3917,
+    "roads": [
+     "Le Castella to Crotone",
+     "Località Marina",
+     "SP47",
+     "SP50"
+    ]
+   },
+   {
+    "km": 14.3,
+    "max_distance_m": 1711,
+    "roads": [
+     "Catanzaro Lido to Le Castella",
+     "Corso Milano",
+     "SS106",
+     "Strada Statale 106 Jonica",
+     "Via Ferrovia"
+    ]
+   },
+   {
+    "km": 13.9,
+    "max_distance_m": 2734,
+    "roads": [
+     "Schiavonea to Trebisacce",
+     "Contrada Bruscata Grande",
+     "SP253",
+     "SS106"
+    ]
+   },
+   {
+    "km": 13.8,
+    "max_distance_m": 4686,
+    "roads": [
+     "Comacchio to Goro",
+     "Località Carpani",
+     "Località Corriera",
+     "SP27",
+     "Strada Corriera"
+    ]
+   },
+   {
+    "km": 13.3,
+    "max_distance_m": 11095,
+    "roads": [
+     "Goro to Porto Viro",
+     "Corso Risorgimento",
+     "SS309",
+     "Via 25 Aprile",
+     "Via Alessandro Manzoni"
+    ]
+   },
+   {
+    "km": 12.6,
+    "max_distance_m": 4328,
+    "roads": [
+     "Policoro to Metaponto",
+     "SP18",
+     "SP73",
+     "Via Lombardia",
+     "Via Napoli"
+    ]
+   }
+  ]
+ },
+ "coastal_gravel_ferry": {
+  "variant": "coastal_gravel_ferry",
+  "length_km": 2431.9,
+  "riding_time_h": 45.24,
+  "average_speed_kmh": 53.8,
+  "shoreline_coverage": {
+   "within_500m": 0.559,
+   "within_1km": 0.73,
+   "shore_points": 22690
+  },
+  "km_unpaved": 16.5,
+  "ferry_crossings": 2,
+  "km_by_access_status": {
+   "public": 2426.8,
+   "confirmed": 5.0
+  },
+  "stops": 499
+ },
+ "exploration": {
+  "variant": "exploration",
+  "length_km": 2505.8,
+  "riding_time_h": 70.6,
+  "average_speed_kmh": 35.5,
+  "shoreline_coverage": {
+   "within_500m": 0.599,
+   "within_1km": 0.756,
+   "shore_points": 22690
+  },
+  "km_unpaved": 272.3,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 2237.1,
+   "unverified": 257.5,
+   "confirmed": 11.0
+  }
+ },
+ "settings": {
+  "shore_sample_spacing_m": 100
+ },
+ "windows": {
+  "total": 70,
+  "computed": 70,
+  "failed": []
+ },
+ "benchmark": {
+  "id": "italy-east",
+  "name": "Italy Ionian and Adriatic coast: Reggio Calabria to Ankaran",
+  "start": {
+   "name": "Reggio Calabria",
+   "lat": 38.111,
+   "lon": 15.647,
+   "area": "Ionian Calabria",
+   "margin_deg": 0.12
+  },
+  "end": {
+   "name": "Ankaran",
+   "lat": 45.578,
+   "lon": 13.737,
+   "area": "Gulf of Trieste",
+   "margin_deg": 0.2
+  },
+  "projected_crs": "EPSG:3035",
+  "bbox": {
+   "south": 37.52,
+   "north": 46.21,
+   "west": 11.58,
+   "east": 19.09
+  }
+ }
+}
