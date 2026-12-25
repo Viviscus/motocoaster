@@ -1,0 +1,25 @@
+{
+ "id": "norway-west-2",
+ "name": "Norway fjord coast: Bergen to Ålesund",
+ "start": {
+  "name": "Bergen",
+  "lat": 60.39,
+  "lon": 5.32,
+  "area": "Nordhordland",
+  "margin_deg": 0.15
+ },
+ "end": {
+  "name": "Ålesund",
+  "lat": 62.47,
+  "lon": 6.15,
+  "area": "Sunnmøre",
+  "margin_deg": 0.12
+ },
+ "projected_crs": "EPSG:25832",
+ "bbox": {
+  "south": 59.99,
+  "north": 62.87,
+  "west": 4.69,
+  "east": 6.81
+ }
+}

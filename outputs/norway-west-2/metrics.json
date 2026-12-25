@@ -1,0 +1,257 @@
+{
+ "standard": {
+  "variant": "standard",
+  "length_km": 832.2,
+  "riding_time_h": 13.05,
+  "average_speed_kmh": 63.8,
+  "shoreline_coverage": {
+   "within_500m": 0.07,
+   "within_1km": 0.093,
+   "shore_points": 15002
+  },
+  "km_unpaved": 0.0,
+  "ferry_crossings": 2,
+  "km_by_access_status": {
+   "public": 832.2
+  },
+  "stops": 64
+ },
+ "coastal_paved_land": {
+  "variant": "coastal_paved_land",
+  "length_km": 787.3,
+  "riding_time_h": 13.42,
+  "average_speed_kmh": 58.7,
+  "shoreline_coverage": {
+   "within_500m": 0.106,
+   "within_1km": 0.13,
+   "shore_points": 15002
+  },
+  "km_unpaved": 0.0,
+  "ferry_crossings": 2,
+  "km_by_access_status": {
+   "public": 787.3
+  },
+  "stops": 60
+ },
+ "coastal_paved_ferry": {
+  "variant": "coastal_paved_ferry",
+  "length_km": 520.4,
+  "riding_time_h": 11.77,
+  "average_speed_kmh": 44.2,
+  "shoreline_coverage": {
+   "within_500m": 0.093,
+   "within_1km": 0.127,
+   "shore_points": 15002
+  },
+  "km_unpaved": 0.0,
+  "ferry_crossings": 5,
+  "km_by_access_status": {
+   "public": 520.4
+  },
+  "stops": 47
+ },
+ "coastal_gravel_land": {
+  "variant": "coastal_gravel_land",
+  "length_km": 789.9,
+  "riding_time_h": 13.64,
+  "average_speed_kmh": 57.9,
+  "shoreline_coverage": {
+   "within_500m": 0.106,
+   "within_1km": 0.13,
+   "shore_points": 15002
+  },
+  "km_unpaved": 4.5,
+  "ferry_crossings": 2,
+  "km_by_access_status": {
+   "public": 789.8
+  },
+  "stops": 60,
+  "inland_stretches": [
+   {
+    "km": 195.0,
+    "max_distance_m": 44955,
+    "roads": [
+     "Knarvik to Førde",
+     "5390",
+     "5396",
+     "5400",
+     "5402"
+    ]
+   },
+   {
+    "km": 85.6,
+    "max_distance_m": 55826,
+    "roads": [
+     "Førde to Sandane",
+     "5",
+     "5690",
+     "5733",
+     "5735"
+    ]
+   },
+   {
+    "km": 67.4,
+    "max_distance_m": 30873,
+    "roads": [
+     "Knarvik to Førde",
+     "5",
+     "5690",
+     "Bøyavegen",
+     "E 39;5"
+    ]
+   },
+   {
+    "km": 58.2,
+    "max_distance_m": 14330,
+    "roads": [
+     "Knarvik to Førde",
+     "53",
+     "55",
+     "5631",
+     "5632"
+    ]
+   },
+   {
+    "km": 36.7,
+    "max_distance_m": 21808,
+    "roads": [
+     "Ørsta to Ålesund",
+     "5908",
+     "5912",
+     "655",
+     "Bakkane"
+    ]
+   },
+   {
+    "km": 36.4,
+    "max_distance_m": 10864,
+    "roads": [
+     "Knarvik to Førde",
+     "5627"
+    ]
+   },
+   {
+    "km": 27.2,
+    "max_distance_m": 12659,
+    "roads": [
+     "Knarvik to Førde",
+     "5",
+     "5613"
+    ]
+   },
+   {
+    "km": 26.1,
+    "max_distance_m": 14830,
+    "roads": [
+     "Nordfjordeid to Volda",
+     "651",
+     "E 39"
+    ]
+   },
+   {
+    "km": 26.0,
+    "max_distance_m": 20584,
+    "roads": [
+     "Bergen to Knarvik",
+     "5300",
+     "5302",
+     "5306",
+     "5342"
+    ]
+   },
+   {
+    "km": 24.2,
+    "max_distance_m": 5566,
+    "roads": [
+     "Knarvik to Førde",
+     "55",
+     "Mollandsmarki",
+     "Morki"
+    ]
+   },
+   {
+    "km": 4.0,
+    "max_distance_m": 2222,
+    "roads": [
+     "Sandane to Nordfjordeid",
+     "E 39"
+    ]
+   },
+   {
+    "km": 3.3,
+    "max_distance_m": 1709,
+    "roads": [
+     "Knarvik to Førde",
+     "5"
+    ]
+   }
+  ]
+ },
+ "coastal_gravel_ferry": {
+  "variant": "coastal_gravel_ferry",
+  "length_km": 521.2,
+  "riding_time_h": 11.87,
+  "average_speed_kmh": 43.9,
+  "shoreline_coverage": {
+   "within_500m": 0.093,
+   "within_1km": 0.127,
+   "shore_points": 15002
+  },
+  "km_unpaved": 3.1,
+  "ferry_crossings": 5,
+  "km_by_access_status": {
+   "public": 521.1
+  },
+  "stops": 47
+ },
+ "exploration": {
+  "variant": "exploration",
+  "length_km": 903.0,
+  "riding_time_h": 15.69,
+  "average_speed_kmh": 57.6,
+  "shoreline_coverage": {
+   "within_500m": 0.143,
+   "within_1km": 0.176,
+   "shore_points": 15002
+  },
+  "km_unpaved": 19.4,
+  "ferry_crossings": 1,
+  "km_by_access_status": {
+   "public": 896.0,
+   "unverified": 7.0
+  }
+ },
+ "settings": {
+  "shore_sample_spacing_m": 100
+ },
+ "windows": {
+  "total": 7,
+  "computed": 7,
+  "failed": []
+ },
+ "benchmark": {
+  "id": "norway-west-2",
+  "name": "Norway fjord coast: Bergen to Ålesund",
+  "start": {
+   "name": "Bergen",
+   "lat": 60.39,
+   "lon": 5.32,
+   "area": "Nordhordland",
+   "margin_deg": 0.15
+  },
+  "end": {
+   "name": "Ålesund",
+   "lat": 62.47,
+   "lon": 6.15,
+   "area": "Sunnmøre",
+   "margin_deg": 0.12
+  },
+  "projected_crs": "EPSG:25832",
+  "bbox": {
+   "south": 59.99,
+   "north": 62.87,
+   "west": 4.69,
+   "east": 6.81
+  }
+ }
+}
