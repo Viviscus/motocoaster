@@ -1,0 +1,13 @@
+cut the region out of norway-latest.osm.pbf
+cut windows 00, 01 (8 s)
+cut windows 02, 03 (14 s)
+cut windows 04, 05 (20 s)
+cut windows 06 (25 s)
+window 00 Bergen -> Knarvik: 135364 ways
+window 01 Knarvik -> Førde: 218797 ways
+window 02 Førde -> Sandane: 30199 ways
+window 03 Sandane -> Nordfjordeid: 34920 ways
+window 04 Nordfjordeid -> Volda: 41840 ways
+window 05 Volda -> Ørsta: 39778 ways
+window 06 Ørsta -> Ålesund: 73722 ways
+exit 0
