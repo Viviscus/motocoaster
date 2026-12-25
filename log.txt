@@ -1,0 +1,50 @@
+== window 48: Leenane to Louisburgh
+  [   0.0 s] loaded 15445 ways
+  276 km² of estuaries and tidal water count as sea
+  1 km² of water behind road bridges does not count as sea
+  [  10.8 s] shoreline
+  ferry Roonagh - Clare Island: not for motor vehicles
+  ferry Roonagh - Inishturk: not for motor vehicles
+  ferry 739817827: not for motor vehicles
+  ferry Roonagh - Clare Island: not for motor vehicles
+  ferry Roonagh - Inishturk: not for motor vehicles
+  ferry Achill - Clare Island: not for motor vehicles
+  [  12.8 s] graph 87951 nodes, 176175 edges
+  [  13.7 s] 20 possible stops
+  [  14.4 s] route standard
+standard                 31.5 km   0.5 h  coverage 500m 0%  1km 1%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  17.8 s] route coastal_paved_land
+coastal_paved_land       42.1 km   0.7 h  coverage 500m 5%  1km 20%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  19.1 s] route coastal_paved_ferry
+coastal_paved_ferry      42.1 km   0.7 h  coverage 500m 5%  1km 20%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  20.4 s] route coastal_gravel_land
+coastal_gravel_land      42.1 km   0.7 h  coverage 500m 5%  1km 20%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  21.9 s] route coastal_gravel_ferry
+coastal_gravel_ferry     42.1 km   0.7 h  coverage 500m 5%  1km 20%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  22.6 s] route exploration
+exploration              41.8 km   0.9 h  coverage 500m 5%  1km 20%  unpaved 2.4 km  ferries 0  unverified 2.4 km
+ok: window 48
+	Command being timed: "python engine/build_region.py window regions/ireland/config.json work/ireland 48"
+	User time (seconds): 24.11
+	System time (seconds): 0.34
+	Percent of CPU this job got: 103%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:23.60
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 595320
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 153702
+	Voluntary context switches: 117
+	Involuntary context switches: 345
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2864
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
