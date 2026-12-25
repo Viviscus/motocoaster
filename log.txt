@@ -1,0 +1,49 @@
+== window 17: Kinsale to Clonakilty
+  [   0.0 s] loaded 88012 ways
+  14 km² of estuaries and tidal water count as sea
+  [   2.4 s] shoreline
+  ferry Cross River Ferry: motor vehicles, 24 boarding points
+  ferry Roscoff (F) - Cork (IRL): motor vehicles, 12 boarding points
+  [   9.4 s] graph 271203 nodes, 539644 edges
+  [  13.8 s] 43 possible stops
+  [  16.0 s] route standard
+standard                 32.7 km   0.6 h  coverage 500m 7%  1km 15%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_land: took in a stretch by the sea near (51.6263163, -8.5429373) (+4.2 km, 2.9 km more by the sea)
+  [  36.3 s] route coastal_paved_land
+coastal_paved_land       69.1 km   1.4 h  coverage 500m 41%  1km 68%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: took in a stretch by the sea near (51.6263163, -8.5429373) (+4.2 km, 2.9 km more by the sea)
+  [  52.2 s] route coastal_paved_ferry
+coastal_paved_ferry      69.1 km   1.4 h  coverage 500m 41%  1km 68%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: took in a stretch by the sea near (51.6263163, -8.5429373) (+4.2 km, 2.9 km more by the sea)
+  [  69.6 s] route coastal_gravel_land
+coastal_gravel_land      69.1 km   1.4 h  coverage 500m 41%  1km 68%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: took in a stretch by the sea near (51.6263163, -8.5429373) (+4.2 km, 2.9 km more by the sea)
+  [  86.6 s] route coastal_gravel_ferry
+coastal_gravel_ferry     69.1 km   1.4 h  coverage 500m 41%  1km 68%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  88.2 s] route exploration
+exploration              65.4 km   1.3 h  coverage 500m 36%  1km 61%  unpaved 0.4 km  ferries 0  unverified 0.4 km
+ok: window 17
+	Command being timed: "python engine/build_region.py window regions/ireland/config.json work/ireland 17"
+	User time (seconds): 89.50
+	System time (seconds): 1.62
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:30.37
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1321040
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 766393
+	Voluntary context switches: 489
+	Involuntary context switches: 789
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 3992
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
