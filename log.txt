@@ -1,0 +1,55 @@
+== window 37: Kilkee to Lahinch
+  [   0.0 s] loaded 17550 ways
+  317 km² of estuaries and tidal water count as sea
+  [   1.4 s] shoreline
+  ferry Tarbert-Killimer: motor vehicles, 24 boarding points
+  ferry Doolin Pier - Inis Oírr: Seasonal (Doolin2Aran): not for motor vehicles
+  ferry Ros an Mhíl - Inis Meáin - Inis Oírr: not for motor vehicles
+  ferry Inis Meáin - Inis Mór: not for motor vehicles
+  ferry Ros an Mhíl - Inis Mór: not for motor vehicles
+  ferry Ros an Mhíl - Inis Meáin - Inis Oírr: not for motor vehicles
+  ferry Doolin - Inis Meáin: Seasonal (Doolin2Aran): not for motor vehicles
+  ferry Doolin - Inis Meáin: Seasonal (Doolin Ferry Co.): not for motor vehicles
+  ferry Doolin - Inis Mór: Seasonal (Doolin2Aran): not for motor vehicles
+  ferry Doolin - Inis Mór: Seasonal (Doolin Ferry Co.): not for motor vehicles
+  ferry Doolin Pier - Inis Oírr: Seasonal (Doolin Ferry Co.): not for motor vehicles
+  ferry Scattery Island ferry: not for motor vehicles
+  [   3.8 s] graph 116828 nodes, 235522 edges
+  [   5.1 s] 46 possible stops
+  [   5.9 s] route standard
+standard                 43.1 km   0.6 h  coverage 500m 10%  1km 27%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   9.0 s] route coastal_paved_land
+coastal_paved_land       56.2 km   1.0 h  coverage 500m 39%  1km 74%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   9.6 s] route coastal_paved_ferry
+coastal_paved_ferry      56.2 km   1.0 h  coverage 500m 39%  1km 74%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  10.2 s] route coastal_gravel_land
+coastal_gravel_land      56.2 km   1.0 h  coverage 500m 39%  1km 74%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  10.9 s] route coastal_gravel_ferry
+coastal_gravel_ferry     56.2 km   1.0 h  coverage 500m 39%  1km 74%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  11.3 s] route exploration
+exploration              55.3 km   1.1 h  coverage 500m 39%  1km 76%  unpaved 1.1 km  ferries 0  unverified 1.1 km
+ok: window 37
+	Command being timed: "python engine/build_region.py window regions/ireland/config.json work/ireland 37"
+	User time (seconds): 12.26
+	System time (seconds): 0.29
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:12.24
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 547512
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 160201
+	Voluntary context switches: 123
+	Involuntary context switches: 339
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2504
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
