@@ -1,0 +1,25 @@
+{
+ "id": "england-west-wales",
+ "name": "South-west England and Wales: Penzance to Liverpool",
+ "start": {
+  "name": "Penzance",
+  "lat": 50.12,
+  "lon": -5.535,
+  "area": "West Cornwall",
+  "margin_deg": 0.15
+ },
+ "end": {
+  "name": "Liverpool",
+  "lat": 53.405,
+  "lon": -2.995,
+  "area": "Wirral and Liverpool",
+  "margin_deg": 0.12
+ },
+ "projected_crs": "EPSG:27700",
+ "bbox": {
+  "south": 49.72,
+  "north": 53.835,
+  "west": -6.279999999999999,
+  "east": -2.0749999999999997
+ }
+}

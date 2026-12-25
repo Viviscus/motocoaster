@@ -1,0 +1,361 @@
+{
+ "standard": {
+  "variant": "standard",
+  "length_km": 1314.1,
+  "riding_time_h": 17.81,
+  "average_speed_kmh": 73.8,
+  "shoreline_coverage": {
+   "within_500m": 0.137,
+   "within_1km": 0.267,
+   "shore_points": 14652
+  },
+  "km_unpaved": 0.2,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 1314.2
+  },
+  "stops": 553
+ },
+ "coastal_paved_land": {
+  "variant": "coastal_paved_land",
+  "length_km": 1615.0,
+  "riding_time_h": 28.03,
+  "average_speed_kmh": 57.6,
+  "shoreline_coverage": {
+   "within_500m": 0.298,
+   "within_1km": 0.574,
+   "shore_points": 14652
+  },
+  "km_unpaved": 0.2,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 1615.0
+  },
+  "stops": 614
+ },
+ "coastal_paved_ferry": {
+  "variant": "coastal_paved_ferry",
+  "length_km": 1615.0,
+  "riding_time_h": 28.03,
+  "average_speed_kmh": 57.6,
+  "shoreline_coverage": {
+   "within_500m": 0.298,
+   "within_1km": 0.574,
+   "shore_points": 14652
+  },
+  "km_unpaved": 0.2,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 1615.0
+  },
+  "same_as": "coastal_paved_land",
+  "stops": 614
+ },
+ "coastal_gravel_land": {
+  "variant": "coastal_gravel_land",
+  "length_km": 1602.6,
+  "riding_time_h": 29.16,
+  "average_speed_kmh": 55.0,
+  "shoreline_coverage": {
+   "within_500m": 0.298,
+   "within_1km": 0.576,
+   "shore_points": 14652
+  },
+  "km_unpaved": 19.5,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 1592.6,
+   "confirmed": 9.9
+  },
+  "stops": 609,
+  "inland_stretches": [
+   {
+    "km": 21.3,
+    "max_distance_m": 6975,
+    "roads": [
+     "Watchet to Bridgwater",
+     "A39",
+     "B3339",
+     "Brook Street",
+     "Cannington Bypass Roundabout North"
+    ]
+   },
+   {
+    "km": 19.7,
+    "max_distance_m": 8768,
+    "roads": [
+     "Tywyn to Barmouth",
+     "A493",
+     "A496",
+     "Penmaenpool Toll Bridge",
+     "Penmaenpool Toll Road"
+    ]
+   },
+   {
+    "km": 16.5,
+    "max_distance_m": 7785,
+    "roads": [
+     "Aberystwyth to Machynlleth",
+     "A487",
+     "A489",
+     "B4353",
+     "Celtica Roundabout"
+    ]
+   },
+   {
+    "km": 16.2,
+    "max_distance_m": 5941,
+    "roads": [
+     "Carmarthen to Pendine",
+     "A40",
+     "A4066"
+    ]
+   },
+   {
+    "km": 15.7,
+    "max_distance_m": 2907,
+    "roads": [
+     "Porthcawl to Swansea",
+     "A4241",
+     "A48",
+     "B4283",
+     "Heol Gorllewin"
+    ]
+   },
+   {
+    "km": 15.4,
+    "max_distance_m": 2558,
+    "roads": [
+     "Portishead to Chepstow",
+     "A369",
+     "M49",
+     "M5",
+     "Sheepway Roundabout"
+    ]
+   },
+   {
+    "km": 15.0,
+    "max_distance_m": 4667,
+    "roads": [
+     "Padstow to Port Isaac",
+     "A389",
+     "A39",
+     "B3314",
+     "Chapel Lane"
+    ]
+   },
+   {
+    "km": 14.6,
+    "max_distance_m": 4298,
+    "roads": [
+     "Weston-super-Mare to Clevedon",
+     "A370",
+     "B3133",
+     "B3440",
+     "Clevedon Interchange"
+    ]
+   },
+   {
+    "km": 12.7,
+    "max_distance_m": 4428,
+    "roads": [
+     "Barry to Porthcawl",
+     "A4106",
+     "B4265",
+     "B4265;B4524",
+     "B4524"
+    ]
+   },
+   {
+    "km": 12.5,
+    "max_distance_m": 7456,
+    "roads": [
+     "Kidwelly to Carmarthen",
+     "A40",
+     "A4242",
+     "A484",
+     "Blue Street"
+    ]
+   },
+   {
+    "km": 11.9,
+    "max_distance_m": 4749,
+    "roads": [
+     "Flint to West Kirby",
+     "A540",
+     "A548",
+     "A550",
+     "Puddington Lane"
+    ]
+   },
+   {
+    "km": 11.0,
+    "max_distance_m": 8624,
+    "roads": [
+     "Machynlleth to Aberdyfi",
+     "A487",
+     "A489",
+     "A493",
+     "Ffordd Tanrallt"
+    ]
+   },
+   {
+    "km": 10.6,
+    "max_distance_m": 3362,
+    "roads": [
+     "Hartland to Bideford",
+     "A39",
+     "B3237",
+     "B3248",
+     "Clovelly Cross"
+    ]
+   },
+   {
+    "km": 9.3,
+    "max_distance_m": 7667,
+    "roads": [
+     "Chepstow to Newport",
+     "A466",
+     "A48",
+     "B4245",
+     "Beaufort Square"
+    ]
+   },
+   {
+    "km": 9.2,
+    "max_distance_m": 3584,
+    "roads": [
+     "Burnham-on-Sea to Weston-super-Mare",
+     "A370",
+     "Accommodation Road",
+     "Brean Road",
+     "Ham Road"
+    ]
+   },
+   {
+    "km": 8.9,
+    "max_distance_m": 3651,
+    "roads": [
+     "Portishead to Chepstow",
+     "A4810",
+     "B4245",
+     "Church Road",
+     "M4"
+    ]
+   },
+   {
+    "km": 8.8,
+    "max_distance_m": 7667,
+    "roads": [
+     "Portishead to Chepstow",
+     "A48",
+     "B4245",
+     "Caldicot Road",
+     "Highbeech Roundabout"
+    ]
+   },
+   {
+    "km": 8.7,
+    "max_distance_m": 1756,
+    "roads": [
+     "Barry to Porthcawl",
+     "B4265",
+     "B4524",
+     "Heol Las"
+    ]
+   },
+   {
+    "km": 8.5,
+    "max_distance_m": 7592,
+    "roads": [
+     "Carmarthen to Pendine",
+     "Alltycnap Road",
+     "B4312",
+     "Blue Street",
+     "Dark Gate"
+    ]
+   },
+   {
+    "km": 8.3,
+    "max_distance_m": 2368,
+    "roads": [
+     "Barnstaple to Ilfracombe",
+     "A361",
+     "B3231",
+     "Blind Acres Lane",
+     "Burrows Close Lane"
+    ]
+   }
+  ]
+ },
+ "coastal_gravel_ferry": {
+  "variant": "coastal_gravel_ferry",
+  "length_km": 1602.6,
+  "riding_time_h": 29.16,
+  "average_speed_kmh": 55.0,
+  "shoreline_coverage": {
+   "within_500m": 0.298,
+   "within_1km": 0.576,
+   "shore_points": 14652
+  },
+  "km_unpaved": 19.5,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 1592.6,
+   "confirmed": 9.9
+  },
+  "same_as": "coastal_gravel_land",
+  "stops": 609
+ },
+ "exploration": {
+  "variant": "exploration",
+  "length_km": 1616.2,
+  "riding_time_h": 33.36,
+  "average_speed_kmh": 48.4,
+  "shoreline_coverage": {
+   "within_500m": 0.307,
+   "within_1km": 0.6,
+   "shore_points": 14652
+  },
+  "km_unpaved": 54.2,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 1568.9,
+   "unverified": 36.8,
+   "confirmed": 10.3
+  }
+ },
+ "settings": {
+  "shore_sample_spacing_m": 100
+ },
+ "windows": {
+  "total": 63,
+  "computed": 63,
+  "failed": []
+ },
+ "benchmark": {
+  "id": "england-west-wales",
+  "name": "South-west England and Wales: Penzance to Liverpool",
+  "start": {
+   "name": "Penzance",
+   "lat": 50.12,
+   "lon": -5.535,
+   "area": "West Cornwall",
+   "margin_deg": 0.15
+  },
+  "end": {
+   "name": "Liverpool",
+   "lat": 53.405,
+   "lon": -2.995,
+   "area": "Wirral and Liverpool",
+   "margin_deg": 0.12
+  },
+  "projected_crs": "EPSG:27700",
+  "bbox": {
+   "south": 49.72,
+   "north": 53.835,
+   "west": -6.279999999999999,
+   "east": -2.0749999999999997
+  }
+ }
+}
