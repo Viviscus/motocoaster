@@ -1,0 +1,43 @@
+== window 57: Ballina to Enniscrone
+  [   0.0 s] loaded 11344 ways
+  75 km² of estuaries and tidal water count as sea
+  [   0.4 s] shoreline
+  [   2.3 s] graph 97651 nodes, 196683 edges
+  [   3.4 s] 17 possible stops
+  [   3.8 s] route standard
+standard                 14.0 km   0.2 h  coverage 500m 11%  1km 29%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   8.1 s] route coastal_paved_land
+coastal_paved_land       13.1 km   0.2 h  coverage 500m 11%  1km 66%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  11.3 s] route coastal_paved_ferry
+coastal_paved_ferry      13.1 km   0.2 h  coverage 500m 11%  1km 66%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  14.7 s] route coastal_gravel_land
+coastal_gravel_land      13.1 km   0.2 h  coverage 500m 11%  1km 66%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  18.0 s] route coastal_gravel_ferry
+coastal_gravel_ferry     13.1 km   0.2 h  coverage 500m 11%  1km 66%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  18.3 s] route exploration
+exploration              13.1 km   0.2 h  coverage 500m 11%  1km 66%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 57
+	Command being timed: "python engine/build_region.py window regions/ireland/config.json work/ireland 57"
+	User time (seconds): 19.49
+	System time (seconds): 0.36
+	Percent of CPU this job got: 103%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:19.14
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 556988
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 187043
+	Voluntary context switches: 113
+	Involuntary context switches: 315
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 1880
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
