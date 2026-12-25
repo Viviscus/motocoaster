@@ -1,0 +1,57 @@
+== window 07: Knott End-on-Sea to Morecambe
+  [   0.0 s] loaded 88811 ways
+  428 km² of estuaries and tidal water count as sea
+  [   3.4 s] shoreline
+  ferry Douglas - Heysham: motor vehicles, 12 boarding points
+  ferry Piel Island Ferry: not for motor vehicles
+  ferry Dublin - Heysham: not for motor vehicles
+  ferry Heysham - Belfast (Freight only): not for motor vehicles
+  ferry Knott End to Fleetwood: not for motor vehicles
+  ferry Seatruck Heysham - Warrenpoint (Freight only): not for motor vehicles
+  [  11.5 s] graph 259465 nodes, 513159 edges
+  [  18.2 s] 165 possible stops
+  [  20.6 s] route standard
+standard                 30.8 km   0.5 h  coverage 500m 9%  1km 23%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_land: took in a stretch by the sea near (54.051221997642116, -2.7987655877805624) (+7.0 km, 4.5 km more by the sea)
+  coastal_paved_land: smoothed 1 short detours off the road
+  [  76.7 s] route coastal_paved_land
+coastal_paved_land       42.1 km   0.8 h  coverage 500m 20%  1km 42%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: took in a stretch by the sea near (54.051221997642116, -2.7987655877805624) (+7.0 km, 4.5 km more by the sea)
+  coastal_paved_ferry: smoothed 1 short detours off the road
+  [ 126.4 s] route coastal_paved_ferry
+coastal_paved_ferry      42.1 km   0.8 h  coverage 500m 20%  1km 42%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: took in a stretch by the sea near (54.051221997642116, -2.7987655877805624) (+7.0 km, 4.5 km more by the sea)
+  coastal_gravel_land: smoothed 1 short detours off the road
+  [ 180.3 s] route coastal_gravel_land
+coastal_gravel_land      42.1 km   0.8 h  coverage 500m 20%  1km 42%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: took in a stretch by the sea near (54.051221997642116, -2.7987655877805624) (+7.0 km, 4.5 km more by the sea)
+  coastal_gravel_ferry: smoothed 1 short detours off the road
+  [ 235.5 s] route coastal_gravel_ferry
+coastal_gravel_ferry     42.1 km   0.8 h  coverage 500m 20%  1km 42%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [ 238.6 s] route exploration
+exploration              34.6 km   0.7 h  coverage 500m 16%  1km 35%  unpaved 0.0 km  ferries 0  unverified 0.8 km
+ok: window 07
+	Command being timed: "python engine/build_region.py window regions/england-nw-scotland-sw/config.json work/england-nw-scotland-sw 07"
+	User time (seconds): 236.65
+	System time (seconds): 4.81
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 4:01.07
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1965392
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 2524800
+	Voluntary context switches: 1505
+	Involuntary context switches: 1970
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 3792
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
