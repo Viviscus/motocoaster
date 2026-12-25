@@ -1,0 +1,19 @@
+cut the region out of norway-latest.osm.pbf
+extreme points: 7338 coastline ways, 103792 road points within 1 km of the sea
+  Korsmerket: Northernmost point of mainland Norway you can ride to (71.089476, 28.218101)
+cut windows 00, 01 (6 s)
+cut windows 02, 03 (13 s)
+cut windows 04, 05 (20 s)
+cut windows 06, 07 (26 s)
+cut windows 08, 09 (33 s)
+window 00 Alta -> Skaidi: 15521 ways
+window 01 Skaidi -> Olderfjord: 4774 ways
+window 02 Olderfjord -> Lakselv via Nordkapp, Korsmerket: 15308 ways
+window 03 Lakselv -> Børselv: 4991 ways
+window 04 Børselv -> Ifjord: 10769 ways
+window 05 Ifjord -> Tana bru: 5629 ways
+window 06 Tana bru -> Varangerbotn: 4249 ways
+window 07 Varangerbotn -> Vadsø: 9140 ways
+window 08 Vadsø -> Kirkenes: 11170 ways
+window 09 Kirkenes -> Grense Jakobselv: 5758 ways
+exit 0
