@@ -1,0 +1,56 @@
+== window 02: Macinaggio to Centuri
+  [   0.0 s] loaded 3020 ways
+  0 km² of estuaries and tidal water count as sea
+  [   1.6 s] shoreline
+  ferry Genova - تونس: motor vehicles, 0 boarding points
+  ferry Livorno - Bastia: motor vehicles, 0 boarding points
+  ferry Genova - Bastia: motor vehicles, 0 boarding points
+  ferry Genova - Olbia: motor vehicles, 0 boarding points
+  ferry Marseille - Bastia: motor vehicles, 0 boarding points
+  ferry Toulon - Bastia: motor vehicles, 0 boarding points
+  ferry Nice - Bastia: motor vehicles, 0 boarding points
+  ferry Genova - Arbatax: not for motor vehicles
+  ferry Livorno - L'Île-Rousse: motor vehicles, 0 boarding points
+  ferry Savona - Golfo Aranci: motor vehicles, 0 boarding points
+  ferry Savona - Bastia: motor vehicles, 0 boarding points
+  ferry Nizza - Porto Vecchio: motor vehicles, 0 boarding points
+  [   2.4 s] graph 34505 nodes, 69317 edges
+  [   2.7 s] 49 possible stops
+  [   2.8 s] waypoint Barcaggio (0 m from the road)
+  [   3.0 s] route standard
+standard                 35.0 km   0.6 h  coverage 500m 19%  1km 35%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   4.8 s] route coastal_paved_land
+coastal_paved_land       35.8 km   0.6 h  coverage 500m 12%  1km 29%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   5.6 s] route coastal_paved_ferry
+coastal_paved_ferry      35.8 km   0.6 h  coverage 500m 12%  1km 29%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [   6.4 s] route coastal_gravel_land
+coastal_gravel_land      35.8 km   0.6 h  coverage 500m 12%  1km 29%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   7.2 s] route coastal_gravel_ferry
+coastal_gravel_ferry     35.8 km   0.6 h  coverage 500m 12%  1km 29%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [   8.7 s] route exploration
+exploration              33.3 km   1.3 h  coverage 500m 12%  1km 30%  unpaved 7.5 km  ferries 0  unverified 7.5 km
+ok: window 02
+	Command being timed: "python engine/build_region.py window regions/corsica/config.json work/corsica 02"
+	User time (seconds): 10.09
+	System time (seconds): 0.24
+	Percent of CPU this job got: 109%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:09.41
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 473556
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 115495
+	Voluntary context switches: 157
+	Involuntary context switches: 239
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 3000
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
