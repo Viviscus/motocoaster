@@ -1,0 +1,52 @@
+== window 05: Nonza to Saint-Florent
+  [   0.0 s] loaded 16450 ways
+  0 km² of estuaries and tidal water count as sea
+  [   1.2 s] shoreline
+  ferry Saint Florent Loto: not for motor vehicles
+  ferry Livorno - Bastia: motor vehicles, 12 boarding points
+  ferry Genova - Bastia: motor vehicles, 12 boarding points
+  ferry Marseille - Bastia: motor vehicles, 12 boarding points
+  ferry Toulon - Bastia: motor vehicles, 11 boarding points
+  ferry Nice - Bastia: motor vehicles, 12 boarding points
+  ferry Piombino - Bastia: motor vehicles, 12 boarding points
+  ferry Portoferraio - Bastia: motor vehicles, 12 boarding points
+  ferry Savona - Bastia: motor vehicles, 12 boarding points
+  [   4.4 s] graph 122257 nodes, 241631 edges
+  [   6.1 s] 102 possible stops
+  [   6.6 s] route standard
+standard                 19.3 km   0.3 h  coverage 500m 80%  1km 88%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   9.7 s] route coastal_paved_land
+coastal_paved_land       19.3 km   0.3 h  coverage 500m 80%  1km 88%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  10.3 s] route coastal_paved_ferry
+coastal_paved_ferry      19.3 km   0.3 h  coverage 500m 80%  1km 88%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  11.0 s] route coastal_gravel_land
+coastal_gravel_land      19.3 km   0.3 h  coverage 500m 80%  1km 88%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  11.6 s] route coastal_gravel_ferry
+coastal_gravel_ferry     19.3 km   0.3 h  coverage 500m 80%  1km 88%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  12.0 s] route exploration
+exploration              18.9 km   0.4 h  coverage 500m 80%  1km 88%  unpaved 1.3 km  ferries 0  unverified 1.3 km
+ok: window 05
+	Command being timed: "python engine/build_region.py window regions/corsica/config.json work/corsica 05"
+	User time (seconds): 13.81
+	System time (seconds): 0.35
+	Percent of CPU this job got: 107%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:13.14
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 600628
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 157059
+	Voluntary context switches: 99
+	Involuntary context switches: 214
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 1936
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
