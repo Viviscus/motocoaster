@@ -1,0 +1,54 @@
+== window 43: Malmö to Landskrona
+  [   0.0 s] loaded 87596 ways
+  108 km² of estuaries and tidal water count as sea
+  [   3.0 s] shoreline
+  ferry Helsingør (DK) - Helsingborg (SE): motor vehicles, 12 boarding points
+  ferry Helsingør (DK) - Helsingborg (S): not for motor vehicles
+  ferry København (DK) - Hven (SE): not for motor vehicles
+  ferry Landskrona - Bäckviken: motor vehicles, 24 boarding points
+  ferry Råå - Bäckviken: not for motor vehicles
+  ferry København (DK) – Oslo (N): not for motor vehicles
+  ferry Helsingborg - Ven: not for motor vehicles
+  ferry Świnoujście (PL) - Malmö (SE): motor vehicles, 12 boarding points
+  ferry Travemünde (D) – Malmö (SE): motor vehicles, 12 boarding points
+  ferry Fredericia (DK) - Klaipėda (LT): not for motor vehicles
+  ferry Helsingør (DK) - Helsingborg (SE): not for motor vehicles
+  [   8.9 s] graph 193161 nodes, 368029 edges
+  [  13.1 s] 69 possible stops
+  [  15.2 s] route standard
+standard                 44.2 km   0.5 h  coverage 500m 5%  1km 16%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  29.7 s] route coastal_paved_land
+coastal_paved_land       53.9 km   1.1 h  coverage 500m 33%  1km 58%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  40.4 s] route coastal_paved_ferry
+coastal_paved_ferry      53.9 km   1.1 h  coverage 500m 33%  1km 58%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  44.5 s] route coastal_gravel_land
+coastal_gravel_land      62.3 km   1.5 h  coverage 500m 44%  1km 77%  unpaved 7.3 km  ferries 0  unverified 0.0 km
+  [  48.1 s] route coastal_gravel_ferry
+coastal_gravel_ferry     62.3 km   1.5 h  coverage 500m 44%  1km 77%  unpaved 7.3 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  50.6 s] route exploration
+exploration              62.3 km   1.5 h  coverage 500m 44%  1km 77%  unpaved 7.3 km  ferries 0  unverified 0.0 km
+ok: window 43
+	Command being timed: "python engine/build_region.py window regions/sweden/config.json work/sweden 43"
+	User time (seconds): 52.65
+	System time (seconds): 1.01
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:52.75
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1462136
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 585762
+	Voluntary context switches: 149
+	Involuntary context switches: 670
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 3552
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
