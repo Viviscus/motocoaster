@@ -1,0 +1,52 @@
+== window 19: Livorno to Castiglioncello
+  [   0.0 s] loaded 58440 ways
+  5 km² of estuaries and tidal water count as sea
+  [   0.9 s] shoreline
+  ferry Livorno - Bastia: motor vehicles, 12 boarding points
+  ferry Livorno - L'Île-Rousse: motor vehicles, 12 boarding points
+  ferry Livorno - Isola di Gorgona: not for motor vehicles
+  ferry Livorno - Palermo: motor vehicles, 12 boarding points
+  ferry Golfo Aranci - Livorno: not for motor vehicles
+  ferry Livorno - Olbia: motor vehicles, 13 boarding points
+  ferry Livorno - Olbia: not for motor vehicles
+  ferry Livorno - Isola di Capraia: not for motor vehicles
+  ferry Livorno - Olbia: motor vehicles, 1 boarding points
+  [   6.2 s] graph 241874 nodes, 445964 edges
+  [  10.5 s] 137 possible stops
+  [  11.5 s] route standard
+standard                 21.5 km   0.4 h  coverage 500m 91%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  17.1 s] route coastal_paved_land
+coastal_paved_land       21.5 km   0.4 h  coverage 500m 91%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  18.2 s] route coastal_paved_ferry
+coastal_paved_ferry      21.5 km   0.4 h  coverage 500m 91%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  19.2 s] route coastal_gravel_land
+coastal_gravel_land      21.5 km   0.4 h  coverage 500m 91%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  20.2 s] route coastal_gravel_ferry
+coastal_gravel_ferry     21.5 km   0.4 h  coverage 500m 91%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  20.8 s] route exploration
+exploration              21.5 km   0.4 h  coverage 500m 91%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 19
+	Command being timed: "python engine/build_region.py window regions/italy-west/config.json work/italy-west 19"
+	User time (seconds): 22.66
+	System time (seconds): 0.59
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:22.67
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1275788
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 366860
+	Voluntary context switches: 99
+	Involuntary context switches: 357
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 3096
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
