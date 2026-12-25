@@ -1,0 +1,64 @@
+== window 08: Burgh-Haamstede to Renesse
+  [   0.0 s] loaded 27236 ways
+  11 km² of estuaries and tidal water count as sea
+  [   0.2 s] shoreline
+  ferry Veerpont Kortgene – Wolphaartsdijk: not for motor vehicles
+  ferry Fiets- voetveer Veere - Kamperland: not for motor vehicles
+  ferry 136911580: not for motor vehicles
+  ferry 168907829: not for motor vehicles
+  ferry Veerpont De Punt (Ouddorp)-Den Osse (de Grevelingen) / Den Osse - Middelplaat (Brouwersdam): not for motor vehicles
+  ferry Veerpont De Punt (Ouddorp)-Den Osse (de Grevelingen) / Den Osse - Middelplaat (Brouwersdam): not for motor vehicles
+  ferry Veerpont Sint Annaland-Zierikzee (Ms Frisia): not for motor vehicles
+  ferry Veerpont Sophiahaven (Roompot) - Zierikzee (Ms Frisia): not for motor vehicles
+  ferry De Onrust: not for motor vehicles
+  ferry 309093454: not for motor vehicles
+  ferry 369584911: not for motor vehicles
+  ferry 446087123: not for motor vehicles
+  ferry 452139645: not for motor vehicles
+  ferry Zelfbedienings kabelveerpont Noordwelle: not for motor vehicles
+  ferry 611868474: not for motor vehicles
+  ferry Zelfbedienings kabelveerpont Schuddebeurs: not for motor vehicles
+  ferry 1084269023: not for motor vehicles
+  ferry 1306139426: not for motor vehicles
+  ferry 1306139428: not for motor vehicles
+  ferry 1422855199: not for motor vehicles
+  ferry 1422855201: not for motor vehicles
+  [   1.7 s] graph 69238 nodes, 134730 edges
+  [   2.9 s] 40 possible stops
+  [   3.3 s] route standard
+standard                  6.7 km   0.1 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   5.1 s] route coastal_paved_land
+coastal_paved_land        6.3 km   0.2 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   5.6 s] route coastal_paved_ferry
+coastal_paved_ferry       6.3 km   0.2 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [   6.1 s] route coastal_gravel_land
+coastal_gravel_land       6.3 km   0.2 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   6.6 s] route coastal_gravel_ferry
+coastal_gravel_ferry      6.3 km   0.2 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [   7.0 s] route exploration
+exploration               6.3 km   0.2 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 08
+	Command being timed: "python engine/build_region.py window regions/netherlands/config.json work/netherlands 08"
+	User time (seconds): 8.13
+	System time (seconds): 0.18
+	Percent of CPU this job got: 104%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:07.97
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 461724
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 121453
+	Voluntary context switches: 73
+	Involuntary context switches: 324
+	Swaps: 0
+	File system inputs: 3328
+	File system outputs: 1624
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
