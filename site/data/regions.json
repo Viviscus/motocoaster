@@ -171,6 +171,15 @@
   "island": false
  },
  {
+  "id": "norway-finnmark",
+  "name": "Norway, Finnmark",
+  "file": "norway-finnmark.json",
+  "km": 1100,
+  "stops": 28,
+  "updated": "2026-12-25",
+  "island": false
+ },
+ {
   "id": "poland",
   "name": "Poland",
   "file": "poland.json",

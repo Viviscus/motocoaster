@@ -1,0 +1,25 @@
+{
+ "id": "norway-finnmark",
+ "name": "Norway, Finnmark: Alta to Grense Jakobselv",
+ "start": {
+  "name": "Alta",
+  "lat": 69.97,
+  "lon": 23.27,
+  "area": "West Finnmark",
+  "margin_deg": 0.15
+ },
+ "end": {
+  "name": "Grense Jakobselv",
+  "lat": 69.79,
+  "lon": 30.8,
+  "area": "Pasvik and Jarfjord",
+  "margin_deg": 0.15
+ },
+ "projected_crs": "EPSG:25835",
+ "bbox": {
+  "south": 69.33,
+  "north": 71.57000000000001,
+  "west": 22.669999999999998,
+  "east": 31.400000000000002
+ }
+}

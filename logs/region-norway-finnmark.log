@@ -1,0 +1,529 @@
+##### work/norway-finnmark/00/out/log.txt
+== window 00: Alta to Skaidi
+  [   0.0 s] loaded 15521 ways
+  21 km² of estuaries and tidal water count as sea
+  [   4.3 s] shoreline
+  ferry SørøysundXpressen: not for motor vehicles
+  ferry SørøysundXpressen: not for motor vehicles
+  ferry Kongshus - Mikkelsby: motor vehicles, 24 boarding points
+  ferry SørøysundXpressen: not for motor vehicles
+  ferry Nyvoll - Korsfjord: not for motor vehicles
+  ferry VargsundXpressen: not for motor vehicles
+  ferry SørøysundXpressen: not for motor vehicles
+  ferry Skoleruta i Rognsundet: not for motor vehicles
+  ferry Skoleruta i Rognsundet: not for motor vehicles
+  ferry Skoleruta i Rognsundet: not for motor vehicles
+  ferry Klokkarøya-Kjerringholmen: not for motor vehicles
+  [   6.5 s] graph 109399 nodes, 218746 edges
+  [   7.6 s] 16 possible stops
+  [   8.2 s] route standard
+standard                 85.6 km   1.2 h  coverage 500m 4%  1km 9%  unpaved 0.9 km  ferries 0  unverified 0.0 km
+  coastal_paved_land: smoothed 1 short detours off the road
+  [  12.2 s] route coastal_paved_land
+coastal_paved_land       85.6 km   1.2 h  coverage 500m 4%  1km 9%  unpaved 0.9 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: smoothed 1 short detours off the road
+  [  14.2 s] route coastal_paved_ferry
+coastal_paved_ferry      85.6 km   1.2 h  coverage 500m 4%  1km 9%  unpaved 0.9 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: smoothed 1 short detours off the road
+  [  16.4 s] route coastal_gravel_land
+coastal_gravel_land      85.6 km   1.2 h  coverage 500m 4%  1km 9%  unpaved 0.9 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: smoothed 1 short detours off the road
+  [  18.7 s] route coastal_gravel_ferry
+coastal_gravel_ferry     85.6 km   1.2 h  coverage 500m 4%  1km 9%  unpaved 0.9 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  19.9 s] route exploration
+exploration              92.9 km   4.4 h  coverage 500m 5%  1km 10%  unpaved 31.4 km  ferries 0  unverified 30.5 km
+ok: window 00
+	Command being timed: "python engine/build_region.py window regions/norway-finnmark/config.json work/norway-finnmark 00"
+	User time (seconds): 21.52
+	System time (seconds): 0.47
+	Percent of CPU this job got: 104%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:21.11
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 966760
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 304385
+	Voluntary context switches: 112
+	Involuntary context switches: 292
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 4248
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/norway-finnmark/01/out/log.txt
+== window 01: Skaidi to Olderfjord
+  [   0.0 s] loaded 4774 ways
+  28 km² of estuaries and tidal water count as sea
+  [   2.3 s] shoreline
+  [   3.6 s] graph 50413 nodes, 101320 edges
+  [   4.1 s] 5 possible stops
+  [   4.4 s] route standard
+standard                 24.5 km   0.4 h  coverage 500m 8%  1km 36%  unpaved 0.9 km  ferries 0  unverified 0.0 km
+  [   6.2 s] route coastal_paved_land
+coastal_paved_land       24.6 km   0.4 h  coverage 500m 8%  1km 36%  unpaved 0.9 km  ferries 0  unverified 0.0 km
+  [   6.7 s] route coastal_paved_ferry
+coastal_paved_ferry      24.6 km   0.4 h  coverage 500m 8%  1km 36%  unpaved 0.9 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [   7.2 s] route coastal_gravel_land
+coastal_gravel_land      24.5 km   0.4 h  coverage 500m 8%  1km 36%  unpaved 0.9 km  ferries 0  unverified 0.0 km
+  [   7.8 s] route coastal_gravel_ferry
+coastal_gravel_ferry     24.5 km   0.4 h  coverage 500m 8%  1km 36%  unpaved 0.9 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [   8.1 s] route exploration
+exploration              24.3 km   1.0 h  coverage 500m 8%  1km 36%  unpaved 7.1 km  ferries 0  unverified 6.2 km
+ok: window 01
+	Command being timed: "python engine/build_region.py window regions/norway-finnmark/config.json work/norway-finnmark 01"
+	User time (seconds): 9.61
+	System time (seconds): 0.26
+	Percent of CPU this job got: 109%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:09.01
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 451788
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 113616
+	Voluntary context switches: 96
+	Involuntary context switches: 274
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 1944
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/norway-finnmark/02/out/log.txt
+== window 02: Olderfjord to Lakselv
+  [   0.0 s] loaded 8216 ways
+  36 km² of estuaries and tidal water count as sea
+  [   9.4 s] shoreline
+  [  11.7 s] graph 82505 nodes, 165614 edges
+  [  12.6 s] 16 possible stops
+  [  12.8 s] waypoint Nordkapp (223 m from the road)
+  [  12.9 s] waypoint Havøysund - Ávanuorri (0 m from the road)
+  [  15.9 s] route standard
+standard                492.0 km   6.7 h  coverage 500m 42%  1km 53%  unpaved 0.3 km  ferries 0  unverified 0.0 km
+  coastal_paved_land: rode the main road instead of town streets in 9 places
+  coastal_paved_land: smoothed 6 short detours off the road
+  [  23.4 s] route coastal_paved_land
+coastal_paved_land      489.7 km   6.5 h  coverage 500m 42%  1km 53%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: rode the main road instead of town streets in 9 places
+  coastal_paved_ferry: smoothed 6 short detours off the road
+  [  28.9 s] route coastal_paved_ferry
+coastal_paved_ferry     489.7 km   6.5 h  coverage 500m 42%  1km 53%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: rode the main road instead of town streets in 12 places
+  coastal_gravel_land: smoothed 6 short detours off the road
+  [  35.1 s] route coastal_gravel_land
+coastal_gravel_land     489.7 km   6.5 h  coverage 500m 42%  1km 53%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: rode the main road instead of town streets in 12 places
+  coastal_gravel_ferry: smoothed 6 short detours off the road
+  [  41.5 s] route coastal_gravel_ferry
+coastal_gravel_ferry    489.7 km   6.5 h  coverage 500m 42%  1km 53%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  45.3 s] route exploration
+exploration             503.6 km   9.5 h  coverage 500m 44%  1km 54%  unpaved 28.4 km  ferries 0  unverified 23.9 km
+ok: window 02
+	Command being timed: "python engine/build_region.py window regions/norway-finnmark/config.json work/norway-finnmark 02"
+	User time (seconds): 47.64
+	System time (seconds): 0.39
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:47.34
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 861448
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 225860
+	Voluntary context switches: 217
+	Involuntary context switches: 555
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 16704
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/norway-finnmark/03/out/log.txt
+== window 03: Lakselv to Børselv
+  [   0.0 s] loaded 4991 ways
+  30 km² of estuaries and tidal water count as sea
+  [   3.1 s] shoreline
+  [   4.6 s] graph 54893 nodes, 110327 edges
+  [   5.4 s] 7 possible stops
+  [   5.8 s] route standard
+standard                 43.3 km   0.6 h  coverage 500m 30%  1km 41%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   9.8 s] route coastal_paved_land
+coastal_paved_land       43.3 km   0.6 h  coverage 500m 30%  1km 41%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  12.3 s] route coastal_paved_ferry
+coastal_paved_ferry      43.3 km   0.6 h  coverage 500m 30%  1km 41%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  14.7 s] route coastal_gravel_land
+coastal_gravel_land      43.3 km   0.6 h  coverage 500m 30%  1km 41%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  17.3 s] route coastal_gravel_ferry
+coastal_gravel_ferry     43.3 km   0.6 h  coverage 500m 30%  1km 41%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  17.7 s] route exploration
+exploration              44.9 km   0.8 h  coverage 500m 32%  1km 44%  unpaved 2.5 km  ferries 0  unverified 0.9 km
+ok: window 03
+	Command being timed: "python engine/build_region.py window regions/norway-finnmark/config.json work/norway-finnmark 03"
+	User time (seconds): 19.48
+	System time (seconds): 0.24
+	Percent of CPU this job got: 104%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:18.91
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 457576
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 117399
+	Voluntary context switches: 97
+	Involuntary context switches: 254
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2728
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/norway-finnmark/04/out/log.txt
+== window 04: Børselv to Ifjord
+  [   0.0 s] loaded 3586 ways
+  8 km² of estuaries and tidal water count as sea
+  [   2.5 s] shoreline
+  [   3.2 s] graph 42040 nodes, 84240 edges
+  [   3.5 s] 3 possible stops
+  [   3.8 s] route standard
+standard                 83.2 km   1.2 h  coverage 500m 17%  1km 27%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   5.0 s] route coastal_paved_land
+coastal_paved_land       83.2 km   1.2 h  coverage 500m 17%  1km 27%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   5.3 s] route coastal_paved_ferry
+coastal_paved_ferry      83.2 km   1.2 h  coverage 500m 17%  1km 27%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [   5.7 s] route coastal_gravel_land
+coastal_gravel_land      83.2 km   1.2 h  coverage 500m 17%  1km 27%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   6.1 s] route coastal_gravel_ferry
+coastal_gravel_ferry     83.2 km   1.2 h  coverage 500m 17%  1km 27%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [   6.3 s] route exploration
+exploration              83.6 km   1.5 h  coverage 500m 17%  1km 27%  unpaved 3.7 km  ferries 0  unverified 3.7 km
+ok: window 04
+	Command being timed: "python engine/build_region.py window regions/norway-finnmark/config.json work/norway-finnmark 04"
+	User time (seconds): 7.48
+	System time (seconds): 0.20
+	Percent of CPU this job got: 108%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:07.09
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 495144
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 124875
+	Voluntary context switches: 73
+	Involuntary context switches: 237
+	Swaps: 0
+	File system inputs: 3328
+	File system outputs: 3480
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/norway-finnmark/05/out/log.txt
+== window 05: Ifjord to Tana bru
+  [   0.0 s] loaded 5629 ways
+  43 km² of estuaries and tidal water count as sea
+  [   1.4 s] shoreline
+  [   2.3 s] graph 56162 nodes, 112455 edges
+  [   2.8 s] 13 possible stops
+  [   3.2 s] route standard
+standard                 87.4 km   1.2 h  coverage 500m 28%  1km 38%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   4.6 s] route coastal_paved_land
+coastal_paved_land       87.4 km   1.2 h  coverage 500m 28%  1km 38%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   5.2 s] route coastal_paved_ferry
+coastal_paved_ferry      87.4 km   1.2 h  coverage 500m 28%  1km 38%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [   5.9 s] route coastal_gravel_land
+coastal_gravel_land      87.4 km   1.2 h  coverage 500m 28%  1km 38%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   6.5 s] route coastal_gravel_ferry
+coastal_gravel_ferry     87.4 km   1.2 h  coverage 500m 28%  1km 38%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [   6.8 s] route exploration
+exploration              87.7 km   1.4 h  coverage 500m 28%  1km 38%  unpaved 1.3 km  ferries 0  unverified 1.3 km
+ok: window 05
+	Command being timed: "python engine/build_region.py window regions/norway-finnmark/config.json work/norway-finnmark 05"
+	User time (seconds): 8.16
+	System time (seconds): 0.20
+	Percent of CPU this job got: 111%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:07.49
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 461788
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 117027
+	Voluntary context switches: 97
+	Involuntary context switches: 152
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 4048
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/norway-finnmark/06/out/log.txt
+== window 06: Tana bru to Varangerbotn
+  [   0.0 s] loaded 4249 ways
+  42 km² of estuaries and tidal water count as sea
+  [   0.7 s] shoreline
+  [   1.8 s] graph 41907 nodes, 83989 edges
+  [   2.3 s] 11 possible stops
+  [   2.5 s] route standard
+standard                 18.9 km   0.3 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  10.3 s] route coastal_paved_land
+coastal_paved_land       19.2 km   0.3 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  17.4 s] route coastal_paved_ferry
+coastal_paved_ferry      19.2 km   0.3 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  24.4 s] route coastal_gravel_land
+coastal_gravel_land      19.2 km   0.3 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  31.5 s] route coastal_gravel_ferry
+coastal_gravel_ferry     19.2 km   0.3 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  31.7 s] route exploration
+exploration              19.2 km   0.3 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 06
+	Command being timed: "python engine/build_region.py window regions/norway-finnmark/config.json work/norway-finnmark 06"
+	User time (seconds): 33.06
+	System time (seconds): 0.24
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:32.43
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 336540
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 94952
+	Voluntary context switches: 98
+	Involuntary context switches: 588
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2384
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/norway-finnmark/07/out/log.txt
+== window 07: Varangerbotn to Vadsø
+  [   0.0 s] loaded 9140 ways
+  10 km² of estuaries and tidal water count as sea
+  [   1.7 s] shoreline
+  [   3.3 s] graph 84617 nodes, 169597 edges
+  [   4.0 s] 25 possible stops
+  [   4.3 s] route standard
+standard                 50.7 km   0.7 h  coverage 500m 83%  1km 99%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   6.7 s] route coastal_paved_land
+coastal_paved_land       50.7 km   0.7 h  coverage 500m 83%  1km 99%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   7.1 s] route coastal_paved_ferry
+coastal_paved_ferry      50.7 km   0.7 h  coverage 500m 83%  1km 99%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: smoothed 1 short detours off the road
+  [   7.5 s] route coastal_gravel_land
+coastal_gravel_land      51.1 km   0.7 h  coverage 500m 83%  1km 99%  unpaved 0.1 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: smoothed 1 short detours off the road
+  [   7.9 s] route coastal_gravel_ferry
+coastal_gravel_ferry     51.1 km   0.7 h  coverage 500m 83%  1km 99%  unpaved 0.1 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [   8.2 s] route exploration
+exploration              51.6 km   1.3 h  coverage 500m 82%  1km 99%  unpaved 6.4 km  ferries 0  unverified 5.5 km
+ok: window 07
+	Command being timed: "python engine/build_region.py window regions/norway-finnmark/config.json work/norway-finnmark 07"
+	User time (seconds): 9.28
+	System time (seconds): 0.20
+	Percent of CPU this job got: 104%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:09.11
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 560732
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 143862
+	Voluntary context switches: 73
+	Involuntary context switches: 363
+	Swaps: 0
+	File system inputs: 3328
+	File system outputs: 2896
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/norway-finnmark/08/out/log.txt
+== window 08: Vadsø to Kirkenes
+  [   0.0 s] loaded 11170 ways
+  13 km² of estuaries and tidal water count as sea
+  [   3.3 s] shoreline
+  [   7.1 s] graph 112616 nodes, 225941 edges
+  [   8.3 s] 29 possible stops
+  [   9.8 s] route standard
+standard                174.6 km   2.3 h  coverage 500m 25%  1km 33%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  15.3 s] route coastal_paved_land
+coastal_paved_land      176.0 km   2.3 h  coverage 500m 26%  1km 33%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  18.2 s] route coastal_paved_ferry
+coastal_paved_ferry     176.0 km   2.3 h  coverage 500m 26%  1km 33%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  23.4 s] route coastal_gravel_land
+coastal_gravel_land     176.6 km   2.4 h  coverage 500m 26%  1km 33%  unpaved 1.1 km  ferries 0  unverified 0.0 km
+  [  28.4 s] route coastal_gravel_ferry
+coastal_gravel_ferry    176.6 km   2.4 h  coverage 500m 26%  1km 33%  unpaved 1.1 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  30.1 s] route exploration
+exploration             178.7 km   3.3 h  coverage 500m 26%  1km 34%  unpaved 10.9 km  ferries 0  unverified 8.5 km
+ok: window 08
+	Command being timed: "python engine/build_region.py window regions/norway-finnmark/config.json work/norway-finnmark 08"
+	User time (seconds): 31.81
+	System time (seconds): 0.76
+	Percent of CPU this job got: 103%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:31.61
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1031508
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 434022
+	Voluntary context switches: 125
+	Involuntary context switches: 501
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 7536
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/norway-finnmark/09/out/log.txt
+== window 09: Kirkenes to Grense Jakobselv
+  [   0.0 s] loaded 5758 ways
+  32 km² of estuaries and tidal water count as sea
+  [   0.9 s] shoreline
+  [   1.9 s] graph 52427 nodes, 104557 edges
+  [   2.3 s] 13 possible stops
+  standard: no road round within reach: takes the ferry on this stretch
+  standard: only unconfirmed roads lead on: uses them on this stretch
+  [   2.7 s] route standard
+standard                 58.8 km   1.0 h  coverage 500m 0%  1km 0%  unpaved 9.5 km  ferries 0  unverified 0.0 km
+  coastal_paved_land: no road round within reach: takes the ferry on this stretch
+  coastal_paved_land: only unconfirmed roads lead on: uses them on this stretch
+  [   4.1 s] route coastal_paved_land
+coastal_paved_land       59.3 km   1.0 h  coverage 500m 0%  1km 0%  unpaved 9.5 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: only unconfirmed roads lead on: uses them on this stretch
+  [   4.7 s] route coastal_paved_ferry
+coastal_paved_ferry      59.3 km   1.0 h  coverage 500m 0%  1km 0%  unpaved 9.5 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: no road round within reach: takes the ferry on this stretch
+  coastal_gravel_land: only unconfirmed roads lead on: uses them on this stretch
+  [   5.4 s] route coastal_gravel_land
+coastal_gravel_land      59.0 km   1.4 h  coverage 500m 0%  1km 0%  unpaved 14.2 km  ferries 0  unverified 3.5 km
+  coastal_gravel_ferry: only unconfirmed roads lead on: uses them on this stretch
+  [   6.1 s] route coastal_gravel_ferry
+coastal_gravel_ferry     59.0 km   1.4 h  coverage 500m 0%  1km 0%  unpaved 14.2 km  ferries 0  unverified 3.5 km  = coastal_gravel_land
+  [   6.4 s] route exploration
+exploration              59.0 km   1.4 h  coverage 500m 0%  1km 0%  unpaved 14.2 km  ferries 0  unverified 3.5 km
+ok: window 09
+	Command being timed: "python engine/build_region.py window regions/norway-finnmark/config.json work/norway-finnmark 09"
+	User time (seconds): 7.45
+	System time (seconds): 0.29
+	Percent of CPU this job got: 110%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:07.03
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 410444
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 166842
+	Voluntary context switches: 100
+	Involuntary context switches: 246
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 3768
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+window 01: removed 1.8 km out and back at Skaidi
+window 01: removed 2.0 km out and back at Skaidi
+window 01: removed 2.0 km out and back at Skaidi
+window 01: removed 1.8 km out and back at Skaidi
+window 01: removed 1.8 km out and back at Skaidi
+window 02: removed 0.9 km out and back at Olderfjord
+window 02: removed 0.9 km out and back at Olderfjord
+window 02: removed 0.9 km out and back at Olderfjord
+window 02: removed 0.9 km out and back at Olderfjord
+window 02: removed 0.9 km out and back at Olderfjord
+window 03: removed 0.5 km out and back at Lakselv
+window 03: removed 0.5 km out and back at Lakselv
+window 03: removed 0.5 km out and back at Lakselv
+window 03: removed 0.5 km out and back at Lakselv
+window 03: removed 0.5 km out and back at Lakselv
+window 04: removed 2.1 km out and back at Børselv
+window 04: removed 2.1 km out and back at Børselv
+window 04: removed 2.1 km out and back at Børselv
+window 04: removed 2.1 km out and back at Børselv
+window 04: removed 2.1 km out and back at Børselv
+window 05: removed 1.9 km out and back at Ifjord
+window 05: removed 1.9 km out and back at Ifjord
+window 05: removed 1.9 km out and back at Ifjord
+window 05: removed 1.9 km out and back at Ifjord
+window 05: removed 1.9 km out and back at Ifjord
+window 06: removed 0.2 km out and back at Tana bru
+window 06: removed 1.1 km out and back at Tana bru
+window 06: removed 1.1 km out and back at Tana bru
+window 06: removed 1.1 km out and back at Tana bru
+window 06: removed 1.1 km out and back at Tana bru
+window 07: removed 0.7 km out and back at Varangerbotn
+window 07: removed 0.7 km out and back at Varangerbotn
+window 07: removed 0.7 km out and back at Varangerbotn
+window 07: removed 0.7 km out and back at Varangerbotn
+window 07: removed 0.7 km out and back at Varangerbotn
+window 08: removed 10.0 km out and back at Vadsø
+window 08: removed 10.0 km out and back at Vadsø
+window 08: removed 10.0 km out and back at Vadsø
+window 08: removed 10.0 km out and back at Vadsø
+window 08: removed 10.0 km out and back at Vadsø
+window 09: removed 10.0 km out and back at Kirkenes
+window 09: removed 0.5 km out and back at Kirkenes
+window 09: removed 0.5 km out and back at Kirkenes
+window 09: removed 0.5 km out and back at Kirkenes
+window 09: removed 0.5 km out and back at Kirkenes
+standard                1119.0 km   15.6 h  1km 30%  ferries 0  stops 28
+coastal_paved_land      1119.0 km   15.4 h  1km 30%  ferries 0  stops 28
+coastal_paved_ferry     1119.0 km   15.4 h  1km 30%  ferries 0  stops 28  (same)
+coastal_gravel_land     1119.6 km   15.9 h  1km 30%  ferries 0  stops 28
+coastal_gravel_ferry    1119.6 km   15.9 h  1km 30%  ferries 0  stops 28  (same)
+exploration             1145.5 km   24.9 h  1km 30%  ferries 0  stops -
+windows failed: []
+wrote outputs/norway-finnmark/map.html (3009 KB)
+wrote site/data/norway-finnmark.json (597 KB)
