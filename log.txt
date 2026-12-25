@@ -1,0 +1,43 @@
+== window 28: Berwick-upon-Tweed to Bamburgh
+  [   0.0 s] loaded 13989 ways
+  35 km² of estuaries and tidal water count as sea
+  [   1.7 s] shoreline
+  [   3.4 s] graph 81626 nodes, 164042 edges
+  [   4.5 s] 67 possible stops
+  [   4.8 s] route standard
+standard                 31.1 km   0.4 h  coverage 500m 11%  1km 20%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   7.3 s] route coastal_paved_land
+coastal_paved_land       33.4 km   0.5 h  coverage 500m 11%  1km 27%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   8.2 s] route coastal_paved_ferry
+coastal_paved_ferry      33.4 km   0.5 h  coverage 500m 11%  1km 27%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [   9.1 s] route coastal_gravel_land
+coastal_gravel_land      33.4 km   0.5 h  coverage 500m 11%  1km 27%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  10.1 s] route coastal_gravel_ferry
+coastal_gravel_ferry     33.4 km   0.5 h  coverage 500m 11%  1km 27%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  10.6 s] route exploration
+exploration              35.0 km   0.8 h  coverage 500m 23%  1km 34%  unpaved 2.5 km  ferries 0  unverified 0.7 km
+ok: window 28
+	Command being timed: "python engine/build_region.py window regions/east-scotland-england/config.json work/east-scotland-england 28"
+	User time (seconds): 11.80
+	System time (seconds): 0.24
+	Percent of CPU this job got: 104%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:11.54
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 493540
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 162712
+	Voluntary context switches: 74
+	Involuntary context switches: 374
+	Swaps: 0
+	File system inputs: 3328
+	File system outputs: 2240
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
