@@ -1,0 +1,45 @@
+== window 87: Arromanches-les-Bains to Ouistreham
+  [   0.0 s] loaded 137383 ways
+  33 km² of estuaries and tidal water count as sea
+  [   0.5 s] shoreline
+  ferry Portsmouth (UK) - Ouistreham (F): motor vehicles, 12 boarding points
+  ferry Traversée de la baie de l'Orne: not for motor vehicles
+  [   8.3 s] graph 304110 nodes, 570618 edges
+  [  16.0 s] 268 possible stops
+  [  18.2 s] route standard
+standard                 33.4 km   0.6 h  coverage 500m 3%  1km 8%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  24.5 s] route coastal_paved_land
+coastal_paved_land       32.8 km   0.7 h  coverage 500m 86%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  26.0 s] route coastal_paved_ferry
+coastal_paved_ferry      32.8 km   0.7 h  coverage 500m 86%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  27.4 s] route coastal_gravel_land
+coastal_gravel_land      32.8 km   0.7 h  coverage 500m 86%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  28.8 s] route coastal_gravel_ferry
+coastal_gravel_ferry     32.8 km   0.7 h  coverage 500m 86%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  29.8 s] route exploration
+exploration              32.6 km   0.7 h  coverage 500m 86%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.2 km
+ok: window 87
+	Command being timed: "python engine/build_region.py window regions/france-atlantic/config.json work/france-atlantic 87"
+	User time (seconds): 32.19
+	System time (seconds): 0.96
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:32.38
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2121288
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 656356
+	Voluntary context switches: 344
+	Involuntary context switches: 400
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 3464
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
