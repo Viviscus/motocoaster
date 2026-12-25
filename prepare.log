@@ -1,0 +1,61 @@
+cut the region out of denmark-latest.osm.pbf
+cut the region out of schleswig-holstein-latest.osm.pbf
+merged the country files (newest version of each object)
+extreme points: 904 coastline ways, 282603 road points within 1 km of the sea
+  Skagen: Northernmost point of mainland Denmark you can ride to (57.74813, 10.603221)
+  Fornæs: Easternmost point of mainland Denmark you can ride to (56.442989, 10.958237)
+  Blåvands Huk: Westernmost point of mainland Denmark you can ride to (55.557147, 8.084347)
+cut windows 00, 01 (9 s)
+cut windows 02, 03 (18 s)
+cut windows 04, 05 (27 s)
+cut windows 06, 07 (35 s)
+cut windows 08, 09 (44 s)
+cut windows 10, 11 (53 s)
+cut windows 12, 13 (61 s)
+cut windows 14, 15 (70 s)
+cut windows 16, 17 (79 s)
+cut windows 18, 19 (88 s)
+cut windows 20, 21 (97 s)
+cut windows 22, 23 (107 s)
+cut windows 24, 25 (117 s)
+cut windows 26, 27 (127 s)
+cut windows 28, 29 (138 s)
+cut windows 30, 31 (148 s)
+cut windows 32, 33 (157 s)
+cut windows 34 (165 s)
+window 00 Rodenäs -> Højer: 18793 ways
+window 01 Højer -> Ribe: 35739 ways
+window 02 Ribe -> Esbjerg: 48302 ways
+window 03 Esbjerg -> Blåvand: 40275 ways
+window 04 Blåvand -> Nymindegab via Blåvands Huk: 28282 ways
+window 05 Nymindegab -> Hvide Sande: 31578 ways
+window 06 Hvide Sande -> Søndervig: 23599 ways
+window 07 Søndervig -> Thorsminde: 24312 ways
+window 08 Thorsminde -> Harboøre: 18490 ways
+window 09 Harboøre -> Thyborøn: 11345 ways
+window 10 Thyborøn -> Agger: 49109 ways
+window 11 Agger -> Klitmøller: 19961 ways
+window 12 Klitmøller -> Hanstholm: 14635 ways
+window 13 Hanstholm -> Fjerritslev: 24818 ways
+window 14 Fjerritslev -> Blokhus: 30904 ways
+window 15 Blokhus -> Løkken: 25758 ways
+window 16 Løkken -> Hirtshals: 35594 ways
+window 17 Hirtshals -> Skagen via Skagen: 35220 ways
+window 18 Skagen -> Frederikshavn: 19706 ways
+window 19 Frederikshavn -> Sæby: 18466 ways
+window 20 Sæby -> Hals: 35349 ways
+window 21 Hals -> Hadsund: 89680 ways
+window 22 Hadsund -> Grenaa via Fornæs: 78557 ways
+window 23 Grenaa -> Ebeltoft: 24535 ways
+window 24 Ebeltoft -> Aarhus: 94889 ways
+window 25 Aarhus -> Horsens: 137116 ways
+window 26 Horsens -> Juelsminde: 63972 ways
+window 27 Juelsminde -> Vejle: 79176 ways
+window 28 Vejle -> Fredericia: 97890 ways
+window 29 Fredericia -> Kolding: 82337 ways
+window 30 Kolding -> Haderslev: 57607 ways
+window 31 Haderslev -> Aabenraa: 41335 ways
+window 32 Aabenraa -> Gråsten: 57549 ways
+window 33 Gråsten -> Kollund: 54929 ways
+window 34 Kollund -> Flensburg: 41970 ways
+exit 0
