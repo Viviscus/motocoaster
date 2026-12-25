@@ -1,0 +1,51 @@
+== window 54: Le Conquet to Lanildut
+  [   0.0 s] loaded 22105 ways
+  18 km² of estuaries and tidal water count as sea
+  [   4.7 s] shoreline
+  ferry Molène - Ouessant: not for motor vehicles
+  ferry Le Conquet - Brest: not for motor vehicles
+  ferry Camaret - Molène: not for motor vehicles
+  ferry Le Conquet - Molène: not for motor vehicles
+  ferry Camaret - Île de Sein: not for motor vehicles
+  ferry Le Conquet - Ouessant: not for motor vehicles
+  ferry Bac an Treizh: not for motor vehicles
+  [   8.0 s] graph 115180 nodes, 228681 edges
+  [  11.6 s] 157 possible stops
+  [  11.9 s] waypoint Pointe de Corsen (0 m from the road)
+  [  12.5 s] route standard
+standard                 25.2 km   0.5 h  coverage 500m 31%  1km 61%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  17.8 s] route coastal_paved_land
+coastal_paved_land       28.5 km   0.6 h  coverage 500m 68%  1km 98%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  20.2 s] route coastal_paved_ferry
+coastal_paved_ferry      28.5 km   0.6 h  coverage 500m 68%  1km 98%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  22.0 s] route coastal_gravel_land
+coastal_gravel_land      28.5 km   0.6 h  coverage 500m 68%  1km 98%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  23.9 s] route coastal_gravel_ferry
+coastal_gravel_ferry     28.5 km   0.6 h  coverage 500m 68%  1km 98%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  27.1 s] route exploration
+exploration              28.7 km   0.7 h  coverage 500m 70%  1km 98%  unpaved 0.7 km  ferries 0  unverified 0.7 km
+ok: window 54
+	Command being timed: "python engine/build_region.py window regions/france-atlantic/config.json work/france-atlantic 54"
+	User time (seconds): 28.33
+	System time (seconds): 0.80
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:28.46
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1421156
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 401959
+	Voluntary context switches: 314
+	Involuntary context switches: 348
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2840
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
