@@ -1,0 +1,46 @@
+== window 19: Skutskär to Öregrund
+  [   0.0 s] loaded 25752 ways
+  228 km² of estuaries and tidal water count as sea
+  [  96.9 s] shoreline
+  ferry Gräsöleden: motor vehicles, 18 boarding points
+  ferry 1282649998: not for motor vehicles
+  ferry Passbåt Äspskär-Rävsten: not for motor vehicles
+  [ 101.8 s] graph 219860 nodes, 442740 edges
+  [ 103.5 s] 36 possible stops
+  [ 104.5 s] route standard
+standard                 78.4 km   1.1 h  coverage 500m 2%  1km 3%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [ 110.3 s] route coastal_paved_land
+coastal_paved_land       98.1 km   1.7 h  coverage 500m 2%  1km 4%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [ 113.1 s] route coastal_paved_ferry
+coastal_paved_ferry      98.1 km   1.7 h  coverage 500m 2%  1km 4%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [ 119.7 s] route coastal_gravel_land
+coastal_gravel_land     133.2 km   3.3 h  coverage 500m 4%  1km 16%  unpaved 44.6 km  ferries 0  unverified 0.0 km
+  [ 126.5 s] route coastal_gravel_ferry
+coastal_gravel_ferry    133.2 km   3.3 h  coverage 500m 4%  1km 16%  unpaved 44.6 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [ 127.7 s] route exploration
+exploration             144.0 km   4.5 h  coverage 500m 7%  1km 22%  unpaved 53.6 km  ferries 0  unverified 10.5 km
+ok: window 19
+	Command being timed: "python engine/build_region.py window regions/sweden/config.json work/sweden 19"
+	User time (seconds): 129.61
+	System time (seconds): 0.90
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:10.07
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2494128
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 683969
+	Voluntary context switches: 259
+	Involuntary context switches: 897
+	Swaps: 0
+	File system inputs: 3328
+	File system outputs: 5232
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
