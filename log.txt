@@ -1,0 +1,59 @@
+== window 01: Helensburgh to Garelochhead
+  [   0.0 s] loaded 20550 ways
+  64 km² of estuaries and tidal water count as sea
+  [   1.1 s] shoreline
+  ferry Hunter's Quay - McInroy's Point: motor vehicles, 24 boarding points
+  ferry Rothesay - Wemyss Bay: motor vehicles, 12 boarding points
+  ferry Gourock to Dunoon (Passenger Only): not for motor vehicles
+  ferry Tarbet - Rowardennan: not for motor vehicles
+  ferry Gourock to Kilcreggan (Passenger Only): not for motor vehicles
+  ferry Tarbet - Inversnaid: not for motor vehicles
+  ferry Loch Katrine Experience (Seasonal): not for motor vehicles
+  ferry Rowardennan - Luss: not for motor vehicles
+  ferry 369584621: not for motor vehicles
+  ferry Luss - Balmaha: not for motor vehicles
+  ferry Inveruglas - Tarbet: not for motor vehicles
+  ferry Tarbet - Luss: not for motor vehicles
+  ferry Inversnaid - Inveruglas: not for motor vehicles
+  ferry Luss - Inchcailloch: not for motor vehicles
+  ferry Balloch - Luss: not for motor vehicles
+  ferry Hunter's Quay - McInroy's Point: motor vehicles, 24 boarding points
+  [   3.6 s] graph 105598 nodes, 209553 edges
+  [   5.3 s] 58 possible stops
+  [   5.7 s] route standard
+standard                 11.8 km   0.2 h  coverage 500m 90%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   7.8 s] route coastal_paved_land
+coastal_paved_land       12.0 km   0.2 h  coverage 500m 100%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   8.4 s] route coastal_paved_ferry
+coastal_paved_ferry      12.0 km   0.2 h  coverage 500m 100%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [   8.9 s] route coastal_gravel_land
+coastal_gravel_land      12.0 km   0.2 h  coverage 500m 100%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   9.4 s] route coastal_gravel_ferry
+coastal_gravel_ferry     12.0 km   0.2 h  coverage 500m 100%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [   9.8 s] route exploration
+exploration              12.0 km   0.2 h  coverage 500m 100%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 01
+	Command being timed: "python engine/build_region.py window regions/scotland-highlands/config.json work/scotland-highlands 01"
+	User time (seconds): 11.28
+	System time (seconds): 0.34
+	Percent of CPU this job got: 108%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:10.76
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 543508
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 141641
+	Voluntary context switches: 98
+	Involuntary context switches: 301
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 1648
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
