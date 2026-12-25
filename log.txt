@@ -1,0 +1,46 @@
+== window 109: Dunkerque to Bray-Dunes
+  [   0.0 s] loaded 32610 ways
+  15 km² of estuaries and tidal water count as sea
+  [   0.2 s] shoreline
+  ferry Dover (UK) - Dunkerque (F): motor vehicles, 12 boarding points
+  ferry Rosslare (IRL) - Dunkerque (F): motor vehicles, 12 boarding points
+  ferry Bac à chaînes Gérard Van Meckeren: not for motor vehicles
+  [   8.0 s] graph 296674 nodes, 539165 edges
+  [  13.7 s] 62 possible stops
+  [  15.4 s] route standard
+standard                 13.8 km   0.2 h  coverage 500m 8%  1km 31%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  21.2 s] route coastal_paved_land
+coastal_paved_land       13.6 km   0.3 h  coverage 500m 40%  1km 93%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  23.0 s] route coastal_paved_ferry
+coastal_paved_ferry      13.6 km   0.3 h  coverage 500m 40%  1km 93%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  24.8 s] route coastal_gravel_land
+coastal_gravel_land      13.6 km   0.3 h  coverage 500m 40%  1km 93%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  26.6 s] route coastal_gravel_ferry
+coastal_gravel_ferry     13.6 km   0.3 h  coverage 500m 40%  1km 93%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  27.8 s] route exploration
+exploration              13.6 km   0.3 h  coverage 500m 40%  1km 93%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 109
+	Command being timed: "python engine/build_region.py window regions/france-atlantic/config.json work/france-atlantic 109"
+	User time (seconds): 29.19
+	System time (seconds): 0.87
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:29.59
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1599088
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 430238
+	Voluntary context switches: 186
+	Involuntary context switches: 858
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2736
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
