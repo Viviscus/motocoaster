@@ -1,0 +1,97 @@
+cut the region out of sweden-latest.osm.pbf
+cut the region out of finland-latest.osm.pbf
+cut the region out of norway-latest.osm.pbf
+merged the country files (newest version of each object)
+extreme points: 67987 coastline ways, 877202 road points within 1 km of the sea
+  Smygehuk: Southernmost point of mainland Sweden you can ride to (55.337656, 13.35968)
+cut windows 00, 01 (12 s)
+cut windows 02, 03 (25 s)
+cut windows 04, 05 (38 s)
+cut windows 06, 07 (51 s)
+cut windows 08, 09 (64 s)
+cut windows 10, 11 (77 s)
+cut windows 12, 13 (89 s)
+cut windows 14, 15 (103 s)
+cut windows 16, 17 (117 s)
+cut windows 18, 19 (130 s)
+cut windows 20, 21 (142 s)
+cut windows 22, 23 (158 s)
+cut windows 24, 25 (173 s)
+cut windows 26, 27 (187 s)
+cut windows 28, 29 (200 s)
+cut windows 30, 31 (213 s)
+cut windows 32, 33 (227 s)
+cut windows 34, 35 (240 s)
+cut windows 36, 37 (253 s)
+cut windows 38, 39 (266 s)
+cut windows 40, 41 (279 s)
+cut windows 42, 43 (293 s)
+cut windows 44, 45 (307 s)
+cut windows 46, 47 (321 s)
+cut windows 48, 49 (334 s)
+cut windows 50, 51 (348 s)
+cut windows 52, 53 (364 s)
+cut windows 54, 55 (379 s)
+cut windows 56, 57 (392 s)
+cut windows 58, 59 (406 s)
+window 00 Tornio -> Haparanda: 7834 ways
+window 01 Haparanda -> Kalix: 14946 ways
+window 02 Kalix -> Töre: 8501 ways
+window 03 Töre -> Luleå: 20519 ways
+window 04 Luleå -> Piteå: 27714 ways
+window 05 Piteå -> Byske: 13001 ways
+window 06 Byske -> Skellefteå: 12335 ways
+window 07 Skellefteå -> Lövånger: 13418 ways
+window 08 Lövånger -> Umeå: 26430 ways
+window 09 Umeå -> Hörnefors: 22093 ways
+window 10 Hörnefors -> Nordmaling: 4423 ways
+window 11 Nordmaling -> Örnsköldsvik: 10207 ways
+window 12 Örnsköldsvik -> Docksta: 11056 ways
+window 13 Docksta -> Härnösand: 17044 ways
+window 14 Härnösand -> Sundsvall: 39602 ways
+window 15 Sundsvall -> Hudiksvall: 44597 ways
+window 16 Hudiksvall -> Söderhamn: 15317 ways
+window 17 Söderhamn -> Gävle: 25118 ways
+window 18 Gävle -> Skutskär: 18748 ways
+window 19 Skutskär -> Öregrund: 25752 ways
+window 20 Öregrund -> Hallstavik: 11740 ways
+window 21 Hallstavik -> Norrtälje: 16890 ways
+window 22 Norrtälje -> Åkersberga: 68406 ways
+window 23 Åkersberga -> Stockholm: 196784 ways
+window 24 Stockholm -> Nynäshamn: 205467 ways
+window 25 Nynäshamn -> Trosa: 166672 ways
+window 26 Trosa -> Nyköping: 27375 ways
+window 27 Nyköping -> Norrköping: 49000 ways
+window 28 Norrköping -> Söderköping: 28878 ways
+window 29 Söderköping -> Valdemarsvik: 32034 ways
+window 30 Valdemarsvik -> Västervik: 16848 ways
+window 31 Västervik -> Oskarshamn: 23059 ways
+window 32 Oskarshamn -> Kalmar: 28869 ways
+window 33 Kalmar -> Karlskrona: 46966 ways
+window 34 Karlskrona -> Ronneby: 19931 ways
+window 35 Ronneby -> Karlshamn: 19950 ways
+window 36 Karlshamn -> Sölvesborg: 19020 ways
+window 37 Sölvesborg -> Åhus: 19558 ways
+window 38 Åhus -> Simrishamn: 18009 ways
+window 39 Simrishamn -> Kåseberga: 12372 ways
+window 40 Kåseberga -> Ystad: 12240 ways
+window 41 Ystad -> Trelleborg via Smygehuk: 56374 ways
+window 42 Trelleborg -> Malmö: 84453 ways
+window 43 Malmö -> Landskrona: 87596 ways
+window 44 Landskrona -> Helsingborg: 40244 ways
+window 45 Helsingborg -> Höganäs: 35716 ways
+window 46 Höganäs -> Ängelholm: 37049 ways
+window 47 Ängelholm -> Båstad: 30697 ways
+window 48 Båstad -> Halmstad: 29287 ways
+window 49 Halmstad -> Falkenberg: 33238 ways
+window 50 Falkenberg -> Varberg: 24893 ways
+window 51 Varberg -> Kungsbacka: 87641 ways
+window 52 Kungsbacka -> Gothenburg: 164026 ways
+window 53 Gothenburg -> Kungälv: 156166 ways
+window 54 Kungälv -> Stenungsund: 139744 ways
+window 55 Stenungsund -> Uddevalla: 43815 ways
+window 56 Uddevalla -> Fjällbacka: 47684 ways
+window 57 Fjällbacka -> Grebbestad: 13421 ways
+window 58 Grebbestad -> Strömstad: 31674 ways
+window 59 Strömstad -> Halden: 50999 ways
+exit 0
