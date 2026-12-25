@@ -1,0 +1,49 @@
+== window 50: Douarnenez to Crozon
+  [   0.0 s] loaded 83628 ways
+  415 km² of estuaries and tidal water count as sea
+  5 km² of water behind road bridges does not count as sea
+  [   6.1 s] shoreline
+  ferry Le Conquet - Brest: not for motor vehicles
+  ferry Camaret - Molène: not for motor vehicles
+  ferry Audierne - Île de Sein: not for motor vehicles
+  ferry Camaret - Île de Sein: not for motor vehicles
+  ferry Brest - Le Fret: not for motor vehicles
+  [  15.1 s] graph 369028 nodes, 721761 edges
+  [  25.5 s] 285 possible stops
+  [  28.0 s] route standard
+standard                 41.6 km   0.7 h  coverage 500m 7%  1km 16%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  36.8 s] route coastal_paved_land
+coastal_paved_land       44.8 km   1.1 h  coverage 500m 49%  1km 86%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  39.2 s] route coastal_paved_ferry
+coastal_paved_ferry      44.8 km   1.1 h  coverage 500m 49%  1km 86%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  41.5 s] route coastal_gravel_land
+coastal_gravel_land      44.4 km   1.0 h  coverage 500m 47%  1km 86%  unpaved 0.3 km  ferries 0  unverified 0.0 km
+  [  43.9 s] route coastal_gravel_ferry
+coastal_gravel_ferry     44.4 km   1.0 h  coverage 500m 47%  1km 86%  unpaved 0.3 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  45.7 s] route exploration
+exploration              43.6 km   1.6 h  coverage 500m 57%  1km 91%  unpaved 6.3 km  ferries 0  unverified 6.0 km
+ok: window 50
+	Command being timed: "python engine/build_region.py window regions/france-atlantic/config.json work/france-atlantic 50"
+	User time (seconds): 47.97
+	System time (seconds): 1.43
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:48.65
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2487592
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 753012
+	Voluntary context switches: 195
+	Involuntary context switches: 575
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 3720
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
