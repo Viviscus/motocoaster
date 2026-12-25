@@ -1,0 +1,48 @@
+== window 77: Ballycastle to Cushendall
+  [   0.0 s] loaded 12723 ways
+  0 km² of estuaries and tidal water count as sea
+  [   0.5 s] shoreline
+  ferry Rathlin Island ferry: motor vehicles, 24 boarding points
+  ferry Ballycastle Rathlin Ferry: not for motor vehicles
+  ferry Kintyre Express (Ballycastle to Campbeltown): not for motor vehicles
+  ferry Kintyre Express (Ballycastle to Port Ellen): not for motor vehicles
+  [   2.5 s] graph 91232 nodes, 183202 edges
+  [   3.6 s] 24 possible stops
+  [   3.8 s] waypoint Torr Head (0 m from the road)
+  [   4.2 s] route standard
+standard                 30.9 km   0.6 h  coverage 500m 31%  1km 49%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   6.4 s] route coastal_paved_land
+coastal_paved_land       32.1 km   0.6 h  coverage 500m 48%  1km 70%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   7.3 s] route coastal_paved_ferry
+coastal_paved_ferry      32.1 km   0.6 h  coverage 500m 48%  1km 70%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [   8.1 s] route coastal_gravel_land
+coastal_gravel_land      32.1 km   0.6 h  coverage 500m 48%  1km 70%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   8.9 s] route coastal_gravel_ferry
+coastal_gravel_ferry     32.1 km   0.6 h  coverage 500m 48%  1km 70%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [   9.6 s] route exploration
+exploration              33.0 km   0.8 h  coverage 500m 53%  1km 70%  unpaved 1.5 km  ferries 0  unverified 1.5 km
+ok: window 77
+	Command being timed: "python engine/build_region.py window regions/ireland/config.json work/ireland 77"
+	User time (seconds): 10.93
+	System time (seconds): 0.35
+	Percent of CPU this job got: 106%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:10.59
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 475308
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 160713
+	Voluntary context switches: 244
+	Involuntary context switches: 273
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2552
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
