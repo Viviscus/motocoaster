@@ -1,0 +1,52 @@
+== window 21: Schull to Bantry
+  [   0.0 s] loaded 22334 ways
+  14 km² of estuaries and tidal water count as sea
+  [   5.6 s] shoreline
+  ferry Cailín Óir - Cape Clear Ferry: not for motor vehicles
+  ferry Sherkin Island Ferry: not for motor vehicles
+  ferry 187378527: not for motor vehicles
+  ferry Whiddy Island Route: not for motor vehicles
+  ferry Heir Island Ferry: not for motor vehicles
+  ferry Whiddy-Bantry: not for motor vehicles
+  ferry 706374262: not for motor vehicles
+  ferry Long Island Ferry: not for motor vehicles
+  ferry 1459800785: not for motor vehicles
+  [   9.4 s] graph 155455 nodes, 312936 edges
+  [  11.2 s] 18 possible stops
+  [  12.2 s] route standard
+standard                 24.6 km   0.4 h  coverage 500m 10%  1km 14%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  17.3 s] route coastal_paved_land
+coastal_paved_land       30.6 km   0.6 h  coverage 500m 27%  1km 84%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  18.5 s] route coastal_paved_ferry
+coastal_paved_ferry      30.6 km   0.6 h  coverage 500m 27%  1km 84%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  19.7 s] route coastal_gravel_land
+coastal_gravel_land      30.6 km   0.6 h  coverage 500m 27%  1km 84%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  21.0 s] route coastal_gravel_ferry
+coastal_gravel_ferry     30.6 km   0.6 h  coverage 500m 27%  1km 84%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  21.9 s] route exploration
+exploration              30.2 km   0.8 h  coverage 500m 27%  1km 84%  unpaved 2.3 km  ferries 0  unverified 2.3 km
+ok: window 21
+	Command being timed: "python engine/build_region.py window regions/ireland/config.json work/ireland 21"
+	User time (seconds): 23.61
+	System time (seconds): 0.44
+	Percent of CPU this job got: 103%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:23.21
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 676660
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 175731
+	Voluntary context switches: 120
+	Involuntary context switches: 336
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2704
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
