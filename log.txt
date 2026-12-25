@@ -1,0 +1,114 @@
+== window 14: Scheveningen to Katwijk
+  [   0.0 s] loaded 269259 ways
+  18 km² of estuaries and tidal water count as sea
+  [   0.9 s] shoreline
+  ferry Zwanburgerpolder-Tengnagel: not for motor vehicles
+  ferry Valkenburg - Rijnsburg: not for motor vehicles
+  ferry Aderpolder: not for motor vehicles
+  ferry Veerpont De Kwakel: not for motor vehicles
+  ferry Hull - Rotterdam: motor vehicles, 12 boarding points
+  ferry De Zijlboot: not for motor vehicles
+  ferry Oud Ade - Kaag: not for motor vehicles
+  ferry Europoort - Teesport: not for motor vehicles
+  ferry Waterbus 20: not for motor vehicles
+  ferry Hoek van Holland - Harwich: motor vehicles, 12 boarding points
+  ferry De Trekschuit: not for motor vehicles
+  ferry Veerpont De Kwakel: not for motor vehicles
+  ferry Veer Maassluis-Rozenburg: motor vehicles, 21 boarding points
+  ferry 144824035: not for motor vehicles
+  ferry Veer Brielle - Rozenburg: not for motor vehicles
+  ferry Aderpolder: not for motor vehicles
+  ferry Rotterdam-Immingham: motor vehicles, 12 boarding points
+  ferry 232581695: not for motor vehicles
+  ferry 232581696: not for motor vehicles
+  ferry Pontje: not for motor vehicles
+  ferry Hoeksveer: not for motor vehicles
+  ferry trekvlot naar Eiland Patmos: not for motor vehicles
+  ferry Zoeterwoude Geerweg - Blankaardpolder: not for motor vehicles
+  ferry Trekpont: not for motor vehicles
+  ferry Trekveer: not for motor vehicles
+  ferry Buurterpolder: not for motor vehicles
+  ferry Koudenhoorn-Zwanburgerpolder: not for motor vehicles
+  ferry Kaag - Buitenkaag: motor vehicles, 24 boarding points
+  ferry 375934254: not for motor vehicles
+  ferry 411696513: not for motor vehicles
+  ferry 431515764: not for motor vehicles
+  ferry Veerpont 't Verlaat: not for motor vehicles
+  ferry Veerpont 't Verlaat: not for motor vehicles
+  ferry Onverveerd: not for motor vehicles
+  ferry 587917134: not for motor vehicles
+  ferry 621241910: not for motor vehicles
+  ferry 636631870: not for motor vehicles
+  ferry De Kabelveerpont: not for motor vehicles
+  ferry 659689752: not for motor vehicles
+  ferry Trekveer: not for motor vehicles
+  ferry 769650362: not for motor vehicles
+  ferry 803404994: not for motor vehicles
+  ferry WaterShuttle: not for motor vehicles
+  ferry 823003809: not for motor vehicles
+  ferry Trekpont: not for motor vehicles
+  ferry Spijkereiland: not for motor vehicles
+  ferry 889819803: not for motor vehicles
+  ferry 955916161: not for motor vehicles
+  ferry 981376493: not for motor vehicles
+  ferry 1001138303: not for motor vehicles
+  ferry 1001138304: not for motor vehicles
+  ferry 1001138305: not for motor vehicles
+  ferry Veerdienst RDM/Heijplaat – Marconistraat/M4H: not for motor vehicles
+  ferry Veerdienst Feijenoord – Kralingen: not for motor vehicles
+  ferry Sweilandveer: not for motor vehicles
+  ferry Hoek van Holland - Killingholme: not for motor vehicles
+  ferry Trekpont: not for motor vehicles
+  ferry Waterbus 20: not for motor vehicles
+  ferry 1155971745: not for motor vehicles
+  ferry 1157174860: not for motor vehicles
+  ferry Veer Maassluis-Rozenburg: not for motor vehicles
+  ferry 1168271274: not for motor vehicles
+  ferry Veerdienst Centrum - Kop van Zuid / Hotel New York: not for motor vehicles
+  ferry 1182940415: not for motor vehicles
+  ferry 1195051568: not for motor vehicles
+  ferry 1246880378: not for motor vehicles
+  ferry 1291352274: not for motor vehicles
+  ferry Trekvlot: not for motor vehicles
+  ferry Trekpont: not for motor vehicles
+  ferry Pontje Scheepswerf Klaas Hennepoel: not for motor vehicles
+  ferry 1501202650: not for motor vehicles
+  [  19.3 s] graph 401551 nodes, 699513 edges
+  [  30.2 s] 77 possible stops
+  [  34.1 s] route standard
+standard                 24.6 km   0.4 h  coverage 500m 4%  1km 12%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  46.6 s] route coastal_paved_land
+coastal_paved_land       21.5 km   0.5 h  coverage 500m 14%  1km 25%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  50.9 s] route coastal_paved_ferry
+coastal_paved_ferry      21.5 km   0.5 h  coverage 500m 14%  1km 25%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  55.1 s] route coastal_gravel_land
+coastal_gravel_land      21.5 km   0.5 h  coverage 500m 14%  1km 25%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  59.3 s] route coastal_gravel_ferry
+coastal_gravel_ferry     21.5 km   0.5 h  coverage 500m 14%  1km 25%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  64.0 s] route exploration
+exploration              21.5 km   0.5 h  coverage 500m 14%  1km 25%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 14
+	Command being timed: "python engine/build_region.py window regions/netherlands/config.json work/netherlands 14"
+	User time (seconds): 67.46
+	System time (seconds): 2.38
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:09.20
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2474912
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 1168855
+	Voluntary context switches: 751
+	Involuntary context switches: 958
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 3160
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
