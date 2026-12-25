@@ -1,0 +1,51 @@
+== window 60: Harwich to Clacton-on-Sea
+  [   0.0 s] loaded 59546 ways
+  117 km² of estuaries and tidal water count as sea
+  [ 307.2 s] shoreline
+  ferry Harwich Harbour Ferry: not for motor vehicles
+  ferry Harwich Harbour Ferry: not for motor vehicles
+  ferry Brightlingsea Foot Ferry: not for motor vehicles
+  ferry Brightlingsea Foot Ferry: not for motor vehicles
+  ferry Wivenhoe Fingringhoe Rowhedge Ferry: not for motor vehicles
+  ferry Felixstowe - Bawdsey Ferry: not for motor vehicles
+  ferry Hoek van Holland - Harwich: motor vehicles, 12 boarding points
+  ferry Harwich - Rotterdam (Freight only): motor vehicles, 11 boarding points
+  [ 312.6 s] graph 182046 nodes, 355787 edges
+  [ 317.2 s] 137 possible stops
+  [ 318.5 s] route standard
+standard                 32.0 km   0.4 h  coverage 500m 3%  1km 7%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [ 330.8 s] route coastal_paved_land
+coastal_paved_land       30.4 km   0.6 h  coverage 500m 22%  1km 31%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [ 335.4 s] route coastal_paved_ferry
+coastal_paved_ferry      30.4 km   0.6 h  coverage 500m 22%  1km 31%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [ 340.4 s] route coastal_gravel_land
+coastal_gravel_land      30.4 km   0.6 h  coverage 500m 22%  1km 31%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [ 345.0 s] route coastal_gravel_ferry
+coastal_gravel_ferry     30.4 km   0.6 h  coverage 500m 22%  1km 31%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [ 346.5 s] route exploration
+exploration              29.5 km   0.7 h  coverage 500m 22%  1km 31%  unpaved 1.1 km  ferries 0  unverified 1.1 km
+ok: window 60
+	Command being timed: "python engine/build_region.py window regions/east-scotland-england/config.json work/east-scotland-england 60"
+	User time (seconds): 339.92
+	System time (seconds): 6.96
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 5:50.00
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 11712116
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 3457977
+	Voluntary context switches: 1127
+	Involuntary context switches: 2409
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 3320
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
