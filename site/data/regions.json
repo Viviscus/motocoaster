@@ -205,5 +205,14 @@
   "stops": 287,
   "updated": "2026-12-25",
   "island": true
+ },
+ {
+  "id": "zealand",
+  "name": "Zealand",
+  "file": "zealand.json",
+  "km": 778,
+  "stops": 178,
+  "updated": "2026-12-25",
+  "island": true
  }
 ]

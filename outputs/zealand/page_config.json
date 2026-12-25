@@ -1,0 +1,25 @@
+{
+ "id": "zealand",
+ "name": "Zealand: round trip from Copenhagen",
+ "start": {
+  "name": "Copenhagen",
+  "lat": 55.676,
+  "lon": 12.57,
+  "area": "Køge Bay and Stevns",
+  "margin_deg": 0.12
+ },
+ "end": {
+  "name": "Copenhagen",
+  "lat": 55.676,
+  "lon": 12.57,
+  "area": "Øresund Coast",
+  "margin_deg": 0.12
+ },
+ "projected_crs": "EPSG:25832",
+ "bbox": {
+  "south": 54.61,
+  "north": 56.519999999999996,
+  "west": 10.49,
+  "east": 13.209999999999999
+ }
+}

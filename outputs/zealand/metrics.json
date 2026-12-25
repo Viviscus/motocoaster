@@ -1,0 +1,358 @@
+{
+ "standard": {
+  "variant": "standard",
+  "length_km": 713.8,
+  "riding_time_h": 11.9,
+  "average_speed_kmh": 60.0,
+  "shoreline_coverage": {
+   "within_500m": 0.111,
+   "within_1km": 0.195,
+   "shore_points": 8568
+  },
+  "km_unpaved": 10.7,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 713.8
+  },
+  "stops": 158
+ },
+ "coastal_paved_land": {
+  "variant": "coastal_paved_land",
+  "length_km": 789.5,
+  "riding_time_h": 15.78,
+  "average_speed_kmh": 50.0,
+  "shoreline_coverage": {
+   "within_500m": 0.306,
+   "within_1km": 0.504,
+   "shore_points": 8568
+  },
+  "km_unpaved": 0.4,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 789.6
+  },
+  "stops": 178
+ },
+ "coastal_paved_ferry": {
+  "variant": "coastal_paved_ferry",
+  "length_km": 665.9,
+  "riding_time_h": 14.09,
+  "average_speed_kmh": 47.3,
+  "shoreline_coverage": {
+   "within_500m": 0.251,
+   "within_1km": 0.405,
+   "shore_points": 8568
+  },
+  "km_unpaved": 0.4,
+  "ferry_crossings": 1,
+  "km_by_access_status": {
+   "public": 666.1
+  },
+  "stops": 141
+ },
+ "coastal_gravel_land": {
+  "variant": "coastal_gravel_land",
+  "length_km": 800.9,
+  "riding_time_h": 17.09,
+  "average_speed_kmh": 46.9,
+  "shoreline_coverage": {
+   "within_500m": 0.326,
+   "within_1km": 0.526,
+   "shore_points": 8568
+  },
+  "km_unpaved": 32.4,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 801.1
+  },
+  "stops": 177,
+  "inland_stretches": [
+   {
+    "km": 33.2,
+    "max_distance_m": 14676,
+    "roads": [
+     "Præstø to Vordingborg",
+     "22",
+     "22;59",
+     "287",
+     "Algade"
+    ]
+   },
+   {
+    "km": 27.5,
+    "max_distance_m": 7090,
+    "roads": [
+     "Vordingborg to Karrebæksminde",
+     "22",
+     "22;265;O2",
+     "265",
+     "Appenæs Bygade"
+    ]
+   },
+   {
+    "km": 16.3,
+    "max_distance_m": 4758,
+    "roads": [
+     "Skælskør to Korsør",
+     "259;265",
+     "265",
+     "Bankehusvej",
+     "Borrebyvej"
+    ]
+   },
+   {
+    "km": 15.0,
+    "max_distance_m": 6722,
+    "roads": [
+     "Kalundborg to Nykøbing Sjælland",
+     "23",
+     "Alleshavevej",
+     "Arnakkevej",
+     "Biotekparken"
+    ]
+   },
+   {
+    "km": 13.3,
+    "max_distance_m": 3582,
+    "roads": [
+     "Køge to Rødvig",
+     "Birkelund",
+     "Borgergade",
+     "Gjorslevvej",
+     "Holtug Linievej"
+    ]
+   },
+   {
+    "km": 13.1,
+    "max_distance_m": 4057,
+    "roads": [
+     "Hundested to Gilleleje",
+     "205",
+     "267",
+     "Bækkebrovej",
+     "Godhavnsvej"
+    ]
+   },
+   {
+    "km": 11.4,
+    "max_distance_m": 4893,
+    "roads": [
+     "Copenhagen to Køge",
+     "Amager Boulevard",
+     "Amagerbrogade",
+     "Amagermotorvejen",
+     "E 20"
+    ]
+   },
+   {
+    "km": 10.9,
+    "max_distance_m": 2836,
+    "roads": [
+     "Korsør to Kalundborg",
+     "22",
+     "Bastrupvej",
+     "Ellekærvej",
+     "Søstremosevej"
+    ]
+   },
+   {
+    "km": 10.8,
+    "max_distance_m": 3159,
+    "roads": [
+     "Karrebæksminde to Skælskør",
+     "Basnæsvej",
+     "Holsteinborgvej",
+     "Vedskøllevej",
+     "Ørslevvej"
+    ]
+   },
+   {
+    "km": 8.0,
+    "max_distance_m": 3210,
+    "roads": [
+     "Præstø to Vordingborg",
+     "265",
+     "Enighedsvej",
+     "Kragevigvej",
+     "Sandvigvej"
+    ]
+   },
+   {
+    "km": 7.6,
+    "max_distance_m": 3002,
+    "roads": [
+     "Rørvig to Hundested",
+     "Bavnen",
+     "Blakke Møllevej",
+     "Bygaden",
+     "Nordvejen"
+    ]
+   },
+   {
+    "km": 7.5,
+    "max_distance_m": 3112,
+    "roads": [
+     "Karrebæksminde to Skælskør",
+     "Diegårdsvej",
+     "Oppermannsvej",
+     "Skafterupvej",
+     "Spjellerupvej"
+    ]
+   },
+   {
+    "km": 7.0,
+    "max_distance_m": 4032,
+    "roads": [
+     "Skælskør to Korsør",
+     "Engsøvej",
+     "Ladebovej",
+     "Park Alle",
+     "Parkvej"
+    ]
+   },
+   {
+    "km": 6.4,
+    "max_distance_m": 2214,
+    "roads": [
+     "Vordingborg to Karrebæksminde",
+     "22",
+     "Næstvedvej",
+     "Rosenfeldt Alle",
+     "Statenevej"
+    ]
+   },
+   {
+    "km": 5.5,
+    "max_distance_m": 4204,
+    "roads": [
+     "Humlebæk to Copenhagen",
+     "Børsgade",
+     "Holmens Bro",
+     "Holmens Kanal",
+     "Kristianiagade"
+    ]
+   },
+   {
+    "km": 5.2,
+    "max_distance_m": 4032,
+    "roads": [
+     "Karrebæksminde to Skælskør",
+     "Basnæsvej",
+     "Engsøvej",
+     "Ladebovej",
+     "Maglebyvej"
+    ]
+   },
+   {
+    "km": 5.2,
+    "max_distance_m": 2204,
+    "roads": [
+     "Skælskør to Korsør",
+     "150;265",
+     "265",
+     "Lille Egedevej",
+     "Skovåsen"
+    ]
+   },
+   {
+    "km": 5.0,
+    "max_distance_m": 1995,
+    "roads": [
+     "Kalundborg to Nykøbing Sjælland",
+     "Klintvej",
+     "Oddenvej"
+    ]
+   },
+   {
+    "km": 4.8,
+    "max_distance_m": 2124,
+    "roads": [
+     "Rørvig to Hundested",
+     "Hvidemosevej",
+     "Kyndeløsevej",
+     "Sydmarksvej",
+     "Vellerupvej"
+    ]
+   },
+   {
+    "km": 4.6,
+    "max_distance_m": 2042,
+    "roads": [
+     "Rødvig to Præstø",
+     "Mørkhusvej",
+     "Prins Carls Vej",
+     "Rødvigvej",
+     "Vemmetoftevej"
+    ]
+   }
+  ]
+ },
+ "coastal_gravel_ferry": {
+  "variant": "coastal_gravel_ferry",
+  "length_km": 672.3,
+  "riding_time_h": 15.2,
+  "average_speed_kmh": 44.2,
+  "shoreline_coverage": {
+   "within_500m": 0.268,
+   "within_1km": 0.424,
+   "shore_points": 8568
+  },
+  "km_unpaved": 28.7,
+  "ferry_crossings": 1,
+  "km_by_access_status": {
+   "public": 672.5
+  },
+  "stops": 140
+ },
+ "exploration": {
+  "variant": "exploration",
+  "length_km": 827.7,
+  "riding_time_h": 23.51,
+  "average_speed_kmh": 35.2,
+  "shoreline_coverage": {
+   "within_500m": 0.389,
+   "within_1km": 0.601,
+   "shore_points": 8568
+  },
+  "km_unpaved": 105.2,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 774.3,
+   "unverified": 53.1,
+   "confirmed": 0.4
+  }
+ },
+ "settings": {
+  "shore_sample_spacing_m": 100
+ },
+ "windows": {
+  "total": 15,
+  "computed": 15,
+  "failed": []
+ },
+ "benchmark": {
+  "id": "zealand",
+  "name": "Zealand: round trip from Copenhagen",
+  "start": {
+   "name": "Copenhagen",
+   "lat": 55.676,
+   "lon": 12.57,
+   "area": "Køge Bay and Stevns",
+   "margin_deg": 0.12
+  },
+  "end": {
+   "name": "Copenhagen",
+   "lat": 55.676,
+   "lon": 12.57,
+   "area": "Øresund Coast",
+   "margin_deg": 0.12
+  },
+  "projected_crs": "EPSG:25832",
+  "bbox": {
+   "south": 54.61,
+   "north": 56.519999999999996,
+   "west": 10.49,
+   "east": 13.209999999999999
+  }
+ }
+}
