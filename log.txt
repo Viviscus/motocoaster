@@ -1,0 +1,72 @@
+== window 02: Fredrikstad to Moss
+  [   0.0 s] loaded 74862 ways
+  11 km² of estuaries and tidal water count as sea
+  [  91.1 s] shoreline
+  ferry Strömstad - Sandefjord: motor vehicles, 0 boarding points
+  ferry 39674501: not for motor vehicles
+  ferry Byferga: not for motor vehicles
+  ferry Gamlebyferga: not for motor vehicles
+  ferry 111481589: not for motor vehicles
+  ferry 176633013: not for motor vehicles
+  ferry 176633014: not for motor vehicles
+  ferry 176633019: not for motor vehicles
+  ferry 176633020: not for motor vehicles
+  ferry Sellebakk - Lisleby: not for motor vehicles
+  ferry Horten - Moss: motor vehicles, 24 boarding points
+  ferry København (DK) – Oslo (N): not for motor vehicles
+  ferry Kiel (D) – Oslo (N): motor vehicles, 0 boarding points
+  ferry Hankøferga: not for motor vehicles
+  ferry Ole III: not for motor vehicles
+  ferry Hankøferga: not for motor vehicles
+  ferry Hankøferga: not for motor vehicles
+  ferry B21: not for motor vehicles
+  ferry B21: not for motor vehicles
+  ferry 864976692: not for motor vehicles
+  ferry 864977589: not for motor vehicles
+  ferry Husvik-Bolærne-Arås: not for motor vehicles
+  ferry Arås-Bolærne-Husvik: not for motor vehicles
+  ferry Husvik-Bolærne-Arås: not for motor vehicles
+  ferry Bekkhus - Vaterland: not for motor vehicles
+  [  99.0 s] graph 222483 nodes, 436361 edges
+  [ 102.7 s] 51 possible stops
+  [ 104.7 s] route standard
+standard                 37.5 km   0.5 h  coverage 500m 0%  1km 2%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_land: smoothed 1 short detours off the road
+  [ 133.2 s] route coastal_paved_land
+coastal_paved_land       69.7 km   1.3 h  coverage 500m 7%  1km 13%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: smoothed 1 short detours off the road
+  [ 157.0 s] route coastal_paved_ferry
+coastal_paved_ferry      69.7 km   1.3 h  coverage 500m 7%  1km 13%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: smoothed 1 short detours off the road
+  [ 181.7 s] route coastal_gravel_land
+coastal_gravel_land      69.0 km   1.4 h  coverage 500m 8%  1km 14%  unpaved 1.8 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: smoothed 1 short detours off the road
+  [ 206.1 s] route coastal_gravel_ferry
+coastal_gravel_ferry     69.0 km   1.4 h  coverage 500m 8%  1km 14%  unpaved 1.8 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [ 209.6 s] route exploration
+exploration              68.4 km   2.0 h  coverage 500m 8%  1km 14%  unpaved 7.7 km  ferries 0  unverified 5.5 km
+ok: window 02
+	Command being timed: "python engine/build_region.py window regions/norway-south/config.json work/norway-south 02"
+	User time (seconds): 211.69
+	System time (seconds): 1.87
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 3:32.92
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 4368720
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 1303603
+	Voluntary context switches: 163
+	Involuntary context switches: 1952
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 5448
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
