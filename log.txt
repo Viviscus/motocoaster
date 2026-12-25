@@ -1,0 +1,47 @@
+== window 104: Boulogne-sur-Mer to Wimereux
+  [   0.0 s] loaded 22791 ways
+  20 km² of estuaries and tidal water count as sea
+  [   0.3 s] shoreline
+  ferry Dover (UK) - Calais (F): motor vehicles, 0 boarding points
+  ferry Dover (UK) - Calais (F): motor vehicles, 0 boarding points
+  ferry Dover (UK) - Calais (F): motor vehicles, 0 boarding points
+  ferry SailLink: not for motor vehicles
+  [   4.0 s] graph 146328 nodes, 257588 edges
+  [   6.6 s] 87 possible stops
+  [   7.1 s] route standard
+standard                  5.8 km   0.1 h  coverage 500m 94%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  12.3 s] route coastal_paved_land
+coastal_paved_land        5.8 km   0.1 h  coverage 500m 100%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  13.0 s] route coastal_paved_ferry
+coastal_paved_ferry       5.8 km   0.1 h  coverage 500m 100%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  13.6 s] route coastal_gravel_land
+coastal_gravel_land       5.8 km   0.1 h  coverage 500m 100%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  14.2 s] route coastal_gravel_ferry
+coastal_gravel_ferry      5.8 km   0.1 h  coverage 500m 100%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  14.6 s] route exploration
+exploration               5.8 km   0.1 h  coverage 500m 100%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 104
+	Command being timed: "python engine/build_region.py window regions/france-atlantic/config.json work/france-atlantic 104"
+	User time (seconds): 15.18
+	System time (seconds): 0.36
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:15.53
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 933988
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 247330
+	Voluntary context switches: 145
+	Involuntary context switches: 344
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2024
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
