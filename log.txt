@@ -1,0 +1,51 @@
+== window 31: Cartagena to Cabo de Palos
+  [   0.0 s] loaded 48846 ways
+  138 km² of estuaries and tidal water count as sea
+  [   1.4 s] shoreline
+  ferry Santiago de la Ribera - La Manga del Mar Menor: not for motor vehicles
+  ferry Sète – Tanger Med / طنجة – سيت: motor vehicles, 0 boarding points
+  ferry Barcelone – Tanger Med: motor vehicles, 0 boarding points
+  [   6.5 s] graph 175553 nodes, 326661 edges
+  [   9.1 s] 7 possible stops
+  [   9.6 s] waypoint Cabo de Palos (0 m from the road)
+  [  11.1 s] route standard
+standard                 47.9 km   0.7 h  coverage 500m 1%  1km 2%  unpaved 0.3 km  ferries 0  unverified 0.0 km
+  coastal_paved_land: smoothed 3 short detours off the road
+  [  15.7 s] route coastal_paved_land
+coastal_paved_land       55.0 km   1.0 h  coverage 500m 18%  1km 36%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: smoothed 3 short detours off the road
+  [  17.9 s] route coastal_paved_ferry
+coastal_paved_ferry      55.0 km   1.0 h  coverage 500m 18%  1km 36%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: smoothed 4 short detours off the road
+  [  19.7 s] route coastal_gravel_land
+coastal_gravel_land      55.0 km   1.0 h  coverage 500m 18%  1km 36%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: smoothed 4 short detours off the road
+  [  21.7 s] route coastal_gravel_ferry
+coastal_gravel_ferry     55.0 km   1.0 h  coverage 500m 18%  1km 36%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  23.3 s] route exploration
+exploration              52.3 km   1.5 h  coverage 500m 20%  1km 39%  unpaved 4.6 km  ferries 0  unverified 4.4 km
+ok: window 31
+	Command being timed: "python engine/build_region.py window regions/spain-south/config.json work/spain-south 31"
+	User time (seconds): 25.25
+	System time (seconds): 0.57
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:25.16
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 821944
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 235207
+	Voluntary context switches: 101
+	Involuntary context switches: 586
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 4440
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
