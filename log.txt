@@ -1,0 +1,50 @@
+== window 14: Ajaccio to Porticcio
+  [   0.0 s] loaded 14369 ways
+  222 km² of estuaries and tidal water count as sea
+  [   5.6 s] shoreline
+  ferry Marseille - Propriano: not for motor vehicles
+  ferry Ajaccio - Toulon: motor vehicles, 12 boarding points
+  ferry Ajaccio-Porticcio: not for motor vehicles
+  ferry Marseille - Ajaccio: motor vehicles, 12 boarding points
+  ferry Nice - Ajaccio: motor vehicles, 12 boarding points
+  ferry Ajaccio - Porto Torres: motor vehicles, 12 boarding points
+  ferry Genova - Ajaccio: motor vehicles, 12 boarding points
+  [   8.7 s] graph 133954 nodes, 265379 edges
+  [  10.3 s] 74 possible stops
+  [  11.1 s] route standard
+standard                 16.8 km   0.3 h  coverage 500m 66%  1km 84%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  14.4 s] route coastal_paved_land
+coastal_paved_land       16.9 km   0.3 h  coverage 500m 66%  1km 84%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  15.1 s] route coastal_paved_ferry
+coastal_paved_ferry      16.9 km   0.3 h  coverage 500m 66%  1km 84%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  15.8 s] route coastal_gravel_land
+coastal_gravel_land      16.9 km   0.3 h  coverage 500m 66%  1km 84%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  16.6 s] route coastal_gravel_ferry
+coastal_gravel_ferry     16.9 km   0.3 h  coverage 500m 66%  1km 84%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  17.2 s] route exploration
+exploration              16.9 km   0.3 h  coverage 500m 66%  1km 84%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 14
+	Command being timed: "python engine/build_region.py window regions/corsica/config.json work/corsica 14"
+	User time (seconds): 18.71
+	System time (seconds): 0.44
+	Percent of CPU this job got: 104%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:18.28
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 771572
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 231965
+	Voluntary context switches: 154
+	Involuntary context switches: 305
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2288
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
