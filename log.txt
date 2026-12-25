@@ -1,0 +1,49 @@
+== window 07: L'Île-Rousse to Calvi
+  [   0.0 s] loaded 9228 ways
+  7 km² of estuaries and tidal water count as sea
+  [   1.3 s] shoreline
+  ferry Nice - L'Île-Rousse: motor vehicles, 12 boarding points
+  ferry Toulon - L'Île-Rousse: motor vehicles, 12 boarding points
+  ferry Marseille - L'Île-Rousse: not for motor vehicles
+  ferry L'Île-Rousse - Savona: not for motor vehicles
+  ferry Livorno - L'Île-Rousse: motor vehicles, 12 boarding points
+  ferry Saint-Raphaël - Calvi: not for motor vehicles
+  [   2.6 s] graph 75726 nodes, 151516 edges
+  [   3.2 s] 53 possible stops
+  [   3.5 s] route standard
+standard                 24.1 km   0.4 h  coverage 500m 28%  1km 55%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   5.5 s] route coastal_paved_land
+coastal_paved_land       24.3 km   0.5 h  coverage 500m 29%  1km 56%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   6.3 s] route coastal_paved_ferry
+coastal_paved_ferry      24.3 km   0.5 h  coverage 500m 29%  1km 56%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [   7.1 s] route coastal_gravel_land
+coastal_gravel_land      24.3 km   0.5 h  coverage 500m 29%  1km 56%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   7.9 s] route coastal_gravel_ferry
+coastal_gravel_ferry     24.3 km   0.5 h  coverage 500m 29%  1km 56%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [   8.3 s] route exploration
+exploration              26.9 km   0.8 h  coverage 500m 33%  1km 73%  unpaved 2.5 km  ferries 0  unverified 2.5 km
+ok: window 07
+	Command being timed: "python engine/build_region.py window regions/corsica/config.json work/corsica 07"
+	User time (seconds): 9.42
+	System time (seconds): 0.26
+	Percent of CPU this job got: 107%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:09.00
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 428192
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 162439
+	Voluntary context switches: 102
+	Involuntary context switches: 300
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2240
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
