@@ -980,7 +980,23 @@ def main():
         variant = spec["name"]
         a, da = nearest_node(G, start_xy, spec["allowed"] - {"unverified"}, snap_nodes)
         z, dz = nearest_node(G, end_xy, spec["allowed"] - {"unverified"}, snap_nodes)
-        path = route_via(G, spec, [a] + [n for n, _ in via_nodes] + [z])
+        try:
+            path = route_via(G, spec, [a] + [n for n, _ in via_nodes] + [z])
+        except nx.NetworkXNoPath:
+            # a waypoint this variant cannot reach (a cape only reached on a road it may not use): leave it out
+            w0 = edge_cost(spec, set())
+
+            def reachable(n):
+                try:
+                    nx.shortest_path_length(G, a, n, weight=w0)
+                    nx.shortest_path_length(G, n, z, weight=w0)
+                    return True
+                except nx.NetworkXNoPath:
+                    return False
+            for n, w in via_nodes:
+                if not reachable(n):
+                    print(f"  {variant}: skipped waypoint {w['name']}: no road to it in this variant", flush=True)
+            path = route_via(G, spec, [a] + [n for n, w in via_nodes if reachable(n)] + [z])
         if spec["mode"] == "coastal" and variant != "exploration":
             path, _ = pull_to_coast(G, spec, path, {a, z} | {n for n, _ in via_nodes}, proj, shore, raw_shore)
             path = through_road(G, spec, path, {a, z} | {n for n, _ in via_nodes})
