@@ -1,0 +1,91 @@
+== window 06: Nordkjosbotn to Skibotn
+  [   0.0 s] loaded 33310 ways
+  35 km² of estuaries and tidal water count as sea
+  298 km² of water behind road bridges does not count as sea
+  [   6.0 s] shoreline
+  ferry Breivikeidet - Svensby: motor vehicles, 24 boarding points
+  ferry Lyngseidet - Olderdalen: motor vehicles, 24 boarding points
+  ferry Bellvik - Vengsøy: motor vehicles, 24 boarding points
+  ferry Kystruten: not for motor vehicles
+  ferry 122386708: not for motor vehicles
+  ferry 149806137: not for motor vehicles
+  ferry Hansnes - Skåningsbukt: motor vehicles, 13 boarding points
+  ferry Hansnes - Reinskard: motor vehicles, 24 boarding points
+  ferry Karlsøy - Skåningsbukt: motor vehicles, 13 boarding points
+  ferry Hansnes - Karlsøy: motor vehicles, 24 boarding points
+  ferry Havnnes - Rotsund: motor vehicles, 24 boarding points
+  ferry Rotsund - Uløybukt: motor vehicles, 12 boarding points
+  ferry Havnnes - Uløybukt: motor vehicles, 12 boarding points
+  ferry 448537481: not for motor vehicles
+  ferry Kystruten: not for motor vehicles
+  ferry 1093182671: not for motor vehicles
+  ferry 1093182672: not for motor vehicles
+  ferry 1093936907: not for motor vehicles
+  ferry 1093936908: not for motor vehicles
+  ferry 1093936909: not for motor vehicles
+  ferry 1093936910: not for motor vehicles
+  ferry 1093936911: not for motor vehicles
+  ferry 1093936912: not for motor vehicles
+  ferry 1093936913: not for motor vehicles
+  ferry 1093936914: not for motor vehicles
+  ferry 1093936915: not for motor vehicles
+  ferry 1093936916: not for motor vehicles
+  ferry 1093936917: not for motor vehicles
+  ferry 1093936918: not for motor vehicles
+  ferry 1093936920: not for motor vehicles
+  ferry 1093936921: not for motor vehicles
+  ferry 1093936923: not for motor vehicles
+  ferry 1093936926: not for motor vehicles
+  ferry 1093936928: not for motor vehicles
+  ferry 1093936929: not for motor vehicles
+  ferry 1093936930: not for motor vehicles
+  ferry 1093936932: not for motor vehicles
+  ferry 1094214592: motor vehicles, 12 boarding points
+  ferry 1094214594: motor vehicles, 24 boarding points
+  ferry 1094214595: motor vehicles, 12 boarding points
+  ferry 1094214597: motor vehicles, 0 boarding points
+  ferry 1094214599: motor vehicles, 24 boarding points
+  ferry 1339013538: not for motor vehicles
+  ferry 1339013539: not for motor vehicles
+  ferry 1339013540: not for motor vehicles
+  ferry 1339013541: not for motor vehicles
+  ferry 1416690356: motor vehicles, 24 boarding points
+  [  10.7 s] graph 169476 nodes, 335912 edges
+  [  12.8 s] 36 possible stops
+  [  13.5 s] route standard
+standard                 46.8 km   0.6 h  coverage 500m 84%  1km 98%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  17.1 s] route coastal_paved_land
+coastal_paved_land       47.6 km   0.7 h  coverage 500m 88%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  18.0 s] route coastal_paved_ferry
+coastal_paved_ferry      47.6 km   0.7 h  coverage 500m 88%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  18.9 s] route coastal_gravel_land
+coastal_gravel_land      48.1 km   0.9 h  coverage 500m 88%  1km 100%  unpaved 7.8 km  ferries 0  unverified 0.0 km
+  [  19.9 s] route coastal_gravel_ferry
+coastal_gravel_ferry     48.1 km   0.9 h  coverage 500m 88%  1km 100%  unpaved 7.8 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  20.6 s] route exploration
+exploration              48.1 km   0.9 h  coverage 500m 88%  1km 100%  unpaved 7.8 km  ferries 0  unverified 0.0 km
+ok: window 06
+	Command being timed: "python engine/build_region.py window regions/norway-north/config.json work/norway-north 06"
+	User time (seconds): 22.33
+	System time (seconds): 0.42
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:22.21
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1024796
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 308842
+	Voluntary context switches: 92
+	Involuntary context switches: 373
+	Swaps: 0
+	File system inputs: 3328
+	File system outputs: 3256
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
