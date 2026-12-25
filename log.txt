@@ -1,0 +1,44 @@
+== window 50: King's Lynn to Hunstanton
+  [   0.0 s] loaded 28052 ways
+  451 km² of estuaries and tidal water count as sea
+  [   3.6 s] shoreline
+  ferry King's Lynn Ferry: not for motor vehicles
+  [   6.3 s] graph 107194 nodes, 214295 edges
+  [   8.2 s] 103 possible stops
+  [   9.0 s] route standard
+standard                 26.2 km   0.4 h  coverage 500m 2%  1km 5%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  12.4 s] route coastal_paved_land
+coastal_paved_land       28.2 km   0.5 h  coverage 500m 6%  1km 15%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  13.3 s] route coastal_paved_ferry
+coastal_paved_ferry      28.2 km   0.5 h  coverage 500m 6%  1km 15%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  14.3 s] route coastal_gravel_land
+coastal_gravel_land      28.0 km   0.7 h  coverage 500m 22%  1km 24%  unpaved 2.1 km  ferries 0  unverified 0.0 km
+  [  15.2 s] route coastal_gravel_ferry
+coastal_gravel_ferry     28.0 km   0.7 h  coverage 500m 22%  1km 24%  unpaved 2.1 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  15.9 s] route exploration
+exploration              33.8 km   2.1 h  coverage 500m 23%  1km 49%  unpaved 15.0 km  ferries 0  unverified 13.9 km
+ok: window 50
+	Command being timed: "python engine/build_region.py window regions/east-scotland-england/config.json work/east-scotland-england 50"
+	User time (seconds): 17.53
+	System time (seconds): 0.40
+	Percent of CPU this job got: 104%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:17.23
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 597452
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 217600
+	Voluntary context switches: 133
+	Involuntary context switches: 359
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2504
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
