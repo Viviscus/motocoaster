@@ -42,6 +42,7 @@ SETTINGS = {
     "pull_loop_min_share": 0.6,     # ... and this share for a loop that leaves and rejoins the route at the same point
     "pull_candidates": 30,          # places tried per round
     "pull_max_per_window": 8,
+    "prune_inland_m": 4000,         # town streets, service roads and tracks further from the sea are left out
     "dewiggle_m": 2000,             # clean-up: a detour off a road and back onto it within this distance is ridden straight
     "town_detour_max_m": 10000,     # clean-up: a detour off a main road through town streets and back onto it ...
     "town_detour_share": 0.6,       # ... that is at least this share town streets ...
@@ -77,6 +78,7 @@ SPEED_KMH = {
     "unclassified": 45, "residential": 30, "living_street": 10, "service": 20,
     "track": 15, "road": 35, "ferry": 15, "ferry_link": 10,
 }
+INLAND_PRUNE = {"residential", "living_street", "service", "track"}
 SINGLE_TRACK_KMH = 45  # single-track roads with passing places (much of the Highlands, Ireland, Wales)
 
 
@@ -385,6 +387,8 @@ def build_graph(ways, barrier_nodes, proj, shore, ferry_ways=()):
     for e, d in zip(edges, dists):
         if e["u"] in blocked or e["v"] in blocked:
             continue
+        if e["cls"] in INLAND_PRUNE and d > SETTINGS["prune_inland_m"]:
+            continue  # town streets, service roads and tracks far inland: never part of a coastal route
         if (e["u"] in unclear or e["v"] in unclear) and e["status"] == "public":
             e = dict(e, status="unverified", reason="gate or chain on this road")
         e["coast_d"] = float(d)
@@ -1027,6 +1031,12 @@ def main():
                     return True
                 except nx.NetworkXNoPath:
                     return False
+            if not spec["ferry"] and not reachable(z):
+                # no road round within this stretch's map area (a fjord whose road round lies further inland):
+                # this version takes the ferry here, and says so
+                print(f"  {variant}: no road round within reach: takes the ferry on this stretch", flush=True)
+                spec = dict(spec, ferry=True)
+                w0 = edge_cost(spec, set())
             for n, w in via_nodes:
                 if not reachable(n):
                     print(f"  {variant}: skipped waypoint {w['name']}: no road to it in this variant", flush=True)
