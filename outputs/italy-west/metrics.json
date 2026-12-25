@@ -1,27 +1,27 @@
 {
  "standard": {
   "variant": "standard",
-  "length_km": 1690.4,
-  "riding_time_h": 23.57,
-  "average_speed_kmh": 71.7,
+  "length_km": 1721.2,
+  "riding_time_h": 27.62,
+  "average_speed_kmh": 62.3,
   "shoreline_coverage": {
-   "within_500m": 0.368,
-   "within_1km": 0.501,
+   "within_500m": 0.333,
+   "within_1km": 0.469,
    "shore_points": 16380
   },
-  "km_unpaved": 0.5,
+  "km_unpaved": 0.4,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 1690.3,
+   "public": 1721.0,
    "confirmed": 0.4
   },
-  "stops": 431
+  "stops": 412
  },
  "coastal_paved_land": {
   "variant": "coastal_paved_land",
   "length_km": 1789.3,
-  "riding_time_h": 30.97,
-  "average_speed_kmh": 57.8,
+  "riding_time_h": 35.32,
+  "average_speed_kmh": 50.7,
   "shoreline_coverage": {
    "within_500m": 0.596,
    "within_1km": 0.747,
@@ -38,8 +38,8 @@
  "coastal_paved_ferry": {
   "variant": "coastal_paved_ferry",
   "length_km": 1789.3,
-  "riding_time_h": 30.97,
-  "average_speed_kmh": 57.8,
+  "riding_time_h": 35.32,
+  "average_speed_kmh": 50.7,
   "shoreline_coverage": {
    "within_500m": 0.596,
    "within_1km": 0.747,
@@ -57,8 +57,8 @@
  "coastal_gravel_land": {
   "variant": "coastal_gravel_land",
   "length_km": 1790.6,
-  "riding_time_h": 31.34,
-  "average_speed_kmh": 57.1,
+  "riding_time_h": 35.67,
+  "average_speed_kmh": 50.2,
   "shoreline_coverage": {
    "within_500m": 0.597,
    "within_1km": 0.75,
@@ -288,8 +288,8 @@
  "coastal_gravel_ferry": {
   "variant": "coastal_gravel_ferry",
   "length_km": 1790.6,
-  "riding_time_h": 31.34,
-  "average_speed_kmh": 57.1,
+  "riding_time_h": 35.67,
+  "average_speed_kmh": 50.2,
   "shoreline_coverage": {
    "within_500m": 0.597,
    "within_1km": 0.75,
@@ -307,8 +307,8 @@
  "exploration": {
   "variant": "exploration",
   "length_km": 1814.1,
-  "riding_time_h": 42.22,
-  "average_speed_kmh": 43.0,
+  "riding_time_h": 46.46,
+  "average_speed_kmh": 39.0,
   "shoreline_coverage": {
    "within_500m": 0.631,
    "within_1km": 0.786,
