@@ -67,7 +67,7 @@ jobs:
             f=/tmp/pbf/$(basename "$url")
             if [ ! -s "$f" ]; then
               bash .github/scripts/run_with_progress.sh progress/$REGION-prepare /tmp/download.log \
-                curl -fSL --retry 5 --connect-timeout 30 --max-time 2400 -o "$f" "$url"
+                bash .github/scripts/download.sh "$url" "$f"
             fi
             ls -lh "$f"
           done
