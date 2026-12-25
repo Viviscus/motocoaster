@@ -1,0 +1,67 @@
+== window 17: Sopot to Gdańsk
+  [   0.0 s] loaded 187358 ways
+  6 km² of estuaries and tidal water count as sea
+  [   0.9 s] shoreline
+  ferry Gdynia - Hel; Gdynia - Przekop Mierzei Wiślanej: not for motor vehicles
+  ferry Gdańsk (PL) - Nynäshamn (SE): not for motor vehicles
+  ferry Sopot - Hel: not for motor vehicles
+  ferry Gdańsk - Westerplatte: not for motor vehicles
+  ferry Gdańsk - Hel: not for motor vehicles
+  ferry Karlskrona (SE) - Gdynia (PL): motor vehicles, 12 boarding points
+  ferry Zwiedzanie Portu Gdynia: not for motor vehicles
+  ferry Gdańsk - Hel; Gdańsk - Sopot; Gdańsk - Westerplatte: not for motor vehicles
+  ferry Gdańsk - Hel; Gdańsk - Sopot: not for motor vehicles
+  ferry Gdańsk - Hel;Gdańsk - Sopot;Gdańsk - Westerplatte: not for motor vehicles
+  ferry Gdańsk - Hel; Gdańsk - Sopot; Gdańsk - Westerplatte: not for motor vehicles
+  ferry Gdańsk - Hel; Gdańsk - Sopot; Gdańsk - Westerplatte: not for motor vehicles
+  ferry Gdańsk - Hel; Gdańsk - Sopot; Gdańsk - Westerplatte: not for motor vehicles
+  ferry Gdańsk - Hel; Gdańsk - Sopot; Gdańsk - Westerplatte: not for motor vehicles
+  ferry Gdańsk - Hel; Gdańsk - Sopot; Gdańsk - Westerplatte: not for motor vehicles
+  ferry Gdańsk - Hel; Gdańsk - Sopot: not for motor vehicles
+  ferry Gdańsk - Hel; Gdańsk - Sopot: not for motor vehicles
+  ferry 718893519: not for motor vehicles
+  ferry 718893520: not for motor vehicles
+  ferry Gdańsk - Hel; Gdańsk - Sopot: not for motor vehicles
+  ferry Gdynia - Przekop Mierzei Wiślanej: not for motor vehicles
+  ferry Gdynia - Hel: not for motor vehicles
+  ferry Gdańsk - Sopot: not for motor vehicles
+  ferry Gdańsk (PL) - Karlshamn (SE): motor vehicles, 12 boarding points
+  [   9.3 s] graph 253351 nodes, 484915 edges
+  [  14.3 s] 129 possible stops
+  [  16.9 s] route standard
+standard                 13.5 km   0.3 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  25.3 s] route coastal_paved_land
+coastal_paved_land       22.6 km   0.5 h  coverage 500m 27%  1km 36%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  30.2 s] route coastal_paved_ferry
+coastal_paved_ferry      22.6 km   0.5 h  coverage 500m 27%  1km 36%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  36.1 s] route coastal_gravel_land
+coastal_gravel_land      22.6 km   0.5 h  coverage 500m 27%  1km 36%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  41.0 s] route coastal_gravel_ferry
+coastal_gravel_ferry     22.6 km   0.5 h  coverage 500m 27%  1km 36%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  42.6 s] route exploration
+exploration              22.6 km   0.5 h  coverage 500m 27%  1km 36%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 17
+	Command being timed: "python engine/build_region.py window regions/poland/config.json work/poland 17"
+	User time (seconds): 45.52
+	System time (seconds): 1.40
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:46.09
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1452808
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 660506
+	Voluntary context switches: 293
+	Involuntary context switches: 553
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 3296
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
