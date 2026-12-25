@@ -1,0 +1,333 @@
+{
+ "standard": {
+  "variant": "standard",
+  "length_km": 1062.8,
+  "riding_time_h": 15.75,
+  "average_speed_kmh": 67.5,
+  "shoreline_coverage": {
+   "within_500m": 0.091,
+   "within_1km": 0.141,
+   "shore_points": 26634
+  },
+  "km_unpaved": 0.3,
+  "ferry_crossings": 1,
+  "km_by_access_status": {
+   "public": 1062.7
+  },
+  "stops": 90
+ },
+ "coastal_paved_land": {
+  "variant": "coastal_paved_land",
+  "length_km": 1324.7,
+  "riding_time_h": 22.87,
+  "average_speed_kmh": 57.9,
+  "shoreline_coverage": {
+   "within_500m": 0.2,
+   "within_1km": 0.289,
+   "shore_points": 26634
+  },
+  "km_unpaved": 2.0,
+  "ferry_crossings": 2,
+  "km_by_access_status": {
+   "public": 1324.6
+  },
+  "stops": 102
+ },
+ "coastal_paved_ferry": {
+  "variant": "coastal_paved_ferry",
+  "length_km": 1050.2,
+  "riding_time_h": 22.79,
+  "average_speed_kmh": 46.1,
+  "shoreline_coverage": {
+   "within_500m": 0.08,
+   "within_1km": 0.131,
+   "shore_points": 26634
+  },
+  "km_unpaved": 2.0,
+  "ferry_crossings": 7,
+  "km_by_access_status": {
+   "public": 1050.1
+  },
+  "stops": 69
+ },
+ "coastal_gravel_land": {
+  "variant": "coastal_gravel_land",
+  "length_km": 1306.8,
+  "riding_time_h": 23.73,
+  "average_speed_kmh": 55.1,
+  "shoreline_coverage": {
+   "within_500m": 0.216,
+   "within_1km": 0.306,
+   "shore_points": 26634
+  },
+  "km_unpaved": 63.4,
+  "ferry_crossings": 2,
+  "km_by_access_status": {
+   "public": 1306.7
+  },
+  "stops": 100,
+  "inland_stretches": [
+   {
+    "km": 48.9,
+    "max_distance_m": 15878,
+    "roads": [
+     "Osen to Namsos",
+     "17",
+     "715",
+     "Forøyveien"
+    ]
+   },
+   {
+    "km": 44.2,
+    "max_distance_m": 21877,
+    "roads": [
+     "Orkanger to Trondheim",
+     "6606",
+     "6682",
+     "6690",
+     "706"
+    ]
+   },
+   {
+    "km": 38.9,
+    "max_distance_m": 11944,
+    "roads": [
+     "Åfjord to Roan",
+     "6312",
+     "6324",
+     "715",
+     "723"
+    ]
+   },
+   {
+    "km": 32.8,
+    "max_distance_m": 11856,
+    "roads": [
+     "Kristiansund to Orkanger",
+     "539",
+     "6198",
+     "64",
+     "680"
+    ]
+   },
+   {
+    "km": 30.8,
+    "max_distance_m": 10118,
+    "roads": [
+     "Brekstad to Åfjord",
+     "6392",
+     "710",
+     "715"
+    ]
+   },
+   {
+    "km": 29.8,
+    "max_distance_m": 11324,
+    "roads": [
+     "Kristiansund to Orkanger",
+     "6432",
+     "714",
+     "E 39",
+     "Fossflatvegen"
+    ]
+   },
+   {
+    "km": 26.0,
+    "max_distance_m": 28061,
+    "roads": [
+     "Sjøholt to Vestnes",
+     "5978",
+     "5981",
+     "Brastadstranda",
+     "E 39"
+    ]
+   },
+   {
+    "km": 25.4,
+    "max_distance_m": 8268,
+    "roads": [
+     "Trondheim to Brekstad",
+     "6362",
+     "6392",
+     "710",
+     "715"
+    ]
+   },
+   {
+    "km": 19.0,
+    "max_distance_m": 6539,
+    "roads": [
+     "Vestnes to Molde",
+     "660"
+    ]
+   },
+   {
+    "km": 13.0,
+    "max_distance_m": 5412,
+    "roads": [
+     "Kristiansund to Orkanger",
+     "680",
+     "E 39",
+     "Lenesveien"
+    ]
+   },
+   {
+    "km": 12.9,
+    "max_distance_m": 3522,
+    "roads": [
+     "Osen to Namsos",
+     "17"
+    ]
+   },
+   {
+    "km": 11.7,
+    "max_distance_m": 4867,
+    "roads": [
+     "Trondheim to Brekstad",
+     "6844",
+     "6846",
+     "753",
+     "Vuddudalen"
+    ]
+   },
+   {
+    "km": 10.5,
+    "max_distance_m": 4642,
+    "roads": [
+     "Trondheim to Brekstad",
+     "6818"
+    ]
+   },
+   {
+    "km": 10.5,
+    "max_distance_m": 3543,
+    "roads": [
+     "Roan to Osen",
+     "715"
+    ]
+   },
+   {
+    "km": 5.8,
+    "max_distance_m": 1870,
+    "roads": [
+     "Kristiansund to Orkanger",
+     "6179",
+     "6182",
+     "E 39"
+    ]
+   },
+   {
+    "km": 5.5,
+    "max_distance_m": 3242,
+    "roads": [
+     "Bud to Kristiansund",
+     "539",
+     "64",
+     "Hauggata",
+     "Knut Siems gate"
+    ]
+   },
+   {
+    "km": 3.8,
+    "max_distance_m": 1893,
+    "roads": [
+     "Trondheim to Brekstad",
+     "E 6"
+    ]
+   },
+   {
+    "km": 3.8,
+    "max_distance_m": 2803,
+    "roads": [
+     "Roan to Osen",
+     "715",
+     "Forøyveien"
+    ]
+   },
+   {
+    "km": 3.7,
+    "max_distance_m": 2511,
+    "roads": [
+     "Trondheim to Brekstad",
+     "6810",
+     "Rykkjasvegen"
+    ]
+   },
+   {
+    "km": 3.7,
+    "max_distance_m": 2065,
+    "roads": [
+     "Åfjord to Roan",
+     "6312"
+    ]
+   }
+  ]
+ },
+ "coastal_gravel_ferry": {
+  "variant": "coastal_gravel_ferry",
+  "length_km": 1037.2,
+  "riding_time_h": 23.02,
+  "average_speed_kmh": 45.1,
+  "shoreline_coverage": {
+   "within_500m": 0.079,
+   "within_1km": 0.126,
+   "shore_points": 26634
+  },
+  "km_unpaved": 24.5,
+  "ferry_crossings": 7,
+  "km_by_access_status": {
+   "public": 1037.1
+  },
+  "stops": 68
+ },
+ "exploration": {
+  "variant": "exploration",
+  "length_km": 1289.8,
+  "riding_time_h": 25.65,
+  "average_speed_kmh": 50.3,
+  "shoreline_coverage": {
+   "within_500m": 0.214,
+   "within_1km": 0.301,
+   "shore_points": 26634
+  },
+  "km_unpaved": 87.0,
+  "ferry_crossings": 2,
+  "km_by_access_status": {
+   "public": 1273.0,
+   "unverified": 16.6
+  }
+ },
+ "settings": {
+  "shore_sample_spacing_m": 100
+ },
+ "windows": {
+  "total": 12,
+  "computed": 12,
+  "failed": []
+ },
+ "benchmark": {
+  "id": "norway-mid",
+  "name": "Norway mid coast: Ålesund to Namsos",
+  "start": {
+   "name": "Ålesund",
+   "lat": 62.47,
+   "lon": 6.15,
+   "area": "Romsdal",
+   "margin_deg": 0.12
+  },
+  "end": {
+   "name": "Namsos",
+   "lat": 64.47,
+   "lon": 11.5,
+   "area": "Fosen",
+   "margin_deg": 0.15
+  },
+  "projected_crs": "EPSG:25832",
+  "bbox": {
+   "south": 62.07,
+   "north": 64.87,
+   "west": 5.550000000000001,
+   "east": 12.1
+  }
+ }
+}

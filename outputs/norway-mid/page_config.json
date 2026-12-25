@@ -1,0 +1,25 @@
+{
+ "id": "norway-mid",
+ "name": "Norway mid coast: Ålesund to Namsos",
+ "start": {
+  "name": "Ålesund",
+  "lat": 62.47,
+  "lon": 6.15,
+  "area": "Romsdal",
+  "margin_deg": 0.12
+ },
+ "end": {
+  "name": "Namsos",
+  "lat": 64.47,
+  "lon": 11.5,
+  "area": "Fosen",
+  "margin_deg": 0.15
+ },
+ "projected_crs": "EPSG:25832",
+ "bbox": {
+  "south": 62.07,
+  "north": 64.87,
+  "west": 5.550000000000001,
+  "east": 12.1
+ }
+}
