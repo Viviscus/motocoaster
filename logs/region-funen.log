@@ -1,0 +1,406 @@
+##### work/funen/00/out/log.txt
+== window 00: Nyborg to Kerteminde
+  [   0.0 s] loaded 31366 ways
+  16 km² of estuaries and tidal water count as sea
+  259 km² of water behind road bridges does not count as sea
+  [   2.4 s] shoreline
+  ferry Kiel (D) – Oslo (N): motor vehicles, 0 boarding points
+  ferry Kiel (D) – Göteborg (S): motor vehicles, 0 boarding points
+  [   5.0 s] graph 78230 nodes, 155689 edges
+  [   6.3 s] 57 possible stops
+  [   7.0 s] route standard
+standard                 19.8 km   0.3 h  coverage 500m 34%  1km 45%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   9.1 s] route coastal_paved_land
+coastal_paved_land       25.8 km   0.5 h  coverage 500m 71%  1km 97%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   9.7 s] route coastal_paved_ferry
+coastal_paved_ferry      25.8 km   0.5 h  coverage 500m 71%  1km 97%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  10.3 s] route coastal_gravel_land
+coastal_gravel_land      25.8 km   0.5 h  coverage 500m 71%  1km 97%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  10.9 s] route coastal_gravel_ferry
+coastal_gravel_ferry     25.8 km   0.5 h  coverage 500m 71%  1km 97%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  11.4 s] route exploration
+exploration              25.8 km   0.5 h  coverage 500m 71%  1km 97%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 00
+	Command being timed: "python engine/build_region.py window regions/funen/config.json work/funen 00"
+	User time (seconds): 13.08
+	System time (seconds): 0.36
+	Percent of CPU this job got: 107%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:12.56
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 451224
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 121506
+	Voluntary context switches: 100
+	Involuntary context switches: 191
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2112
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/funen/01/out/log.txt
+== window 01: Kerteminde to Bogense
+  [   0.0 s] loaded 88959 ways
+  99 km² of estuaries and tidal water count as sea
+  [   4.7 s] shoreline
+  ferry Hjarnøfærgen: motor vehicles, 17 boarding points
+  ferry Endelave Færgen: motor vehicles, 24 boarding points
+  ferry Kiel (D) – Oslo (N): motor vehicles, 0 boarding points
+  ferry Samsøfærgen: motor vehicles, 12 boarding points
+  ferry Kiel (D) – Göteborg (S): motor vehicles, 0 boarding points
+  ferry Cykelfærgen: not for motor vehicles
+  ferry Fredericia (DK) - Klaipėda (LT): not for motor vehicles
+  [  11.5 s] graph 208880 nodes, 413027 edges
+  [  15.5 s] 107 possible stops
+  [  16.1 s] waypoint Korsøre (0 m from the road)
+  [  16.6 s] waypoint Agernæs (0 m from the road)
+  [  18.7 s] route standard
+standard                113.3 km   2.2 h  coverage 500m 11%  1km 24%  unpaved 2.3 km  ferries 0  unverified 0.0 km
+  coastal_paved_land: rode the main road instead of town streets in 1 places
+  [  29.1 s] route coastal_paved_land
+coastal_paved_land      144.1 km   3.0 h  coverage 500m 18%  1km 34%  unpaved 2.3 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: rode the main road instead of town streets in 1 places
+  [  33.4 s] route coastal_paved_ferry
+coastal_paved_ferry     144.1 km   3.0 h  coverage 500m 18%  1km 34%  unpaved 2.3 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: rode the main road instead of town streets in 1 places
+  [  37.0 s] route coastal_gravel_land
+coastal_gravel_land     146.4 km   3.3 h  coverage 500m 21%  1km 40%  unpaved 14.4 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: rode the main road instead of town streets in 1 places
+  [  41.0 s] route coastal_gravel_ferry
+coastal_gravel_ferry    146.4 km   3.3 h  coverage 500m 21%  1km 40%  unpaved 14.4 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  43.7 s] route exploration
+exploration             147.5 km   4.7 h  coverage 500m 26%  1km 49%  unpaved 25.9 km  ferries 0  unverified 13.8 km
+ok: window 01
+	Command being timed: "python engine/build_region.py window regions/funen/config.json work/funen 01"
+	User time (seconds): 45.82
+	System time (seconds): 0.98
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:46.03
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1209944
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 590361
+	Voluntary context switches: 372
+	Involuntary context switches: 436
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 5200
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/funen/02/out/log.txt
+== window 02: Bogense to Middelfart
+  [   0.0 s] loaded 68170 ways
+  151 km² of estuaries and tidal water count as sea
+  250 km² of water behind road bridges does not count as sea
+  [   3.9 s] shoreline
+  ferry Endelave Færgen: motor vehicles, 12 boarding points
+  ferry Øksnerodde - Fænø: not for motor vehicles
+  ferry Fredericia (DK) - Klaipėda (LT): not for motor vehicles
+  [   9.3 s] graph 179964 nodes, 356504 edges
+  [  12.5 s] 76 possible stops
+  [  13.8 s] route standard
+standard                 33.4 km   0.5 h  coverage 500m 1%  1km 5%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  20.3 s] route coastal_paved_land
+coastal_paved_land       44.4 km   0.9 h  coverage 500m 33%  1km 75%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  21.8 s] route coastal_paved_ferry
+coastal_paved_ferry      44.4 km   0.9 h  coverage 500m 33%  1km 75%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  23.4 s] route coastal_gravel_land
+coastal_gravel_land      39.3 km   0.9 h  coverage 500m 35%  1km 75%  unpaved 0.8 km  ferries 0  unverified 0.0 km
+  [  25.3 s] route coastal_gravel_ferry
+coastal_gravel_ferry     39.3 km   0.9 h  coverage 500m 35%  1km 75%  unpaved 0.8 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  26.2 s] route exploration
+exploration              41.3 km   1.5 h  coverage 500m 47%  1km 88%  unpaved 7.7 km  ferries 0  unverified 5.4 km
+ok: window 02
+	Command being timed: "python engine/build_region.py window regions/funen/config.json work/funen 02"
+	User time (seconds): 28.39
+	System time (seconds): 0.45
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:28.01
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 907352
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 251609
+	Voluntary context switches: 118
+	Involuntary context switches: 360
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2640
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/funen/03/out/log.txt
+== window 03: Middelfart to Assens
+  [   0.0 s] loaded 72348 ways
+  168 km² of estuaries and tidal water count as sea
+  396 km² of water behind road bridges does not count as sea
+  [   8.9 s] shoreline
+  ferry Alslinjen: motor vehicles, 12 boarding points
+  ferry Barsøfærgen: motor vehicles, 24 boarding points
+  ferry Aarøfærgen: motor vehicles, 24 boarding points
+  ferry Assens - Baagø: motor vehicles, 20 boarding points
+  ferry Øksnerodde - Fænø: not for motor vehicles
+  ferry Fredericia (DK) - Klaipėda (LT): not for motor vehicles
+  ferry Haderslev Dambåd: not for motor vehicles
+  [  14.8 s] graph 184495 nodes, 366336 edges
+  [  18.1 s] 79 possible stops
+  [  18.7 s] waypoint Skansehage (304 m from the road)
+  [  20.5 s] route standard
+standard                 49.6 km   0.7 h  coverage 500m 0%  1km 1%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  32.4 s] route coastal_paved_land
+coastal_paved_land       50.7 km   1.0 h  coverage 500m 15%  1km 32%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  38.1 s] route coastal_paved_ferry
+coastal_paved_ferry      50.7 km   1.0 h  coverage 500m 15%  1km 32%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  45.6 s] route coastal_gravel_land
+coastal_gravel_land      50.8 km   1.1 h  coverage 500m 16%  1km 36%  unpaved 2.8 km  ferries 0  unverified 0.0 km
+  [  53.0 s] route coastal_gravel_ferry
+coastal_gravel_ferry     50.8 km   1.1 h  coverage 500m 16%  1km 36%  unpaved 2.8 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  54.4 s] route exploration
+exploration              52.4 km   1.6 h  coverage 500m 18%  1km 40%  unpaved 7.4 km  ferries 0  unverified 5.4 km
+ok: window 03
+	Command being timed: "python engine/build_region.py window regions/funen/config.json work/funen 03"
+	User time (seconds): 56.07
+	System time (seconds): 1.18
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:56.42
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 959844
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 553911
+	Voluntary context switches: 375
+	Involuntary context switches: 633
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 3096
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/funen/04/out/log.txt
+== window 04: Assens to Faaborg
+  [   0.0 s] loaded 77910 ways
+  102 km² of estuaries and tidal water count as sea
+  [   6.1 s] shoreline
+  ferry Alslinjen: motor vehicles, 24 boarding points
+  ferry Bjørnøfærgen: not for motor vehicles
+  ferry Svendborg - Ærøskøbing: motor vehicles, 1 boarding points
+  ferry Fåborg - Lyø: motor vehicles, 15 boarding points
+  ferry Aarøfærgen: motor vehicles, 24 boarding points
+  ferry Assens - Baagø: motor vehicles, 20 boarding points
+  ferry Svendborg - Skarø - Drejø: motor vehicles, 5 boarding points
+  ferry Lyø - Avernakø: motor vehicles, 15 boarding points
+  ferry Fåborg - Avernakø: motor vehicles, 24 boarding points
+  ferry Søby - Fynshav: motor vehicles, 24 boarding points
+  ferry Søby - Faaborg: motor vehicles, 24 boarding points
+  ferry Langballigau - Sønderborg: not for motor vehicles
+  [  11.8 s] graph 197590 nodes, 392622 edges
+  [  15.1 s] 92 possible stops
+  [  15.6 s] waypoint Lindehoved (0 m from the road)
+  [  17.0 s] route standard
+standard                 63.6 km   1.3 h  coverage 500m 20%  1km 34%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_land: smoothed 2 short detours off the road
+  [  22.3 s] route coastal_paved_land
+coastal_paved_land       72.0 km   1.5 h  coverage 500m 30%  1km 51%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: smoothed 2 short detours off the road
+  [  24.6 s] route coastal_paved_ferry
+coastal_paved_ferry      72.0 km   1.5 h  coverage 500m 30%  1km 51%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: smoothed 2 short detours off the road
+  [  27.3 s] route coastal_gravel_land
+coastal_gravel_land      74.6 km   1.6 h  coverage 500m 33%  1km 55%  unpaved 2.5 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: smoothed 2 short detours off the road
+  [  30.5 s] route coastal_gravel_ferry
+coastal_gravel_ferry     74.6 km   1.6 h  coverage 500m 33%  1km 55%  unpaved 2.5 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  31.7 s] route exploration
+exploration              73.4 km   2.1 h  coverage 500m 34%  1km 56%  unpaved 9.5 km  ferries 0  unverified 5.3 km
+ok: window 04
+	Command being timed: "python engine/build_region.py window regions/funen/config.json work/funen 04"
+	User time (seconds): 33.70
+	System time (seconds): 0.71
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:33.59
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1179716
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 336931
+	Voluntary context switches: 156
+	Involuntary context switches: 449
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 3600
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/funen/05/out/log.txt
+== window 05: Faaborg to Svendborg
+  [   0.0 s] loaded 45634 ways
+  24 km² of estuaries and tidal water count as sea
+  129 km² of water behind road bridges does not count as sea
+  [   6.6 s] shoreline
+  ferry Alslinjen: motor vehicles, 12 boarding points
+  ferry Bjørnøfærgen: not for motor vehicles
+  ferry Svendborg - Ærøskøbing: motor vehicles, 24 boarding points
+  ferry Fåborg - Lyø: motor vehicles, 15 boarding points
+  ferry Strynø - Rudkøbing: motor vehicles, 18 boarding points
+  ferry Svendborg - Skarø - Drejø: motor vehicles, 29 boarding points
+  ferry Birkholmposten: not for motor vehicles
+  ferry Lyø - Avernakø: motor vehicles, 15 boarding points
+  ferry Fåborg - Avernakø: motor vehicles, 24 boarding points
+  ferry Søby - Fynshav: motor vehicles, 12 boarding points
+  ferry Søby - Faaborg: motor vehicles, 24 boarding points
+  ferry Svendborg - Hjortø: motor vehicles, 24 boarding points
+  ferry Sundfarten Helge: not for motor vehicles
+  ferry Marstal - Rudkøbing: motor vehicles, 24 boarding points
+  [   9.9 s] graph 133091 nodes, 267175 edges
+  [  12.2 s] 80 possible stops
+  [  12.5 s] waypoint Lehnskov Huse (0 m from the road)
+  [  13.5 s] route standard
+standard                 32.0 km   0.6 h  coverage 500m 41%  1km 49%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  16.2 s] route coastal_paved_land
+coastal_paved_land       34.3 km   0.7 h  coverage 500m 63%  1km 90%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  17.1 s] route coastal_paved_ferry
+coastal_paved_ferry      34.3 km   0.7 h  coverage 500m 63%  1km 90%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  18.0 s] route coastal_gravel_land
+coastal_gravel_land      34.3 km   0.7 h  coverage 500m 63%  1km 90%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  18.9 s] route coastal_gravel_ferry
+coastal_gravel_ferry     34.3 km   0.7 h  coverage 500m 63%  1km 90%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  19.6 s] route exploration
+exploration              33.9 km   0.8 h  coverage 500m 63%  1km 93%  unpaved 0.4 km  ferries 0  unverified 0.4 km
+ok: window 05
+	Command being timed: "python engine/build_region.py window regions/funen/config.json work/funen 05"
+	User time (seconds): 21.31
+	System time (seconds): 0.51
+	Percent of CPU this job got: 104%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:20.95
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 927676
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 246803
+	Voluntary context switches: 118
+	Involuntary context switches: 251
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2704
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/funen/06/out/log.txt
+  [   4.8 s] shoreline
+  ferry Langelandslinjen: motor vehicles, 24 boarding points
+  ferry Svendborg - Ærøskøbing: motor vehicles, 24 boarding points
+  ferry Strynø - Rudkøbing: motor vehicles, 18 boarding points
+  ferry Svendborg - Skarø - Drejø: motor vehicles, 29 boarding points
+  ferry Birkholmposten: not for motor vehicles
+  ferry Svendborg - Hjortø: motor vehicles, 24 boarding points
+  ferry Sundfarten Helge: not for motor vehicles
+  ferry Kiel (D) – Oslo (N): motor vehicles, 0 boarding points
+  ferry Kiel (D) – Göteborg (S): motor vehicles, 0 boarding points
+  ferry Marstal - Rudkøbing: motor vehicles, 13 boarding points
+  [   8.1 s] graph 146371 nodes, 288650 edges
+  [  10.3 s] 88 possible stops
+  [  10.6 s] waypoint Vængemose (0 m from the road)
+  [  10.8 s] waypoint Easternmost point near Slipshavn (1274 m from the road)
+  [  12.3 s] route standard
+standard                 49.7 km   0.9 h  coverage 500m 20%  1km 27%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_land: rode the main road instead of town streets in 1 places
+  coastal_paved_land: smoothed 2 short detours off the road
+  [  22.0 s] route coastal_paved_land
+coastal_paved_land       59.9 km   1.2 h  coverage 500m 35%  1km 49%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: rode the main road instead of town streets in 1 places
+  coastal_paved_ferry: smoothed 2 short detours off the road
+  [  25.0 s] route coastal_paved_ferry
+coastal_paved_ferry      59.9 km   1.2 h  coverage 500m 35%  1km 49%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: rode the main road instead of town streets in 1 places
+  coastal_gravel_land: smoothed 2 short detours off the road
+  [  34.1 s] route coastal_gravel_land
+coastal_gravel_land      61.0 km   1.3 h  coverage 500m 39%  1km 52%  unpaved 1.8 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: rode the main road instead of town streets in 1 places
+  coastal_gravel_ferry: smoothed 2 short detours off the road
+  [  43.1 s] route coastal_gravel_ferry
+coastal_gravel_ferry     61.0 km   1.3 h  coverage 500m 39%  1km 52%  unpaved 1.8 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  43.9 s] route exploration
+exploration              59.2 km   2.1 h  coverage 500m 52%  1km 66%  unpaved 11.0 km  ferries 0  unverified 7.9 km
+ok: window 06
+	Command being timed: "python engine/build_region.py window regions/funen/config.json work/funen 06"
+	User time (seconds): 45.72
+	System time (seconds): 0.46
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:45.35
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 990816
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 268344
+	Voluntary context switches: 141
+	Involuntary context switches: 532
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 3576
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+window 02: removed 0.8 km out and back at Bogense
+window 02: removed 0.8 km out and back at Bogense
+window 02: removed 0.8 km out and back at Bogense
+window 02: removed 0.8 km out and back at Bogense
+window 02: removed 0.8 km out and back at Bogense
+window 06: removed 0.3 km out and back at Svendborg
+window 06: removed 0.3 km out and back at Svendborg
+window 06: removed 0.3 km out and back at Svendborg
+window 06: removed 0.3 km out and back at Svendborg
+window 06: removed 0.3 km out and back at Svendborg
+standard                 361.4 km    6.6 h  1km 24%  ferries 0  stops 69
+coastal_paved_land       431.2 km    9.0 h  1km 49%  ferries 0  stops 74
+coastal_paved_ferry      431.2 km    9.0 h  1km 49%  ferries 0  stops 74  (same)
+coastal_gravel_land      432.2 km    9.4 h  1km 52%  ferries 0  stops 72
+coastal_gravel_ferry     432.2 km    9.4 h  1km 52%  ferries 0  stops 72  (same)
+exploration              433.5 km   13.2 h  1km 59%  ferries 0  stops -
+windows failed: []
+wrote outputs/funen/map.html (1260 KB)
+wrote site/data/funen.json (232 KB)

@@ -1,0 +1,330 @@
+{
+ "standard": {
+  "variant": "standard",
+  "length_km": 361.4,
+  "riding_time_h": 6.6,
+  "average_speed_kmh": 54.8,
+  "shoreline_coverage": {
+   "within_500m": 0.148,
+   "within_1km": 0.244,
+   "shore_points": 4542
+  },
+  "km_unpaved": 2.3,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 361.5
+  },
+  "stops": 69
+ },
+ "coastal_paved_land": {
+  "variant": "coastal_paved_land",
+  "length_km": 431.2,
+  "riding_time_h": 8.96,
+  "average_speed_kmh": 48.1,
+  "shoreline_coverage": {
+   "within_500m": 0.282,
+   "within_1km": 0.486,
+   "shore_points": 4542
+  },
+  "km_unpaved": 2.3,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 431.1
+  },
+  "stops": 74
+ },
+ "coastal_paved_ferry": {
+  "variant": "coastal_paved_ferry",
+  "length_km": 431.2,
+  "riding_time_h": 8.96,
+  "average_speed_kmh": 48.1,
+  "shoreline_coverage": {
+   "within_500m": 0.282,
+   "within_1km": 0.486,
+   "shore_points": 4542
+  },
+  "km_unpaved": 2.3,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 431.1
+  },
+  "same_as": "coastal_paved_land",
+  "stops": 74
+ },
+ "coastal_gravel_land": {
+  "variant": "coastal_gravel_land",
+  "length_km": 432.2,
+  "riding_time_h": 9.44,
+  "average_speed_kmh": 45.8,
+  "shoreline_coverage": {
+   "within_500m": 0.308,
+   "within_1km": 0.522,
+   "shore_points": 4542
+  },
+  "km_unpaved": 22.3,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 432.2
+  },
+  "stops": 72,
+  "inland_stretches": [
+   {
+    "km": 18.6,
+    "max_distance_m": 4088,
+    "roads": [
+     "Kerteminde to Bogense",
+     "162",
+     "165",
+     "Anderupvej",
+     "Bispeengen"
+    ]
+   },
+   {
+    "km": 14.7,
+    "max_distance_m": 4023,
+    "roads": [
+     "Kerteminde to Bogense",
+     "Bakkevej",
+     "Bårdesøvej",
+     "Hasmarkmosen",
+     "Jørgensøvej"
+    ]
+   },
+   {
+    "km": 10.4,
+    "max_distance_m": 2389,
+    "roads": [
+     "Middelfart to Assens",
+     "Baunevej",
+     "Emtekær Gade",
+     "Hellegårdsvej",
+     "Nyhusevej"
+    ]
+   },
+   {
+    "km": 9.6,
+    "max_distance_m": 1807,
+    "roads": [
+     "Kerteminde to Bogense",
+     "165",
+     "Dræbyvej",
+     "Fynshovedvej",
+     "Garbæksvej"
+    ]
+   },
+   {
+    "km": 9.4,
+    "max_distance_m": 3552,
+    "roads": [
+     "Svendborg to Nyborg",
+     "Hesselagergårdsvej",
+     "Klintholmvej",
+     "Møllebakken",
+     "Purreskovvej"
+    ]
+   },
+   {
+    "km": 9.3,
+    "max_distance_m": 2119,
+    "roads": [
+     "Assens to Faaborg",
+     "329",
+     "Løgismose Skov",
+     "Nellemosevej",
+     "Strandbyvej"
+    ]
+   },
+   {
+    "km": 6.1,
+    "max_distance_m": 1951,
+    "roads": [
+     "Kerteminde to Bogense",
+     "315",
+     "Bøgebjergvej",
+     "Enghavevej",
+     "Kirkebakken"
+    ]
+   },
+   {
+    "km": 5.7,
+    "max_distance_m": 2698,
+    "roads": [
+     "Svendborg to Nyborg",
+     "Boholtvej",
+     "Brandgaden",
+     "Bøsørevej",
+     "Kajbjergvej"
+    ]
+   },
+   {
+    "km": 5.3,
+    "max_distance_m": 1897,
+    "roads": [
+     "Middelfart to Assens",
+     "Assensvej",
+     "Gamborgvej",
+     "Lykkegårdvej",
+     "Svenstrupvej"
+    ]
+   },
+   {
+    "km": 5.3,
+    "max_distance_m": 2425,
+    "roads": [
+     "Svendborg to Nyborg",
+     "163",
+     "Hagenborgvej",
+     "Langæblevej"
+    ]
+   },
+   {
+    "km": 4.6,
+    "max_distance_m": 2010,
+    "roads": [
+     "Kerteminde to Bogense",
+     "315",
+     "Bystævnevej",
+     "Langøvej"
+    ]
+   },
+   {
+    "km": 4.1,
+    "max_distance_m": 2148,
+    "roads": [
+     "Kerteminde to Bogense",
+     "162",
+     "Jersorevej"
+    ]
+   },
+   {
+    "km": 4.0,
+    "max_distance_m": 2392,
+    "roads": [
+     "Assens to Faaborg",
+     "8",
+     "Bjerne Langgyde",
+     "Hornegyden",
+     "Kirkevej"
+    ]
+   },
+   {
+    "km": 3.9,
+    "max_distance_m": 1708,
+    "roads": [
+     "Kerteminde to Bogense",
+     "Flyvesandsvej",
+     "Tørresøvej"
+    ]
+   },
+   {
+    "km": 3.2,
+    "max_distance_m": 1976,
+    "roads": [
+     "Bogense to Middelfart",
+     "Brovej",
+     "Møllemarksvej",
+     "Skovmøllevej",
+     "Strandgårdsvej"
+    ]
+   },
+   {
+    "km": 3.1,
+    "max_distance_m": 1607,
+    "roads": [
+     "Kerteminde to Bogense",
+     "Bundgårdsballe",
+     "Kissemae",
+     "Klintevej",
+     "Rugbjerg"
+    ]
+   },
+   {
+    "km": 3.0,
+    "max_distance_m": 1862,
+    "roads": [
+     "Assens to Faaborg",
+     "Brydegaardsvej",
+     "Mullerødvej",
+     "Nymarksvej"
+    ]
+   },
+   {
+    "km": 3.0,
+    "max_distance_m": 1775,
+    "roads": [
+     "Faaborg to Svendborg",
+     "Langemarken",
+     "Lindekildevej",
+     "Skerningegårdsvej",
+     "Skovgyden"
+    ]
+   }
+  ]
+ },
+ "coastal_gravel_ferry": {
+  "variant": "coastal_gravel_ferry",
+  "length_km": 432.2,
+  "riding_time_h": 9.44,
+  "average_speed_kmh": 45.8,
+  "shoreline_coverage": {
+   "within_500m": 0.308,
+   "within_1km": 0.522,
+   "shore_points": 4542
+  },
+  "km_unpaved": 22.3,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 432.2
+  },
+  "same_as": "coastal_gravel_land",
+  "stops": 72
+ },
+ "exploration": {
+  "variant": "exploration",
+  "length_km": 433.5,
+  "riding_time_h": 13.2,
+  "average_speed_kmh": 32.8,
+  "shoreline_coverage": {
+   "within_500m": 0.353,
+   "within_1km": 0.59,
+   "shore_points": 4542
+  },
+  "km_unpaved": 61.9,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 395.3,
+   "unverified": 38.2
+  }
+ },
+ "settings": {
+  "shore_sample_spacing_m": 100
+ },
+ "windows": {
+  "total": 7,
+  "computed": 7,
+  "failed": []
+ },
+ "benchmark": {
+  "id": "funen",
+  "name": "Funen: round trip from Nyborg",
+  "start": {
+   "name": "Nyborg",
+   "lat": 55.31,
+   "lon": 10.79,
+   "area": "North Funen"
+  },
+  "end": {
+   "name": "Nyborg",
+   "lat": 55.31,
+   "lon": 10.79,
+   "area": "South Funen"
+  },
+  "projected_crs": "EPSG:25832",
+  "bbox": {
+   "south": 54.660000000000004,
+   "north": 55.964999999999996,
+   "west": 9.13,
+   "east": 11.389999999999999
+  }
+ }
+}

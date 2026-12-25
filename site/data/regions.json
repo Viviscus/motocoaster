@@ -171,6 +171,15 @@
   "island": true
  },
  {
+  "id": "funen",
+  "name": "Funen",
+  "file": "funen.json",
+  "km": 431,
+  "stops": 73,
+  "updated": "2026-12-25",
+  "island": true
+ },
+ {
   "id": "ibiza",
   "name": "Ibiza",
   "file": "ibiza.json",

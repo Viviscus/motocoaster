@@ -1,0 +1,23 @@
+{
+ "id": "funen",
+ "name": "Funen: round trip from Nyborg",
+ "start": {
+  "name": "Nyborg",
+  "lat": 55.31,
+  "lon": 10.79,
+  "area": "North Funen"
+ },
+ "end": {
+  "name": "Nyborg",
+  "lat": 55.31,
+  "lon": 10.79,
+  "area": "South Funen"
+ },
+ "projected_crs": "EPSG:25832",
+ "bbox": {
+  "south": 54.660000000000004,
+  "north": 55.964999999999996,
+  "west": 9.13,
+  "east": 11.389999999999999
+ }
+}
