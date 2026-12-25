@@ -1,0 +1,362 @@
+{
+ "standard": {
+  "variant": "standard",
+  "length_km": 2688.1,
+  "riding_time_h": 34.59,
+  "average_speed_kmh": 77.7,
+  "shoreline_coverage": {
+   "within_500m": 0.021,
+   "within_1km": 0.046,
+   "shore_points": 61973
+  },
+  "km_unpaved": 2.3,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 2688.4
+  },
+  "stops": 339
+ },
+ "coastal_paved_land": {
+  "variant": "coastal_paved_land",
+  "length_km": 3337.8,
+  "riding_time_h": 62.81,
+  "average_speed_kmh": 53.1,
+  "shoreline_coverage": {
+   "within_500m": 0.071,
+   "within_1km": 0.151,
+   "shore_points": 61973
+  },
+  "km_unpaved": 0.9,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 3337.7
+  },
+  "stops": 447
+ },
+ "coastal_paved_ferry": {
+  "variant": "coastal_paved_ferry",
+  "length_km": 3380.0,
+  "riding_time_h": 65.26,
+  "average_speed_kmh": 51.8,
+  "shoreline_coverage": {
+   "within_500m": 0.071,
+   "within_1km": 0.15,
+   "shore_points": 61973
+  },
+  "km_unpaved": 0.9,
+  "ferry_crossings": 3,
+  "km_by_access_status": {
+   "public": 3380.0
+  },
+  "stops": 446
+ },
+ "coastal_gravel_land": {
+  "variant": "coastal_gravel_land",
+  "length_km": 3534.4,
+  "riding_time_h": 75.05,
+  "average_speed_kmh": 47.1,
+  "shoreline_coverage": {
+   "within_500m": 0.083,
+   "within_1km": 0.179,
+   "shore_points": 61973
+  },
+  "km_unpaved": 337.5,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 3532.5,
+   "confirmed": 1.9
+  },
+  "stops": 448,
+  "inland_stretches": [
+   {
+    "km": 93.2,
+    "max_distance_m": 74040,
+    "roads": [
+     "Sundsvall to Hudiksvall",
+     "E 14;86",
+     "E 4",
+     "Fridhemsgatan",
+     "Gammelvägen"
+    ]
+   },
+   {
+    "km": 77.0,
+    "max_distance_m": 10344,
+    "roads": [
+     "Västervik to Oskarshamn",
+     "Brevikvägen",
+     "E 22",
+     "E 22.08",
+     "Fiskaregatan"
+    ]
+   },
+   {
+    "km": 57.9,
+    "max_distance_m": 5906,
+    "roads": [
+     "Hudiksvall to Söderhamn",
+     "Baggargatan",
+     "Hantverksvägen",
+     "Idenors-Vivägen",
+     "Kungsgatan"
+    ]
+   },
+   {
+    "km": 55.9,
+    "max_distance_m": 13205,
+    "roads": [
+     "Nynäshamn to Trosa",
+     "225",
+     "225;226",
+     "AB 502",
+     "AB 525"
+    ]
+   },
+   {
+    "km": 47.8,
+    "max_distance_m": 8226,
+    "roads": [
+     "Uddevalla to Fjällbacka",
+     "162",
+     "163",
+     "171",
+     "Melkroksvägen"
+    ]
+   },
+   {
+    "km": 45.1,
+    "max_distance_m": 31281,
+    "roads": [
+     "Valdemarsvik to Västervik",
+     "213",
+     "E 737",
+     "E 797",
+     "E 806"
+    ]
+   },
+   {
+    "km": 45.0,
+    "max_distance_m": 10335,
+    "roads": [
+     "Öregrund to Hallstavik",
+     "292",
+     "76.01",
+     "AB 1111",
+     "AB 1116"
+    ]
+   },
+   {
+    "km": 43.7,
+    "max_distance_m": 26813,
+    "roads": [
+     "Hallstavik to Norrtälje",
+     "283",
+     "AB 1145",
+     "AB 1146",
+     "AB 1150"
+    ]
+   },
+   {
+    "km": 41.1,
+    "max_distance_m": 44548,
+    "roads": [
+     "Söderköping to Valdemarsvik",
+     "212",
+     "738",
+     "E 22",
+     "E 22;210"
+    ]
+   },
+   {
+    "km": 39.9,
+    "max_distance_m": 10282,
+    "roads": [
+     "Strömstad to Halden",
+     "118",
+     "204",
+     "220",
+     "Bakbanken"
+    ]
+   },
+   {
+    "km": 37.3,
+    "max_distance_m": 26090,
+    "roads": [
+     "Stockholm to Nynäshamn",
+     "227",
+     "260",
+     "AB 560",
+     "AB 561"
+    ]
+   },
+   {
+    "km": 35.0,
+    "max_distance_m": 21792,
+    "roads": [
+     "Skellefteå to Lövånger",
+     "AC 750",
+     "AC 760",
+     "AC 761",
+     "E 4"
+    ]
+   },
+   {
+    "km": 34.5,
+    "max_distance_m": 5542,
+    "roads": [
+     "Grebbestad to Strömstad",
+     "163",
+     "164;176",
+     "O 1008",
+     "O 1012"
+    ]
+   },
+   {
+    "km": 32.8,
+    "max_distance_m": 6142,
+    "roads": [
+     "Töre to Luleå",
+     "BD 593",
+     "BD 596",
+     "BD 600",
+     "Bodviksvägen"
+    ]
+   },
+   {
+    "km": 31.5,
+    "max_distance_m": 16144,
+    "roads": [
+     "Söderhamn to Gävle",
+     "Dammsjöstigen",
+     "Hillevallsvägen",
+     "Hillevägen",
+     "Hällrövägen"
+    ]
+   },
+   {
+    "km": 30.9,
+    "max_distance_m": 11750,
+    "roads": [
+     "Docksta to Härnösand",
+     "E 4",
+     "Nordingråvägen",
+     "Y 825",
+     "Y 834"
+    ]
+   },
+   {
+    "km": 27.7,
+    "max_distance_m": 21513,
+    "roads": [
+     "Ängelholm to Båstad",
+     "105",
+     "Axelstorpsvägen",
+     "Böskestorpsvägen",
+     "Hålevägen"
+    ]
+   },
+   {
+    "km": 26.3,
+    "max_distance_m": 7347,
+    "roads": [
+     "Skutskär to Öregrund",
+     "76",
+     "C 772",
+     "C 781",
+     "Holmsångersvägen"
+    ]
+   },
+   {
+    "km": 25.6,
+    "max_distance_m": 5693,
+    "roads": [
+     "Ronneby to Karlshamn",
+     "Gundlatorpsvägen",
+     "K 620",
+     "K 630",
+     "K 638"
+    ]
+   },
+   {
+    "km": 24.9,
+    "max_distance_m": 11531,
+    "roads": [
+     "Umeå to Hörnefors",
+     "AC 522",
+     "AC 530",
+     "Alfred Fiskares väg",
+     "Alviksvägen"
+    ]
+   }
+  ]
+ },
+ "coastal_gravel_ferry": {
+  "variant": "coastal_gravel_ferry",
+  "length_km": 3577.1,
+  "riding_time_h": 77.69,
+  "average_speed_kmh": 46.0,
+  "shoreline_coverage": {
+   "within_500m": 0.083,
+   "within_1km": 0.178,
+   "shore_points": 61973
+  },
+  "km_unpaved": 346.9,
+  "ferry_crossings": 3,
+  "km_by_access_status": {
+   "public": 3575.3,
+   "confirmed": 1.9
+  },
+  "stops": 447
+ },
+ "exploration": {
+  "variant": "exploration",
+  "length_km": 3737.0,
+  "riding_time_h": 104.71,
+  "average_speed_kmh": 35.7,
+  "shoreline_coverage": {
+   "within_500m": 0.096,
+   "within_1km": 0.199,
+   "shore_points": 61973
+  },
+  "km_unpaved": 632.4,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 3483.6,
+   "unverified": 245.6,
+   "confirmed": 7.7
+  }
+ },
+ "settings": {
+  "shore_sample_spacing_m": 100
+ },
+ "windows": {
+  "total": 60,
+  "computed": 60,
+  "failed": []
+ },
+ "benchmark": {
+  "id": "sweden",
+  "name": "Sweden: Tornio to Halden",
+  "start": {
+   "name": "Tornio",
+   "lat": 65.85,
+   "lon": 24.15,
+   "area": "Bothnian Bay",
+   "margin_deg": 0.2
+  },
+  "end": {
+   "name": "Halden",
+   "lat": 59.12,
+   "lon": 11.39,
+   "area": "Bohuslän",
+   "margin_deg": 0.2
+  },
+  "projected_crs": "EPSG:3006",
+  "bbox": {
+   "south": 54.975,
+   "north": 66.31,
+   "west": 10.57,
+   "east": 24.75
+  }
+ }
+}

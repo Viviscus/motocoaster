@@ -1,0 +1,25 @@
+{
+ "id": "sweden",
+ "name": "Sweden: Tornio to Halden",
+ "start": {
+  "name": "Tornio",
+  "lat": 65.85,
+  "lon": 24.15,
+  "area": "Bothnian Bay",
+  "margin_deg": 0.2
+ },
+ "end": {
+  "name": "Halden",
+  "lat": 59.12,
+  "lon": 11.39,
+  "area": "Bohuslän",
+  "margin_deg": 0.2
+ },
+ "projected_crs": "EPSG:3006",
+ "bbox": {
+  "south": 54.975,
+  "north": 66.31,
+  "west": 10.57,
+  "east": 24.75
+ }
+}

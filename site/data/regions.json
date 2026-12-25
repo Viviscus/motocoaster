@@ -189,6 +189,15 @@
   "island": false
  },
  {
+  "id": "sweden",
+  "name": "Sweden",
+  "file": "sweden.json",
+  "km": 3507,
+  "stops": 448,
+  "updated": "2026-12-25",
+  "island": false
+ },
+ {
   "id": "corsica",
   "name": "Corsica",
   "file": "corsica.json",
