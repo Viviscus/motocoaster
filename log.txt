@@ -1,0 +1,54 @@
+== window 12: Bremerhaven to Dorum
+  [   0.0 s] loaded 45875 ways
+  338 km² of estuaries and tidal water count as sea
+  [   0.4 s] shoreline
+  ferry Cuxhaven-Neuwerk: not for motor vehicles
+  ferry Schnellfähre Brake-Sandstedt: motor vehicles, 15 boarding points
+  ferry Cuxhaven-Helgoland: not for motor vehicles
+  ferry Weserfähre Bremerhaven–Nordenham: motor vehicles, 24 boarding points
+  ferry 312631040: not for motor vehicles
+  ferry Brake - Nordenham: not for motor vehicles
+  ferry Nordenham - Bremerhaven: not for motor vehicles
+  ferry helgoline: not for motor vehicles
+  ferry Columbushopper: motor vehicles, 24 boarding points
+  ferry helgoline: not for motor vehicles
+  ferry Weserfähre Bremerhaven - Blexen: not for motor vehicles
+  [   3.0 s] graph 96062 nodes, 191611 edges
+  [   4.6 s] 60 possible stops
+  [   5.1 s] route standard
+standard                 25.9 km   0.3 h  coverage 500m 0%  1km 2%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   7.8 s] route coastal_paved_land
+coastal_paved_land       31.8 km   0.7 h  coverage 500m 46%  1km 85%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   8.3 s] route coastal_paved_ferry
+coastal_paved_ferry      31.8 km   0.7 h  coverage 500m 46%  1km 85%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [   8.9 s] route coastal_gravel_land
+coastal_gravel_land      31.8 km   0.7 h  coverage 500m 46%  1km 85%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   9.5 s] route coastal_gravel_ferry
+coastal_gravel_ferry     31.8 km   0.7 h  coverage 500m 46%  1km 85%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  10.0 s] route exploration
+exploration              31.8 km   0.7 h  coverage 500m 46%  1km 85%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 12
+	Command being timed: "python engine/build_region.py window regions/germany-north-sea/config.json work/germany-north-sea 12"
+	User time (seconds): 11.70
+	System time (seconds): 0.27
+	Percent of CPU this job got: 106%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:11.20
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 532224
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 143893
+	Voluntary context switches: 97
+	Involuntary context switches: 289
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2696
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
