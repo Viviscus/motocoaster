@@ -1,0 +1,48 @@
+== window 82: Cherbourg to Barfleur
+  [   0.0 s] loaded 29498 ways
+  41 km² of estuaries and tidal water count as sea
+  [   0.6 s] shoreline
+  ferry Portsmouth (UK) - Cherbourg-en-Cotentin (F): motor vehicles, 12 boarding points
+  ferry Rosslare (IRL) - Cherbourg-en-Cotentin (F): motor vehicles, 12 boarding points
+  ferry 54410907: not for motor vehicles
+  ferry Dublin (IRL) - Cherbourg-en-Cotentin (F): motor vehicles, 12 boarding points
+  ferry Cherbourg-en-Cotentin (F) - Alderney (GBG): not for motor vehicles
+  [   4.5 s] graph 136229 nodes, 267909 edges
+  [   7.5 s] 138 possible stops
+  [   8.6 s] route standard
+standard                 29.7 km   0.5 h  coverage 500m 1%  1km 4%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  12.7 s] route coastal_paved_land
+coastal_paved_land       36.6 km   0.7 h  coverage 500m 43%  1km 69%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  13.9 s] route coastal_paved_ferry
+coastal_paved_ferry      36.6 km   0.7 h  coverage 500m 43%  1km 69%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  15.1 s] route coastal_gravel_land
+coastal_gravel_land      38.8 km   0.8 h  coverage 500m 48%  1km 76%  unpaved 0.4 km  ferries 0  unverified 0.0 km
+  [  16.4 s] route coastal_gravel_ferry
+coastal_gravel_ferry     38.8 km   0.8 h  coverage 500m 48%  1km 76%  unpaved 0.4 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  17.3 s] route exploration
+exploration              42.9 km   1.6 h  coverage 500m 66%  1km 96%  unpaved 8.1 km  ferries 0  unverified 8.4 km
+ok: window 82
+	Command being timed: "python engine/build_region.py window regions/france-atlantic/config.json work/france-atlantic 82"
+	User time (seconds): 19.14
+	System time (seconds): 0.38
+	Percent of CPU this job got: 104%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:18.68
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 731832
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 207319
+	Voluntary context switches: 136
+	Involuntary context switches: 358
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 3128
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
