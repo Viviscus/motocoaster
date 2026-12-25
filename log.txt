@@ -1,0 +1,78 @@
+== window 00: Strömstad to Halden
+  [   0.0 s] loaded 50999 ways
+  14 km² of estuaries and tidal water count as sea
+  [ 108.5 s] shoreline
+  ferry Strömstad - Sandefjord: motor vehicles, 12 boarding points
+  ferry 39674501: not for motor vehicles
+  ferry Färja 899 Strömstad - Kosteröarna: not for motor vehicles
+  ferry 111481589: not for motor vehicles
+  ferry Färja 899 Strömstad - Kosteröarna: not for motor vehicles
+  ferry Linfärjan Kosterlänken: not for motor vehicles
+  ferry Färja 899 Strömstad - Kosteröarna: not for motor vehicles
+  ferry Färja 899 Strömstad - Kosteröarna: not for motor vehicles
+  ferry Färja 899 Strömstad - Kosteröarna: not for motor vehicles
+  ferry Färja 899 Strömstad - Kosteröarna: not for motor vehicles
+  ferry 173777063: not for motor vehicles
+  ferry Färja 899 Strömstad - Kosteröarna: not for motor vehicles
+  ferry 176633013: not for motor vehicles
+  ferry 176633014: not for motor vehicles
+  ferry 176633019: not for motor vehicles
+  ferry 176633020: not for motor vehicles
+  ferry Sellebakk - Lisleby: not for motor vehicles
+  ferry Kosterbåtarna Strömstad-Koster: not for motor vehicles
+  ferry Färja 899 Strömstad - Kosteröarna: not for motor vehicles
+  ferry Färja 899 Strömstad - Kosteröarna: not for motor vehicles
+  ferry Färja 899 Strömstad - Kosteröarna: not for motor vehicles
+  ferry Färja 899 Strömstad - Kosteröarna: not for motor vehicles
+  ferry Färja 899 Strömstad - Kosteröarna: not for motor vehicles
+  ferry Färja 899 Strömstad - Kosteröarna: not for motor vehicles
+  ferry Färja 899 Strömstad - Kosteröarna: not for motor vehicles
+  ferry Färja 899 Strömstad - Kosteröarna: not for motor vehicles
+  ferry Färja 899 Strömstad - Kosteröarna: not for motor vehicles
+  ferry Färja 899 Norra Hamnen - Långegärde: not for motor vehicles
+  ferry Färja 899 Strömstad - Kosteröarna: not for motor vehicles
+  ferry 864976692: not for motor vehicles
+  ferry 864977589: not for motor vehicles
+  [ 115.8 s] graph 150092 nodes, 291843 edges
+  [ 118.4 s] 25 possible stops
+  [ 119.5 s] route standard
+standard                 32.0 km   0.4 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_land: smoothed 1 short detours off the road
+  [ 138.8 s] route coastal_paved_land
+coastal_paved_land       40.0 km   0.8 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: smoothed 1 short detours off the road
+  [ 153.9 s] route coastal_paved_ferry
+coastal_paved_ferry      40.0 km   0.8 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: smoothed 1 short detours off the road
+  [ 173.5 s] route coastal_gravel_land
+coastal_gravel_land      40.0 km   0.8 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: smoothed 1 short detours off the road
+  [ 192.8 s] route coastal_gravel_ferry
+coastal_gravel_ferry     40.0 km   0.8 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [ 194.0 s] route exploration
+exploration              40.3 km   0.8 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 00
+	Command being timed: "python engine/build_region.py window regions/norway-south/config.json work/norway-south 00"
+	User time (seconds): 195.64
+	System time (seconds): 2.02
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 3:17.14
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 3246332
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 979733
+	Voluntary context switches: 367
+	Involuntary context switches: 1499
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 3808
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
