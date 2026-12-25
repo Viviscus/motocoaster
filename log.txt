@@ -1,0 +1,64 @@
+== window 34: Le Lavandou to Cavalaire-sur-Mer
+  [   0.0 s] loaded 33037 ways
+  3 km² of estuaries and tidal water count as sea
+  [   2.5 s] shoreline
+  ferry Le Lavandou - Île de Port-Cros: not for motor vehicles
+  ferry 55130422: not for motor vehicles
+  ferry 70972797: not for motor vehicles
+  ferry 117384707: not for motor vehicles
+  ferry 117384708: not for motor vehicles
+  ferry 117384710: not for motor vehicles
+  ferry 117384713: not for motor vehicles
+  ferry Marseille - Bastia: motor vehicles, 0 boarding points
+  ferry Toulon - Bastia: motor vehicles, 0 boarding points
+  ferry Ajaccio - Toulon: motor vehicles, 0 boarding points
+  ferry Île de Port-Cros - Île du Levant (TLVTVM): not for motor vehicles
+  ferry Le Lavandou - Île du Levant: not for motor vehicles
+  ferry Sanary - Porquerolles: not for motor vehicles
+  ferry Port Hyeres - Port Cros (TLV): not for motor vehicles
+  ferry Seascope: not for motor vehicles
+  ferry 625335160: not for motor vehicles
+  ferry 625335162: not for motor vehicles
+  ferry Port de la Favière - Port-Cros: not for motor vehicles
+  ferry La Londe - Porquerolles: not for motor vehicles
+  ferry Toulon - Porquerolles: not for motor vehicles
+  ferry hyeres-porquerolles: not for motor vehicles
+  [   8.2 s] graph 223780 nodes, 440206 edges
+  [  10.7 s] 42 possible stops
+  [  11.6 s] route standard
+standard                 19.3 km   0.4 h  coverage 500m 73%  1km 98%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  16.5 s] route coastal_paved_land
+coastal_paved_land       19.3 km   0.4 h  coverage 500m 73%  1km 99%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  17.6 s] route coastal_paved_ferry
+coastal_paved_ferry      19.3 km   0.4 h  coverage 500m 73%  1km 99%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  18.7 s] route coastal_gravel_land
+coastal_gravel_land      19.3 km   0.4 h  coverage 500m 73%  1km 99%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  19.8 s] route coastal_gravel_ferry
+coastal_gravel_ferry     19.3 km   0.4 h  coverage 500m 73%  1km 99%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  20.5 s] route exploration
+exploration              19.3 km   0.4 h  coverage 500m 73%  1km 99%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 34
+	Command being timed: "python engine/build_region.py window regions/france-med/config.json work/france-med 34"
+	User time (seconds): 22.56
+	System time (seconds): 0.47
+	Percent of CPU this job got: 103%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:22.33
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 994208
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 264650
+	Voluntary context switches: 103
+	Involuntary context switches: 483
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2560
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
