@@ -1,0 +1,60 @@
+== window 65: Grado to Monfalcone
+  [   0.0 s] loaded 63113 ways
+  98 km² of estuaries and tidal water count as sea
+  [   2.2 s] shoreline
+  ferry Grado - Isola di Barbana: not for motor vehicles
+  ferry Grado - Trieste: not for motor vehicles
+  ferry Grignano / Grljan ↔︎ Sistiana / Sesljan: not for motor vehicles
+  ferry Trieste - Durrës: motor vehicles, 0 boarding points
+  ferry Piran/Pirano - Venezia: not for motor vehicles
+  ferry Grado-Lignano: not for motor vehicles
+  ferry Poreč - Piran: not for motor vehicles
+  ferry Aquileia - Grado: not for motor vehicles
+  ferry Barcola / Barkovlje ↔︎ Grignano / Grljan: not for motor vehicles
+  ferry Miramar (Trieste Molo Bersaglieri ↔︎ Grignano): not for motor vehicles
+  ferry Piran - Izola: not for motor vehicles
+  ferry Trieste - Rovinj - Mali Lošinj: not for motor vehicles
+  [   8.9 s] graph 291625 nodes, 565312 edges
+  [  14.3 s] 252 possible stops
+  [  15.0 s] waypoint Monfalcone (0 m from the road)
+  [  16.2 s] route standard
+standard                 25.6 km   0.5 h  coverage 500m 20%  1km 32%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  23.4 s] route coastal_paved_land
+coastal_paved_land       35.2 km   0.8 h  coverage 500m 33%  1km 53%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  24.8 s] route coastal_paved_ferry
+coastal_paved_ferry      35.2 km   0.8 h  coverage 500m 33%  1km 53%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: took in a stretch by the sea near (45.728558595587245, 13.535364800000005) (+3.5 km, 3.4 km more by the sea)
+  coastal_gravel_land: smoothed 1 short detours off the road
+  [  26.3 s] route coastal_gravel_land
+coastal_gravel_land      38.2 km   0.9 h  coverage 500m 37%  1km 68%  unpaved 2.0 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: took in a stretch by the sea near (45.728558595587245, 13.535364800000005) (+3.5 km, 3.4 km more by the sea)
+  coastal_gravel_ferry: smoothed 1 short detours off the road
+  [  27.8 s] route coastal_gravel_ferry
+coastal_gravel_ferry     38.2 km   0.9 h  coverage 500m 37%  1km 68%  unpaved 2.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  28.9 s] route exploration
+exploration              35.2 km   0.8 h  coverage 500m 33%  1km 53%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 65
+	Command being timed: "python engine/build_region.py window regions/italy-east/config.json work/italy-east 65"
+	User time (seconds): 31.06
+	System time (seconds): 0.88
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:31.12
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1493248
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 417942
+	Voluntary context switches: 302
+	Involuntary context switches: 800
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2928
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
