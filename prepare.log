@@ -1,0 +1,101 @@
+cut the region out of england-latest.osm.pbf
+cut the region out of wales-latest.osm.pbf
+merged the country files (newest version of each object)
+extreme points: 3877 coastline ways, 528339 road points within 1 km of the sea
+  Chair Ladder: South-westernmost point of mainland Great Britain you can ride to (50.036977, -5.680421)
+cut windows 00, 01 (8 s)
+cut windows 02, 03 (18 s)
+cut windows 04, 05 (28 s)
+cut windows 06, 07 (37 s)
+cut windows 08, 09 (45 s)
+cut windows 10, 11 (54 s)
+cut windows 12, 13 (63 s)
+cut windows 14, 15 (73 s)
+cut windows 16, 17 (84 s)
+cut windows 18, 19 (94 s)
+cut windows 20, 21 (105 s)
+cut windows 22, 23 (116 s)
+cut windows 24, 25 (125 s)
+cut windows 26, 27 (136 s)
+cut windows 28, 29 (146 s)
+cut windows 30, 31 (154 s)
+cut windows 32, 33 (163 s)
+cut windows 34, 35 (175 s)
+cut windows 36, 37 (185 s)
+cut windows 38, 39 (194 s)
+cut windows 40, 41 (205 s)
+cut windows 42, 43 (214 s)
+cut windows 44, 45 (224 s)
+cut windows 46, 47 (232 s)
+cut windows 48, 49 (240 s)
+cut windows 50, 51 (249 s)
+cut windows 52, 53 (258 s)
+cut windows 54, 55 (266 s)
+cut windows 56, 57 (275 s)
+cut windows 58, 59 (285 s)
+cut windows 60, 61 (296 s)
+cut windows 62 (303 s)
+window 00 Penzance -> St Just via Chair Ladder: 15078 ways
+window 01 St Just -> St Ives: 19603 ways
+window 02 St Ives -> Newquay: 64696 ways
+window 03 Newquay -> Padstow: 44441 ways
+window 04 Padstow -> Port Isaac: 33139 ways
+window 05 Port Isaac -> Tintagel: 24261 ways
+window 06 Tintagel -> Bude: 27800 ways
+window 07 Bude -> Hartland: 14272 ways
+window 08 Hartland -> Bideford: 28113 ways
+window 09 Bideford -> Barnstaple: 27271 ways
+window 10 Barnstaple -> Ilfracombe: 23783 ways
+window 11 Ilfracombe -> Lynton: 21976 ways
+window 12 Lynton -> Porlock: 17079 ways
+window 13 Porlock -> Minehead: 16898 ways
+window 14 Minehead -> Watchet: 33168 ways
+window 15 Watchet -> Bridgwater: 84926 ways
+window 16 Bridgwater -> Burnham-on-Sea: 71281 ways
+window 17 Burnham-on-Sea -> Weston-super-Mare: 84717 ways
+window 18 Weston-super-Mare -> Clevedon: 105308 ways
+window 19 Clevedon -> Portishead: 109945 ways
+window 20 Portishead -> Chepstow: 140258 ways
+window 21 Chepstow -> Newport: 179004 ways
+window 22 Newport -> Cardiff: 148920 ways
+window 23 Cardiff -> Barry: 109653 ways
+window 24 Barry -> Porthcawl: 122284 ways
+window 25 Porthcawl -> Swansea: 58090 ways
+window 26 Swansea -> Llanelli: 53174 ways
+window 27 Llanelli -> Kidwelly: 36013 ways
+window 28 Kidwelly -> Carmarthen: 22528 ways
+window 29 Carmarthen -> Pendine: 33370 ways
+window 30 Pendine -> Tenby: 14995 ways
+window 31 Tenby -> Pembroke: 20077 ways
+window 32 Pembroke -> Milford Haven: 16768 ways
+window 33 Milford Haven -> Broad Haven: 14323 ways
+window 34 Broad Haven -> St Davids: 14600 ways
+window 35 St Davids -> Fishguard: 16815 ways
+window 36 Fishguard -> Cardigan: 20057 ways
+window 37 Cardigan -> New Quay: 18319 ways
+window 38 New Quay -> Aberaeron: 15342 ways
+window 39 Aberaeron -> Aberystwyth: 21696 ways
+window 40 Aberystwyth -> Machynlleth: 26196 ways
+window 41 Machynlleth -> Aberdyfi: 21016 ways
+window 42 Aberdyfi -> Tywyn: 16172 ways
+window 43 Tywyn -> Barmouth: 20591 ways
+window 44 Barmouth -> Harlech: 20271 ways
+window 45 Harlech -> Porthmadog: 18755 ways
+window 46 Porthmadog -> Criccieth: 18814 ways
+window 47 Criccieth -> Pwllheli: 17143 ways
+window 48 Pwllheli -> Abersoch: 7669 ways
+window 49 Abersoch -> Aberdaron: 5788 ways
+window 50 Aberdaron -> Nefyn: 5943 ways
+window 51 Nefyn -> Caernarfon: 37066 ways
+window 52 Caernarfon -> Bangor: 31054 ways
+window 53 Bangor -> Conwy: 39159 ways
+window 54 Conwy -> Llandudno: 17349 ways
+window 55 Llandudno -> Colwyn Bay: 19611 ways
+window 56 Colwyn Bay -> Rhyl: 33477 ways
+window 57 Rhyl -> Prestatyn: 22850 ways
+window 58 Prestatyn -> Flint: 105231 ways
+window 59 Flint -> West Kirby: 92181 ways
+window 60 West Kirby -> New Brighton: 115877 ways
+window 61 New Brighton -> Birkenhead: 113503 ways
+window 62 Birkenhead -> Liverpool: 69667 ways
+exit 0
