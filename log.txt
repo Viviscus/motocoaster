@@ -1,0 +1,74 @@
+== window 10: Salen to Lochailort
+  [   0.0 s] loaded 6490 ways
+  196 km² of estuaries and tidal water count as sea
+  [  31.1 s] shoreline
+  ferry Tobermory - Kilchoan: motor vehicles, 24 boarding points
+  ferry Mallaig - Armadale: motor vehicles, 17 boarding points
+  ferry 39504237: not for motor vehicles
+  ferry Lochaline - Fishnish: motor vehicles, 13 boarding points
+  ferry 79885401: not for motor vehicles
+  ferry 79885402: not for motor vehicles
+  ferry 79885403: not for motor vehicles
+  ferry 96136725: not for motor vehicles
+  ferry 96143057: not for motor vehicles
+  ferry Eigg - Rùm: not for motor vehicles
+  ferry Arisaig - Eigg - Rum/Muck: not for motor vehicles
+  ferry Loch Sunart - Tobermory: not for motor vehicles
+  ferry Loch Sunart-Tobermory: not for motor vehicles
+  ferry Laga Bag - Carna: not for motor vehicles
+  ferry Oban - Coll - Tiree: not for motor vehicles
+  ferry 251228471: not for motor vehicles
+  ferry Mallaig - Lochboisdale: motor vehicles, 5 boarding points
+  ferry Tobermory - Drimnin: not for motor vehicles
+  ferry Oban - Castlebay: not for motor vehicles
+  ferry Kilchoan to Drimin: not for motor vehicles
+  ferry Oban - Lochboisdale: motor vehicles, 0 boarding points
+  ferry 1221371988: not for motor vehicles
+  [  32.6 s] graph 52779 nodes, 105823 edges
+  [  33.0 s] 25 possible stops
+  [  33.1 s] waypoint Ardnamurchan Point (0 m from the road)
+  [  33.5 s] route standard
+standard                117.2 km   2.5 h  coverage 500m 26%  1km 37%  unpaved 0.1 km  ferries 0  unverified 0.0 km
+  coastal_paved_land: rode the main road instead of town streets in 2 places
+  coastal_paved_land: smoothed 2 short detours off the road
+  [  38.1 s] route coastal_paved_land
+coastal_paved_land      116.5 km   2.4 h  coverage 500m 26%  1km 37%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: rode the main road instead of town streets in 2 places
+  coastal_paved_ferry: smoothed 2 short detours off the road
+  [  42.4 s] route coastal_paved_ferry
+coastal_paved_ferry     116.5 km   2.4 h  coverage 500m 26%  1km 37%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: rode the main road instead of town streets in 2 places
+  coastal_gravel_land: smoothed 3 short detours off the road
+  [  45.5 s] route coastal_gravel_land
+coastal_gravel_land     116.5 km   2.4 h  coverage 500m 26%  1km 37%  unpaved 0.1 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: rode the main road instead of town streets in 2 places
+  coastal_gravel_ferry: smoothed 3 short detours off the road
+  [  49.8 s] route coastal_gravel_ferry
+coastal_gravel_ferry    116.5 km   2.4 h  coverage 500m 26%  1km 37%  unpaved 0.1 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  50.5 s] route exploration
+exploration             128.2 km   4.7 h  coverage 500m 29%  1km 44%  unpaved 21.6 km  ferries 0  unverified 21.5 km
+ok: window 10
+	Command being timed: "python engine/build_region.py window regions/scotland-highlands/config.json work/scotland-highlands 10"
+	User time (seconds): 52.35
+	System time (seconds): 0.34
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:51.70
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 732296
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 193487
+	Voluntary context switches: 100
+	Involuntary context switches: 496
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 4560
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
