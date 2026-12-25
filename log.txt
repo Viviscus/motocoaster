@@ -1,0 +1,52 @@
+== window 40: Laredo to Castro Urdiales
+  [   0.0 s] loaded 41638 ways
+  22 km² of estuaries and tidal water count as sea
+  [   3.1 s] shoreline
+  ferry 201337673: not for motor vehicles
+  ferry Santoña - Laredo: not for motor vehicles
+  ferry Gasolino Portugalete - Getxo: not for motor vehicles
+  ferry Portsmouth-Bilbao: not for motor vehicles
+  ferry Portsmouth - Bilbao: not for motor vehicles
+  ferry Rosslare (IRL) - Bilbao (E): motor vehicles, 12 boarding points
+  ferry Ruta Tres Mares: not for motor vehicles
+  ferry El Bote Tours: not for motor vehicles
+  ferry El Bote Tours: not for motor vehicles
+  [  10.4 s] graph 333162 nodes, 643546 edges
+  [  16.0 s] 97 possible stops
+  [  17.2 s] route standard
+standard                 22.8 km   0.3 h  coverage 500m 35%  1km 63%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  22.8 s] route coastal_paved_land
+coastal_paved_land       23.7 km   0.4 h  coverage 500m 34%  1km 63%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  24.3 s] route coastal_paved_ferry
+coastal_paved_ferry      23.7 km   0.4 h  coverage 500m 34%  1km 63%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  25.7 s] route coastal_gravel_land
+coastal_gravel_land      23.7 km   0.4 h  coverage 500m 34%  1km 63%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  27.0 s] route coastal_gravel_ferry
+coastal_gravel_ferry     23.7 km   0.4 h  coverage 500m 34%  1km 63%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  28.1 s] route exploration
+exploration              24.5 km   0.7 h  coverage 500m 42%  1km 76%  unpaved 2.5 km  ferries 0  unverified 2.5 km
+ok: window 40
+	Command being timed: "python engine/build_region.py window regions/spain-north/config.json work/spain-north 40"
+	User time (seconds): 31.01
+	System time (seconds): 0.93
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:31.59
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1605424
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 516983
+	Voluntary context switches: 151
+	Involuntary context switches: 450
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2712
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
