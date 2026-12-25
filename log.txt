@@ -1,0 +1,52 @@
+== window 58: Roscoff to Morlaix
+  [   0.0 s] loaded 40367 ways
+  12 km² of estuaries and tidal water count as sea
+  [   2.5 s] shoreline
+  ferry Roscoff - Île de Batz: not for motor vehicles
+  ferry Carantec - Château du Taureau: not for motor vehicles
+  ferry Roscoff - Île de Batz: not for motor vehicles
+  ferry Barge Roscoff - Île de Batz: not for motor vehicles
+  ferry Plymouth (UK) – Roscoff (F): motor vehicles, 12 boarding points
+  ferry Roscoff (F) - Cork (IRL): motor vehicles, 12 boarding points
+  ferry Plougasnou - Château du Taureau: not for motor vehicles
+  [   7.6 s] graph 259614 nodes, 515642 edges
+  [  13.5 s] 230 possible stops
+  [  15.0 s] route standard
+standard                 28.3 km   0.4 h  coverage 500m 1%  1km 12%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  19.6 s] route coastal_paved_land
+coastal_paved_land       32.4 km   0.7 h  coverage 500m 45%  1km 71%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  22.1 s] route coastal_paved_ferry
+coastal_paved_ferry      32.4 km   0.7 h  coverage 500m 45%  1km 71%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: rode the main road instead of town streets in 1 places
+  [  24.0 s] route coastal_gravel_land
+coastal_gravel_land      31.5 km   0.7 h  coverage 500m 41%  1km 71%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: rode the main road instead of town streets in 1 places
+  [  25.7 s] route coastal_gravel_ferry
+coastal_gravel_ferry     31.5 km   0.7 h  coverage 500m 41%  1km 71%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  27.0 s] route exploration
+exploration              33.7 km   1.0 h  coverage 500m 56%  1km 77%  unpaved 2.5 km  ferries 0  unverified 2.1 km
+ok: window 58
+	Command being timed: "python engine/build_region.py window regions/france-atlantic/config.json work/france-atlantic 58"
+	User time (seconds): 28.89
+	System time (seconds): 0.81
+	Percent of CPU this job got: 103%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:28.78
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1693424
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 542189
+	Voluntary context switches: 202
+	Involuntary context switches: 420
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 3712
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
