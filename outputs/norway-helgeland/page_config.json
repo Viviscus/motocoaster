@@ -1,0 +1,35 @@
+{
+ "id": "norway-helgeland",
+ "name": "Norway Helgeland coast: Namsos to Bodø",
+ "start": {
+  "name": "Namsos",
+  "lat": 64.47,
+  "lon": 11.5,
+  "area": "Namdalen",
+  "margin_deg": 0.15,
+  "window_include": [
+   {
+    "lat": 64.46,
+    "lon": 12.31
+   },
+   {
+    "lat": 65.45,
+    "lon": 13.35
+   }
+  ]
+ },
+ "end": {
+  "name": "Bodø",
+  "lat": 67.28,
+  "lon": 14.4,
+  "area": "Salten",
+  "margin_deg": 0.15
+ },
+ "projected_crs": "EPSG:25833",
+ "bbox": {
+  "south": 64.07,
+  "north": 67.68,
+  "west": 10.9,
+  "east": 15.0
+ }
+}

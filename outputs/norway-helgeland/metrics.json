@@ -1,0 +1,313 @@
+{
+ "standard": {
+  "variant": "standard",
+  "length_km": 1151.2,
+  "riding_time_h": 15.48,
+  "average_speed_kmh": 74.4,
+  "shoreline_coverage": {
+   "within_500m": 0.08,
+   "within_1km": 0.111,
+   "shore_points": 21460
+  },
+  "km_unpaved": 0.4,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 1151.2
+  },
+  "stops": 39
+ },
+ "coastal_paved_land": {
+  "variant": "coastal_paved_land",
+  "length_km": 1198.3,
+  "riding_time_h": 17.55,
+  "average_speed_kmh": 68.3,
+  "shoreline_coverage": {
+   "within_500m": 0.087,
+   "within_1km": 0.12,
+   "shore_points": 21460
+  },
+  "km_unpaved": 0.4,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 1198.3
+  },
+  "stops": 42
+ },
+ "coastal_paved_ferry": {
+  "variant": "coastal_paved_ferry",
+  "length_km": 495.2,
+  "riding_time_h": 24.94,
+  "average_speed_kmh": 19.9,
+  "shoreline_coverage": {
+   "within_500m": 0.05,
+   "within_1km": 0.098,
+   "shore_points": 21460
+  },
+  "km_unpaved": 0.4,
+  "ferry_crossings": 5,
+  "km_by_access_status": {
+   "public": 495.3
+  },
+  "stops": 13
+ },
+ "coastal_gravel_land": {
+  "variant": "coastal_gravel_land",
+  "length_km": 1217.6,
+  "riding_time_h": 18.62,
+  "average_speed_kmh": 65.4,
+  "shoreline_coverage": {
+   "within_500m": 0.09,
+   "within_1km": 0.122,
+   "shore_points": 21460
+  },
+  "km_unpaved": 23.9,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 1217.6
+  },
+  "stops": 43,
+  "inland_stretches": [
+   {
+    "km": 220.0,
+    "max_distance_m": 63936,
+    "roads": [
+     "Nesna to Ørnes",
+     "7372",
+     "7374",
+     "7464",
+     "7466"
+    ]
+   },
+   {
+    "km": 210.5,
+    "max_distance_m": 57738,
+    "roads": [
+     "Namsos to Brønnøysund",
+     "17",
+     "7042",
+     "7050",
+     "76"
+    ]
+   },
+   {
+    "km": 86.6,
+    "max_distance_m": 30339,
+    "roads": [
+     "Brønnøysund to Sandnessjøen",
+     "7322",
+     "76",
+     "779",
+     "Daneljordet"
+    ]
+   },
+   {
+    "km": 44.6,
+    "max_distance_m": 13093,
+    "roads": [
+     "Sandnessjøen to Nesna",
+     "17",
+     "7318",
+     "78"
+    ]
+   },
+   {
+    "km": 37.1,
+    "max_distance_m": 11668,
+    "roads": [
+     "Brønnøysund to Sandnessjøen",
+     "17",
+     "7318",
+     "78"
+    ]
+   },
+   {
+    "km": 32.7,
+    "max_distance_m": 9558,
+    "roads": [
+     "Namsos to Brønnøysund",
+     "76"
+    ]
+   },
+   {
+    "km": 32.7,
+    "max_distance_m": 9558,
+    "roads": [
+     "Brønnøysund to Sandnessjøen",
+     "76"
+    ]
+   },
+   {
+    "km": 28.0,
+    "max_distance_m": 9070,
+    "roads": [
+     "Sandnessjøen to Nesna",
+     "7316",
+     "7350",
+     "Baklandsveien",
+     "E 6"
+    ]
+   },
+   {
+    "km": 22.8,
+    "max_distance_m": 6001,
+    "roads": [
+     "Nesna to Ørnes",
+     "17",
+     "Per Karlsaveien"
+    ]
+   },
+   {
+    "km": 22.8,
+    "max_distance_m": 6001,
+    "roads": [
+     "Ørnes to Bodø",
+     "17",
+     "Per Karlsaveien"
+    ]
+   },
+   {
+    "km": 8.9,
+    "max_distance_m": 3161,
+    "roads": [
+     "Namsos to Brønnøysund",
+     "17",
+     "76"
+    ]
+   },
+   {
+    "km": 8.9,
+    "max_distance_m": 3161,
+    "roads": [
+     "Brønnøysund to Sandnessjøen",
+     "17",
+     "76"
+    ]
+   },
+   {
+    "km": 8.4,
+    "max_distance_m": 4003,
+    "roads": [
+     "Sandnessjøen to Nesna",
+     "810"
+    ]
+   },
+   {
+    "km": 8.4,
+    "max_distance_m": 4003,
+    "roads": [
+     "Nesna to Ørnes",
+     "810"
+    ]
+   },
+   {
+    "km": 3.3,
+    "max_distance_m": 2086,
+    "roads": [
+     "Nesna to Ørnes",
+     "17"
+    ]
+   },
+   {
+    "km": 3.3,
+    "max_distance_m": 2086,
+    "roads": [
+     "Ørnes to Bodø",
+     "17"
+    ]
+   },
+   {
+    "km": 3.0,
+    "max_distance_m": 2158,
+    "roads": [
+     "Nesna to Ørnes",
+     "17"
+    ]
+   },
+   {
+    "km": 3.0,
+    "max_distance_m": 2158,
+    "roads": [
+     "Ørnes to Bodø",
+     "17"
+    ]
+   }
+  ]
+ },
+ "coastal_gravel_ferry": {
+  "variant": "coastal_gravel_ferry",
+  "length_km": 495.7,
+  "riding_time_h": 24.98,
+  "average_speed_kmh": 19.8,
+  "shoreline_coverage": {
+   "within_500m": 0.05,
+   "within_1km": 0.098,
+   "shore_points": 21460
+  },
+  "km_unpaved": 8.3,
+  "ferry_crossings": 5,
+  "km_by_access_status": {
+   "public": 495.7
+  },
+  "stops": 13
+ },
+ "exploration": {
+  "variant": "exploration",
+  "length_km": 1206.2,
+  "riding_time_h": 18.55,
+  "average_speed_kmh": 65.0,
+  "shoreline_coverage": {
+   "within_500m": 0.087,
+   "within_1km": 0.12,
+   "shore_points": 21460
+  },
+  "km_unpaved": 25.8,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 1203.9,
+   "unverified": 2.3
+  }
+ },
+ "settings": {
+  "shore_sample_spacing_m": 100
+ },
+ "windows": {
+  "total": 5,
+  "computed": 5,
+  "failed": []
+ },
+ "benchmark": {
+  "id": "norway-helgeland",
+  "name": "Norway Helgeland coast: Namsos to Bodø",
+  "start": {
+   "name": "Namsos",
+   "lat": 64.47,
+   "lon": 11.5,
+   "area": "Namdalen",
+   "margin_deg": 0.15,
+   "window_include": [
+    {
+     "lat": 64.46,
+     "lon": 12.31
+    },
+    {
+     "lat": 65.45,
+     "lon": 13.35
+    }
+   ]
+  },
+  "end": {
+   "name": "Bodø",
+   "lat": 67.28,
+   "lon": 14.4,
+   "area": "Salten",
+   "margin_deg": 0.15
+  },
+  "projected_crs": "EPSG:25833",
+  "bbox": {
+   "south": 64.07,
+   "north": 67.68,
+   "west": 10.9,
+   "east": 15.0
+  }
+ }
+}
