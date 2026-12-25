@@ -1,0 +1,48 @@
+== window 42: Bridlington to Hornsea
+  [   0.0 s] loaded 32539 ways
+  12 km² of estuaries and tidal water count as sea
+  [   0.7 s] shoreline
+  ferry Hull - Rotterdam: motor vehicles, 12 boarding points
+  [   5.5 s] graph 116283 nodes, 230734 edges
+  [   7.6 s] 71 possible stops
+  [   8.4 s] route standard
+standard                 24.6 km   0.4 h  coverage 500m 10%  1km 58%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_land: smoothed 1 short detours off the road
+  [  13.4 s] route coastal_paved_land
+coastal_paved_land       26.2 km   0.5 h  coverage 500m 12%  1km 64%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: smoothed 1 short detours off the road
+  [  14.5 s] route coastal_paved_ferry
+coastal_paved_ferry      26.2 km   0.5 h  coverage 500m 12%  1km 64%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: smoothed 1 short detours off the road
+  [  15.5 s] route coastal_gravel_land
+coastal_gravel_land      26.2 km   0.5 h  coverage 500m 12%  1km 64%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: smoothed 1 short detours off the road
+  [  16.6 s] route coastal_gravel_ferry
+coastal_gravel_ferry     26.2 km   0.5 h  coverage 500m 12%  1km 64%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  17.3 s] route exploration
+exploration              26.2 km   0.5 h  coverage 500m 12%  1km 64%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 42
+	Command being timed: "python engine/build_region.py window regions/east-scotland-england/config.json work/east-scotland-england 42"
+	User time (seconds): 19.12
+	System time (seconds): 0.41
+	Percent of CPU this job got: 105%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:18.59
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 602208
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 171013
+	Voluntary context switches: 96
+	Involuntary context switches: 256
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2048
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
