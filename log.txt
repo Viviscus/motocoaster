@@ -1,0 +1,44 @@
+== window 04: Capo d'Orlando to Sant'Agata di Militello
+  [   0.0 s] loaded 12501 ways
+  2 km² of estuaries and tidal water count as sea
+  [   0.1 s] shoreline
+  ferry Capo d'Orlando - Vulcano: not for motor vehicles
+  [   4.5 s] graph 216094 nodes, 431508 edges
+  [   6.4 s] 62 possible stops
+  [   7.0 s] route standard
+standard                 17.2 km   0.2 h  coverage 500m 3%  1km 18%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  10.6 s] route coastal_paved_land
+coastal_paved_land       19.9 km   0.4 h  coverage 500m 99%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  11.3 s] route coastal_paved_ferry
+coastal_paved_ferry      19.9 km   0.4 h  coverage 500m 99%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  12.0 s] route coastal_gravel_land
+coastal_gravel_land      19.9 km   0.4 h  coverage 500m 99%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  12.7 s] route coastal_gravel_ferry
+coastal_gravel_ferry     19.9 km   0.4 h  coverage 500m 99%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  13.2 s] route exploration
+exploration              19.5 km   0.5 h  coverage 500m 98%  1km 100%  unpaved 1.3 km  ferries 0  unverified 1.3 km
+ok: window 04
+	Command being timed: "python engine/build_region.py window regions/sicily/config.json work/sicily 04"
+	User time (seconds): 14.35
+	System time (seconds): 0.29
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:14.23
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 933608
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 249351
+	Voluntary context switches: 95
+	Involuntary context switches: 224
+	Swaps: 0
+	File system inputs: 3328
+	File system outputs: 2040
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
