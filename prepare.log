@@ -1,0 +1,73 @@
+cut the region out of england-latest.osm.pbf
+extreme points: 3239 coastline ways, 473951 road points within 1 km of the sea
+  Lizard Point: Southernmost point of mainland Great Britain you can ride to (49.959213, -5.206365)
+cut windows 00, 01 (7 s)
+cut windows 02, 03 (14 s)
+cut windows 04, 05 (21 s)
+cut windows 06, 07 (28 s)
+cut windows 08, 09 (35 s)
+cut windows 10, 11 (43 s)
+cut windows 12, 13 (50 s)
+cut windows 14, 15 (57 s)
+cut windows 16, 17 (65 s)
+cut windows 18, 19 (74 s)
+cut windows 20, 21 (81 s)
+cut windows 22, 23 (88 s)
+cut windows 24, 25 (96 s)
+cut windows 26, 27 (103 s)
+cut windows 28, 29 (109 s)
+cut windows 30, 31 (116 s)
+cut windows 32, 33 (124 s)
+cut windows 34, 35 (131 s)
+cut windows 36, 37 (138 s)
+cut windows 38, 39 (146 s)
+cut windows 40, 41 (152 s)
+cut windows 42, 43 (160 s)
+cut windows 44, 45 (166 s)
+window 00 Dover -> Folkestone: 46310 ways
+window 01 Folkestone -> Hythe: 46909 ways
+window 02 Hythe -> Dymchurch: 52440 ways
+window 03 Dymchurch -> New Romney: 47726 ways
+window 04 New Romney -> Rye: 54575 ways
+window 05 Rye -> Hastings: 49101 ways
+window 06 Hastings -> Bexhill: 37204 ways
+window 07 Bexhill -> Eastbourne: 49940 ways
+window 08 Eastbourne -> Seaford: 44349 ways
+window 09 Seaford -> Newhaven: 52504 ways
+window 10 Newhaven -> Brighton: 71509 ways
+window 11 Brighton -> Worthing: 79705 ways
+window 12 Worthing -> Littlehampton: 50016 ways
+window 13 Littlehampton -> Bognor Regis: 46677 ways
+window 14 Bognor Regis -> Chichester: 44051 ways
+window 15 Chichester -> Emsworth: 70442 ways
+window 16 Emsworth -> Portsmouth: 96006 ways
+window 17 Portsmouth -> Fareham: 120820 ways
+window 18 Fareham -> Southampton: 174795 ways
+window 19 Southampton -> Lymington: 144029 ways
+window 20 Lymington -> Milford on Sea: 72910 ways
+window 21 Milford on Sea -> Christchurch: 81756 ways
+window 22 Christchurch -> Bournemouth: 60487 ways
+window 23 Bournemouth -> Poole: 60804 ways
+window 24 Poole -> Wareham: 58218 ways
+window 25 Wareham -> Weymouth: 58838 ways
+window 26 Weymouth -> Abbotsbury: 26389 ways
+window 27 Abbotsbury -> Bridport: 33262 ways
+window 28 Bridport -> Lyme Regis: 25597 ways
+window 29 Lyme Regis -> Seaton: 24981 ways
+window 30 Seaton -> Sidmouth: 41781 ways
+window 31 Sidmouth -> Exmouth: 76028 ways
+window 32 Exmouth -> Dawlish: 74144 ways
+window 33 Dawlish -> Teignmouth: 72637 ways
+window 34 Teignmouth -> Torquay: 64257 ways
+window 35 Torquay -> Brixham: 39140 ways
+window 36 Brixham -> Dartmouth: 45939 ways
+window 37 Dartmouth -> Kingsbridge: 37445 ways
+window 38 Kingsbridge -> Plymouth: 76509 ways
+window 39 Plymouth -> Looe: 60523 ways
+window 40 Looe -> Fowey: 29775 ways
+window 41 Fowey -> Mevagissey: 32757 ways
+window 42 Mevagissey -> Truro: 51384 ways
+window 43 Truro -> Falmouth: 42217 ways
+window 44 Falmouth -> Helston via Lizard Point: 44377 ways
+window 45 Helston -> Penzance: 44577 ways
+exit 0
