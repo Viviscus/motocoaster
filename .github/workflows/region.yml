@@ -13,6 +13,7 @@ on:
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: region-${{ inputs.region || 'push' }}
@@ -193,3 +194,10 @@ jobs:
             git push && break
             sleep $((i * 10))
           done
+      - name: Deploy the website
+        # a build started by the queue does not trigger the deploy workflow by itself (GitHub does not chain
+        # runs started with the workflow token), so start it here; it only copies site/ to the deploy branch
+        if: success() && inputs.publish != 'false'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run deploy-site.yml --repo "$GITHUB_REPOSITORY" --ref main
