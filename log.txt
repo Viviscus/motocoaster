@@ -1,0 +1,46 @@
+== window 21: Husum to Bredstedt
+  [   0.0 s] loaded 26826 ways
+  151 km² of estuaries and tidal water count as sea
+  [   0.3 s] shoreline
+  ferry Nordstrand - Pellworm: motor vehicles, 12 boarding points
+  ferry Pellworm - Gröde: not for motor vehicles
+  ferry Nordstrand - Hooge: not for motor vehicles
+  [   2.8 s] graph 104909 nodes, 215287 edges
+  [   4.9 s] 141 possible stops
+  [   5.6 s] route standard
+standard                 17.1 km   0.3 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   9.6 s] route coastal_paved_land
+coastal_paved_land       25.1 km   0.5 h  coverage 500m 9%  1km 14%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  10.9 s] route coastal_paved_ferry
+coastal_paved_ferry      25.1 km   0.5 h  coverage 500m 9%  1km 14%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  12.1 s] route coastal_gravel_land
+coastal_gravel_land      25.1 km   0.5 h  coverage 500m 9%  1km 14%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  13.3 s] route coastal_gravel_ferry
+coastal_gravel_ferry     25.1 km   0.5 h  coverage 500m 9%  1km 14%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  13.8 s] route exploration
+exploration              52.1 km   1.4 h  coverage 500m 72%  1km 88%  unpaved 0.0 km  ferries 0  unverified 7.3 km
+ok: window 21
+	Command being timed: "python engine/build_region.py window regions/germany-north-sea/config.json work/germany-north-sea 21"
+	User time (seconds): 14.44
+	System time (seconds): 0.36
+	Percent of CPU this job got: 98%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:14.98
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 551144
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 150118
+	Voluntary context switches: 116
+	Involuntary context switches: 410
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2336
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
