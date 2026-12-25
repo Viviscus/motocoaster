@@ -1,0 +1,49 @@
+== window 24: Ebeltoft to Aarhus
+  [   0.0 s] loaded 94889 ways
+  411 km² of estuaries and tidal water count as sea
+  [   0.4 s] shoreline
+  [   7.2 s] graph 192183 nodes, 372393 edges
+  [  11.2 s] 83 possible stops
+  [  13.5 s] route standard
+standard                 50.5 km   0.7 h  coverage 500m 4%  1km 6%  unpaved 0.1 km  ferries 0  unverified 0.0 km
+  coastal_paved_land: took in a stretch by the sea near (56.1413087, 10.534276999999998) (+7.2 km, 4.6 km more by the sea)
+  [  37.8 s] route coastal_paved_land
+coastal_paved_land       77.4 km   1.6 h  coverage 500m 36%  1km 52%  unpaved 0.1 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: took in a stretch by the sea near (56.1413087, 10.534276999999998) (+7.2 km, 4.6 km more by the sea)
+  [  57.9 s] route coastal_paved_ferry
+coastal_paved_ferry      77.4 km   1.6 h  coverage 500m 36%  1km 52%  unpaved 0.1 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: took in a stretch by the sea near (56.180550499999995, 10.432503199999998) (+3.4 km, 2.9 km more by the sea)
+  coastal_gravel_land: took in a stretch by the sea near (56.14215169999999, 10.5345462) (+7.5 km, 5.1 km more by the sea)
+  [  72.9 s] route coastal_gravel_land
+coastal_gravel_land      81.4 km   1.9 h  coverage 500m 42%  1km 62%  unpaved 6.1 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: took in a stretch by the sea near (56.180550499999995, 10.432503199999998) (+3.4 km, 2.9 km more by the sea)
+  coastal_gravel_ferry: took in a stretch by the sea near (56.14215169999999, 10.5345462) (+7.5 km, 5.1 km more by the sea)
+  [  89.1 s] route coastal_gravel_ferry
+coastal_gravel_ferry     81.4 km   1.9 h  coverage 500m 42%  1km 62%  unpaved 6.1 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  90.8 s] route exploration
+exploration              70.8 km   1.9 h  coverage 500m 38%  1km 55%  unpaved 7.5 km  ferries 0  unverified 1.8 km
+ok: window 24
+	Command being timed: "python engine/build_region.py window regions/denmark-jutland/config.json work/denmark-jutland 24"
+	User time (seconds): 92.80
+	System time (seconds): 1.26
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:33.26
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1359592
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 563933
+	Voluntary context switches: 324
+	Involuntary context switches: 1103
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 4560
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
