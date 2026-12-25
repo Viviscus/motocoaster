@@ -1,0 +1,228 @@
+== window 60: Chioggia to Jesolo
+  [   0.0 s] loaded 115011 ways
+  417 km² of estuaries and tidal water count as sea
+  121 km² of water behind road bridges does not count as sea
+  [   8.5 s] shoreline
+  ferry Fondamente Nove - Murano Faro: not for motor vehicles
+  ferry Fusina - Zattera 16: not for motor vehicles
+  ferry Tronchetto-Lido 17: motor vehicles, 24 boarding points
+  ferry Lido - Punta Sabbioni: not for motor vehicles
+  ferry Actv 11: motor vehicles, 24 boarding points
+  ferry San Marco - Lido: not for motor vehicles
+  ferry San Giorgio - San Zaccaria (M.V.E.) "B": not for motor vehicles
+  ferry Fondamente Nove - Cimitero: not for motor vehicles
+  ferry 189069759: not for motor vehicles
+  ferry 194751715: not for motor vehicles
+  ferry Bragozzo Ulisse: not for motor vehicles
+  ferry Bragozzo Ulisse: not for motor vehicles
+  ferry San Marco - Punta Sabbioni: not for motor vehicles
+  ferry Traghetto Santa Maria del Giglio: not for motor vehicles
+  ferry Gondola Traghetto Santa Sofia: not for motor vehicles
+  ferry Actv 11: motor vehicles, 20 boarding points
+  ferry Piazzale Roma - San Marco via Canale della Giudecca: not for motor vehicles
+  ferry Murano Faro - Mazzorbo: not for motor vehicles
+  ferry Colonna - Faro: not for motor vehicles
+  ferry Mazzorbo - Burano: not for motor vehicles
+  ferry Burano - Treporti: not for motor vehicles
+  ferry Treporti - Punta Sabbioni: not for motor vehicles
+  ferry Cimitero - Colonna: not for motor vehicles
+  ferry Serenella - Colonna: not for motor vehicles
+  ferry Faro - Navagero: not for motor vehicles
+  ferry Navagero - Museo: not for motor vehicles
+  ferry Museo - Da Mula: not for motor vehicles
+  ferry Da Mula - Venier: not for motor vehicles
+  ferry Venier - Serenella: not for motor vehicles
+  ferry Murano Faro - Vignole: not for motor vehicles
+  ferry Vignole - Lazzaretto Nuovo: not for motor vehicles
+  ferry Lazzaretto Nuovo - Capannone: not for motor vehicles
+  ferry Capannone - Chiesa: not for motor vehicles
+  ferry Chiesa - Punta Vela: not for motor vehicles
+  ferry Punta Vela - Treporti: not for motor vehicles
+  ferry Certosa - Sant'Elena: not for motor vehicles
+  ferry Sant'Elena - Lido: not for motor vehicles
+  ferry San Zaccaria (Jolanda) - Arsenale: not for motor vehicles
+  ferry Zitelle - San Giorgio: not for motor vehicles
+  ferry Mercato Ortofrutticolo - Piazza le Roma: not for motor vehicles
+  ferry Lido - San Pietro: not for motor vehicles
+  ferry Fondamente Nove - Ospedale: not for motor vehicles
+  ferry Ospedale - Celestia: not for motor vehicles
+  ferry Celestia - Bacini: not for motor vehicles
+  ferry Bacini - San Pietro: not for motor vehicles
+  ferry Βενετία - Ηγουμενίτσα: motor vehicles, 12 boarding points
+  ferry Aeroporto Marco Polo - Murano Colonna: not for motor vehicles
+  ferry Alilaguna, Orange Line: not for motor vehicles
+  ferry Alilaguna Red Line: not for motor vehicles
+  ferry 296901692: not for motor vehicles
+  ferry 300382403: not for motor vehicles
+  ferry 300383339: not for motor vehicles
+  ferry 300383340: not for motor vehicles
+  ferry Zitelle San Zaccaria: not for motor vehicles
+  ferry 351065066: not for motor vehicles
+  ferry Βενετία - Πάτρα: motor vehicles, 12 boarding points
+  ferry 382355916: not for motor vehicles
+  ferry 382355917: not for motor vehicles
+  ferry 382355939: not for motor vehicles
+  ferry Giardinetti - San Zaccaria (M.V.E.) "B": not for motor vehicles
+  ferry 382355958: not for motor vehicles
+  ferry Piazzale Roma - Fondamente Nove: not for motor vehicles
+  ferry Piazzale Roma - Fondamente Nove: not for motor vehicles
+  ferry Treporti - Punta Sabbioni: not for motor vehicles
+  ferry Murano Faro - Mazzorbo: not for motor vehicles
+  ferry Murano Faro - Mazzorbo: not for motor vehicles
+  ferry Mazzorbo - Burano: not for motor vehicles
+  ferry Mazzorbo - Burano: not for motor vehicles
+  ferry Accademia - Giglio: not for motor vehicles
+  ferry Accademia - San Marco Giardinetti: not for motor vehicles
+  ferry Arsenale - Giardini: not for motor vehicles
+  ferry Ca' D'Oro - Rialto Mercato: not for motor vehicles
+  ferry Ca' Rezzonico - Accademia: not for motor vehicles
+  ferry Ca' Rezzonico - Giglio: not for motor vehicles
+  ferry Ferrovia - San Marcuola: not for motor vehicles
+  ferry Giardini - Sant'Elena: not for motor vehicles
+  ferry Giglio - Salute: not for motor vehicles
+  ferry Giglio - San Marco Giardinetti: not for motor vehicles
+  ferry Guglie - San Stae: not for motor vehicles
+  ferry Orto - Guglie: not for motor vehicles
+  ferry Palanca - Zattere: not for motor vehicles
+  ferry Piazzale Roma - Ferrovia: not for motor vehicles
+  ferry Piazzale Roma - San Marco via Canale della Giudecca: not for motor vehicles
+  ferry Piazzale Roma - San Marco via Canale della Giudecca: not for motor vehicles
+  ferry Redentore - Palanca: not for motor vehicles
+  ferry Rialto - San Silvestro: not for motor vehicles
+  ferry Rialto - San Tomà: not for motor vehicles
+  ferry Rialto - Sant'Angelo: not for motor vehicles
+  ferry Rialto Mercato - Rialto: not for motor vehicles
+  ferry Riva de Biasio - San Marcuola: not for motor vehicles
+  ferry Sacca Fisola - Tronchetto: motor vehicles, 13 boarding points
+  ferry Salute - San Marco Vallaresso: not for motor vehicles
+  ferry San Basilio - Sacca Fisola: not for motor vehicles
+  ferry San Giorgio - Redentore: not for motor vehicles
+  ferry San Marco Vallaresso - San Zaccaria: not for motor vehicles
+  ferry San Marcuola - Rialto: not for motor vehicles
+  ferry San Marcuola - San Stae: not for motor vehicles
+  ferry San Samuele - Accademia: not for motor vehicles
+  ferry San Silvestro - Sant'Angelo: not for motor vehicles
+  ferry San Stae - Ca' D'Oro: not for motor vehicles
+  ferry San Stae - Rialto: not for motor vehicles
+  ferry San Tomà - Ca' Rezzonico: not for motor vehicles
+  ferry San Tomà - San Samuele: not for motor vehicles
+  ferry San Zaccaria (Danieli) - Arsenale: not for motor vehicles
+  ferry Sant'Elena - Lido: not for motor vehicles
+  ferry Sant'Angelo - Ca' Rezzonico: not for motor vehicles
+  ferry Sant'Angelo - San Tomà: not for motor vehicles
+  ferry Tronchetto - Mercato Ortofrutticolo: not for motor vehicles
+  ferry Zattere - San Basilio: not for motor vehicles
+  ferry Bacini - Certosa: not for motor vehicles
+  ferry Certosa - Lido: not for motor vehicles
+  ferry Certosa - S. Elena: not for motor vehicles
+  ferry Lido - Arsenale: not for motor vehicles
+  ferry Ospedale - Bacini: not for motor vehicles
+  ferry San Marco Giardinetti - Zattere: not for motor vehicles
+  ferry San Zaccaria (Danieli) - San Marco Giardinetti: not for motor vehicles
+  ferry Zattere - Molino Stucky: not for motor vehicles
+  ferry 421558315: not for motor vehicles
+  ferry 421558316: not for motor vehicles
+  ferry Giardini Bienale - Lido: not for motor vehicles
+  ferry 421558318: not for motor vehicles
+  ferry 421558319: not for motor vehicles
+  ferry 421558320: not for motor vehicles
+  ferry 421558321: not for motor vehicles
+  ferry 421558322: not for motor vehicles
+  ferry Piazzale Roma - Fondamente Nove: not for motor vehicles
+  ferry Piazzale Roma - Fondamente Nove: not for motor vehicles
+  ferry Piazzale Roma - Fondamente Nove: not for motor vehicles
+  ferry 421561362: not for motor vehicles
+  ferry 421561363: not for motor vehicles
+  ferry Ferrovia - Colonna: not for motor vehicles
+  ferry Piazzale Roma - Ferrovia: not for motor vehicles
+  ferry Venir - Colonna: not for motor vehicles
+  ferry Piran/Pirano - Venezia: not for motor vehicles
+  ferry Giardini Bienale - Zattere: not for motor vehicles
+  ferry Piazzale Roma - Zattere: not for motor vehicles
+  ferry San Marco Giardinetti - Lido: not for motor vehicles
+  ferry San Lazzaro - San Servolo: not for motor vehicles
+  ferry Fondamente Nove - Tre Archi: not for motor vehicles
+  ferry Mazzorbo - Torcello: not for motor vehicles
+  ferry Punta Vela - Mazzorbo: not for motor vehicles
+  ferry Vignole - Capannone: not for motor vehicles
+  ferry Riva di Basio - Ferrovia: not for motor vehicles
+  ferry Ferrovia - Piazzale Roma: not for motor vehicles
+  ferry Piazzale Roma - San Marco via Canale della Giudecca: not for motor vehicles
+  ferry Piazzale Roma - San Marco via Canale della Giudecca: not for motor vehicles
+  ferry Piazzale Roma - Ferrovia: not for motor vehicles
+  ferry Piazzale Roma - Ferrovia: not for motor vehicles
+  ferry Ferrovia - Piazzale Roma: not for motor vehicles
+  ferry Piazzale Roma: not for motor vehicles
+  ferry Piazzale Roma: not for motor vehicles
+  ferry Piazzale Roma: not for motor vehicles
+  ferry Piazzale Roma - Zattere: not for motor vehicles
+  ferry Piazzale Roma - Zattere: not for motor vehicles
+  ferry Sant'Elena - Lido: not for motor vehicles
+  ferry Sant'Elena - Lido: not for motor vehicles
+  ferry 729667212: not for motor vehicles
+  ferry Lido - Arsenale: not for motor vehicles
+  ferry 729667215: not for motor vehicles
+  ferry San Servolo - San Zaccaria: not for motor vehicles
+  ferry Gondola Traghetto San Tomà: not for motor vehicles
+  ferry Burano - Torcello: not for motor vehicles
+  ferry 851651402: not for motor vehicles
+  ferry Burano - Torcello: not for motor vehicles
+  ferry 892692912: not for motor vehicles
+  ferry Gondola Traghetto Dogana: not for motor vehicles
+  ferry Burano - San Francesco del Deserto - Linea B: not for motor vehicles
+  ferry Linea Rosa: not for motor vehicles
+  ferry 12: not for motor vehicles
+  ferry Fondamente Nove - Murano Colonna: not for motor vehicles
+  ferry Gondola Traghetto Riva del Vin: not for motor vehicles
+  ferry San Servolo - Lido Casino: not for motor vehicles
+  ferry Isola San Clemente: not for motor vehicles
+  ferry 1446870128: not for motor vehicles
+  ferry Lio Piccolo - Lio Maggiore: not for motor vehicles
+  ferry Ferrovia C - Piazzale Roma B: not for motor vehicles
+  [  18.8 s] graph 339850 nodes, 612846 edges
+  [  28.0 s] 216 possible stops
+  [  33.0 s] route standard
+standard                 87.3 km   1.3 h  coverage 500m 6%  1km 10%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_land: took in a stretch by the sea near (45.42859659547837, 12.245134299999995) (+7.2 km, 5.5 km more by the sea)
+  coastal_paved_land: smoothed 2 short detours off the road
+  [  53.2 s] route coastal_paved_land
+coastal_paved_land       99.0 km   1.7 h  coverage 500m 8%  1km 18%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: took in a stretch by the sea near (45.42859659547837, 12.245134299999995) (+7.2 km, 5.5 km more by the sea)
+  coastal_paved_ferry: smoothed 2 short detours off the road
+  [  65.7 s] route coastal_paved_ferry
+coastal_paved_ferry      99.0 km   1.7 h  coverage 500m 8%  1km 18%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: took in a stretch by the sea near (45.42859659547837, 12.245134299999995) (+7.2 km, 5.5 km more by the sea)
+  coastal_gravel_land: smoothed 2 short detours off the road
+  [  76.9 s] route coastal_gravel_land
+coastal_gravel_land      99.0 km   1.7 h  coverage 500m 8%  1km 18%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: took in a stretch by the sea near (45.42859659547837, 12.245134299999995) (+7.2 km, 5.5 km more by the sea)
+  coastal_gravel_ferry: smoothed 2 short detours off the road
+  [  89.6 s] route coastal_gravel_ferry
+coastal_gravel_ferry     99.0 km   1.7 h  coverage 500m 8%  1km 18%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  94.3 s] route exploration
+exploration              95.8 km   3.8 h  coverage 500m 14%  1km 22%  unpaved 19.5 km  ferries 0  unverified 20.8 km
+ok: window 60
+	Command being timed: "python engine/build_region.py window regions/italy-east/config.json work/italy-east 60"
+	User time (seconds): 96.11
+	System time (seconds): 2.44
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:37.96
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2751404
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 1435524
+	Voluntary context switches: 574
+	Involuntary context switches: 1409
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 5896
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
