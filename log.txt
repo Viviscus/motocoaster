@@ -1,0 +1,308 @@
+== window 03: Nesna to Ørnes
+  [   0.0 s] loaded 63486 ways
+  43 km² of estuaries and tidal water count as sea
+  151 km² of water behind road bridges does not count as sea
+  [  94.9 s] shoreline
+  ferry Festvåg - Misten: not for motor vehicles
+  ferry Levang - Nesna: motor vehicles, 23 boarding points
+  ferry Kilboghamn - Jektvik: motor vehicles, 24 boarding points
+  ferry 25194326: not for motor vehicles
+  ferry Kilboghamn - Sørfjorden: motor vehicles, 24 boarding points
+  ferry Jektvik - Sørfjorden: motor vehicles, 24 boarding points
+  ferry 26403875: not for motor vehicles
+  ferry Sandnessjøen - Bjørn: motor vehicles, 12 boarding points
+  ferry 35030392: not for motor vehicles
+  ferry Moskenes - Værøy: motor vehicles, 12 boarding points
+  ferry Isprins: not for motor vehicles
+  ferry Isprins: not for motor vehicles
+  ferry 110659265: not for motor vehicles
+  ferry Nesna - Handnesøy: motor vehicles, 24 boarding points
+  ferry Nesna - Vikholmen: motor vehicles, 24 boarding points
+  ferry 204989422: not for motor vehicles
+  ferry Meløysund - Bolga: motor vehicles, 24 boarding points
+  ferry 240315232: not for motor vehicles
+  ferry Vassdalsvik - Meløysund: motor vehicles, 24 boarding points
+  ferry Forøy - Ågskaret: motor vehicles, 24 boarding points
+  ferry Ørnes - Meløysund: motor vehicles, 24 boarding points
+  ferry 240315236: not for motor vehicles
+  ferry Ørnes - Vassdalsvik: motor vehicles, 24 boarding points
+  ferry 240315238: not for motor vehicles
+  ferry 240315240: not for motor vehicles
+  ferry Løkta - Bjørn: motor vehicles, 12 boarding points
+  ferry Hundåla - Sørnes: motor vehicles, 24 boarding points
+  ferry Sund - Horsdal: motor vehicles, 24 boarding points
+  ferry Horsdal - Sørarnøy: motor vehicles, 24 boarding points
+  ferry Isprins: not for motor vehicles
+  ferry 499303807: not for motor vehicles
+  ferry 499303813: not for motor vehicles
+  ferry 499303814: not for motor vehicles
+  ferry 499303818: not for motor vehicles
+  ferry 499303819: not for motor vehicles
+  ferry 499303820: not for motor vehicles
+  ferry 499303821: not for motor vehicles
+  ferry 499303825: not for motor vehicles
+  ferry 499303838: not for motor vehicles
+  ferry Kjelling - Eggesvik - Agnesodden - Øynes - Tverrvik: not for motor vehicles
+  ferry Kjelling - Eggesvik - Agnesodden - Øynes - Tverrvik: not for motor vehicles
+  ferry Kjelling - Eggesvik - Agnesodden - Øynes - Tverrvik: not for motor vehicles
+  ferry Kjelling - Eggesvik - Agnesodden - Øynes - Tverrvik: not for motor vehicles
+  ferry Jektvik - Rødøy: motor vehicles, 24 boarding points
+  ferry Gjerøy - Selsøyvik: motor vehicles, 24 boarding points
+  ferry 579506551: motor vehicles, 24 boarding points
+  ferry Rødøy - Gjerøy: motor vehicles, 24 boarding points
+  ferry Storselsøy - Nordnesøy: motor vehicles, 24 boarding points
+  ferry Stokkvågen - Indre Kvarøy: motor vehicles, 24 boarding points
+  ferry Stokkvågen - Onøy: motor vehicles, 24 boarding points
+  ferry Onøy - Sleneset: motor vehicles, 12 boarding points
+  ferry 628234533: not for motor vehicles
+  ferry 628235805: not for motor vehicles
+  ferry 628256678: not for motor vehicles
+  ferry 628258758: not for motor vehicles
+  ferry 628259942: not for motor vehicles
+  ferry 628259979: not for motor vehicles
+  ferry 628261272: not for motor vehicles
+  ferry 628262546: not for motor vehicles
+  ferry 628268638: not for motor vehicles
+  ferry 628274209: not for motor vehicles
+  ferry 628275426: not for motor vehicles
+  ferry 628275427: not for motor vehicles
+  ferry 628276812: not for motor vehicles
+  ferry 628277887: not for motor vehicles
+  ferry 628280166: not for motor vehicles
+  ferry 628281405: not for motor vehicles
+  ferry 628281605: not for motor vehicles
+  ferry 628281918: not for motor vehicles
+  ferry 628282753: not for motor vehicles
+  ferry Sleneset - Lovund: motor vehicles, 0 boarding points
+  ferry Handnesøy - Vikholmen: motor vehicles, 24 boarding points
+  ferry Sørarnøy - Sund: motor vehicles, 24 boarding points
+  ferry 901205262: not for motor vehicles
+  ferry Stokkvågen - Sleneset: motor vehicles, 12 boarding points
+  ferry Stokkvågen - Lovund: motor vehicles, 12 boarding points
+  ferry 901210173: not for motor vehicles
+  ferry 1028111697: not for motor vehicles
+  ferry 1028111698: not for motor vehicles
+  ferry 1028111706: not for motor vehicles
+  ferry 1028111707: not for motor vehicles
+  ferry 1028111708: not for motor vehicles
+  ferry 1028111721: not for motor vehicles
+  ferry 1029323218: not for motor vehicles
+  ferry 1030067508: not for motor vehicles
+  ferry 1030067511: not for motor vehicles
+  ferry 1030067514: not for motor vehicles
+  ferry 1030067515: not for motor vehicles
+  ferry 1030067516: not for motor vehicles
+  ferry 1030067520: not for motor vehicles
+  ferry 1030067521: not for motor vehicles
+  ferry 1030067522: not for motor vehicles
+  ferry 1030067523: not for motor vehicles
+  ferry 1030067524: not for motor vehicles
+  ferry 1030067525: not for motor vehicles
+  ferry Løkta - Sandnessjøen: motor vehicles, 24 boarding points
+  ferry 1030067530: not for motor vehicles
+  ferry 1030067531: not for motor vehicles
+  ferry 1030082377: not for motor vehicles
+  ferry 1030082378: not for motor vehicles
+  ferry 1030082379: not for motor vehicles
+  ferry 1030082380: not for motor vehicles
+  ferry 1030082382: not for motor vehicles
+  ferry 1030082383: not for motor vehicles
+  ferry 1030082384: not for motor vehicles
+  ferry 1030082385: not for motor vehicles
+  ferry 1030082386: not for motor vehicles
+  ferry 1030082387: not for motor vehicles
+  ferry 1030082388: not for motor vehicles
+  ferry 1030082389: not for motor vehicles
+  ferry 1030082390: not for motor vehicles
+  ferry 1030082391: not for motor vehicles
+  ferry 1030082392: not for motor vehicles
+  ferry 1030082393: not for motor vehicles
+  ferry 1030082394: not for motor vehicles
+  ferry 1030082395: not for motor vehicles
+  ferry 1030082396: not for motor vehicles
+  ferry 1030082397: not for motor vehicles
+  ferry 1030082398: not for motor vehicles
+  ferry 1030391395: not for motor vehicles
+  ferry 1030391396: not for motor vehicles
+  ferry 1030391397: not for motor vehicles
+  ferry 1030391398: not for motor vehicles
+  ferry 1030391405: not for motor vehicles
+  ferry 1030391406: not for motor vehicles
+  ferry 1030391407: not for motor vehicles
+  ferry 1030391408: not for motor vehicles
+  ferry 1030391409: not for motor vehicles
+  ferry 1030391410: not for motor vehicles
+  ferry 1030391411: not for motor vehicles
+  ferry 1030391412: not for motor vehicles
+  ferry 1030391413: not for motor vehicles
+  ferry 1030391414: not for motor vehicles
+  ferry 1030391415: not for motor vehicles
+  ferry 1030391416: not for motor vehicles
+  ferry 1030391417: not for motor vehicles
+  ferry 1030391418: not for motor vehicles
+  ferry 1030391419: not for motor vehicles
+  ferry 1030391420: not for motor vehicles
+  ferry 1030391421: not for motor vehicles
+  ferry 1030391422: not for motor vehicles
+  ferry 1030391423: not for motor vehicles
+  ferry 1030391424: not for motor vehicles
+  ferry 1030391425: not for motor vehicles
+  ferry 1030391426: not for motor vehicles
+  ferry 1030391427: not for motor vehicles
+  ferry 1030391428: not for motor vehicles
+  ferry 1030391429: not for motor vehicles
+  ferry 1030391430: not for motor vehicles
+  ferry 1030391431: not for motor vehicles
+  ferry 1030391432: not for motor vehicles
+  ferry 1030391433: not for motor vehicles
+  ferry 1030391434: not for motor vehicles
+  ferry 1030391435: not for motor vehicles
+  ferry 1030391436: not for motor vehicles
+  ferry 1030391437: not for motor vehicles
+  ferry 1030391438: not for motor vehicles
+  ferry 1030391439: not for motor vehicles
+  ferry 1030391440: not for motor vehicles
+  ferry 1030391441: not for motor vehicles
+  ferry 1030391442: not for motor vehicles
+  ferry 1030391443: not for motor vehicles
+  ferry 1030391444: not for motor vehicles
+  ferry 1030391445: not for motor vehicles
+  ferry 1030391446: not for motor vehicles
+  ferry 1030391447: not for motor vehicles
+  ferry 1030391448: not for motor vehicles
+  ferry 1030391449: not for motor vehicles
+  ferry 1030391450: not for motor vehicles
+  ferry 1030391451: not for motor vehicles
+  ferry 1030391452: not for motor vehicles
+  ferry 1030391453: not for motor vehicles
+  ferry 1030391454: not for motor vehicles
+  ferry 1030391455: not for motor vehicles
+  ferry 1030391456: not for motor vehicles
+  ferry 1030482996: not for motor vehicles
+  ferry 1030482997: not for motor vehicles
+  ferry 1030482998: not for motor vehicles
+  ferry 1030482999: not for motor vehicles
+  ferry 1030483000: not for motor vehicles
+  ferry 1030483001: not for motor vehicles
+  ferry 1030483002: not for motor vehicles
+  ferry 1030483003: not for motor vehicles
+  ferry 1030483004: not for motor vehicles
+  ferry 1030483005: not for motor vehicles
+  ferry 1030483006: not for motor vehicles
+  ferry 1030483007: not for motor vehicles
+  ferry 1030483008: not for motor vehicles
+  ferry 1030483009: not for motor vehicles
+  ferry 1030483010: not for motor vehicles
+  ferry 1030483011: not for motor vehicles
+  ferry 1030483012: not for motor vehicles
+  ferry 1030483013: not for motor vehicles
+  ferry 1030483015: not for motor vehicles
+  ferry 1030483016: not for motor vehicles
+  ferry 1030483017: not for motor vehicles
+  ferry 1030483018: not for motor vehicles
+  ferry 1030483019: not for motor vehicles
+  ferry 1030483020: not for motor vehicles
+  ferry 1030483021: not for motor vehicles
+  ferry 1030483022: not for motor vehicles
+  ferry 1030483023: not for motor vehicles
+  ferry 1030483024: not for motor vehicles
+  ferry 1030483025: not for motor vehicles
+  ferry 1030483026: not for motor vehicles
+  ferry 1030483027: not for motor vehicles
+  ferry 1030483028: not for motor vehicles
+  ferry Vassdalsvik - Bolga: motor vehicles, 24 boarding points
+  ferry 1030483030: not for motor vehicles
+  ferry 1030483031: not for motor vehicles
+  ferry 1030483032: not for motor vehicles
+  ferry 1030483033: not for motor vehicles
+  ferry 1030718096: not for motor vehicles
+  ferry 1030718097: not for motor vehicles
+  ferry 1030718098: not for motor vehicles
+  ferry 1030718099: not for motor vehicles
+  ferry 1030718100: not for motor vehicles
+  ferry 1030718101: not for motor vehicles
+  ferry 1030718102: not for motor vehicles
+  ferry 1030718103: not for motor vehicles
+  ferry 1030718104: not for motor vehicles
+  ferry 1030718105: not for motor vehicles
+  ferry 1030718106: not for motor vehicles
+  ferry 1030718107: not for motor vehicles
+  ferry 1030718108: not for motor vehicles
+  ferry 1030718109: not for motor vehicles
+  ferry 1030718110: not for motor vehicles
+  ferry 1030718111: not for motor vehicles
+  ferry 1030718112: not for motor vehicles
+  ferry 1030718113: not for motor vehicles
+  ferry 1030718114: not for motor vehicles
+  ferry 1030718115: not for motor vehicles
+  ferry 1030718116: not for motor vehicles
+  ferry 1030718117: not for motor vehicles
+  ferry 1030718118: not for motor vehicles
+  ferry 1030718119: not for motor vehicles
+  ferry 1030718120: not for motor vehicles
+  ferry 1031147251: not for motor vehicles
+  ferry 1031147252: not for motor vehicles
+  ferry 1031147253: not for motor vehicles
+  ferry 1031147254: not for motor vehicles
+  ferry 1031147255: not for motor vehicles
+  ferry 1031147256: not for motor vehicles
+  ferry 1031293406: not for motor vehicles
+  ferry 1031293407: not for motor vehicles
+  ferry 1031293408: not for motor vehicles
+  ferry 1031293410: not for motor vehicles
+  ferry 1031293411: not for motor vehicles
+  ferry 1031293412: not for motor vehicles
+  ferry 1031293413: not for motor vehicles
+  ferry 1031293414: not for motor vehicles
+  ferry 1031327751: not for motor vehicles
+  ferry Mosjøen - Hundåla: motor vehicles, 24 boarding points
+  ferry Dagsvik - Sørnes: motor vehicles, 24 boarding points
+  ferry Vikdal - Hundåla: motor vehicles, 24 boarding points
+  ferry Mosjøen - Sørnes: motor vehicles, 24 boarding points
+  ferry Mosjøen - Vikdal: motor vehicles, 24 boarding points
+  ferry Tomma - Handnesøy: motor vehicles, 24 boarding points
+  ferry 1305938632: motor vehicles, 24 boarding points
+  ferry 1305938633: motor vehicles, 24 boarding points
+  ferry 1305938634: motor vehicles, 24 boarding points
+  ferry 1329370807: not for motor vehicles
+  ferry 1329370808: not for motor vehicles
+  ferry 1329370809: not for motor vehicles
+  [ 105.8 s] graph 425692 nodes, 846424 edges
+  [ 110.7 s] 69 possible stops
+  [ 122.6 s] route standard
+standard                362.9 km   4.8 h  coverage 500m 4%  1km 6%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [ 158.9 s] route coastal_paved_land
+coastal_paved_land      381.4 km   5.4 h  coverage 500m 4%  1km 6%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [ 168.2 s] route coastal_paved_ferry
+coastal_paved_ferry     189.2 km   7.6 h  coverage 500m 20%  1km 28%  unpaved 0.0 km  ferries 3  unverified 0.0 km
+  [ 198.0 s] route coastal_gravel_land
+coastal_gravel_land     388.0 km   5.7 h  coverage 500m 4%  1km 6%  unpaved 6.1 km  ferries 0  unverified 0.0 km
+  [ 207.9 s] route coastal_gravel_ferry
+coastal_gravel_ferry    189.2 km   7.6 h  coverage 500m 20%  1km 28%  unpaved 0.0 km  ferries 3  unverified 0.0 km
+  [ 225.2 s] route exploration
+exploration             387.7 km   6.5 h  coverage 500m 4%  1km 6%  unpaved 14.2 km  ferries 0  unverified 8.1 km
+ok: window 03
+	Command being timed: "python engine/build_region.py window regions/norway-helgeland/config.json work/norway-helgeland 03"
+	User time (seconds): 223.92
+	System time (seconds): 9.71
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 3:53.88
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 11897028
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 7774509
+	Voluntary context switches: 1657
+	Involuntary context switches: 1683
+	Swaps: 0
+	File system inputs: 3328
+	File system outputs: 15632
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
