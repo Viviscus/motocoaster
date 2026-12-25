@@ -1,0 +1,44 @@
+== window 28: Kidwelly to Carmarthen
+  [   0.0 s] loaded 22528 ways
+  342 km² of estuaries and tidal water count as sea
+  [ 102.1 s] shoreline
+  ferry Llansteffan–Ferryside: not for motor vehicles
+  [ 104.5 s] graph 128720 nodes, 256064 edges
+  [ 106.5 s] 99 possible stops
+  [ 107.0 s] route standard
+standard                 15.2 km   0.3 h  coverage 500m 0%  1km 1%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [ 110.5 s] route coastal_paved_land
+coastal_paved_land       22.7 km   0.5 h  coverage 500m 73%  1km 86%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [ 111.2 s] route coastal_paved_ferry
+coastal_paved_ferry      22.7 km   0.5 h  coverage 500m 73%  1km 86%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [ 111.9 s] route coastal_gravel_land
+coastal_gravel_land      22.7 km   0.5 h  coverage 500m 73%  1km 86%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [ 112.6 s] route coastal_gravel_ferry
+coastal_gravel_ferry     22.7 km   0.5 h  coverage 500m 73%  1km 86%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [ 113.4 s] route exploration
+exploration              23.1 km   0.6 h  coverage 500m 90%  1km 100%  unpaved 1.2 km  ferries 0  unverified 1.2 km
+ok: window 28
+	Command being timed: "python engine/build_region.py window regions/england-west-wales/config.json work/england-west-wales 28"
+	User time (seconds): 113.43
+	System time (seconds): 1.60
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:54.82
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 4108712
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 1296619
+	Voluntary context switches: 216
+	Involuntary context switches: 991
+	Swaps: 0
+	File system inputs: 3328
+	File system outputs: 2936
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
