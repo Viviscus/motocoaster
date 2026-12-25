@@ -1,0 +1,80 @@
+== window 43: Castel Volturno to Pozzuoli
+  [   0.0 s] loaded 83202 ways
+  35 km² of estuaries and tidal water count as sea
+  [   1.5 s] shoreline
+  ferry Cagliari - Napoli: not for motor vehicles
+  ferry Pozzuoli - Ischia: not for motor vehicles
+  ferry Napoli - Procida: not for motor vehicles
+  ferry Napoli - Ischia: not for motor vehicles
+  ferry Napoli - Capri: not for motor vehicles
+  ferry Napoli - Forìo: not for motor vehicles
+  ferry Napoli - Palermo: not for motor vehicles
+  ferry 261119502: not for motor vehicles
+  ferry 261119503: not for motor vehicles
+  ferry Forio-Ventotene: not for motor vehicles
+  ferry Ischia-Capri: not for motor vehicles
+  ferry Napoli - Procida - Casamicciola: motor vehicles, 17 boarding points
+  ferry Ischia Porto - Napoli: not for motor vehicles
+  ferry Catania - Napoli: not for motor vehicles
+  ferry Napoli - Stromboli: not for motor vehicles
+  ferry Pozzuoli - Procida: not for motor vehicles
+  ferry Napoli - Procida - Casamicciola: motor vehicles, 24 boarding points
+  ferry Napoli - Capri: motor vehicles, 12 boarding points
+  ferry 544800081: not for motor vehicles
+  ferry Ischia- Forio: not for motor vehicles
+  ferry Napoli - Sorrento: not for motor vehicles
+  ferry 838587549: not for motor vehicles
+  ferry Giro dell'isola d'Ischia: not for motor vehicles
+  ferry Napoli - Forìo: not for motor vehicles
+  ferry Napoli - Procida: not for motor vehicles
+  ferry Ischia Porto - Napoli: not for motor vehicles
+  ferry Napoli - Ischia: not for motor vehicles
+  ferry Napoli - Capri: not for motor vehicles
+  ferry Napoli - Palermo: not for motor vehicles
+  ferry 1229023564: not for motor vehicles
+  ferry 1382953288: not for motor vehicles
+  ferry 1577100090: not for motor vehicles
+  ferry Catania - Napoli: not for motor vehicles
+  [   8.2 s] graph 289055 nodes, 531402 edges
+  [  13.7 s] 162 possible stops
+  [  15.1 s] route standard
+standard                 33.9 km   0.4 h  coverage 500m 3%  1km 7%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_land: took in a stretch by the sea near (40.804191693541895, 14.074149300000004) (+6.6 km, 5.4 km more by the sea)
+  [  25.5 s] route coastal_paved_land
+coastal_paved_land       44.1 km   1.1 h  coverage 500m 40%  1km 66%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: took in a stretch by the sea near (40.804191693541895, 14.074149300000004) (+6.6 km, 5.4 km more by the sea)
+  [  29.3 s] route coastal_paved_ferry
+coastal_paved_ferry      44.1 km   1.1 h  coverage 500m 40%  1km 66%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: took in a stretch by the sea near (40.804191693541895, 14.074149300000004) (+6.6 km, 5.4 km more by the sea)
+  [  33.0 s] route coastal_gravel_land
+coastal_gravel_land      44.0 km   1.1 h  coverage 500m 40%  1km 66%  unpaved 0.1 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: took in a stretch by the sea near (40.804191693541895, 14.074149300000004) (+6.6 km, 5.4 km more by the sea)
+  [  37.0 s] route coastal_gravel_ferry
+coastal_gravel_ferry     44.0 km   1.1 h  coverage 500m 40%  1km 66%  unpaved 0.1 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  38.0 s] route exploration
+exploration              39.1 km   1.0 h  coverage 500m 38%  1km 64%  unpaved 0.9 km  ferries 0  unverified 0.9 km
+ok: window 43
+	Command being timed: "python engine/build_region.py window regions/italy-west/config.json work/italy-west 43"
+	User time (seconds): 39.96
+	System time (seconds): 0.57
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:40.00
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1519660
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 438235
+	Voluntary context switches: 79
+	Involuntary context switches: 337
+	Swaps: 0
+	File system inputs: 3328
+	File system outputs: 3224
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
