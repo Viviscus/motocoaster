@@ -1,0 +1,51 @@
+== window 23: Motril to Adra
+  [   0.0 s] loaded 42371 ways
+  1 km² of estuaries and tidal water count as sea
+  [   0.4 s] shoreline
+  ferry عبّارة موتريل (Motril) - الحسيمة (Al Hoceima): not for motor vehicles
+  ferry Motril (E) - Nador (MA) موتريل - الناظور: not for motor vehicles
+  ferry Motril - Melilla: not for motor vehicles
+  ferry Motril (E) - Tanger-Medina (MA) طنجة المدينة: not for motor vehicles
+  [  11.3 s] graph 384227 nodes, 758534 edges
+  [  14.1 s] 66 possible stops
+  [  16.1 s] route standard
+standard                 52.6 km   0.6 h  coverage 500m 78%  1km 99%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_land: smoothed 1 short detours off the road
+  [  24.2 s] route coastal_paved_land
+coastal_paved_land       55.5 km   0.8 h  coverage 500m 88%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: smoothed 1 short detours off the road
+  [  26.0 s] route coastal_paved_ferry
+coastal_paved_ferry      55.5 km   0.8 h  coverage 500m 88%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: smoothed 1 short detours off the road
+  [  27.8 s] route coastal_gravel_land
+coastal_gravel_land      55.5 km   0.8 h  coverage 500m 88%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: smoothed 1 short detours off the road
+  [  29.6 s] route coastal_gravel_ferry
+coastal_gravel_ferry     55.5 km   0.8 h  coverage 500m 88%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  30.9 s] route exploration
+exploration              56.7 km   1.7 h  coverage 500m 93%  1km 100%  unpaved 9.1 km  ferries 0  unverified 9.3 km
+ok: window 23
+	Command being timed: "python engine/build_region.py window regions/spain-south/config.json work/spain-south 23"
+	User time (seconds): 32.96
+	System time (seconds): 1.01
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:33.20
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1503760
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 473946
+	Voluntary context switches: 420
+	Involuntary context switches: 502
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 4152
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
