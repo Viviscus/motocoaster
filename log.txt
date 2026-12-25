@@ -1,0 +1,46 @@
+== window 06: Invergordon to Inverness
+  [   0.0 s] loaded 24411 ways
+  247 km² of estuaries and tidal water count as sea
+  58 km² of water behind road bridges does not count as sea
+  [   1.7 s] shoreline
+  ferry Cromarty - Nigg ferry (seasonal): motor vehicles, 24 boarding points
+  ferry 674674019: not for motor vehicles
+  [   5.3 s] graph 122719 nodes, 244282 edges
+  [   6.8 s] 44 possible stops
+  [   7.7 s] route standard
+standard                 38.3 km   0.5 h  coverage 500m 19%  1km 25%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  12.5 s] route coastal_paved_land
+coastal_paved_land       80.8 km   1.4 h  coverage 500m 43%  1km 74%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  13.8 s] route coastal_paved_ferry
+coastal_paved_ferry      80.8 km   1.4 h  coverage 500m 43%  1km 74%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  15.2 s] route coastal_gravel_land
+coastal_gravel_land      80.8 km   1.4 h  coverage 500m 43%  1km 74%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  16.5 s] route coastal_gravel_ferry
+coastal_gravel_ferry     80.8 km   1.4 h  coverage 500m 43%  1km 74%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  17.5 s] route exploration
+exploration              84.3 km   2.1 h  coverage 500m 49%  1km 79%  unpaved 5.9 km  ferries 0  unverified 5.9 km
+ok: window 06
+	Command being timed: "python engine/build_region.py window regions/east-scotland-england/config.json work/east-scotland-england 06"
+	User time (seconds): 19.29
+	System time (seconds): 0.45
+	Percent of CPU this job got: 104%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:18.82
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 645212
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 193269
+	Voluntary context switches: 118
+	Involuntary context switches: 405
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 3072
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
