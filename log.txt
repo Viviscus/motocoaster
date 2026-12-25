@@ -1,0 +1,48 @@
+== window 35: St Davids to Fishguard
+  [   0.0 s] loaded 16815 ways
+  316 km² of estuaries and tidal water count as sea
+  1 km² of water behind road bridges does not count as sea
+  [  13.9 s] shoreline
+  ferry Pembroke Dock to Rosslare: motor vehicles, 12 boarding points
+  ferry Fishguard - Rosslare: motor vehicles, 12 boarding points
+  ferry Skomer Island Foot Ferry: not for motor vehicles
+  ferry Skokholm Ferry: not for motor vehicles
+  [  16.3 s] graph 89225 nodes, 177648 edges
+  [  17.9 s] 75 possible stops
+  [  18.4 s] route standard
+standard                 25.3 km   0.4 h  coverage 500m 0%  1km 1%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  21.5 s] route coastal_paved_land
+coastal_paved_land       37.1 km   0.8 h  coverage 500m 8%  1km 27%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  22.3 s] route coastal_paved_ferry
+coastal_paved_ferry      37.1 km   0.8 h  coverage 500m 8%  1km 27%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  23.0 s] route coastal_gravel_land
+coastal_gravel_land      37.1 km   0.8 h  coverage 500m 8%  1km 27%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  23.8 s] route coastal_gravel_ferry
+coastal_gravel_ferry     37.1 km   0.8 h  coverage 500m 8%  1km 27%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  24.3 s] route exploration
+exploration              38.4 km   0.8 h  coverage 500m 8%  1km 28%  unpaved 0.1 km  ferries 0  unverified 0.1 km
+ok: window 35
+	Command being timed: "python engine/build_region.py window regions/england-west-wales/config.json work/england-west-wales 35"
+	User time (seconds): 25.99
+	System time (seconds): 0.34
+	Percent of CPU this job got: 103%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:25.44
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 697524
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 183266
+	Voluntary context switches: 99
+	Involuntary context switches: 343
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2720
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
