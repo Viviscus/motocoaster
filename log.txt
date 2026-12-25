@@ -1,0 +1,54 @@
+== window 36: Piriac-sur-Mer to Pénestin
+  [   0.0 s] loaded 44135 ways
+  93 km² of estuaries and tidal water count as sea
+  [   8.5 s] shoreline
+  ferry Le Petit Passeur: not for motor vehicles
+  ferry La Turballe - Hœdic: not for motor vehicles
+  ferry Le Croisic - La Turballe: not for motor vehicles
+  ferry Le Croisic - Pen Bron: not for motor vehicles
+  ferry Le Passeur du Lenn: not for motor vehicles
+  ferry Le Passeur: not for motor vehicles
+  ferry La Turballe - Le Palais (Belle-Île-en-Mer): not for motor vehicles
+  [  14.2 s] graph 193826 nodes, 371063 edges
+  [  18.5 s] 118 possible stops
+  [  19.8 s] route standard
+standard                 25.6 km   0.5 h  coverage 500m 9%  1km 26%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_land: smoothed 1 short detours off the road
+  [  26.0 s] route coastal_paved_land
+coastal_paved_land       37.2 km   0.8 h  coverage 500m 62%  1km 89%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: smoothed 1 short detours off the road
+  [  27.6 s] route coastal_paved_ferry
+coastal_paved_ferry      37.2 km   0.8 h  coverage 500m 62%  1km 89%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: smoothed 1 short detours off the road
+  [  29.1 s] route coastal_gravel_land
+coastal_gravel_land      37.2 km   0.8 h  coverage 500m 62%  1km 89%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: smoothed 1 short detours off the road
+  [  30.7 s] route coastal_gravel_ferry
+coastal_gravel_ferry     37.2 km   0.8 h  coverage 500m 62%  1km 89%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  32.0 s] route exploration
+exploration              37.9 km   0.9 h  coverage 500m 66%  1km 90%  unpaved 1.0 km  ferries 0  unverified 1.0 km
+ok: window 36
+	Command being timed: "python engine/build_region.py window regions/france-atlantic/config.json work/france-atlantic 36"
+	User time (seconds): 34.00
+	System time (seconds): 0.75
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:33.88
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1080380
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 347130
+	Voluntary context switches: 156
+	Involuntary context switches: 362
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 3072
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
