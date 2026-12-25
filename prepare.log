@@ -1,0 +1,43 @@
+cut the region out of zachodniopomorskie-latest.osm.pbf
+cut the region out of pomorskie-latest.osm.pbf
+cut the region out of warminsko-mazurskie-latest.osm.pbf
+cut the region out of mecklenburg-vorpommern-latest.osm.pbf
+merged the country files (newest version of each object)
+extreme points: 924 coastline ways, 122134 road points within 1 km of the sea
+  Jastrzębia Góra: Northernmost point of mainland Poland you can ride to (54.835072, 18.291301)
+cut windows 00, 01 (6 s)
+cut windows 02, 03 (12 s)
+cut windows 04, 05 (17 s)
+cut windows 06, 07 (23 s)
+cut windows 08, 09 (29 s)
+cut windows 10, 11 (35 s)
+cut windows 12, 13 (41 s)
+cut windows 14, 15 (48 s)
+cut windows 16, 17 (56 s)
+cut windows 18, 19 (62 s)
+cut windows 20, 21 (68 s)
+cut windows 22 (72 s)
+window 00 Ahlbeck -> Świnoujście: 16638 ways
+window 01 Świnoujście -> Międzyzdroje: 17650 ways
+window 02 Międzyzdroje -> Dziwnów: 17881 ways
+window 03 Dziwnów -> Rewal: 16293 ways
+window 04 Rewal -> Mrzeżyno: 16685 ways
+window 05 Mrzeżyno -> Kołobrzeg: 28537 ways
+window 06 Kołobrzeg -> Mielno: 48255 ways
+window 07 Mielno -> Darłowo: 31527 ways
+window 08 Darłowo -> Ustka: 48687 ways
+window 09 Ustka -> Rowy: 42595 ways
+window 10 Rowy -> Łeba: 32008 ways
+window 11 Łeba -> Dębki: 21971 ways
+window 12 Dębki -> Karwia: 14302 ways
+window 13 Karwia -> Władysławowo via Jastrzębia Góra: 28361 ways
+window 14 Władysławowo -> Puck: 49576 ways
+window 15 Puck -> Gdynia: 187505 ways
+window 16 Gdynia -> Sopot: 187890 ways
+window 17 Sopot -> Gdańsk: 187358 ways
+window 18 Gdańsk -> Stegna: 160542 ways
+window 19 Stegna -> Elbląg: 33605 ways
+window 20 Elbląg -> Tolkmicko: 27449 ways
+window 21 Tolkmicko -> Frombork: 22342 ways
+window 22 Frombork -> Braniewo: 7010 ways
+exit 0
