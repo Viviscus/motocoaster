@@ -5,36 +5,36 @@
   [   0.1 s] shoreline
   ferry Veer 'De Nieuwe Visie': not for motor vehicles
   ferry Bac à chaînes Gérard Van Meckeren: not for motor vehicles
-  [   4.8 s] graph 233973 nodes, 427744 edges
-  [   8.9 s] 76 possible stops
-  [   9.7 s] route standard
+  [   5.3 s] graph 233973 nodes, 427744 edges
+  [  10.0 s] 76 possible stops
+  [  11.0 s] route standard
 standard                  9.4 km   0.2 h  coverage 500m 7%  1km 34%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  14.1 s] route coastal_paved_land
+  [  15.6 s] route coastal_paved_land
 coastal_paved_land       10.5 km   0.2 h  coverage 500m 24%  1km 43%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  15.4 s] route coastal_paved_ferry
+  [  17.1 s] route coastal_paved_ferry
 coastal_paved_ferry      10.5 km   0.2 h  coverage 500m 24%  1km 43%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
-  [  16.6 s] route coastal_gravel_land
+  [  18.5 s] route coastal_gravel_land
 coastal_gravel_land      10.5 km   0.2 h  coverage 500m 24%  1km 43%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  17.9 s] route coastal_gravel_ferry
+  [  20.0 s] route coastal_gravel_ferry
 coastal_gravel_ferry     10.5 km   0.2 h  coverage 500m 24%  1km 43%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [  19.3 s] route exploration
+  [  21.5 s] route exploration
 exploration              10.5 km   0.2 h  coverage 500m 24%  1km 43%  unpaved 0.0 km  ferries 0  unverified 0.0 km
 ok: window 00
 	Command being timed: "python engine/build_region.py window regions/belgium/config.json work/belgium 00"
-	User time (seconds): 20.50
-	System time (seconds): 0.56
+	User time (seconds): 22.99
+	System time (seconds): 0.59
 	Percent of CPU this job got: 101%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:20.79
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:23.13
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 1347896
+	Maximum resident set size (kbytes): 1348216
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 449966
-	Voluntary context switches: 101
-	Involuntary context switches: 394
+	Minor (reclaiming a frame) page faults: 449004
+	Voluntary context switches: 99
+	Involuntary context switches: 365
 	Swaps: 0
 	File system inputs: 3328
 	File system outputs: 2272
@@ -52,38 +52,38 @@ exit 0
   ferry Veer 'De Nieuwe Visie': not for motor vehicles
   ferry 848861630: not for motor vehicles
   ferry Bac à chaînes Gérard Van Meckeren: not for motor vehicles
-  [   4.2 s] graph 168013 nodes, 314119 edges
-  [   7.7 s] 70 possible stops
-  [   8.5 s] route standard
+  [   3.7 s] graph 168013 nodes, 314119 edges
+  [   6.8 s] 70 possible stops
+  [   7.5 s] route standard
 standard                  4.7 km   0.1 h  coverage 500m 69%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  11.9 s] route coastal_paved_land
+  [  10.8 s] route coastal_paved_land
 coastal_paved_land        4.8 km   0.1 h  coverage 500m 95%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  12.8 s] route coastal_paved_ferry
+  [  11.5 s] route coastal_paved_ferry
 coastal_paved_ferry       4.8 km   0.1 h  coverage 500m 95%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
-  [  13.6 s] route coastal_gravel_land
+  [  12.1 s] route coastal_gravel_land
 coastal_gravel_land       4.8 km   0.1 h  coverage 500m 95%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  14.5 s] route coastal_gravel_ferry
+  [  12.8 s] route coastal_gravel_ferry
 coastal_gravel_ferry      4.8 km   0.1 h  coverage 500m 95%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [  15.1 s] route exploration
+  [  13.3 s] route exploration
 exploration               4.8 km   0.1 h  coverage 500m 95%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
 ok: window 01
 	Command being timed: "python engine/build_region.py window regions/belgium/config.json work/belgium 01"
-	User time (seconds): 16.82
-	System time (seconds): 0.51
-	Percent of CPU this job got: 104%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:16.59
+	User time (seconds): 14.71
+	System time (seconds): 0.32
+	Percent of CPU this job got: 103%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:14.47
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 941040
+	Maximum resident set size (kbytes): 941180
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 252774
-	Voluntary context switches: 97
-	Involuntary context switches: 198
+	Minor (reclaiming a frame) page faults: 252265
+	Voluntary context switches: 74
+	Involuntary context switches: 293
 	Swaps: 0
-	File system inputs: 3120
+	File system inputs: 3328
 	File system outputs: 1664
 	Socket messages sent: 0
 	Socket messages received: 0
@@ -101,36 +101,36 @@ exit 0
   ferry Veer 'De Nieuwe Visie': not for motor vehicles
   ferry 848861630: not for motor vehicles
   ferry 1426589461: not for motor vehicles
-  [   4.3 s] graph 163133 nodes, 312571 edges
-  [   8.0 s] 81 possible stops
-  [   8.7 s] route standard
-standard                 10.4 km   0.1 h  coverage 500m 71%  1km 98%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  11.3 s] route coastal_paved_land
+  [   4.9 s] graph 163133 nodes, 312571 edges
+  [   8.5 s] 81 possible stops
+  [   9.5 s] route standard
+standard                 10.6 km   0.2 h  coverage 500m 56%  1km 80%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  13.3 s] route coastal_paved_land
 coastal_paved_land       10.8 km   0.2 h  coverage 500m 72%  1km 98%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  12.1 s] route coastal_paved_ferry
+  [  14.4 s] route coastal_paved_ferry
 coastal_paved_ferry      10.8 km   0.2 h  coverage 500m 72%  1km 98%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
-  [  12.8 s] route coastal_gravel_land
+  [  15.4 s] route coastal_gravel_land
 coastal_gravel_land      10.8 km   0.2 h  coverage 500m 72%  1km 98%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  13.5 s] route coastal_gravel_ferry
+  [  16.5 s] route coastal_gravel_ferry
 coastal_gravel_ferry     10.8 km   0.2 h  coverage 500m 72%  1km 98%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [  14.1 s] route exploration
+  [  17.3 s] route exploration
 exploration              10.8 km   0.2 h  coverage 500m 72%  1km 98%  unpaved 0.0 km  ferries 0  unverified 0.0 km
 ok: window 02
 	Command being timed: "python engine/build_region.py window regions/belgium/config.json work/belgium 02"
-	User time (seconds): 15.79
-	System time (seconds): 0.45
-	Percent of CPU this job got: 104%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:15.48
+	User time (seconds): 19.07
+	System time (seconds): 0.55
+	Percent of CPU this job got: 103%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:18.91
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 881584
+	Maximum resident set size (kbytes): 881624
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 237918
-	Voluntary context switches: 109
-	Involuntary context switches: 246
+	Minor (reclaiming a frame) page faults: 237937
+	Voluntary context switches: 107
+	Involuntary context switches: 436
 	Swaps: 0
 	File system inputs: 3120
 	File system outputs: 2160
@@ -150,39 +150,39 @@ exit 0
   ferry Veer 'De Nieuwe Visie': not for motor vehicles
   ferry 848861630: not for motor vehicles
   ferry 1426589461: not for motor vehicles
-  [   4.1 s] graph 142911 nodes, 277428 edges
-  [   7.6 s] 87 possible stops
-  [   8.5 s] route standard
-standard                  9.1 km   0.1 h  coverage 500m 0%  1km 68%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  11.4 s] route coastal_paved_land
+  [   3.5 s] graph 142911 nodes, 277428 edges
+  [   6.7 s] 87 possible stops
+  [   7.4 s] route standard
+standard                 10.2 km   0.2 h  coverage 500m 86%  1km 99%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   9.5 s] route coastal_paved_land
 coastal_paved_land       11.0 km   0.2 h  coverage 500m 87%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  12.5 s] route coastal_paved_ferry
+  [  10.3 s] route coastal_paved_ferry
 coastal_paved_ferry      11.0 km   0.2 h  coverage 500m 87%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
-  [  13.6 s] route coastal_gravel_land
+  [  11.1 s] route coastal_gravel_land
 coastal_gravel_land      11.0 km   0.2 h  coverage 500m 87%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  14.7 s] route coastal_gravel_ferry
+  [  12.0 s] route coastal_gravel_ferry
 coastal_gravel_ferry     11.0 km   0.2 h  coverage 500m 87%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [  15.5 s] route exploration
+  [  12.7 s] route exploration
 exploration              11.0 km   0.2 h  coverage 500m 87%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
 ok: window 03
 	Command being timed: "python engine/build_region.py window regions/belgium/config.json work/belgium 03"
-	User time (seconds): 17.58
-	System time (seconds): 0.40
+	User time (seconds): 14.49
+	System time (seconds): 0.39
 	Percent of CPU this job got: 105%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:17.03
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:14.08
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 778752
+	Maximum resident set size (kbytes): 778708
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 210131
-	Voluntary context switches: 98
-	Involuntary context switches: 271
+	Minor (reclaiming a frame) page faults: 210394
+	Voluntary context switches: 170
+	Involuntary context switches: 453
 	Swaps: 0
 	File system inputs: 3120
-	File system outputs: 2032
+	File system outputs: 2048
 	Socket messages sent: 0
 	Socket messages received: 0
 	Signals delivered: 0
@@ -201,36 +201,36 @@ exit 0
   ferry Veer 'De Nieuwe Visie': not for motor vehicles
   ferry 848861630: not for motor vehicles
   ferry 1426589461: not for motor vehicles
-  [   3.5 s] graph 143587 nodes, 277912 edges
-  [   6.3 s] 87 possible stops
-  [   6.9 s] route standard
-standard                  9.8 km   0.1 h  coverage 500m 93%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [   9.8 s] route coastal_paved_land
+  [   3.3 s] graph 143587 nodes, 277912 edges
+  [   5.9 s] 87 possible stops
+  [   6.5 s] route standard
+standard                  9.8 km   0.2 h  coverage 500m 93%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   8.7 s] route coastal_paved_land
 coastal_paved_land       10.3 km   0.2 h  coverage 500m 100%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  10.4 s] route coastal_paved_ferry
+  [   9.3 s] route coastal_paved_ferry
 coastal_paved_ferry      10.3 km   0.2 h  coverage 500m 100%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
-  [  11.0 s] route coastal_gravel_land
+  [   9.8 s] route coastal_gravel_land
 coastal_gravel_land      10.3 km   0.2 h  coverage 500m 100%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  11.6 s] route coastal_gravel_ferry
+  [  10.4 s] route coastal_gravel_ferry
 coastal_gravel_ferry     10.3 km   0.2 h  coverage 500m 100%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [  12.1 s] route exploration
+  [  10.8 s] route exploration
 exploration              10.3 km   0.2 h  coverage 500m 100%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
 ok: window 04
 	Command being timed: "python engine/build_region.py window regions/belgium/config.json work/belgium 04"
-	User time (seconds): 12.84
-	System time (seconds): 0.37
-	Percent of CPU this job got: 99%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:13.32
+	User time (seconds): 12.12
+	System time (seconds): 0.34
+	Percent of CPU this job got: 103%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:12.00
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 786372
+	Maximum resident set size (kbytes): 772040
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 213933
-	Voluntary context switches: 223
-	Involuntary context switches: 322
+	Minor (reclaiming a frame) page faults: 213808
+	Voluntary context switches: 222
+	Involuntary context switches: 266
 	Swaps: 0
 	File system inputs: 3120
 	File system outputs: 1920
@@ -244,7 +244,7 @@ exit 0
 == window 05: Oostende to De Haan
   [   0.0 s] loaded 57685 ways
   20 km² of estuaries and tidal water count as sea
-  [   0.3 s] shoreline
+  [   0.2 s] shoreline
   ferry Zeebrugge - Teesport: not for motor vehicles
   ferry Veer Oostende: not for motor vehicles
   ferry 247557499: not for motor vehicles
@@ -253,39 +253,39 @@ exit 0
   ferry Veer 'De Nieuwe Visie': not for motor vehicles
   ferry Zeebrugge - Tilbury: not for motor vehicles
   ferry 1426589461: not for motor vehicles
-  [   7.0 s] graph 157626 nodes, 298924 edges
-  [  11.4 s] 84 possible stops
-  [  12.6 s] route standard
-standard                 13.9 km   0.2 h  coverage 500m 73%  1km 87%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  18.1 s] route coastal_paved_land
-coastal_paved_land       15.1 km   0.2 h  coverage 500m 79%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  19.7 s] route coastal_paved_ferry
-coastal_paved_ferry      15.1 km   0.2 h  coverage 500m 79%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
-  [  21.2 s] route coastal_gravel_land
-coastal_gravel_land      15.1 km   0.2 h  coverage 500m 79%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  22.8 s] route coastal_gravel_ferry
-coastal_gravel_ferry     15.1 km   0.2 h  coverage 500m 79%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [  24.0 s] route exploration
-exploration              15.1 km   0.2 h  coverage 500m 79%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   5.0 s] graph 157626 nodes, 298924 edges
+  [   8.2 s] 84 possible stops
+  [   9.1 s] route standard
+standard                 13.3 km   0.2 h  coverage 500m 59%  1km 87%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  13.1 s] route coastal_paved_land
+coastal_paved_land       15.1 km   0.3 h  coverage 500m 79%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  14.3 s] route coastal_paved_ferry
+coastal_paved_ferry      15.1 km   0.3 h  coverage 500m 79%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  15.5 s] route coastal_gravel_land
+coastal_gravel_land      15.1 km   0.3 h  coverage 500m 79%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  16.6 s] route coastal_gravel_ferry
+coastal_gravel_ferry     15.1 km   0.3 h  coverage 500m 79%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  17.6 s] route exploration
+exploration              15.1 km   0.3 h  coverage 500m 79%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
 ok: window 05
 	Command being timed: "python engine/build_region.py window regions/belgium/config.json work/belgium 05"
-	User time (seconds): 26.42
-	System time (seconds): 0.65
+	User time (seconds): 19.51
+	System time (seconds): 0.57
 	Percent of CPU this job got: 103%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:26.25
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:19.47
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 892052
+	Maximum resident set size (kbytes): 892456
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 247160
-	Voluntary context switches: 113
-	Involuntary context switches: 437
+	Minor (reclaiming a frame) page faults: 246997
+	Voluntary context switches: 192
+	Involuntary context switches: 373
 	Swaps: 0
 	File system inputs: 3120
-	File system outputs: 2448
+	File system outputs: 2456
 	Socket messages sent: 0
 	Socket messages received: 0
 	Signals delivered: 0
@@ -304,36 +304,36 @@ exit 0
   ferry Lamme Goedzak: not for motor vehicles
   ferry 558921462: not for motor vehicles
   ferry Zeebrugge - Tilbury: not for motor vehicles
-  [   6.4 s] graph 162163 nodes, 306914 edges
-  [  10.1 s] 73 possible stops
-  [  11.2 s] route standard
-standard                  9.4 km   0.1 h  coverage 500m 70%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  15.8 s] route coastal_paved_land
+  [   5.4 s] graph 162163 nodes, 306914 edges
+  [   8.7 s] 73 possible stops
+  [   9.6 s] route standard
+standard                  9.4 km   0.2 h  coverage 500m 70%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  13.2 s] route coastal_paved_land
 coastal_paved_land       10.1 km   0.2 h  coverage 500m 84%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  17.0 s] route coastal_paved_ferry
+  [  14.2 s] route coastal_paved_ferry
 coastal_paved_ferry      10.1 km   0.2 h  coverage 500m 84%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
-  [  18.2 s] route coastal_gravel_land
+  [  15.1 s] route coastal_gravel_land
 coastal_gravel_land      10.1 km   0.2 h  coverage 500m 84%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  19.4 s] route coastal_gravel_ferry
+  [  16.1 s] route coastal_gravel_ferry
 coastal_gravel_ferry     10.1 km   0.2 h  coverage 500m 84%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [  20.3 s] route exploration
+  [  16.9 s] route exploration
 exploration              10.1 km   0.2 h  coverage 500m 84%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
 ok: window 06
 	Command being timed: "python engine/build_region.py window regions/belgium/config.json work/belgium 06"
-	User time (seconds): 22.52
+	User time (seconds): 18.78
 	System time (seconds): 0.53
 	Percent of CPU this job got: 103%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:22.38
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:18.58
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 903684
+	Maximum resident set size (kbytes): 904252
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 249634
-	Voluntary context switches: 260
-	Involuntary context switches: 394
+	Minor (reclaiming a frame) page faults: 249178
+	Voluntary context switches: 97
+	Involuntary context switches: 281
 	Swaps: 0
 	File system inputs: 3120
 	File system outputs: 2240
@@ -355,40 +355,40 @@ exit 0
   ferry Lamme Goedzak: not for motor vehicles
   ferry 451251835: not for motor vehicles
   ferry Zeebrugge - Tilbury: not for motor vehicles
-  [   5.1 s] graph 147314 nodes, 279067 edges
-  [   8.7 s] 66 possible stops
-  [   9.6 s] route standard
+  [   4.6 s] graph 147314 nodes, 279067 edges
+  [   8.3 s] 66 possible stops
+  [   9.1 s] route standard
 standard                  6.1 km   0.1 h  coverage 500m 56%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
   coastal_paved_land: rode the main road instead of town streets in 1 places
-  [  13.6 s] route coastal_paved_land
+  [  12.4 s] route coastal_paved_land
 coastal_paved_land        6.1 km   0.1 h  coverage 500m 56%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
   coastal_paved_ferry: rode the main road instead of town streets in 1 places
-  [  14.5 s] route coastal_paved_ferry
+  [  13.2 s] route coastal_paved_ferry
 coastal_paved_ferry       6.1 km   0.1 h  coverage 500m 56%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
   coastal_gravel_land: rode the main road instead of town streets in 1 places
-  [  15.4 s] route coastal_gravel_land
+  [  14.1 s] route coastal_gravel_land
 coastal_gravel_land       6.1 km   0.1 h  coverage 500m 56%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
   coastal_gravel_ferry: rode the main road instead of town streets in 1 places
-  [  16.4 s] route coastal_gravel_ferry
+  [  15.0 s] route coastal_gravel_ferry
 coastal_gravel_ferry      6.1 km   0.1 h  coverage 500m 56%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [  17.1 s] route exploration
+  [  15.6 s] route exploration
 exploration               6.2 km   0.1 h  coverage 500m 78%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
 ok: window 07
 	Command being timed: "python engine/build_region.py window regions/belgium/config.json work/belgium 07"
-	User time (seconds): 19.11
-	System time (seconds): 0.54
+	User time (seconds): 17.54
+	System time (seconds): 0.48
 	Percent of CPU this job got: 104%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:18.87
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:17.23
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 827196
+	Maximum resident set size (kbytes): 827384
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 228234
-	Voluntary context switches: 99
-	Involuntary context switches: 272
+	Minor (reclaiming a frame) page faults: 227577
+	Voluntary context switches: 123
+	Involuntary context switches: 588
 	Swaps: 0
 	File system inputs: 3120
 	File system outputs: 1952
@@ -402,7 +402,7 @@ exit 0
 == window 08: Zeebrugge to Knokke-Heist
   [   0.0 s] loaded 52880 ways
   18 km² of estuaries and tidal water count as sea
-  [   0.2 s] shoreline
+  [   0.3 s] shoreline
   ferry Kobus: not for motor vehicles
   ferry Zeebrugge - Teesport: not for motor vehicles
   ferry 247557499: not for motor vehicles
@@ -412,36 +412,36 @@ exit 0
   ferry Lamme Goedzak: not for motor vehicles
   ferry 451251835: not for motor vehicles
   ferry Zeebrugge - Tilbury: not for motor vehicles
-  [   4.2 s] graph 142315 nodes, 269854 edges
-  [   7.6 s] 67 possible stops
+  [   4.4 s] graph 142315 nodes, 269854 edges
+  [   7.5 s] 67 possible stops
   [   8.3 s] route standard
 standard                  6.6 km   0.1 h  coverage 500m 25%  1km 37%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  15.8 s] route coastal_paved_land
+  [  17.2 s] route coastal_paved_land
 coastal_paved_land        6.5 km   0.1 h  coverage 500m 25%  1km 37%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  20.6 s] route coastal_paved_ferry
+  [  23.4 s] route coastal_paved_ferry
 coastal_paved_ferry       6.5 km   0.1 h  coverage 500m 25%  1km 37%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
-  [  25.4 s] route coastal_gravel_land
+  [  30.1 s] route coastal_gravel_land
 coastal_gravel_land       6.5 km   0.1 h  coverage 500m 25%  1km 37%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  30.4 s] route coastal_gravel_ferry
+  [  36.3 s] route coastal_gravel_ferry
 coastal_gravel_ferry      6.5 km   0.1 h  coverage 500m 25%  1km 37%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [  30.9 s] route exploration
+  [  37.0 s] route exploration
 exploration               6.5 km   0.1 h  coverage 500m 25%  1km 37%  unpaved 0.0 km  ferries 0  unverified 0.0 km
 ok: window 08
 	Command being timed: "python engine/build_region.py window regions/belgium/config.json work/belgium 08"
-	User time (seconds): 32.73
-	System time (seconds): 0.42
-	Percent of CPU this job got: 102%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:32.39
+	User time (seconds): 38.75
+	System time (seconds): 0.51
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:38.57
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 801760
+	Maximum resident set size (kbytes): 801560
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 220919
-	Voluntary context switches: 102
-	Involuntary context switches: 408
+	Minor (reclaiming a frame) page faults: 220035
+	Voluntary context switches: 99
+	Involuntary context switches: 442
 	Swaps: 0
 	File system inputs: 3120
 	File system outputs: 2032
@@ -455,7 +455,7 @@ exit 0
 == window 09: Knokke-Heist to Retranchement
   [   0.0 s] loaded 58058 ways
   19 km² of estuaries and tidal water count as sea
-  [   0.3 s] shoreline
+  [   0.5 s] shoreline
   ferry Kobus: not for motor vehicles
   ferry Westerschelde Ferry: not for motor vehicles
   ferry Zeebrugge - Teesport: not for motor vehicles
@@ -472,39 +472,39 @@ exit 0
   ferry Westerschelde Ferry: not for motor vehicles
   ferry 1190645606: not for motor vehicles
   ferry Zeebrugge - Tilbury: not for motor vehicles
-  [   4.2 s] graph 149686 nodes, 284709 edges
-  [   7.4 s] 79 possible stops
-  [   8.2 s] route standard
+  [   5.2 s] graph 149686 nodes, 284709 edges
+  [   8.9 s] 79 possible stops
+  [   9.9 s] route standard
 standard                 11.3 km   0.2 h  coverage 500m 9%  1km 44%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  11.5 s] route coastal_paved_land
+  [  14.0 s] route coastal_paved_land
 coastal_paved_land       12.0 km   0.2 h  coverage 500m 42%  1km 62%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  12.8 s] route coastal_paved_ferry
+  [  15.1 s] route coastal_paved_ferry
 coastal_paved_ferry      12.0 km   0.2 h  coverage 500m 42%  1km 62%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
-  [  13.7 s] route coastal_gravel_land
+  [  16.7 s] route coastal_gravel_land
 coastal_gravel_land      12.0 km   0.2 h  coverage 500m 42%  1km 62%  unpaved 0.0 km  ferries 0  unverified 0.0 km
-  [  14.5 s] route coastal_gravel_ferry
+  [  17.9 s] route coastal_gravel_ferry
 coastal_gravel_ferry     12.0 km   0.2 h  coverage 500m 42%  1km 62%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
-  [  15.3 s] route exploration
+  [  18.9 s] route exploration
 exploration              13.0 km   0.6 h  coverage 500m 42%  1km 62%  unpaved 3.1 km  ferries 0  unverified 3.1 km
 ok: window 09
 	Command being timed: "python engine/build_region.py window regions/belgium/config.json work/belgium 09"
-	User time (seconds): 16.89
-	System time (seconds): 0.37
-	Percent of CPU this job got: 103%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:16.75
+	User time (seconds): 21.08
+	System time (seconds): 0.54
+	Percent of CPU this job got: 104%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:20.77
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 852448
+	Maximum resident set size (kbytes): 852312
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 2
-	Minor (reclaiming a frame) page faults: 235460
-	Voluntary context switches: 111
-	Involuntary context switches: 235
+	Minor (reclaiming a frame) page faults: 234858
+	Voluntary context switches: 161
+	Involuntary context switches: 476
 	Swaps: 0
 	File system inputs: 3120
-	File system outputs: 1896
+	File system outputs: 1888
 	Socket messages sent: 0
 	Socket messages received: 0
 	Signals delivered: 0
@@ -524,17 +524,16 @@ window 04: removed 0.8 km out and back at Middelkerke
 window 04: removed 0.8 km out and back at Middelkerke
 window 04: removed 0.8 km out and back at Middelkerke
 window 04: removed 0.8 km out and back at Middelkerke
-window 06: removed 1.1 km out and back at De Haan
 window 06: removed 1.2 km out and back at De Haan
 window 06: removed 1.2 km out and back at De Haan
 window 06: removed 1.2 km out and back at De Haan
 window 06: removed 1.2 km out and back at De Haan
-standard                  90.7 km    1.4 h  1km 75%  ferries 0  stops 35
-coastal_paved_land        97.2 km    1.6 h  1km 82%  ferries 0  stops 35
-coastal_paved_ferry       97.2 km    1.6 h  1km 82%  ferries 0  stops 35  (same)
-coastal_gravel_land       97.2 km    1.6 h  1km 82%  ferries 0  stops 35
-coastal_gravel_ferry      97.2 km    1.6 h  1km 82%  ferries 0  stops 35  (same)
-exploration               98.3 km    2.0 h  1km 82%  ferries 0  stops -
+standard                  91.4 km    1.7 h  1km 76%  ferries 0  stops 37
+coastal_paved_land        97.2 km    1.9 h  1km 82%  ferries 0  stops 35
+coastal_paved_ferry       97.2 km    1.9 h  1km 82%  ferries 0  stops 35  (same)
+coastal_gravel_land       97.2 km    1.9 h  1km 82%  ferries 0  stops 35
+coastal_gravel_ferry      97.2 km    1.9 h  1km 82%  ferries 0  stops 35  (same)
+exploration               98.3 km    2.3 h  1km 82%  ferries 0  stops -
 windows failed: []
-wrote outputs/belgium/map.html (1168 KB)
+wrote outputs/belgium/map.html (1169 KB)
 wrote site/data/belgium.json (55 KB)
