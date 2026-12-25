@@ -1,0 +1,48 @@
+== window 27: Juelsminde to Vejle
+  [   0.0 s] loaded 79176 ways
+  211 km² of estuaries and tidal water count as sea
+  8 km² of water behind road bridges does not count as sea
+  [   0.7 s] shoreline
+  ferry Hjarnøfærgen: motor vehicles, 24 boarding points
+  ferry Endelave Færgen: motor vehicles, 12 boarding points
+  ferry Ferup Færgen: not for motor vehicles
+  ferry Cykelfærgen: not for motor vehicles
+  [   5.3 s] graph 187788 nodes, 366873 edges
+  [   8.0 s] 77 possible stops
+  [   9.1 s] route standard
+standard                 34.2 km   0.5 h  coverage 500m 1%  1km 7%  unpaved 0.6 km  ferries 0  unverified 0.0 km
+  [  14.3 s] route coastal_paved_land
+coastal_paved_land       48.8 km   1.1 h  coverage 500m 28%  1km 52%  unpaved 0.6 km  ferries 0  unverified 0.0 km
+  [  16.3 s] route coastal_paved_ferry
+coastal_paved_ferry      48.8 km   1.1 h  coverage 500m 28%  1km 52%  unpaved 0.6 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  18.9 s] route coastal_gravel_land
+coastal_gravel_land      51.5 km   1.2 h  coverage 500m 28%  1km 53%  unpaved 3.5 km  ferries 0  unverified 0.0 km
+  [  21.2 s] route coastal_gravel_ferry
+coastal_gravel_ferry     51.5 km   1.2 h  coverage 500m 28%  1km 53%  unpaved 3.5 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  22.1 s] route exploration
+exploration              57.7 km   2.7 h  coverage 500m 60%  1km 83%  unpaved 18.8 km  ferries 0  unverified 12.5 km
+ok: window 27
+	Command being timed: "python engine/build_region.py window regions/denmark-jutland/config.json work/denmark-jutland 27"
+	User time (seconds): 23.58
+	System time (seconds): 0.51
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:23.63
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1081692
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 375483
+	Voluntary context switches: 313
+	Involuntary context switches: 341
+	Swaps: 0
+	File system inputs: 3328
+	File system outputs: 3032
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
