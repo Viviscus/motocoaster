@@ -1,0 +1,51 @@
+== window 15: Marseillan-Plage to Sète
+  [   0.0 s] loaded 62289 ways
+  7 km² of estuaries and tidal water count as sea
+  [   0.6 s] shoreline
+  ferry Passeur Mimi: not for motor vehicles
+  ferry Sète – Tanger Med / طنجة – سيت: motor vehicles, 12 boarding points
+  ferry Sète – Nador: motor vehicles, 12 boarding points
+  ferry Barcelona – Sete: not for motor vehicles
+  ferry Passeur Paul: not for motor vehicles
+  ferry Circuit Touristique: not for motor vehicles
+  ferry 1423965928: not for motor vehicles
+  ferry Alcúdia – Sete: motor vehicles, 12 boarding points
+  [   8.8 s] graph 327585 nodes, 631308 edges
+  [  12.7 s] 69 possible stops
+  [  14.0 s] route standard
+standard                 17.4 km   0.3 h  coverage 500m 68%  1km 83%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  19.9 s] route coastal_paved_land
+coastal_paved_land       18.2 km   0.3 h  coverage 500m 91%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  21.1 s] route coastal_paved_ferry
+coastal_paved_ferry      18.2 km   0.3 h  coverage 500m 91%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  22.2 s] route coastal_gravel_land
+coastal_gravel_land      18.2 km   0.3 h  coverage 500m 91%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  23.4 s] route coastal_gravel_ferry
+coastal_gravel_ferry     18.2 km   0.3 h  coverage 500m 91%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  24.3 s] route exploration
+exploration              18.2 km   0.9 h  coverage 500m 91%  1km 100%  unpaved 6.0 km  ferries 0  unverified 6.0 km
+ok: window 15
+	Command being timed: "python engine/build_region.py window regions/france-med/config.json work/france-med 15"
+	User time (seconds): 26.26
+	System time (seconds): 0.58
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:26.25
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1394244
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 412695
+	Voluntary context switches: 200
+	Involuntary context switches: 325
+	Swaps: 0
+	File system inputs: 3328
+	File system outputs: 2264
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
