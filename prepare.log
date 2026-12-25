@@ -1,0 +1,115 @@
+cut the region out of nord-ovest-latest.osm.pbf
+cut the region out of centro-latest.osm.pbf
+cut the region out of sud-latest.osm.pbf
+cut the region out of provence-alpes-cote-d-azur-latest.osm.pbf
+cut the region out of monaco-latest.osm.pbf
+merged the country files (newest version of each object)
+cut windows 00, 01 (12 s)
+cut windows 02, 03 (23 s)
+cut windows 04, 05 (35 s)
+cut windows 06, 07 (46 s)
+cut windows 08, 09 (59 s)
+cut windows 10, 11 (71 s)
+cut windows 12, 13 (83 s)
+cut windows 14, 15 (95 s)
+cut windows 16, 17 (108 s)
+cut windows 18, 19 (120 s)
+cut windows 20, 21 (132 s)
+cut windows 22, 23 (145 s)
+cut windows 24, 25 (156 s)
+cut windows 26, 27 (167 s)
+cut windows 28, 29 (178 s)
+cut windows 30, 31 (189 s)
+cut windows 32, 33 (200 s)
+cut windows 34, 35 (213 s)
+cut windows 36, 37 (223 s)
+cut windows 38, 39 (234 s)
+cut windows 40, 41 (246 s)
+cut windows 42, 43 (258 s)
+cut windows 44, 45 (269 s)
+cut windows 46, 47 (281 s)
+cut windows 48, 49 (294 s)
+cut windows 50, 51 (307 s)
+cut windows 52, 53 (318 s)
+cut windows 54, 55 (330 s)
+cut windows 56, 57 (340 s)
+cut windows 58, 59 (351 s)
+cut windows 60, 61 (361 s)
+cut windows 62, 63 (371 s)
+cut windows 64, 65 (382 s)
+cut windows 66, 67 (393 s)
+cut windows 68, 69 (404 s)
+cut windows 70, 71 (415 s)
+window 00 Menton -> Ventimiglia: 18416 ways
+window 01 Ventimiglia -> Sanremo: 26999 ways
+window 02 Sanremo -> Imperia: 41667 ways
+window 03 Imperia -> Alassio: 38580 ways
+window 04 Alassio -> Finale Ligure: 48974 ways
+window 05 Finale Ligure -> Savona: 43362 ways
+window 06 Savona -> Varazze: 37236 ways
+window 07 Varazze -> Arenzano: 39731 ways
+window 08 Arenzano -> Genova: 69547 ways
+window 09 Genova -> Camogli: 66085 ways
+window 10 Camogli -> Rapallo: 33154 ways
+window 11 Rapallo -> Sestri Levante: 29006 ways
+window 12 Sestri Levante -> Levanto: 28575 ways
+window 13 Levanto -> La Spezia: 41152 ways
+window 14 La Spezia -> Lerici: 41491 ways
+window 15 Lerici -> Marina di Carrara: 51706 ways
+window 16 Marina di Carrara -> Viareggio: 82535 ways
+window 17 Viareggio -> Marina di Pisa: 75982 ways
+window 18 Marina di Pisa -> Livorno: 39687 ways
+window 19 Livorno -> Castiglioncello: 58440 ways
+window 20 Castiglioncello -> Marina di Cecina: 39996 ways
+window 21 Marina di Cecina -> San Vincenzo: 31844 ways
+window 22 San Vincenzo -> Follonica: 37745 ways
+window 23 Follonica -> Castiglione della Pescaia: 25098 ways
+window 24 Castiglione della Pescaia -> Marina di Grosseto: 23068 ways
+window 25 Marina di Grosseto -> Talamone: 22753 ways
+window 26 Talamone -> Orbetello: 11340 ways
+window 27 Orbetello -> Montalto Marina: 15387 ways
+window 28 Montalto Marina -> Lido di Tarquinia: 13131 ways
+window 29 Lido di Tarquinia -> Civitavecchia: 11440 ways
+window 30 Civitavecchia -> Santa Marinella: 10858 ways
+window 31 Santa Marinella -> Ladispoli: 28033 ways
+window 32 Ladispoli -> Fiumicino: 53164 ways
+window 33 Fiumicino -> Ostia: 26240 ways
+window 34 Ostia -> Anzio: 189440 ways
+window 35 Anzio -> Sabaudia: 40578 ways
+window 36 Sabaudia -> San Felice Circeo: 18745 ways
+window 37 San Felice Circeo -> Terracina: 20340 ways
+window 38 Terracina -> Sperlonga: 18647 ways
+window 39 Sperlonga -> Gaeta: 17090 ways
+window 40 Gaeta -> Formia: 14137 ways
+window 41 Formia -> Mondragone: 26349 ways
+window 42 Mondragone -> Castel Volturno: 21984 ways
+window 43 Castel Volturno -> Pozzuoli: 83202 ways
+window 44 Pozzuoli -> Napoli: 60946 ways
+window 45 Napoli -> Torre del Greco: 68342 ways
+window 46 Torre del Greco -> Castellammare di Stabia: 99129 ways
+window 47 Castellammare di Stabia -> Sorrento: 72851 ways
+window 48 Sorrento -> Positano: 35668 ways
+window 49 Positano -> Amalfi: 44133 ways
+window 50 Amalfi -> Salerno: 47259 ways
+window 51 Salerno -> Paestum: 47528 ways
+window 52 Paestum -> Agropoli: 16621 ways
+window 53 Agropoli -> Acciaroli: 13282 ways
+window 54 Acciaroli -> Palinuro: 16885 ways
+window 55 Palinuro -> Marina di Camerota: 10894 ways
+window 56 Marina di Camerota -> Sapri: 21158 ways
+window 57 Sapri -> Maratea: 18549 ways
+window 58 Maratea -> Praia a Mare: 17496 ways
+window 59 Praia a Mare -> Scalea: 15681 ways
+window 60 Scalea -> Diamante: 14166 ways
+window 61 Diamante -> Paola: 25606 ways
+window 62 Paola -> Amantea: 21212 ways
+window 63 Amantea -> Gizzeria Lido: 21165 ways
+window 64 Gizzeria Lido -> Pizzo: 24336 ways
+window 65 Pizzo -> Tropea: 24104 ways
+window 66 Tropea -> Nicotera Marina: 21202 ways
+window 67 Nicotera Marina -> Gioia Tauro: 26907 ways
+window 68 Gioia Tauro -> Palmi: 21764 ways
+window 69 Palmi -> Scilla: 20716 ways
+window 70 Scilla -> Villa San Giovanni: 14276 ways
+window 71 Villa San Giovanni -> Reggio Calabria: 13740 ways
+exit 0
