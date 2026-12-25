@@ -1,0 +1,51 @@
+== window 29: Lido di Tarquinia to Civitavecchia
+  [   0.0 s] loaded 11440 ways
+  0 km² of estuaries and tidal water count as sea
+  [   0.4 s] shoreline
+  ferry Civitavecchia - Olbia: motor vehicles, 12 boarding points
+  ferry Civitavecchia - Cagliari: not for motor vehicles
+  ferry Civitavecchia - Arbatax: not for motor vehicles
+  ferry Civitavecchia - تونس: motor vehicles, 12 boarding points
+  ferry Civitavecchia - Termini Imerese: not for motor vehicles
+  ferry Civitavecchia - Porto Torres: not for motor vehicles
+  ferry Barcelona (E) – Civitavecchia (I): not for motor vehicles
+  ferry عنابة - Civitavecchia: not for motor vehicles
+  [   3.0 s] graph 93164 nodes, 178186 edges
+  [   4.0 s] 13 possible stops
+  [   4.4 s] route standard
+standard                 17.8 km   0.3 h  coverage 500m 6%  1km 24%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   7.0 s] route coastal_paved_land
+coastal_paved_land       18.5 km   0.4 h  coverage 500m 26%  1km 48%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   7.6 s] route coastal_paved_ferry
+coastal_paved_ferry      18.5 km   0.4 h  coverage 500m 26%  1km 48%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [   8.2 s] route coastal_gravel_land
+coastal_gravel_land      18.5 km   0.4 h  coverage 500m 26%  1km 48%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   8.8 s] route coastal_gravel_ferry
+coastal_gravel_ferry     18.5 km   0.4 h  coverage 500m 26%  1km 48%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [   9.1 s] route exploration
+exploration              19.2 km   0.5 h  coverage 500m 27%  1km 63%  unpaved 0.0 km  ferries 0  unverified 0.1 km
+ok: window 29
+	Command being timed: "python engine/build_region.py window regions/italy-west/config.json work/italy-west 29"
+	User time (seconds): 10.50
+	System time (seconds): 0.30
+	Percent of CPU this job got: 105%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:10.21
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 434288
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 115619
+	Voluntary context switches: 96
+	Involuntary context switches: 322
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 1808
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
