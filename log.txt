@@ -1,0 +1,45 @@
+== window 06: Kołobrzeg to Mielno
+  [   0.0 s] loaded 48255 ways
+  0 km² of estuaries and tidal water count as sea
+  [   0.3 s] shoreline
+  ferry Julek linia 1M: not for motor vehicles
+  ferry Julek linia 1U: not for motor vehicles
+  [   4.9 s] graph 133175 nodes, 255355 edges
+  [   8.2 s] 250 possible stops
+  [   9.7 s] route standard
+standard                 43.1 km   0.5 h  coverage 500m 1%  1km 4%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  13.6 s] route coastal_paved_land
+coastal_paved_land       45.4 km   1.0 h  coverage 500m 36%  1km 64%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  15.0 s] route coastal_paved_ferry
+coastal_paved_ferry      45.4 km   1.0 h  coverage 500m 36%  1km 64%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  16.3 s] route coastal_gravel_land
+coastal_gravel_land      44.2 km   1.0 h  coverage 500m 38%  1km 67%  unpaved 2.1 km  ferries 0  unverified 0.0 km
+  [  17.7 s] route coastal_gravel_ferry
+coastal_gravel_ferry     44.2 km   1.0 h  coverage 500m 38%  1km 67%  unpaved 2.1 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  18.6 s] route exploration
+exploration              48.9 km   1.4 h  coverage 500m 49%  1km 87%  unpaved 3.2 km  ferries 0  unverified 2.8 km
+ok: window 06
+	Command being timed: "python engine/build_region.py window regions/poland/config.json work/poland 06"
+	User time (seconds): 20.49
+	System time (seconds): 0.57
+	Percent of CPU this job got: 103%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:20.30
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 847716
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 240346
+	Voluntary context switches: 101
+	Involuntary context switches: 342
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 3656
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
