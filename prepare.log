@@ -1,0 +1,64 @@
+cut the region out of isole-latest.osm.pbf
+extreme points: 639 coastline ways, 325757 road points within 1 km of the sea
+  Acqualadroni: Northernmost and north-easternmost and easternmost point of Sicily you can ride to (38.299842, 15.550306)
+  Portopalo di Capo Passero: South-easternmost and southernmost point of Sicily you can ride to (36.668069, 15.130445)
+  Triglia Scaletta: South-westernmost point of Sicily you can ride to (37.683702, 12.493985)
+  Capo Lilibeo: Westernmost point of Sicily you can ride to (37.801999, 12.424779)
+  Faro Scoglio Palumbo: North-westernmost point of Sicily you can ride to (38.01826, 12.498155)
+cut windows 00, 01 (6 s)
+cut windows 02, 03 (13 s)
+cut windows 04, 05 (18 s)
+cut windows 06, 07 (24 s)
+cut windows 08, 09 (32 s)
+cut windows 10, 11 (39 s)
+cut windows 12, 13 (45 s)
+cut windows 14, 15 (51 s)
+cut windows 16, 17 (57 s)
+cut windows 18, 19 (63 s)
+cut windows 20, 21 (69 s)
+cut windows 22, 23 (76 s)
+cut windows 24, 25 (82 s)
+cut windows 26, 27 (89 s)
+cut windows 28, 29 (96 s)
+cut windows 30, 31 (103 s)
+cut windows 32, 33 (110 s)
+cut windows 34, 35 (117 s)
+cut windows 36 (121 s)
+window 00 Messina -> Torre Faro: 15170 ways
+window 01 Torre Faro -> Milazzo via Acqualadroni: 24030 ways
+window 02 Milazzo -> Patti: 28676 ways
+window 03 Patti -> Capo d'Orlando: 17070 ways
+window 04 Capo d'Orlando -> Sant'Agata di Militello: 12501 ways
+window 05 Sant'Agata di Militello -> Santo Stefano di Camastra: 18687 ways
+window 06 Santo Stefano di Camastra -> Cefalù: 17856 ways
+window 07 Cefalù -> Termini Imerese: 24829 ways
+window 08 Termini Imerese -> Palermo: 46845 ways
+window 09 Palermo -> Mondello: 34906 ways
+window 10 Mondello -> Isola delle Femmine: 32501 ways
+window 11 Isola delle Femmine -> Terrasini: 35279 ways
+window 12 Terrasini -> Castellammare del Golfo: 22635 ways
+window 13 Castellammare del Golfo -> Custonaci: 18855 ways
+window 14 Custonaci -> Trapani: 14384 ways
+window 15 Trapani -> Marsala via Faro Scoglio Palumbo, Capo Lilibeo: 17028 ways
+window 16 Marsala -> Mazara del Vallo via Triglia Scaletta: 15304 ways
+window 17 Mazara del Vallo -> Marinella di Selinunte: 26160 ways
+window 18 Marinella di Selinunte -> Sciacca: 24646 ways
+window 19 Sciacca -> Porto Empedocle: 53277 ways
+window 20 Porto Empedocle -> San Leone: 33295 ways
+window 21 San Leone -> Licata: 48200 ways
+window 22 Licata -> Gela: 24438 ways
+window 23 Gela -> Scoglitti: 26612 ways
+window 24 Scoglitti -> Marina di Ragusa: 31323 ways
+window 25 Marina di Ragusa -> Pozzallo: 40866 ways
+window 26 Pozzallo -> Portopalo di Capo Passero via Portopalo di Capo Passero: 35665 ways
+window 27 Portopalo di Capo Passero -> Marzamemi: 14003 ways
+window 28 Marzamemi -> Lido di Noto: 19778 ways
+window 29 Lido di Noto -> Siracusa: 36099 ways
+window 30 Siracusa -> Augusta: 27867 ways
+window 31 Augusta -> Catania: 68556 ways
+window 32 Catania -> Acireale: 48891 ways
+window 33 Acireale -> Giardini-Naxos: 56614 ways
+window 34 Giardini-Naxos -> Letojanni: 24070 ways
+window 35 Letojanni -> Santa Teresa di Riva: 23840 ways
+window 36 Santa Teresa di Riva -> Messina: 32885 ways
+exit 0
