@@ -1,0 +1,52 @@
+== window 04: Vordingborg to Karrebæksminde
+  [   0.0 s] loaded 48262 ways
+  107 km² of estuaries and tidal water count as sea
+  101 km² of water behind road bridges does not count as sea
+  [   3.4 s] shoreline
+  ferry Bogø-Stubbekøbing Overfarten: motor vehicles, 24 boarding points
+  ferry Femø – Kragenæs: motor vehicles, 12 boarding points
+  ferry Pedersværft Tærø: not for motor vehicles
+  ferry 1085949907: not for motor vehicles
+  ferry Rundfart Friheden: not for motor vehicles
+  ferry Rundfart Friheden: not for motor vehicles
+  ferry Rundfart Friheden: not for motor vehicles
+  ferry Kragenæs - Askø: motor vehicles, 8 boarding points
+  [   7.2 s] graph 129883 nodes, 259003 edges
+  [   9.7 s] 71 possible stops
+  [  10.8 s] route standard
+standard                 35.9 km   0.6 h  coverage 500m 0%  1km 1%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  15.1 s] route coastal_paved_land
+coastal_paved_land       50.8 km   1.0 h  coverage 500m 6%  1km 19%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  17.1 s] route coastal_paved_ferry
+coastal_paved_ferry      50.8 km   1.0 h  coverage 500m 6%  1km 19%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  18.9 s] route coastal_gravel_land
+coastal_gravel_land      48.0 km   1.0 h  coverage 500m 6%  1km 20%  unpaved 2.7 km  ferries 0  unverified 0.0 km
+  [  21.0 s] route coastal_gravel_ferry
+coastal_gravel_ferry     48.0 km   1.0 h  coverage 500m 6%  1km 20%  unpaved 2.7 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  22.2 s] route exploration
+exploration              48.0 km   1.0 h  coverage 500m 6%  1km 20%  unpaved 2.7 km  ferries 0  unverified 0.0 km
+ok: window 04
+	Command being timed: "python engine/build_region.py window regions/zealand/config.json work/zealand 04"
+	User time (seconds): 24.01
+	System time (seconds): 0.48
+	Percent of CPU this job got: 103%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:23.76
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 722312
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 211807
+	Voluntary context switches: 97
+	Involuntary context switches: 362
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2696
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
