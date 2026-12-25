@@ -1,0 +1,51 @@
+== window 41: Dénia to Gandia
+  [   0.0 s] loaded 64973 ways
+  0 km² of estuaries and tidal water count as sea
+  [   0.8 s] shoreline
+  ferry Dènia - Formentera: not for motor vehicles
+  ferry Dénia - Palma: motor vehicles, 12 boarding points
+  ferry Dénia - Sant Antoni de Portmany: motor vehicles, 12 boarding points
+  ferry Dénia - Eivissa: not for motor vehicles
+  ferry Excursión en Barco DENIA - JAVEA: not for motor vehicles
+  ferry Gandia - Eivissa: motor vehicles, 7 boarding points
+  ferry Excursion en Catamarán: not for motor vehicles
+  ferry Barcelone – Tanger Med: motor vehicles, 0 boarding points
+  [  19.4 s] graph 572870 nodes, 1110163 edges
+  [  27.7 s] 112 possible stops
+  [  31.6 s] route standard
+standard                 39.4 km   0.5 h  coverage 500m 2%  1km 9%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  46.3 s] route coastal_paved_land
+coastal_paved_land       42.0 km   1.1 h  coverage 500m 84%  1km 96%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  49.6 s] route coastal_paved_ferry
+coastal_paved_ferry      42.0 km   1.1 h  coverage 500m 84%  1km 96%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  52.7 s] route coastal_gravel_land
+coastal_gravel_land      42.0 km   1.1 h  coverage 500m 84%  1km 96%  unpaved 0.1 km  ferries 0  unverified 0.0 km
+  [  55.8 s] route coastal_gravel_ferry
+coastal_gravel_ferry     42.0 km   1.1 h  coverage 500m 84%  1km 96%  unpaved 0.1 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  58.1 s] route exploration
+exploration              42.4 km   1.4 h  coverage 500m 83%  1km 96%  unpaved 1.9 km  ferries 0  unverified 2.5 km
+ok: window 41
+	Command being timed: "python engine/build_region.py window regions/spain-south/config.json work/spain-south 41"
+	User time (seconds): 60.14
+	System time (seconds): 1.63
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:01.33
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2531772
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 797513
+	Voluntary context switches: 378
+	Involuntary context switches: 644
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 3768
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
