@@ -77,6 +77,30 @@ SPEED_KMH = {
     "unclassified": 45, "residential": 30, "living_street": 10, "service": 20,
     "track": 15, "road": 35, "ferry": 15, "ferry_link": 10,
 }
+SINGLE_TRACK_KMH = 45  # single-track roads with passing places (much of the Highlands, Ireland, Wales)
+
+
+def maxspeed_kmh(v):
+    """A posted limit in km/h ("50", "30 mph"), or None for none or a word ("national", "walk")."""
+    v = (v or "").strip().lower()
+    try:
+        return float(v[:-3]) * 1.609 if v.endswith("mph") else float(v)
+    except ValueError:
+        return None
+
+
+def edge_speed(e):
+    """Riding speed on a road, km/h: by road class, slower on gravel, on single-track roads and under a lower limit."""
+    speed = SPEED_KMH.get(e["cls"], 30) * (0.6 if e["unpaved"] else 1.0)
+    t = e.get("tags") or {}
+    if t.get("passing_places") == "yes" or (t.get("lanes") == "1" and t.get("oneway") not in {"yes", "1", "-1"}):
+        speed = min(speed, SINGLE_TRACK_KMH)
+    limit = maxspeed_kmh(t.get("maxspeed"))
+    if limit:
+        speed = min(speed, limit)
+    return speed
+
+
 # smaller roads are preferred: multiplier on cost
 CLASS_FACTOR = {
     # closeness to the sea comes first; road size only decides between roads at a similar distance
@@ -395,7 +419,7 @@ def edge_cost(spec, used=None):
             if e["cls"] == "ferry_link":
                 return e["length"] + s["ferry_fixed_cost"] / 2
             return e["length"] * s["ferry_cost_per_m"]
-        speed = SPEED_KMH.get(e["cls"], 30) * (0.6 if e["unpaved"] else 1.0)
+        speed = edge_speed(e)
         if spec["mode"] == "standard":
             return e["length"] / speed
         d = max(0.0, min(e["coast_d"], s["coast_penalty_cap_m"]) - s["coast_flat_m"])
@@ -701,7 +725,7 @@ def route_line(G, path, proj):
     coords, km, h, fer, unp = [], [0.0], [0.0], [0], [0.0]
     for a, b in zip(path, path[1:]):
         e = G[a][b]
-        speed = SPEED_KMH.get(e["cls"], 30) * (0.6 if e["unpaved"] else 1)
+        speed = edge_speed(e)
         dh = e["length"] / 1000 / speed + (SETTINGS["ferry_wait_h"] / 2 if e["cls"] == "ferry_link" else 0)
         km.append(km[-1] + e["length"] / 1000)
         h.append(h[-1] + dh)
@@ -784,7 +808,7 @@ def metrics(G, path, groups, shore_pts, variant):
     line = LineString([G.nodes[n]["xy"] for n in path])
     total = sum(e["length"] for e in edges)
     crossings = sum(1 for e in edges if e["cls"] == "ferry_link") // 2
-    hours = sum(e["length"] / 1000 / (SPEED_KMH.get(e["cls"], 30) * (0.6 if e["unpaved"] else 1)) for e in edges)
+    hours = sum(e["length"] / 1000 / edge_speed(e) for e in edges)
     hours += crossings * SETTINGS["ferry_wait_h"]
     d_shore = nearest_distance(shore_pts, line)
     by_class, by_status = {}, {}

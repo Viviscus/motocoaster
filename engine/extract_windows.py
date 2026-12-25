@@ -24,6 +24,9 @@ from region_windows import DIRECTIONS, km, windows  # noqa: E402
 PLACES = {"city", "town", "village", "hamlet"}
 
 
+NAMING_PLACES = {"city", "town", "village", "hamlet", "isolated_dwelling", "locality", "farm"}
+
+
 class Extremes(osmium.SimpleHandler):
     """Coastline ways, paved public road nodes and named capes, lighthouses and places, inside one bbox."""
 
@@ -38,7 +41,8 @@ class Extremes(osmium.SimpleHandler):
 
     def node(self, n):
         t = n.tags
-        if "name" in t and (t.get("natural") == "cape" or t.get("man_made") == "lighthouse" or "place" in t):
+        # places: settlements and named localities only, not squares, quarters or neighbourhoods inside a town
+        if "name" in t and (t.get("natural") == "cape" or t.get("man_made") == "lighthouse" or t.get("place") in NAMING_PLACES):
             if n.location.valid() and self.inside(n.location.lat, n.location.lon):
                 kind = 0 if t.get("natural") == "cape" else 1 if t.get("man_made") == "lighthouse" else 2
                 self.named.append((kind, n.location.lat, n.location.lon, t["name"]))
@@ -139,7 +143,11 @@ def find_extremes(cfg, pbf, work):
         label = " and ".join(d + "most" for d in dirs)
         scope = cfg.get("extreme_scope", f"mainland {country}")
         x["note"] = f"{label[0].upper() + label[1:]} point of {scope} you can ride to"
-        x["name"] = named[0][2] if named else f"{label[0].upper() + label[1:]} point"
+        if named:
+            x["name"] = named[0][2]
+        else:  # nothing named at the point itself: name it after the nearest place
+            near = sorted((km(x, {"lat": la, "lon": lo}), nm) for kind, la, lo, nm in h.named if kind == 2)
+            x["name"] = f"{label[0].upper() + label[1:]} point" + (f" near {near[0][1]}" if near and near[0][0] < 15 else "")
         x["extreme"] = dirs[0]
         print(f"  {x['name']}: {x['note']} ({x['lat']}, {x['lon']})", flush=True)
     return found
