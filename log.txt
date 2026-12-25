@@ -1,0 +1,52 @@
+== window 14: Cee to Laxe
+  [   0.0 s] loaded 32255 ways
+  157 km² of estuaries and tidal water count as sea
+  [   8.7 s] shoreline
+  [  16.7 s] graph 281432 nodes, 570187 edges
+  [  20.6 s] 199 possible stops
+  [  21.1 s] waypoint Fisterra (17 m from the road)
+  [  21.4 s] waypoint Cabo Touriñan (0 m from the road)
+  [  21.7 s] waypoint Muxía (18 m from the road)
+  [  22.0 s] waypoint Camariñas (8 m from the road)
+  [  22.3 s] waypoint Cabo Vilán (0 m from the road)
+  [  24.0 s] route standard
+standard                132.6 km   3.1 h  coverage 500m 29%  1km 56%  unpaved 8.6 km  ferries 0  unverified 0.0 km
+  coastal_paved_land: rode the main road instead of town streets in 1 places
+  coastal_paved_land: smoothed 2 short detours off the road
+  [  37.8 s] route coastal_paved_land
+coastal_paved_land      131.0 km   3.4 h  coverage 500m 34%  1km 63%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: rode the main road instead of town streets in 1 places
+  coastal_paved_ferry: smoothed 2 short detours off the road
+  [  40.7 s] route coastal_paved_ferry
+coastal_paved_ferry     131.0 km   3.4 h  coverage 500m 34%  1km 63%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  43.9 s] route coastal_gravel_land
+coastal_gravel_land     134.6 km   3.7 h  coverage 500m 42%  1km 72%  unpaved 14.5 km  ferries 0  unverified 0.0 km
+  [  47.8 s] route coastal_gravel_ferry
+coastal_gravel_ferry    134.6 km   3.7 h  coverage 500m 42%  1km 72%  unpaved 14.5 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  50.6 s] route exploration
+exploration             131.8 km   5.2 h  coverage 500m 47%  1km 80%  unpaved 31.9 km  ferries 0  unverified 19.0 km
+ok: window 14
+	Command being timed: "python engine/build_region.py window regions/spain-north/config.json work/spain-north 14"
+	User time (seconds): 52.21
+	System time (seconds): 0.85
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:52.20
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1602456
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 608732
+	Voluntary context switches: 189
+	Involuntary context switches: 1005
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 7208
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
