@@ -1,0 +1,46 @@
+== window 14: Pori to Kristinestad
+  [   0.0 s] loaded 36982 ways
+  37 km² of estuaries and tidal water count as sea
+  [  54.5 s] shoreline
+  ferry Eskilsön lossi: motor vehicles, 16 boarding points
+  ferry Lossi, lautta: not for motor vehicles
+  ferry Kallo–Reposaari: not for motor vehicles
+  [  62.2 s] graph 261493 nodes, 527265 edges
+  [  65.0 s] 139 possible stops
+  [  67.2 s] route standard
+standard                 97.2 km   1.2 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  83.6 s] route coastal_paved_land
+coastal_paved_land      131.4 km   2.3 h  coverage 500m 5%  1km 12%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  87.1 s] route coastal_paved_ferry
+coastal_paved_ferry     131.4 km   2.3 h  coverage 500m 5%  1km 12%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [ 102.7 s] route coastal_gravel_land
+coastal_gravel_land     140.4 km   3.0 h  coverage 500m 6%  1km 15%  unpaved 20.8 km  ferries 0  unverified 0.0 km
+  [ 118.2 s] route coastal_gravel_ferry
+coastal_gravel_ferry    140.4 km   3.0 h  coverage 500m 6%  1km 15%  unpaved 20.8 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [ 120.3 s] route exploration
+exploration             150.3 km   4.3 h  coverage 500m 7%  1km 18%  unpaved 35.4 km  ferries 0  unverified 11.7 km
+ok: window 14
+	Command being timed: "python engine/build_region.py window regions/finland/config.json work/finland 14"
+	User time (seconds): 122.01
+	System time (seconds): 0.96
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:02.66
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1722092
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 458225
+	Voluntary context switches: 273
+	Involuntary context switches: 965
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 4896
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
