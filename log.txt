@@ -1,0 +1,58 @@
+== window 19: Egersund to Bryne
+  [   0.0 s] loaded 68052 ways
+  3 km² of estuaries and tidal water count as sea
+  [  11.4 s] shoreline
+  ferry Lauvvik - Oanes: motor vehicles, 24 boarding points
+  ferry Byøyene: not for motor vehicles
+  ferry 492386823: motor vehicles, 12 boarding points
+  ferry Hirtshals - Stavanger: motor vehicles, 12 boarding points
+  ferry 712461888: motor vehicles, 12 boarding points
+  ferry 771870622: not for motor vehicles
+  ferry Byøyene: not for motor vehicles
+  ferry 1163362363: motor vehicles, 24 boarding points
+  ferry 1212698417: motor vehicles, 12 boarding points
+  ferry Lauvvik-Forsand: motor vehicles, 24 boarding points
+  ferry Forsand-Bratteli: motor vehicles, 12 boarding points
+  [  20.3 s] graph 153908 nodes, 294687 edges
+  [  22.6 s] 35 possible stops
+  [  25.2 s] route standard
+standard                 54.1 km   0.8 h  coverage 500m 15%  1km 38%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_land: smoothed 1 short detours off the road
+  [  89.2 s] route coastal_paved_land
+coastal_paved_land       58.7 km   0.9 h  coverage 500m 17%  1km 40%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: smoothed 1 short detours off the road
+  [ 148.0 s] route coastal_paved_ferry
+coastal_paved_ferry      58.7 km   0.9 h  coverage 500m 17%  1km 40%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: smoothed 1 short detours off the road
+  [ 209.4 s] route coastal_gravel_land
+coastal_gravel_land      61.2 km   1.0 h  coverage 500m 17%  1km 40%  unpaved 1.0 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: smoothed 1 short detours off the road
+  [ 272.1 s] route coastal_gravel_ferry
+coastal_gravel_ferry     61.2 km   1.0 h  coverage 500m 17%  1km 40%  unpaved 1.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [ 273.4 s] route exploration
+exploration              65.9 km   1.6 h  coverage 500m 23%  1km 44%  unpaved 5.4 km  ferries 0  unverified 4.4 km
+ok: window 19
+	Command being timed: "python engine/build_region.py window regions/norway-south/config.json work/norway-south 19"
+	User time (seconds): 271.64
+	System time (seconds): 4.24
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 4:35.56
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1464532
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 2232599
+	Voluntary context switches: 1040
+	Involuntary context switches: 2348
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 4264
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
