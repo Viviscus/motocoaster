@@ -1,0 +1,197 @@
+{
+ "id": "germany-north-sea",
+ "name": "Germany North Sea coast: Nieuweschans to Højer",
+ "country": "DE",
+ "country_name": "Germany",
+ "pbf_url": "https://download.geofabrik.de/europe/germany/niedersachsen-latest.osm.pbf",
+ "extra_pbf_urls": [
+  "https://download.geofabrik.de/europe/germany/hamburg-latest.osm.pbf",
+  "https://download.geofabrik.de/europe/germany/schleswig-holstein-latest.osm.pbf",
+  "https://download.geofabrik.de/europe/netherlands/groningen-latest.osm.pbf",
+  "https://download.geofabrik.de/europe/denmark-latest.osm.pbf"
+ ],
+ "cache_from": "netherlands",
+ "projected_crs": "EPSG:25832",
+ "default_margin_deg": 0.2,
+ "day_ride_hours": 5,
+ "extreme_points": false,
+ "notes": "Germany's North Sea coast, from the last Dutch town at Nieuweschans to the first Danish town at Højer. The Ems, the Weser and the Elbe have no bridge near the sea: the land version reaches the bridges at Leer, the Weser tunnel and Hamburg (window_include), the ferry version can take the ferries (Ditzum, Bremerhaven–Nordenham, Wischhafen–Glückstadt). Germany's extreme points lie on islands (Sylt) or on the Baltic, so none are marked here. Each anchor's area names the stretch of coast from it to the next.",
+ "anchors": [
+  {
+   "name": "Nieuweschans",
+   "lat": 53.185,
+   "lon": 7.205,
+   "area": "Ems and Dollart",
+   "margin_deg": 0.2
+  },
+  {
+   "name": "Bunde",
+   "lat": 53.185,
+   "lon": 7.27,
+   "area": "Ems and Dollart",
+   "margin_deg": 0.2,
+   "window_include": [
+    {
+     "lat": 53.23,
+     "lon": 7.45
+    }
+   ]
+  },
+  {
+   "name": "Emden",
+   "lat": 53.367,
+   "lon": 7.205,
+   "area": "East Frisia",
+   "margin_deg": 0.12
+  },
+  {
+   "name": "Greetsiel",
+   "lat": 53.5,
+   "lon": 7.1,
+   "area": "East Frisia"
+  },
+  {
+   "name": "Norden",
+   "lat": 53.595,
+   "lon": 7.205,
+   "area": "East Frisia"
+  },
+  {
+   "name": "Bensersiel",
+   "lat": 53.675,
+   "lon": 7.57,
+   "area": "East Frisia"
+  },
+  {
+   "name": "Carolinensiel",
+   "lat": 53.69,
+   "lon": 7.8,
+   "area": "East Frisia"
+  },
+  {
+   "name": "Schillig",
+   "lat": 53.7,
+   "lon": 8.03,
+   "area": "Jade and Weser"
+  },
+  {
+   "name": "Wilhelmshaven",
+   "lat": 53.53,
+   "lon": 8.11,
+   "area": "Jade and Weser",
+   "margin_deg": 0.12
+  },
+  {
+   "name": "Dangast",
+   "lat": 53.45,
+   "lon": 8.115,
+   "area": "Jade and Weser"
+  },
+  {
+   "name": "Burhave",
+   "lat": 53.585,
+   "lon": 8.37,
+   "area": "Jade and Weser"
+  },
+  {
+   "name": "Nordenham",
+   "lat": 53.49,
+   "lon": 8.48,
+   "area": "Jade and Weser"
+  },
+  {
+   "name": "Bremerhaven",
+   "lat": 53.55,
+   "lon": 8.58,
+   "area": "Land Wursten and Cuxhaven",
+   "margin_deg": 0.12
+  },
+  {
+   "name": "Dorum",
+   "lat": 53.69,
+   "lon": 8.57,
+   "area": "Land Wursten and Cuxhaven"
+  },
+  {
+   "name": "Cuxhaven",
+   "lat": 53.87,
+   "lon": 8.7,
+   "area": "Land Wursten and Cuxhaven",
+   "margin_deg": 0.12
+  },
+  {
+   "name": "Otterndorf",
+   "lat": 53.81,
+   "lon": 8.9,
+   "area": "Elbe Estuary",
+   "window_include": [
+    {
+     "lat": 53.54,
+     "lon": 9.97
+    }
+   ]
+  },
+  {
+   "name": "Brunsbüttel",
+   "lat": 53.9,
+   "lon": 9.14,
+   "area": "Dithmarschen"
+  },
+  {
+   "name": "Friedrichskoog",
+   "lat": 54.03,
+   "lon": 8.88,
+   "area": "Dithmarschen"
+  },
+  {
+   "name": "Büsum",
+   "lat": 54.13,
+   "lon": 8.86,
+   "area": "Dithmarschen"
+  },
+  {
+   "name": "Tönning",
+   "lat": 54.32,
+   "lon": 8.94,
+   "area": "North Frisia"
+  },
+  {
+   "name": "St. Peter-Ording",
+   "lat": 54.31,
+   "lon": 8.64,
+   "area": "North Frisia"
+  },
+  {
+   "name": "Husum",
+   "lat": 54.48,
+   "lon": 9.05,
+   "area": "North Frisia"
+  },
+  {
+   "name": "Bredstedt",
+   "lat": 54.62,
+   "lon": 8.97,
+   "area": "North Frisia"
+  },
+  {
+   "name": "Niebüll",
+   "lat": 54.79,
+   "lon": 8.83,
+   "area": "North Frisia"
+  },
+  {
+   "name": "Rodenäs",
+   "lat": 54.89,
+   "lon": 8.65,
+   "area": "North Frisia",
+   "margin_deg": 0.2
+  },
+  {
+   "name": "Højer",
+   "lat": 54.96,
+   "lon": 8.71,
+   "area": "North Frisia",
+   "margin_deg": 0.2
+  }
+ ]
+}

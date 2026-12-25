@@ -1,0 +1,64 @@
+{
+ "id": "funen",
+ "name": "Funen: round trip from Nyborg",
+ "country": "DK",
+ "country_name": "Denmark",
+ "island": true,
+ "extreme_scope": "Funen",
+ "pbf_url": "https://download.geofabrik.de/europe/denmark-latest.osm.pbf",
+ "cache_from": "denmark-jutland",
+ "projected_crs": "EPSG:25832",
+ "default_margin_deg": 0.2,
+ "day_ride_hours": 5,
+ "notes": "A round trip around Funen from Nyborg, at the Great Belt bridge: north to Kerteminde and Bogense, west to the Little Belt at Middelfart, and back along the south coast through Faaborg and Svendborg.",
+ "anchors": [
+  {
+   "name": "Nyborg",
+   "lat": 55.31,
+   "lon": 10.79,
+   "area": "North Funen"
+  },
+  {
+   "name": "Kerteminde",
+   "lat": 55.45,
+   "lon": 10.66,
+   "area": "North Funen"
+  },
+  {
+   "name": "Bogense",
+   "lat": 55.565,
+   "lon": 10.09,
+   "area": "North Funen"
+  },
+  {
+   "name": "Middelfart",
+   "lat": 55.505,
+   "lon": 9.73,
+   "area": "Little Belt"
+  },
+  {
+   "name": "Assens",
+   "lat": 55.27,
+   "lon": 9.9,
+   "area": "Little Belt"
+  },
+  {
+   "name": "Faaborg",
+   "lat": 55.095,
+   "lon": 10.24,
+   "area": "South Funen"
+  },
+  {
+   "name": "Svendborg",
+   "lat": 55.06,
+   "lon": 10.61,
+   "area": "South Funen"
+  },
+  {
+   "name": "Nyborg",
+   "lat": 55.31,
+   "lon": 10.79,
+   "area": "South Funen"
+  }
+ ]
+}

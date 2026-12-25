@@ -1,0 +1,223 @@
+{
+ "id": "germany-baltic",
+ "name": "Germany Baltic coast: Kollund to Świnoujście",
+ "country": "DE",
+ "country_name": "Germany",
+ "pbf_url": "https://download.geofabrik.de/europe/germany/schleswig-holstein-latest.osm.pbf",
+ "extra_pbf_urls": [
+  "https://download.geofabrik.de/europe/germany/mecklenburg-vorpommern-latest.osm.pbf",
+  "https://download.geofabrik.de/europe/denmark-latest.osm.pbf",
+  "https://download.geofabrik.de/europe/poland/zachodniopomorskie-latest.osm.pbf"
+ ],
+ "cache_from": "denmark-jutland",
+ "projected_crs": "EPSG:25833",
+ "default_margin_deg": 0.2,
+ "day_ride_hours": 5,
+ "extreme_points": false,
+ "notes": "Germany's Baltic coast, from the last Danish town at Kollund on the Flensburg Fjord to the first Polish town at Świnoujście, over Usedom. Without the Priwall ferry the route rides round the Trave through Lübeck (window_include). Fehmarn and Rügen are islands and are left out. Germany's extreme points lie on islands, so none are marked. Each anchor's area names the stretch of coast from it to the next.",
+ "anchors": [
+  {
+   "name": "Kollund",
+   "lat": 54.835,
+   "lon": 9.465,
+   "area": "Flensburg Fjord",
+   "margin_deg": 0.2
+  },
+  {
+   "name": "Flensburg",
+   "lat": 54.79,
+   "lon": 9.435,
+   "area": "Flensburg Fjord",
+   "margin_deg": 0.15
+  },
+  {
+   "name": "Glücksburg",
+   "lat": 54.835,
+   "lon": 9.55,
+   "area": "Flensburg Fjord"
+  },
+  {
+   "name": "Gelting",
+   "lat": 54.75,
+   "lon": 9.89,
+   "area": "Flensburg Fjord"
+  },
+  {
+   "name": "Kappeln",
+   "lat": 54.66,
+   "lon": 9.93,
+   "area": "Schlei and Eckernförde Bay"
+  },
+  {
+   "name": "Damp",
+   "lat": 54.585,
+   "lon": 10.02,
+   "area": "Schlei and Eckernförde Bay"
+  },
+  {
+   "name": "Eckernförde",
+   "lat": 54.47,
+   "lon": 9.84,
+   "area": "Schlei and Eckernförde Bay"
+  },
+  {
+   "name": "Kiel",
+   "lat": 54.32,
+   "lon": 10.13,
+   "area": "Kiel Fjord and Probstei",
+   "margin_deg": 0.15
+  },
+  {
+   "name": "Laboe",
+   "lat": 54.4,
+   "lon": 10.22,
+   "area": "Kiel Fjord and Probstei"
+  },
+  {
+   "name": "Hohwacht",
+   "lat": 54.32,
+   "lon": 10.67,
+   "area": "Kiel Fjord and Probstei"
+  },
+  {
+   "name": "Heiligenhafen",
+   "lat": 54.37,
+   "lon": 10.98,
+   "area": "Bay of Lübeck"
+  },
+  {
+   "name": "Grömitz",
+   "lat": 54.15,
+   "lon": 10.96,
+   "area": "Bay of Lübeck"
+  },
+  {
+   "name": "Neustadt in Holstein",
+   "lat": 54.1,
+   "lon": 10.81,
+   "area": "Bay of Lübeck"
+  },
+  {
+   "name": "Timmendorfer Strand",
+   "lat": 53.995,
+   "lon": 10.78,
+   "area": "Bay of Lübeck"
+  },
+  {
+   "name": "Travemünde",
+   "lat": 53.96,
+   "lon": 10.87,
+   "area": "Bay of Lübeck",
+   "window_include": [
+    {
+     "lat": 53.87,
+     "lon": 10.69
+    }
+   ]
+  },
+  {
+   "name": "Boltenhagen",
+   "lat": 54.0,
+   "lon": 11.2,
+   "area": "Mecklenburg Coast"
+  },
+  {
+   "name": "Wismar",
+   "lat": 53.89,
+   "lon": 11.46,
+   "area": "Mecklenburg Coast"
+  },
+  {
+   "name": "Rerik",
+   "lat": 54.105,
+   "lon": 11.62,
+   "area": "Mecklenburg Coast"
+  },
+  {
+   "name": "Kühlungsborn",
+   "lat": 54.15,
+   "lon": 11.76,
+   "area": "Mecklenburg Coast"
+  },
+  {
+   "name": "Warnemünde",
+   "lat": 54.175,
+   "lon": 12.09,
+   "area": "Mecklenburg Coast"
+  },
+  {
+   "name": "Graal-Müritz",
+   "lat": 54.25,
+   "lon": 12.24,
+   "area": "Fischland-Darß-Zingst"
+  },
+  {
+   "name": "Ahrenshoop",
+   "lat": 54.38,
+   "lon": 12.43,
+   "area": "Fischland-Darß-Zingst"
+  },
+  {
+   "name": "Prerow",
+   "lat": 54.445,
+   "lon": 12.575,
+   "area": "Fischland-Darß-Zingst"
+  },
+  {
+   "name": "Zingst",
+   "lat": 54.435,
+   "lon": 12.69,
+   "area": "Fischland-Darß-Zingst"
+  },
+  {
+   "name": "Barth",
+   "lat": 54.37,
+   "lon": 12.72,
+   "area": "Fischland-Darß-Zingst"
+  },
+  {
+   "name": "Stralsund",
+   "lat": 54.31,
+   "lon": 13.09,
+   "area": "Bodden Coast"
+  },
+  {
+   "name": "Greifswald",
+   "lat": 54.095,
+   "lon": 13.385,
+   "area": "Bodden Coast"
+  },
+  {
+   "name": "Wolgast",
+   "lat": 54.05,
+   "lon": 13.77,
+   "area": "Usedom"
+  },
+  {
+   "name": "Zinnowitz",
+   "lat": 54.075,
+   "lon": 13.91,
+   "area": "Usedom"
+  },
+  {
+   "name": "Heringsdorf",
+   "lat": 53.955,
+   "lon": 14.17,
+   "area": "Usedom"
+  },
+  {
+   "name": "Ahlbeck",
+   "lat": 53.94,
+   "lon": 14.19,
+   "area": "Usedom",
+   "margin_deg": 0.2
+  },
+  {
+   "name": "Świnoujście",
+   "lat": 53.91,
+   "lon": 14.25,
+   "area": "Usedom",
+   "margin_deg": 0.2
+  }
+ ]
+}

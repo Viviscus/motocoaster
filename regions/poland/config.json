@@ -1,0 +1,170 @@
+{
+ "id": "poland",
+ "name": "Poland: Ahlbeck to Braniewo",
+ "country": "PL",
+ "country_name": "Poland",
+ "pbf_url": "https://download.geofabrik.de/europe/poland/zachodniopomorskie-latest.osm.pbf",
+ "extra_pbf_urls": [
+  "https://download.geofabrik.de/europe/poland/pomorskie-latest.osm.pbf",
+  "https://download.geofabrik.de/europe/poland/warminsko-mazurskie-latest.osm.pbf",
+  "https://download.geofabrik.de/europe/germany/mecklenburg-vorpommern-latest.osm.pbf"
+ ],
+ "projected_crs": "EPSG:2180",
+ "default_margin_deg": 0.2,
+ "day_ride_hours": 5,
+ "extreme_directions": [
+  "northern"
+ ],
+ "notes": "Poland's coast, from the last German town at Ahlbeck (through the Świnoujście tunnel and over Wolin) to Braniewo near the Russian border, which this route does not cross. Without the Mikoszewo ferry the route crosses the Vistula on the bridge inland. The Hel and Vistula spits are dead ends and are left out. Poland's northernmost point (Jastrzębia Góra) is marked. Each anchor's area names the stretch of coast from it to the next.",
+ "anchors": [
+  {
+   "name": "Ahlbeck",
+   "lat": 53.94,
+   "lon": 14.19,
+   "area": "Wolin and Western Pomerania",
+   "margin_deg": 0.2
+  },
+  {
+   "name": "Świnoujście",
+   "lat": 53.91,
+   "lon": 14.25,
+   "area": "Wolin and Western Pomerania",
+   "margin_deg": 0.2
+  },
+  {
+   "name": "Międzyzdroje",
+   "lat": 53.93,
+   "lon": 14.45,
+   "area": "Wolin and Western Pomerania"
+  },
+  {
+   "name": "Dziwnów",
+   "lat": 54.03,
+   "lon": 14.77,
+   "area": "Wolin and Western Pomerania"
+  },
+  {
+   "name": "Rewal",
+   "lat": 54.08,
+   "lon": 15.03,
+   "area": "Wolin and Western Pomerania"
+  },
+  {
+   "name": "Mrzeżyno",
+   "lat": 54.14,
+   "lon": 15.29,
+   "area": "Wolin and Western Pomerania"
+  },
+  {
+   "name": "Kołobrzeg",
+   "lat": 54.175,
+   "lon": 15.58,
+   "area": "Middle Pomerania"
+  },
+  {
+   "name": "Mielno",
+   "lat": 54.26,
+   "lon": 16.06,
+   "area": "Middle Pomerania"
+  },
+  {
+   "name": "Darłowo",
+   "lat": 54.42,
+   "lon": 16.41,
+   "area": "Middle Pomerania"
+  },
+  {
+   "name": "Ustka",
+   "lat": 54.58,
+   "lon": 16.86,
+   "area": "Middle Pomerania"
+  },
+  {
+   "name": "Rowy",
+   "lat": 54.665,
+   "lon": 17.06,
+   "area": "Middle Pomerania"
+  },
+  {
+   "name": "Łeba",
+   "lat": 54.76,
+   "lon": 17.555,
+   "area": "Kashubian Coast"
+  },
+  {
+   "name": "Dębki",
+   "lat": 54.83,
+   "lon": 18.06,
+   "area": "Kashubian Coast"
+  },
+  {
+   "name": "Karwia",
+   "lat": 54.83,
+   "lon": 18.24,
+   "area": "Kashubian Coast"
+  },
+  {
+   "name": "Władysławowo",
+   "lat": 54.79,
+   "lon": 18.4,
+   "area": "Kashubian Coast"
+  },
+  {
+   "name": "Puck",
+   "lat": 54.72,
+   "lon": 18.41,
+   "area": "Bay of Gdańsk"
+  },
+  {
+   "name": "Gdynia",
+   "lat": 54.52,
+   "lon": 18.54,
+   "area": "Bay of Gdańsk",
+   "margin_deg": 0.12
+  },
+  {
+   "name": "Sopot",
+   "lat": 54.44,
+   "lon": 18.56,
+   "area": "Bay of Gdańsk"
+  },
+  {
+   "name": "Gdańsk",
+   "lat": 54.35,
+   "lon": 18.65,
+   "area": "Bay of Gdańsk",
+   "margin_deg": 0.12
+  },
+  {
+   "name": "Stegna",
+   "lat": 54.33,
+   "lon": 19.11,
+   "area": "Vistula Lagoon"
+  },
+  {
+   "name": "Elbląg",
+   "lat": 54.155,
+   "lon": 19.4,
+   "area": "Vistula Lagoon"
+  },
+  {
+   "name": "Tolkmicko",
+   "lat": 54.32,
+   "lon": 19.53,
+   "area": "Vistula Lagoon"
+  },
+  {
+   "name": "Frombork",
+   "lat": 54.36,
+   "lon": 19.68,
+   "area": "Vistula Lagoon"
+  },
+  {
+   "name": "Braniewo",
+   "lat": 54.38,
+   "lon": 19.82,
+   "area": "Vistula Lagoon",
+   "margin_deg": 0.15
+  }
+ ]
+}

@@ -1,0 +1,120 @@
+{
+ "id": "zealand",
+ "name": "Zealand: round trip from Copenhagen",
+ "country": "DK",
+ "country_name": "Denmark",
+ "island": true,
+ "extreme_scope": "Zealand",
+ "pbf_url": "https://download.geofabrik.de/europe/denmark-latest.osm.pbf",
+ "cache_from": "denmark-jutland",
+ "projected_crs": "EPSG:25832",
+ "default_margin_deg": 0.2,
+ "day_ride_hours": 5,
+ "notes": "A round trip around Zealand from Copenhagen: south along the Køge Bay and Stevns, west to the Great Belt at Korsør, north to Odsherred and back along the north coast past Helsingør. Without the Rørvig–Hundested ferry the route rides round Isefjord and Roskilde Fjord through Frederikssund (window_include). The islands off Zealand (Amager, Møn, Falster) are left out.",
+ "anchors": [
+  {
+   "name": "Copenhagen",
+   "lat": 55.676,
+   "lon": 12.57,
+   "area": "Køge Bay and Stevns",
+   "margin_deg": 0.12
+  },
+  {
+   "name": "Køge",
+   "lat": 55.455,
+   "lon": 12.18,
+   "area": "Køge Bay and Stevns"
+  },
+  {
+   "name": "Rødvig",
+   "lat": 55.255,
+   "lon": 12.375,
+   "area": "Køge Bay and Stevns"
+  },
+  {
+   "name": "Præstø",
+   "lat": 55.125,
+   "lon": 12.045,
+   "area": "South Zealand"
+  },
+  {
+   "name": "Vordingborg",
+   "lat": 55.01,
+   "lon": 11.91,
+   "area": "South Zealand"
+  },
+  {
+   "name": "Karrebæksminde",
+   "lat": 55.18,
+   "lon": 11.65,
+   "area": "South Zealand"
+  },
+  {
+   "name": "Skælskør",
+   "lat": 55.25,
+   "lon": 11.3,
+   "area": "Great Belt"
+  },
+  {
+   "name": "Korsør",
+   "lat": 55.33,
+   "lon": 11.14,
+   "area": "Great Belt"
+  },
+  {
+   "name": "Kalundborg",
+   "lat": 55.68,
+   "lon": 11.09,
+   "area": "Great Belt"
+  },
+  {
+   "name": "Nykøbing Sjælland",
+   "lat": 55.925,
+   "lon": 11.67,
+   "area": "Odsherred"
+  },
+  {
+   "name": "Rørvig",
+   "lat": 55.945,
+   "lon": 11.77,
+   "area": "Odsherred",
+   "window_include": [
+    {
+     "lat": 55.84,
+     "lon": 12.06
+    }
+   ]
+  },
+  {
+   "name": "Hundested",
+   "lat": 55.965,
+   "lon": 11.85,
+   "area": "North Coast"
+  },
+  {
+   "name": "Gilleleje",
+   "lat": 56.12,
+   "lon": 12.31,
+   "area": "North Coast"
+  },
+  {
+   "name": "Helsingør",
+   "lat": 56.035,
+   "lon": 12.61,
+   "area": "Øresund Coast"
+  },
+  {
+   "name": "Humlebæk",
+   "lat": 55.96,
+   "lon": 12.53,
+   "area": "Øresund Coast"
+  },
+  {
+   "name": "Copenhagen",
+   "lat": 55.676,
+   "lon": 12.57,
+   "area": "Øresund Coast",
+   "margin_deg": 0.12
+  }
+ ]
+}

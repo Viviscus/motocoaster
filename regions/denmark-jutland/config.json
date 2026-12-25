@@ -1,0 +1,255 @@
+{
+ "id": "denmark-jutland",
+ "name": "Denmark, Jutland: Rodenäs to Flensburg",
+ "country": "DK",
+ "country_name": "Denmark",
+ "pbf_url": "https://download.geofabrik.de/europe/denmark-latest.osm.pbf",
+ "extra_pbf_urls": [
+  "https://download.geofabrik.de/europe/germany/schleswig-holstein-latest.osm.pbf"
+ ],
+ "projected_crs": "EPSG:25832",
+ "default_margin_deg": 0.2,
+ "day_ride_hours": 5,
+ "extreme_directions": [
+  "western",
+  "northern",
+  "eastern"
+ ],
+ "notes": "Jutland's coast, from the last German town at Rodenäs up the North Sea coast to Skagen and down the Kattegat coast to the first German town at Flensburg. Zealand and Funen are islands and have round trips of their own. The Limfjord has no bridge at either mouth: the land version rides round through Struer and Aalborg (window_include), the ferry version takes the Thyborøn–Agger and Hals–Egense ferries. Denmark's westernmost (Blåvandshuk), northernmost (Grenen) and easternmost points on the mainland are marked. Each anchor's area names the stretch of coast from it to the next.",
+ "anchors": [
+  {
+   "name": "Rodenäs",
+   "lat": 54.89,
+   "lon": 8.65,
+   "area": "Wadden Sea",
+   "margin_deg": 0.2
+  },
+  {
+   "name": "Højer",
+   "lat": 54.96,
+   "lon": 8.71,
+   "area": "Wadden Sea",
+   "margin_deg": 0.2
+  },
+  {
+   "name": "Ribe",
+   "lat": 55.33,
+   "lon": 8.76,
+   "area": "Wadden Sea"
+  },
+  {
+   "name": "Esbjerg",
+   "lat": 55.47,
+   "lon": 8.45,
+   "area": "Wadden Sea",
+   "margin_deg": 0.12
+  },
+  {
+   "name": "Blåvand",
+   "lat": 55.56,
+   "lon": 8.13,
+   "area": "West Jutland"
+  },
+  {
+   "name": "Nymindegab",
+   "lat": 55.81,
+   "lon": 8.2,
+   "area": "West Jutland"
+  },
+  {
+   "name": "Hvide Sande",
+   "lat": 56.0,
+   "lon": 8.13,
+   "area": "West Jutland"
+  },
+  {
+   "name": "Søndervig",
+   "lat": 56.12,
+   "lon": 8.12,
+   "area": "West Jutland"
+  },
+  {
+   "name": "Thorsminde",
+   "lat": 56.37,
+   "lon": 8.12,
+   "area": "West Jutland"
+  },
+  {
+   "name": "Harboøre",
+   "lat": 56.62,
+   "lon": 8.18,
+   "area": "West Jutland"
+  },
+  {
+   "name": "Thyborøn",
+   "lat": 56.7,
+   "lon": 8.21,
+   "area": "Thy",
+   "window_include": [
+    {
+     "lat": 56.49,
+     "lon": 8.59
+    }
+   ]
+  },
+  {
+   "name": "Agger",
+   "lat": 56.78,
+   "lon": 8.24,
+   "area": "Thy"
+  },
+  {
+   "name": "Klitmøller",
+   "lat": 57.04,
+   "lon": 8.49,
+   "area": "Thy"
+  },
+  {
+   "name": "Hanstholm",
+   "lat": 57.12,
+   "lon": 8.62,
+   "area": "Thy"
+  },
+  {
+   "name": "Fjerritslev",
+   "lat": 57.09,
+   "lon": 9.27,
+   "area": "Vendsyssel"
+  },
+  {
+   "name": "Blokhus",
+   "lat": 57.25,
+   "lon": 9.58,
+   "area": "Vendsyssel"
+  },
+  {
+   "name": "Løkken",
+   "lat": 57.37,
+   "lon": 9.71,
+   "area": "Vendsyssel"
+  },
+  {
+   "name": "Hirtshals",
+   "lat": 57.59,
+   "lon": 9.96,
+   "area": "Vendsyssel"
+  },
+  {
+   "name": "Skagen",
+   "lat": 57.72,
+   "lon": 10.59,
+   "area": "Vendsyssel"
+  },
+  {
+   "name": "Frederikshavn",
+   "lat": 57.44,
+   "lon": 10.54,
+   "area": "Kattegat Coast"
+  },
+  {
+   "name": "Sæby",
+   "lat": 57.33,
+   "lon": 10.52,
+   "area": "Kattegat Coast"
+  },
+  {
+   "name": "Hals",
+   "lat": 57.0,
+   "lon": 10.31,
+   "area": "Kattegat Coast",
+   "window_include": [
+    {
+     "lat": 57.05,
+     "lon": 9.92
+    }
+   ]
+  },
+  {
+   "name": "Hadsund",
+   "lat": 56.715,
+   "lon": 10.12,
+   "area": "Djursland"
+  },
+  {
+   "name": "Grenaa",
+   "lat": 56.41,
+   "lon": 10.88,
+   "area": "Djursland"
+  },
+  {
+   "name": "Ebeltoft",
+   "lat": 56.195,
+   "lon": 10.68,
+   "area": "Djursland"
+  },
+  {
+   "name": "Aarhus",
+   "lat": 56.155,
+   "lon": 10.21,
+   "area": "East Jutland",
+   "margin_deg": 0.12
+  },
+  {
+   "name": "Horsens",
+   "lat": 55.86,
+   "lon": 9.85,
+   "area": "East Jutland"
+  },
+  {
+   "name": "Juelsminde",
+   "lat": 55.71,
+   "lon": 10.02,
+   "area": "East Jutland"
+  },
+  {
+   "name": "Vejle",
+   "lat": 55.71,
+   "lon": 9.53,
+   "area": "East Jutland"
+  },
+  {
+   "name": "Fredericia",
+   "lat": 55.565,
+   "lon": 9.75,
+   "area": "South Jutland"
+  },
+  {
+   "name": "Kolding",
+   "lat": 55.49,
+   "lon": 9.47,
+   "area": "South Jutland"
+  },
+  {
+   "name": "Haderslev",
+   "lat": 55.25,
+   "lon": 9.49,
+   "area": "South Jutland"
+  },
+  {
+   "name": "Aabenraa",
+   "lat": 55.045,
+   "lon": 9.42,
+   "area": "South Jutland"
+  },
+  {
+   "name": "Gråsten",
+   "lat": 54.92,
+   "lon": 9.595,
+   "area": "Flensburg Fjord"
+  },
+  {
+   "name": "Kollund",
+   "lat": 54.835,
+   "lon": 9.465,
+   "area": "Flensburg Fjord",
+   "margin_deg": 0.2
+  },
+  {
+   "name": "Flensburg",
+   "lat": 54.79,
+   "lon": 9.435,
+   "area": "Flensburg Fjord",
+   "margin_deg": 0.2
+  }
+ ]
+}
