@@ -1,0 +1,19 @@
+cut the region out of spain-latest.osm.pbf
+extreme points: 211 coastline ways, 28375 road points within 1 km of the sea
+  Punta Galera: Northernmost and north-easternmost point of Ibiza you can ride to (39.11399, 1.521171)
+  Punta des Pinot: Easternmost point of Ibiza you can ride to (39.027155, 1.614358)
+  Punta des Cavallet: South-easternmost and southernmost point of Ibiza you can ride to (38.848484, 1.400738)
+  Cap Llentrisca: South-westernmost and westernmost point of Ibiza you can ride to (38.869452, 1.245114)
+  Cap Negret: North-westernmost point of Ibiza you can ride to (39.041181, 1.316151)
+cut windows 00, 01 (4 s)
+cut windows 02, 03 (7 s)
+cut windows 04, 05 (11 s)
+cut windows 06 (14 s)
+window 00 Eivissa -> Santa Eulària des Riu: 28912 ways
+window 01 Santa Eulària des Riu -> Cala de Sant Vicent via Punta des Pinot: 21503 ways
+window 02 Cala de Sant Vicent -> Portinatx via Punta Galera: 21945 ways
+window 03 Portinatx -> Port de Sant Miquel: 25235 ways
+window 04 Port de Sant Miquel -> Sant Antoni de Portmany via Cap Negret: 28371 ways
+window 05 Sant Antoni de Portmany -> Sant Jordi de ses Salines via Cap Llentrisca, Punta des Cavallet: 32696 ways
+window 06 Sant Jordi de ses Salines -> Eivissa: 31550 ways
+exit 0
