@@ -1,0 +1,25 @@
+{
+ "id": "netherlands",
+ "name": "Netherlands: Knokke-Heist to Bunde",
+ "start": {
+  "name": "Knokke-Heist",
+  "lat": 51.35,
+  "lon": 3.285,
+  "area": "Zeeuws-Vlaanderen",
+  "margin_deg": 0.2
+ },
+ "end": {
+  "name": "Bunde",
+  "lat": 53.185,
+  "lon": 7.27,
+  "area": "Groningen Coast",
+  "margin_deg": 0.2
+ },
+ "projected_crs": "EPSG:28992",
+ "bbox": {
+  "south": 50.95,
+  "north": 53.809999999999995,
+  "west": 2.685,
+  "east": 7.869999999999999
+ }
+}

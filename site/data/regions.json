@@ -54,6 +54,15 @@
   "island": false
  },
  {
+  "id": "netherlands",
+  "name": "Netherlands",
+  "file": "netherlands.json",
+  "km": 681,
+  "stops": 188,
+  "updated": "2026-12-25",
+  "island": false
+ },
+ {
   "id": "england-nw-scotland-sw",
   "name": "North-west England and south-west Scotland",
   "file": "england-nw-scotland-sw.json",

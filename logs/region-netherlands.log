@@ -1,0 +1,1931 @@
+##### work/netherlands/00/out/log.txt
+== window 00: Knokke-Heist to Retranchement
+  [   0.0 s] loaded 29050 ways
+  9 km² of estuaries and tidal water count as sea
+  [   0.3 s] shoreline
+  ferry Kobus: not for motor vehicles
+  ferry Westerschelde Ferry: not for motor vehicles
+  ferry Handveer: not for motor vehicles
+  ferry 144698211: not for motor vehicles
+  ferry 272340664: not for motor vehicles
+  ferry 305890493: not for motor vehicles
+  ferry 309093454: not for motor vehicles
+  ferry 346318292: not for motor vehicles
+  ferry Lamme Goedzak: not for motor vehicles
+  ferry 451251835: not for motor vehicles
+  ferry Westerschelde Ferry: not for motor vehicles
+  ferry 1190645606: not for motor vehicles
+  [   2.5 s] graph 88394 nodes, 172445 edges
+  [   4.2 s] 56 possible stops
+  [   4.7 s] route standard
+standard                 11.3 km   0.2 h  coverage 500m 9%  1km 44%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   6.9 s] route coastal_paved_land
+coastal_paved_land       12.0 km   0.2 h  coverage 500m 42%  1km 62%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   7.8 s] route coastal_paved_ferry
+coastal_paved_ferry      12.0 km   0.2 h  coverage 500m 42%  1km 62%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [   8.4 s] route coastal_gravel_land
+coastal_gravel_land      12.0 km   0.2 h  coverage 500m 42%  1km 62%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   9.0 s] route coastal_gravel_ferry
+coastal_gravel_ferry     12.0 km   0.2 h  coverage 500m 42%  1km 62%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [   9.5 s] route exploration
+exploration              13.0 km   0.6 h  coverage 500m 42%  1km 62%  unpaved 3.1 km  ferries 0  unverified 3.1 km
+ok: window 00
+	Command being timed: "python engine/build_region.py window regions/netherlands/config.json work/netherlands 00"
+	User time (seconds): 10.76
+	System time (seconds): 0.33
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:10.81
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 531500
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 141551
+	Voluntary context switches: 227
+	Involuntary context switches: 318
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 1760
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/netherlands/01/out/log.txt
+== window 01: Retranchement to Cadzand
+  [   0.0 s] loaded 32761 ways
+  10 km² of estuaries and tidal water count as sea
+  [   0.3 s] shoreline
+  ferry Kobus: not for motor vehicles
+  ferry Westerschelde Ferry: not for motor vehicles
+  ferry Handveer: not for motor vehicles
+  ferry 144698211: not for motor vehicles
+  ferry 272340664: not for motor vehicles
+  ferry 305890493: not for motor vehicles
+  ferry 309093454: not for motor vehicles
+  ferry 346318292: not for motor vehicles
+  ferry Lamme Goedzak: not for motor vehicles
+  ferry 451251835: not for motor vehicles
+  ferry 452139645: not for motor vehicles
+  ferry Westerschelde Ferry: not for motor vehicles
+  ferry 611868474: not for motor vehicles
+  ferry 1190645606: not for motor vehicles
+  [   2.7 s] graph 94752 nodes, 184258 edges
+  [   4.5 s] 57 possible stops
+  [   4.9 s] route standard
+standard                  4.0 km   0.1 h  coverage 500m 79%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   7.0 s] route coastal_paved_land
+coastal_paved_land        4.0 km   0.1 h  coverage 500m 96%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   7.5 s] route coastal_paved_ferry
+coastal_paved_ferry       4.0 km   0.1 h  coverage 500m 96%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [   8.0 s] route coastal_gravel_land
+coastal_gravel_land       4.0 km   0.1 h  coverage 500m 96%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   8.6 s] route coastal_gravel_ferry
+coastal_gravel_ferry      4.0 km   0.1 h  coverage 500m 96%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [   9.0 s] route exploration
+exploration               3.5 km   0.1 h  coverage 500m 96%  1km 100%  unpaved 0.1 km  ferries 0  unverified 0.1 km
+ok: window 01
+	Command being timed: "python engine/build_region.py window regions/netherlands/config.json work/netherlands 01"
+	User time (seconds): 10.67
+	System time (seconds): 0.30
+	Percent of CPU this job got: 107%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:10.17
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 562232
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 150923
+	Voluntary context switches: 98
+	Involuntary context switches: 285
+	Swaps: 0
+	File system inputs: 3128
+	File system outputs: 1560
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/netherlands/02/out/log.txt
+  ferry Kobus: not for motor vehicles
+  ferry Fiets- voetveer Veere - Kamperland: not for motor vehicles
+  ferry Westerschelde Ferry: not for motor vehicles
+  ferry 136911580: not for motor vehicles
+  ferry Handveer: not for motor vehicles
+  ferry 144698211: not for motor vehicles
+  ferry 168907829: not for motor vehicles
+  ferry Veerpont Sophiahaven (Roompot) - Zierikzee (Ms Frisia): not for motor vehicles
+  ferry 272340664: not for motor vehicles
+  ferry 305890493: not for motor vehicles
+  ferry 309093454: not for motor vehicles
+  ferry 346318292: not for motor vehicles
+  ferry 390494340: not for motor vehicles
+  ferry 424588423: not for motor vehicles
+  ferry Lamme Goedzak: not for motor vehicles
+  ferry 451251835: not for motor vehicles
+  ferry 452139645: not for motor vehicles
+  ferry 472887445: not for motor vehicles
+  ferry Westerschelde Ferry: not for motor vehicles
+  ferry 611868474: not for motor vehicles
+  ferry 1190645606: not for motor vehicles
+  [   4.7 s] graph 147373 nodes, 286686 edges
+  [   8.1 s] 87 possible stops
+  [   8.8 s] route standard
+standard                 14.5 km   0.2 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  11.9 s] route coastal_paved_land
+coastal_paved_land       14.2 km   0.3 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  12.7 s] route coastal_paved_ferry
+coastal_paved_ferry      14.2 km   0.3 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  13.5 s] route coastal_gravel_land
+coastal_gravel_land      14.2 km   0.3 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  14.3 s] route coastal_gravel_ferry
+coastal_gravel_ferry     14.2 km   0.3 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  15.0 s] route exploration
+exploration              14.2 km   0.3 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 02
+	Command being timed: "python engine/build_region.py window regions/netherlands/config.json work/netherlands 02"
+	User time (seconds): 16.69
+	System time (seconds): 0.39
+	Percent of CPU this job got: 104%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:16.39
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 809212
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 223340
+	Voluntary context switches: 131
+	Involuntary context switches: 288
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2064
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/netherlands/03/out/log.txt
+  ferry Veerpont Sophiahaven (Roompot) - Zierikzee (Ms Frisia): not for motor vehicles
+  ferry 272340664: not for motor vehicles
+  ferry Fiets-voetveer Wemeldinge - Gorishoek: not for motor vehicles
+  ferry 305890493: not for motor vehicles
+  ferry 309093454: not for motor vehicles
+  ferry Fiets-voetveer Yerseke - Gorishoek: not for motor vehicles
+  ferry 346318292: not for motor vehicles
+  ferry 369584911: not for motor vehicles
+  ferry 390494340: not for motor vehicles
+  ferry 424588423: not for motor vehicles
+  ferry 443641795: not for motor vehicles
+  ferry 446087123: not for motor vehicles
+  ferry 451251835: not for motor vehicles
+  ferry 452139645: not for motor vehicles
+  ferry 472887445: not for motor vehicles
+  ferry Westerschelde Ferry: not for motor vehicles
+  ferry Rijkswaterleiding: not for motor vehicles
+  ferry 611868474: not for motor vehicles
+  ferry Fiets-voetveer Yerseke - Wemeldinge: not for motor vehicles
+  ferry 1190645606: not for motor vehicles
+  ferry Fiets-voetveer Yerseke - Tholen: not for motor vehicles
+  [   7.8 s] graph 243842 nodes, 475244 edges
+  [  13.2 s] 149 possible stops
+  [  15.7 s] route standard
+standard                 64.0 km   0.8 h  coverage 500m 3%  1km 9%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  79.2 s] route coastal_paved_land
+coastal_paved_land       63.8 km   1.1 h  coverage 500m 8%  1km 18%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [ 137.6 s] route coastal_paved_ferry
+coastal_paved_ferry      63.8 km   1.1 h  coverage 500m 8%  1km 18%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [ 196.6 s] route coastal_gravel_land
+coastal_gravel_land      63.8 km   1.1 h  coverage 500m 8%  1km 18%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [ 254.2 s] route coastal_gravel_ferry
+coastal_gravel_ferry     63.8 km   1.1 h  coverage 500m 8%  1km 18%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [ 256.5 s] route exploration
+exploration              58.1 km   1.0 h  coverage 500m 8%  1km 18%  unpaved 0.0 km  ferries 0  unverified 0.2 km
+ok: window 03
+	Command being timed: "python engine/build_region.py window regions/netherlands/config.json work/netherlands 03"
+	User time (seconds): 257.44
+	System time (seconds): 1.61
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 4:18.61
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1616996
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 1055497
+	Voluntary context switches: 527
+	Involuntary context switches: 2082
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 3880
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/netherlands/04/out/log.txt
+  ferry Fiets- voetveer Veere - Kamperland: not for motor vehicles
+  ferry Westerschelde Ferry: not for motor vehicles
+  ferry 136911580: not for motor vehicles
+  ferry Handveer: not for motor vehicles
+  ferry 144698211: not for motor vehicles
+  ferry 168907829: not for motor vehicles
+  ferry Veerpont Sophiahaven (Roompot) - Zierikzee (Ms Frisia): not for motor vehicles
+  ferry De Onrust: not for motor vehicles
+  ferry 272340664: not for motor vehicles
+  ferry 305890493: not for motor vehicles
+  ferry 309093454: not for motor vehicles
+  ferry 346318292: not for motor vehicles
+  ferry 390494340: not for motor vehicles
+  ferry 424588423: not for motor vehicles
+  ferry Lamme Goedzak: not for motor vehicles
+  ferry 451251835: not for motor vehicles
+  ferry 452139645: not for motor vehicles
+  ferry 472887445: not for motor vehicles
+  ferry Westerschelde Ferry: not for motor vehicles
+  ferry 611868474: not for motor vehicles
+  ferry 1190645606: not for motor vehicles
+  [   4.9 s] graph 124619 nodes, 241621 edges
+  [   7.4 s] 80 possible stops
+  [   8.2 s] route standard
+standard                 17.8 km   0.3 h  coverage 500m 23%  1km 57%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  11.8 s] route coastal_paved_land
+coastal_paved_land       17.7 km   0.3 h  coverage 500m 59%  1km 99%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  12.7 s] route coastal_paved_ferry
+coastal_paved_ferry      17.7 km   0.3 h  coverage 500m 59%  1km 99%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  13.5 s] route coastal_gravel_land
+coastal_gravel_land      17.7 km   0.3 h  coverage 500m 59%  1km 99%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  14.7 s] route coastal_gravel_ferry
+coastal_gravel_ferry     17.7 km   0.3 h  coverage 500m 59%  1km 99%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  15.4 s] route exploration
+exploration              17.7 km   0.3 h  coverage 500m 59%  1km 99%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 04
+	Command being timed: "python engine/build_region.py window regions/netherlands/config.json work/netherlands 04"
+	User time (seconds): 17.23
+	System time (seconds): 0.41
+	Percent of CPU this job got: 105%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:16.79
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 724956
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 199540
+	Voluntary context switches: 97
+	Involuntary context switches: 242
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2512
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/netherlands/05/out/log.txt
+== window 05: Westkapelle to Domburg
+  [   0.0 s] loaded 33227 ways
+  33 km² of estuaries and tidal water count as sea
+  [   0.5 s] shoreline
+  ferry Fiets- voetveer Veere - Kamperland: not for motor vehicles
+  ferry Westerschelde Ferry: not for motor vehicles
+  ferry 136911580: not for motor vehicles
+  ferry Handveer: not for motor vehicles
+  ferry 144698211: not for motor vehicles
+  ferry 168907829: not for motor vehicles
+  ferry 305890493: not for motor vehicles
+  ferry 309093454: not for motor vehicles
+  ferry 346318292: not for motor vehicles
+  ferry 451251835: not for motor vehicles
+  ferry 452139645: not for motor vehicles
+  ferry 472887445: not for motor vehicles
+  ferry Westerschelde Ferry: not for motor vehicles
+  ferry 611868474: not for motor vehicles
+  ferry 1190645606: not for motor vehicles
+  [   2.5 s] graph 74917 nodes, 144158 edges
+  [   3.8 s] 46 possible stops
+  [   4.1 s] route standard
+standard                  7.3 km   0.1 h  coverage 500m 92%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   6.5 s] route coastal_paved_land
+coastal_paved_land        7.3 km   0.1 h  coverage 500m 92%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   6.8 s] route coastal_paved_ferry
+coastal_paved_ferry       7.3 km   0.1 h  coverage 500m 92%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [   7.1 s] route coastal_gravel_land
+coastal_gravel_land       7.4 km   0.2 h  coverage 500m 92%  1km 100%  unpaved 1.7 km  ferries 0  unverified 0.0 km
+  [   7.5 s] route coastal_gravel_ferry
+coastal_gravel_ferry      7.4 km   0.2 h  coverage 500m 92%  1km 100%  unpaved 1.7 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [   7.7 s] route exploration
+exploration               7.4 km   0.2 h  coverage 500m 92%  1km 100%  unpaved 1.7 km  ferries 0  unverified 0.0 km
+ok: window 05
+	Command being timed: "python engine/build_region.py window regions/netherlands/config.json work/netherlands 05"
+	User time (seconds): 8.87
+	System time (seconds): 0.22
+	Percent of CPU this job got: 104%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:08.67
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 504060
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 136035
+	Voluntary context switches: 74
+	Involuntary context switches: 239
+	Swaps: 0
+	File system inputs: 3328
+	File system outputs: 1624
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/netherlands/06/out/log.txt
+  ferry Veerpont Kortgene – Wolphaartsdijk: not for motor vehicles
+  ferry Fiets- voetveer Veere - Kamperland: not for motor vehicles
+  ferry Westerschelde Ferry: not for motor vehicles
+  ferry 136911580: not for motor vehicles
+  ferry Handveer: not for motor vehicles
+  ferry 144698211: not for motor vehicles
+  ferry 168907829: not for motor vehicles
+  ferry Veerpont Sophiahaven (Roompot) - Zierikzee (Ms Frisia): not for motor vehicles
+  ferry De Onrust: not for motor vehicles
+  ferry 305890493: not for motor vehicles
+  ferry 309093454: not for motor vehicles
+  ferry 346318292: not for motor vehicles
+  ferry 451251835: not for motor vehicles
+  ferry 452139645: not for motor vehicles
+  ferry Zelfbedienings kabelveerpont Noordwelle: not for motor vehicles
+  ferry 472887445: not for motor vehicles
+  ferry Westerschelde Ferry: not for motor vehicles
+  ferry 611868474: not for motor vehicles
+  ferry 1190645606: not for motor vehicles
+  ferry 1422855199: not for motor vehicles
+  ferry 1422855201: not for motor vehicles
+  [   4.5 s] graph 85699 nodes, 165602 edges
+  [   6.5 s] 57 possible stops
+  [   7.0 s] route standard
+standard                 12.2 km   0.2 h  coverage 500m 2%  1km 28%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  11.3 s] route coastal_paved_land
+coastal_paved_land       12.0 km   0.2 h  coverage 500m 2%  1km 47%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  11.9 s] route coastal_paved_ferry
+coastal_paved_ferry      12.0 km   0.2 h  coverage 500m 2%  1km 47%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  12.6 s] route coastal_gravel_land
+coastal_gravel_land      12.0 km   0.2 h  coverage 500m 2%  1km 47%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  13.2 s] route coastal_gravel_ferry
+coastal_gravel_ferry     12.0 km   0.2 h  coverage 500m 2%  1km 47%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  13.7 s] route exploration
+exploration              12.0 km   0.2 h  coverage 500m 2%  1km 47%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 06
+	Command being timed: "python engine/build_region.py window regions/netherlands/config.json work/netherlands 06"
+	User time (seconds): 15.58
+	System time (seconds): 0.37
+	Percent of CPU this job got: 105%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:15.08
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 554588
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 151060
+	Voluntary context switches: 100
+	Involuntary context switches: 384
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 1904
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/netherlands/07/out/log.txt
+  ferry 168907829: not for motor vehicles
+  ferry Veerpont De Punt (Ouddorp)-Den Osse (de Grevelingen) / Den Osse - Middelplaat (Brouwersdam): not for motor vehicles
+  ferry Veerpont De Punt (Ouddorp)-Den Osse (de Grevelingen) / Den Osse - Middelplaat (Brouwersdam): not for motor vehicles
+  ferry Veerpont Sint Annaland-Zierikzee (Ms Frisia): not for motor vehicles
+  ferry Veerpont Sophiahaven (Roompot) - Zierikzee (Ms Frisia): not for motor vehicles
+  ferry De Onrust: not for motor vehicles
+  ferry 309093454: not for motor vehicles
+  ferry 346318292: not for motor vehicles
+  ferry 369584911: not for motor vehicles
+  ferry 446087123: not for motor vehicles
+  ferry 452139645: not for motor vehicles
+  ferry Zelfbedienings kabelveerpont Noordwelle: not for motor vehicles
+  ferry 472887445: not for motor vehicles
+  ferry Westerschelde Ferry: not for motor vehicles
+  ferry 611868474: not for motor vehicles
+  ferry 1084269023: not for motor vehicles
+  ferry 1190645606: not for motor vehicles
+  ferry 1306139426: not for motor vehicles
+  ferry 1306139428: not for motor vehicles
+  ferry 1422855199: not for motor vehicles
+  ferry 1422855201: not for motor vehicles
+  [   4.3 s] graph 121064 nodes, 233691 edges
+  [   6.7 s] 79 possible stops
+  [   7.3 s] route standard
+standard                 19.2 km   0.3 h  coverage 500m 56%  1km 77%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  11.2 s] route coastal_paved_land
+coastal_paved_land       19.4 km   0.3 h  coverage 500m 56%  1km 77%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  11.8 s] route coastal_paved_ferry
+coastal_paved_ferry      19.4 km   0.3 h  coverage 500m 56%  1km 77%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  12.4 s] route coastal_gravel_land
+coastal_gravel_land      19.4 km   0.3 h  coverage 500m 56%  1km 77%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  12.9 s] route coastal_gravel_ferry
+coastal_gravel_ferry     19.4 km   0.3 h  coverage 500m 56%  1km 77%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  13.3 s] route exploration
+exploration              19.4 km   0.3 h  coverage 500m 56%  1km 77%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 07
+	Command being timed: "python engine/build_region.py window regions/netherlands/config.json work/netherlands 07"
+	User time (seconds): 14.87
+	System time (seconds): 0.28
+	Percent of CPU this job got: 104%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:14.53
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 740412
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 204409
+	Voluntary context switches: 107
+	Involuntary context switches: 232
+	Swaps: 0
+	File system inputs: 3328
+	File system outputs: 2216
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/netherlands/08/out/log.txt
+  ferry Veerpont Kortgene – Wolphaartsdijk: not for motor vehicles
+  ferry Fiets- voetveer Veere - Kamperland: not for motor vehicles
+  ferry 136911580: not for motor vehicles
+  ferry 168907829: not for motor vehicles
+  ferry Veerpont De Punt (Ouddorp)-Den Osse (de Grevelingen) / Den Osse - Middelplaat (Brouwersdam): not for motor vehicles
+  ferry Veerpont De Punt (Ouddorp)-Den Osse (de Grevelingen) / Den Osse - Middelplaat (Brouwersdam): not for motor vehicles
+  ferry Veerpont Sint Annaland-Zierikzee (Ms Frisia): not for motor vehicles
+  ferry Veerpont Sophiahaven (Roompot) - Zierikzee (Ms Frisia): not for motor vehicles
+  ferry De Onrust: not for motor vehicles
+  ferry 309093454: not for motor vehicles
+  ferry 369584911: not for motor vehicles
+  ferry 446087123: not for motor vehicles
+  ferry 452139645: not for motor vehicles
+  ferry Zelfbedienings kabelveerpont Noordwelle: not for motor vehicles
+  ferry 611868474: not for motor vehicles
+  ferry Zelfbedienings kabelveerpont Schuddebeurs: not for motor vehicles
+  ferry 1084269023: not for motor vehicles
+  ferry 1306139426: not for motor vehicles
+  ferry 1306139428: not for motor vehicles
+  ferry 1422855199: not for motor vehicles
+  ferry 1422855201: not for motor vehicles
+  [   2.3 s] graph 69238 nodes, 134730 edges
+  [   3.8 s] 40 possible stops
+  [   4.3 s] route standard
+standard                  6.7 km   0.1 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   6.4 s] route coastal_paved_land
+coastal_paved_land        6.3 km   0.2 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   7.0 s] route coastal_paved_ferry
+coastal_paved_ferry       6.3 km   0.2 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [   7.6 s] route coastal_gravel_land
+coastal_gravel_land       6.3 km   0.2 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   8.2 s] route coastal_gravel_ferry
+coastal_gravel_ferry      6.3 km   0.2 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [   8.7 s] route exploration
+exploration               6.3 km   0.2 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 08
+	Command being timed: "python engine/build_region.py window regions/netherlands/config.json work/netherlands 08"
+	User time (seconds): 10.38
+	System time (seconds): 0.30
+	Percent of CPU this job got: 107%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:09.90
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 461408
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 121375
+	Voluntary context switches: 117
+	Involuntary context switches: 314
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 1624
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/netherlands/09/out/log.txt
+  ferry Hoek van Holland - Harwich: motor vehicles, 12 boarding points
+  ferry 136911580: not for motor vehicles
+  ferry 168907829: not for motor vehicles
+  ferry Veerpont De Punt (Ouddorp)-Den Osse (de Grevelingen) / Den Osse - Middelplaat (Brouwersdam): not for motor vehicles
+  ferry Veerpont De Punt (Ouddorp)-Den Osse (de Grevelingen) / Den Osse - Middelplaat (Brouwersdam): not for motor vehicles
+  ferry Veerpont Sint Annaland-Zierikzee (Ms Frisia): not for motor vehicles
+  ferry Veerpont Sophiahaven (Roompot) - Zierikzee (Ms Frisia): not for motor vehicles
+  ferry De Onrust: not for motor vehicles
+  ferry Rotterdam-Immingham: motor vehicles, 0 boarding points
+  ferry Hoeksveer: not for motor vehicles
+  ferry 369584911: not for motor vehicles
+  ferry Zelfbedienings kabelveerpont Noordwelle: not for motor vehicles
+  ferry 510019883: not for motor vehicles
+  ferry Zelfbedienings kabelveerpont Schuddebeurs: not for motor vehicles
+  ferry Hoek van Holland - Killingholme: not for motor vehicles
+  ferry Fiets-Voetveer Bruinisse - Anna Jacobapolder (Bru 45 -Jacoba): not for motor vehicles
+  ferry 1084269023: not for motor vehicles
+  ferry 1306139426: not for motor vehicles
+  ferry 1306139428: not for motor vehicles
+  ferry 1422855199: not for motor vehicles
+  ferry 1422855201: not for motor vehicles
+  [   3.3 s] graph 95647 nodes, 183535 edges
+  [   5.3 s] 54 possible stops
+  [   6.0 s] route standard
+standard                 19.0 km   0.3 h  coverage 500m 32%  1km 47%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   8.3 s] route coastal_paved_land
+coastal_paved_land       24.1 km   0.5 h  coverage 500m 57%  1km 95%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   9.1 s] route coastal_paved_ferry
+coastal_paved_ferry      24.1 km   0.5 h  coverage 500m 57%  1km 95%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [   9.8 s] route coastal_gravel_land
+coastal_gravel_land      24.1 km   0.5 h  coverage 500m 57%  1km 95%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  10.5 s] route coastal_gravel_ferry
+coastal_gravel_ferry     24.1 km   0.5 h  coverage 500m 57%  1km 95%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  11.0 s] route exploration
+exploration              24.1 km   0.5 h  coverage 500m 57%  1km 95%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 09
+	Command being timed: "python engine/build_region.py window regions/netherlands/config.json work/netherlands 09"
+	User time (seconds): 12.95
+	System time (seconds): 0.31
+	Percent of CPU this job got: 106%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:12.50
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 564544
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 153761
+	Voluntary context switches: 101
+	Involuntary context switches: 444
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2472
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/netherlands/10/out/log.txt
+  ferry Veer Brielle - Rozenburg: not for motor vehicles
+  ferry Veerpont De Punt (Ouddorp)-Den Osse (de Grevelingen) / Den Osse - Middelplaat (Brouwersdam): not for motor vehicles
+  ferry Veerpont De Punt (Ouddorp)-Den Osse (de Grevelingen) / Den Osse - Middelplaat (Brouwersdam): not for motor vehicles
+  ferry Veerpont Sint Annaland-Zierikzee (Ms Frisia): not for motor vehicles
+  ferry Veerpont Sophiahaven (Roompot) - Zierikzee (Ms Frisia): not for motor vehicles
+  ferry De Onrust: not for motor vehicles
+  ferry Rotterdam-Immingham: motor vehicles, 0 boarding points
+  ferry Hoeksveer: not for motor vehicles
+  ferry Zelfbedienings kabelveerpont Noordwelle: not for motor vehicles
+  ferry 510019883: not for motor vehicles
+  ferry 621241910: not for motor vehicles
+  ferry Zelfbedienings kabelveerpont Schuddebeurs: not for motor vehicles
+  ferry Hoek van Holland - Killingholme: not for motor vehicles
+  ferry Fiets-Voetveer Bruinisse - Anna Jacobapolder (Bru 45 -Jacoba): not for motor vehicles
+  ferry 1084269023: not for motor vehicles
+  ferry 1157174860: not for motor vehicles
+  ferry Veer Maassluis-Rozenburg: not for motor vehicles
+  ferry 1306139426: not for motor vehicles
+  ferry 1306139428: not for motor vehicles
+  ferry 1422855199: not for motor vehicles
+  ferry 1422855201: not for motor vehicles
+  [   3.8 s] graph 145984 nodes, 272072 edges
+  [   6.7 s] 59 possible stops
+  [   7.5 s] route standard
+standard                 20.5 km   0.3 h  coverage 500m 19%  1km 27%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  10.3 s] route coastal_paved_land
+coastal_paved_land       20.9 km   0.4 h  coverage 500m 28%  1km 41%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  11.1 s] route coastal_paved_ferry
+coastal_paved_ferry      20.9 km   0.4 h  coverage 500m 28%  1km 41%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  12.0 s] route coastal_gravel_land
+coastal_gravel_land      20.9 km   0.4 h  coverage 500m 28%  1km 41%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  12.8 s] route coastal_gravel_ferry
+coastal_gravel_ferry     20.9 km   0.4 h  coverage 500m 28%  1km 41%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  13.4 s] route exploration
+exploration              20.9 km   0.4 h  coverage 500m 28%  1km 41%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 10
+	Command being timed: "python engine/build_region.py window regions/netherlands/config.json work/netherlands 10"
+	User time (seconds): 15.15
+	System time (seconds): 0.34
+	Percent of CPU this job got: 103%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:14.95
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 826176
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 232125
+	Voluntary context switches: 75
+	Involuntary context switches: 361
+	Swaps: 0
+	File system inputs: 3328
+	File system outputs: 2528
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/netherlands/11/out/log.txt
+== window 11: Rockanje to Oostvoorne
+  [   0.0 s] loaded 76168 ways
+  44 km² of estuaries and tidal water count as sea
+  [   0.7 s] shoreline
+  ferry Hull - Rotterdam: motor vehicles, 12 boarding points
+  ferry Europoort - Teesport: not for motor vehicles
+  ferry Hoek van Holland - Harwich: motor vehicles, 12 boarding points
+  ferry Veer Maassluis-Rozenburg: motor vehicles, 21 boarding points
+  ferry Veer Brielle - Rozenburg: not for motor vehicles
+  ferry Veerpont De Punt (Ouddorp)-Den Osse (de Grevelingen) / Den Osse - Middelplaat (Brouwersdam): not for motor vehicles
+  ferry Veerpont De Punt (Ouddorp)-Den Osse (de Grevelingen) / Den Osse - Middelplaat (Brouwersdam): not for motor vehicles
+  ferry Rotterdam-Immingham: motor vehicles, 0 boarding points
+  ferry Pontje: not for motor vehicles
+  ferry Hoeksveer: not for motor vehicles
+  ferry 510019883: not for motor vehicles
+  ferry 621241910: not for motor vehicles
+  ferry Zelfbedienings kabelveerpont Schuddebeurs: not for motor vehicles
+  ferry Hoek van Holland - Killingholme: not for motor vehicles
+  ferry 1157174860: not for motor vehicles
+  ferry Veer Maassluis-Rozenburg: not for motor vehicles
+  ferry 1306139428: not for motor vehicles
+  [   5.6 s] graph 152104 nodes, 276438 edges
+  [   9.1 s] 51 possible stops
+  [  10.0 s] route standard
+standard                  5.8 km   0.1 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  13.8 s] route coastal_paved_land
+coastal_paved_land        8.4 km   0.2 h  coverage 500m 7%  1km 35%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  14.9 s] route coastal_paved_ferry
+coastal_paved_ferry       8.4 km   0.2 h  coverage 500m 7%  1km 35%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  15.9 s] route coastal_gravel_land
+coastal_gravel_land       8.4 km   0.2 h  coverage 500m 7%  1km 35%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  17.0 s] route coastal_gravel_ferry
+coastal_gravel_ferry      8.4 km   0.2 h  coverage 500m 7%  1km 35%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  17.8 s] route exploration
+exploration               8.4 km   0.2 h  coverage 500m 7%  1km 35%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 11
+	Command being timed: "python engine/build_region.py window regions/netherlands/config.json work/netherlands 11"
+	User time (seconds): 19.98
+	System time (seconds): 0.54
+	Percent of CPU this job got: 103%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:19.86
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 840832
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 248882
+	Voluntary context switches: 97
+	Involuntary context switches: 338
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 1744
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/netherlands/12/out/log.txt
+  ferry 889819803: not for motor vehicles
+  ferry 913507515: not for motor vehicles
+  ferry 955916161: not for motor vehicles
+  ferry 981376493: not for motor vehicles
+  ferry Veerdienst RDM/Heijplaat – Marconistraat/M4H: not for motor vehicles
+  ferry Veerdienst Feijenoord – Kralingen: not for motor vehicles
+  ferry Hoek van Holland - Killingholme: not for motor vehicles
+  ferry Trekpont: not for motor vehicles
+  ferry Waterbus 20: not for motor vehicles
+  ferry 1155971745: not for motor vehicles
+  ferry 1157174860: not for motor vehicles
+  ferry Veer Maassluis-Rozenburg: not for motor vehicles
+  ferry 1168271274: not for motor vehicles
+  ferry Veerdienst Centrum - Kop van Zuid / Hotel New York: not for motor vehicles
+  ferry 1182940415: not for motor vehicles
+  ferry 1195051568: not for motor vehicles
+  ferry 1246880378: not for motor vehicles
+  ferry 1306139428: not for motor vehicles
+  ferry Trekvlot: not for motor vehicles
+  ferry Trekpont: not for motor vehicles
+  ferry 1501202650: not for motor vehicles
+  [  19.8 s] graph 533915 nodes, 943969 edges
+  [  34.1 s] 107 possible stops
+  [  38.1 s] route standard
+standard                 37.3 km   0.4 h  coverage 500m 0%  1km 5%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [ 107.0 s] route coastal_paved_land
+coastal_paved_land       39.8 km   0.7 h  coverage 500m 0%  1km 6%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [ 134.1 s] route coastal_paved_ferry
+coastal_paved_ferry      34.6 km   1.2 h  coverage 500m 0%  1km 7%  unpaved 0.0 km  ferries 1  unverified 0.0 km
+  [ 195.0 s] route coastal_gravel_land
+coastal_gravel_land      39.8 km   0.7 h  coverage 500m 0%  1km 6%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [ 221.4 s] route coastal_gravel_ferry
+coastal_gravel_ferry     34.6 km   1.2 h  coverage 500m 0%  1km 7%  unpaved 0.0 km  ferries 1  unverified 0.0 km
+  [ 227.4 s] route exploration
+exploration              39.8 km   0.7 h  coverage 500m 0%  1km 6%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 12
+	Command being timed: "python engine/build_region.py window regions/netherlands/config.json work/netherlands 12"
+	User time (seconds): 229.93
+	System time (seconds): 4.04
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 3:53.38
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 4340904
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 2413070
+	Voluntary context switches: 907
+	Involuntary context switches: 1858
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 4400
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/netherlands/13/out/log.txt
+  ferry 621241910: not for motor vehicles
+  ferry 636631870: not for motor vehicles
+  ferry De Kabelveerpont: not for motor vehicles
+  ferry Trekveer: not for motor vehicles
+  ferry 769650362: not for motor vehicles
+  ferry 803404994: not for motor vehicles
+  ferry Trekpont: not for motor vehicles
+  ferry 889819803: not for motor vehicles
+  ferry 955916161: not for motor vehicles
+  ferry 981376493: not for motor vehicles
+  ferry Veerdienst RDM/Heijplaat – Marconistraat/M4H: not for motor vehicles
+  ferry Hoek van Holland - Killingholme: not for motor vehicles
+  ferry Trekpont: not for motor vehicles
+  ferry 1155971745: not for motor vehicles
+  ferry 1157174860: not for motor vehicles
+  ferry Veer Maassluis-Rozenburg: not for motor vehicles
+  ferry 1168271274: not for motor vehicles
+  ferry 1195051568: not for motor vehicles
+  ferry Trekvlot: not for motor vehicles
+  ferry Trekpont: not for motor vehicles
+  ferry 1501202650: not for motor vehicles
+  [  10.7 s] graph 338457 nodes, 589464 edges
+  [  18.5 s] 61 possible stops
+  [  20.8 s] route standard
+standard                 21.7 km   0.3 h  coverage 500m 2%  1km 23%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  26.9 s] route coastal_paved_land
+coastal_paved_land       21.3 km   0.4 h  coverage 500m 3%  1km 29%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  28.9 s] route coastal_paved_ferry
+coastal_paved_ferry      21.3 km   0.4 h  coverage 500m 3%  1km 29%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  30.9 s] route coastal_gravel_land
+coastal_gravel_land      21.3 km   0.4 h  coverage 500m 3%  1km 29%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  32.8 s] route coastal_gravel_ferry
+coastal_gravel_ferry     21.3 km   0.4 h  coverage 500m 3%  1km 29%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  34.4 s] route exploration
+exploration              21.3 km   0.4 h  coverage 500m 3%  1km 29%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 13
+	Command being timed: "python engine/build_region.py window regions/netherlands/config.json work/netherlands 13"
+	User time (seconds): 37.59
+	System time (seconds): 0.92
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:37.66
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1918168
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 616613
+	Voluntary context switches: 209
+	Involuntary context switches: 386
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 3256
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/netherlands/14/out/log.txt
+  ferry 1001138304: not for motor vehicles
+  ferry 1001138305: not for motor vehicles
+  ferry Veerdienst RDM/Heijplaat – Marconistraat/M4H: not for motor vehicles
+  ferry Veerdienst Feijenoord – Kralingen: not for motor vehicles
+  ferry Sweilandveer: not for motor vehicles
+  ferry Hoek van Holland - Killingholme: not for motor vehicles
+  ferry Trekpont: not for motor vehicles
+  ferry Waterbus 20: not for motor vehicles
+  ferry 1155971745: not for motor vehicles
+  ferry 1157174860: not for motor vehicles
+  ferry Veer Maassluis-Rozenburg: not for motor vehicles
+  ferry 1168271274: not for motor vehicles
+  ferry Veerdienst Centrum - Kop van Zuid / Hotel New York: not for motor vehicles
+  ferry 1182940415: not for motor vehicles
+  ferry 1195051568: not for motor vehicles
+  ferry 1246880378: not for motor vehicles
+  ferry 1291352274: not for motor vehicles
+  ferry Trekvlot: not for motor vehicles
+  ferry Trekpont: not for motor vehicles
+  ferry Pontje Scheepswerf Klaas Hennepoel: not for motor vehicles
+  ferry 1501202650: not for motor vehicles
+  [  16.2 s] graph 401551 nodes, 699513 edges
+  [  26.6 s] 77 possible stops
+  [  30.1 s] route standard
+standard                 24.1 km   0.3 h  coverage 500m 14%  1km 22%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  39.8 s] route coastal_paved_land
+coastal_paved_land       21.5 km   0.4 h  coverage 500m 14%  1km 25%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  43.4 s] route coastal_paved_ferry
+coastal_paved_ferry      21.5 km   0.4 h  coverage 500m 14%  1km 25%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  47.0 s] route coastal_gravel_land
+coastal_gravel_land      21.5 km   0.4 h  coverage 500m 14%  1km 25%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  50.7 s] route coastal_gravel_ferry
+coastal_gravel_ferry     21.5 km   0.4 h  coverage 500m 14%  1km 25%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  55.1 s] route exploration
+exploration              21.5 km   0.4 h  coverage 500m 14%  1km 25%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 14
+	Command being timed: "python engine/build_region.py window regions/netherlands/config.json work/netherlands 14"
+	User time (seconds): 58.22
+	System time (seconds): 2.25
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:59.83
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2474976
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 1138293
+	Voluntary context switches: 553
+	Involuntary context switches: 690
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 3136
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/netherlands/15/out/log.txt
+  ferry 636631870: not for motor vehicles
+  ferry 803404994: not for motor vehicles
+  ferry 823003809: not for motor vehicles
+  ferry Trekpont: not for motor vehicles
+  ferry Spijkereiland: not for motor vehicles
+  ferry 889819803: not for motor vehicles
+  ferry 981376493: not for motor vehicles
+  ferry 1001138303: not for motor vehicles
+  ferry 1001138304: not for motor vehicles
+  ferry 1001138305: not for motor vehicles
+  ferry Sweilandveer: not for motor vehicles
+  ferry Trekpont: not for motor vehicles
+  ferry 1155971745: not for motor vehicles
+  ferry 1157174860: not for motor vehicles
+  ferry 1168962335: not for motor vehicles
+  ferry 1195051568: not for motor vehicles
+  ferry 1246880378: not for motor vehicles
+  ferry 1291352274: not for motor vehicles
+  ferry Trekvlot: not for motor vehicles
+  ferry Trekpont: not for motor vehicles
+  ferry Pontje Scheepswerf Klaas Hennepoel: not for motor vehicles
+  [  12.5 s] graph 284007 nodes, 496770 edges
+  [  20.2 s] 64 possible stops
+  [  22.0 s] route standard
+standard                  8.3 km   0.1 h  coverage 500m 6%  1km 30%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  30.8 s] route coastal_paved_land
+coastal_paved_land        8.8 km   0.2 h  coverage 500m 34%  1km 68%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  32.8 s] route coastal_paved_ferry
+coastal_paved_ferry       8.8 km   0.2 h  coverage 500m 34%  1km 68%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  34.8 s] route coastal_gravel_land
+coastal_gravel_land       8.8 km   0.2 h  coverage 500m 34%  1km 68%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  36.9 s] route coastal_gravel_ferry
+coastal_gravel_ferry      8.8 km   0.2 h  coverage 500m 34%  1km 68%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  38.6 s] route exploration
+exploration               8.8 km   0.2 h  coverage 500m 34%  1km 68%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 15
+	Command being timed: "python engine/build_region.py window regions/netherlands/config.json work/netherlands 15"
+	User time (seconds): 42.02
+	System time (seconds): 1.12
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:42.57
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1674644
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 511005
+	Voluntary context switches: 190
+	Involuntary context switches: 587
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2480
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/netherlands/16/out/log.txt
+  ferry Trekpont: not for motor vehicles
+  ferry Spijkereiland: not for motor vehicles
+  ferry 889819803: not for motor vehicles
+  ferry Aalsmeer - Rijsenhout: not for motor vehicles
+  ferry 981376493: not for motor vehicles
+  ferry 1001138303: not for motor vehicles
+  ferry 1001138304: not for motor vehicles
+  ferry 1001138305: not for motor vehicles
+  ferry Sweilandveer: not for motor vehicles
+  ferry Trekpont: not for motor vehicles
+  ferry 1120425337: not for motor vehicles
+  ferry 1168777989: not for motor vehicles
+  ferry 1168962335: not for motor vehicles
+  ferry 1195051568: not for motor vehicles
+  ferry 1246880378: not for motor vehicles
+  ferry 1291352274: not for motor vehicles
+  ferry Trekvlot: not for motor vehicles
+  ferry 1416192625: not for motor vehicles
+  ferry pontje Meermond: not for motor vehicles
+  ferry Trekpont: not for motor vehicles
+  ferry Pontje Scheepswerf Klaas Hennepoel: not for motor vehicles
+  [  11.9 s] graph 355454 nodes, 632935 edges
+  [  21.3 s] 90 possible stops
+  [  23.9 s] route standard
+standard                 25.6 km   0.4 h  coverage 500m 2%  1km 13%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  31.6 s] route coastal_paved_land
+coastal_paved_land       26.2 km   0.4 h  coverage 500m 14%  1km 31%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  34.1 s] route coastal_paved_ferry
+coastal_paved_ferry      26.2 km   0.4 h  coverage 500m 14%  1km 31%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  36.6 s] route coastal_gravel_land
+coastal_gravel_land      26.2 km   0.4 h  coverage 500m 14%  1km 31%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  39.2 s] route coastal_gravel_ferry
+coastal_gravel_ferry     26.2 km   0.4 h  coverage 500m 14%  1km 31%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  42.8 s] route exploration
+exploration              26.2 km   0.4 h  coverage 500m 14%  1km 31%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 16
+	Command being timed: "python engine/build_region.py window regions/netherlands/config.json work/netherlands 16"
+	User time (seconds): 45.78
+	System time (seconds): 1.52
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:46.64
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2212016
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 945295
+	Voluntary context switches: 402
+	Involuntary context switches: 498
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 3240
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/netherlands/17/out/log.txt
+  ferry 641008232: not for motor vehicles
+  ferry 641237013: not for motor vehicles
+  ferry 687974568: not for motor vehicles
+  ferry 823003809: not for motor vehicles
+  ferry 833149110: not for motor vehicles
+  ferry Spijkereiland: not for motor vehicles
+  ferry 896262568: not for motor vehicles
+  ferry Aalsmeer - Rijsenhout: not for motor vehicles
+  ferry 1001138303: not for motor vehicles
+  ferry 1001138304: not for motor vehicles
+  ferry 1001138305: not for motor vehicles
+  ferry Sweilandveer: not for motor vehicles
+  ferry 1048128835: not for motor vehicles
+  ferry 1168962335: not for motor vehicles
+  ferry Molletjesveer: not for motor vehicles
+  ferry 1195051568: not for motor vehicles
+  ferry 1291352274: not for motor vehicles
+  ferry pontje Meermond: not for motor vehicles
+  ferry 1429491978: not for motor vehicles
+  ferry Pontje Scheepswerf Klaas Hennepoel: not for motor vehicles
+  ferry Voetveer Woudhaven: not for motor vehicles
+  [  10.5 s] graph 284539 nodes, 522579 edges
+  [  18.1 s] 100 possible stops
+  [  20.1 s] route standard
+standard                 19.7 km   0.3 h  coverage 500m 0%  1km 5%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  30.7 s] route coastal_paved_land
+coastal_paved_land       19.4 km   0.3 h  coverage 500m 26%  1km 29%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  34.0 s] route coastal_paved_ferry
+coastal_paved_ferry      19.4 km   0.3 h  coverage 500m 26%  1km 29%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  37.5 s] route coastal_gravel_land
+coastal_gravel_land      19.4 km   0.3 h  coverage 500m 26%  1km 29%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  40.7 s] route coastal_gravel_ferry
+coastal_gravel_ferry     19.4 km   0.3 h  coverage 500m 26%  1km 29%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  42.3 s] route exploration
+exploration              19.4 km   0.3 h  coverage 500m 26%  1km 29%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 17
+	Command being timed: "python engine/build_region.py window regions/netherlands/config.json work/netherlands 17"
+	User time (seconds): 44.79
+	System time (seconds): 0.98
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:45.67
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1679956
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 583462
+	Voluntary context switches: 216
+	Involuntary context switches: 582
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 3104
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/netherlands/18/out/log.txt
+  ferry Voetveer Zaandijk: not for motor vehicles
+  ferry Pontje Alkmaar: not for motor vehicles
+  ferry 408050732: not for motor vehicles
+  ferry 416793775: not for motor vehicles
+  ferry 431515764: not for motor vehicles
+  ferry 444798265: not for motor vehicles
+  ferry 457327515: not for motor vehicles
+  ferry 641008232: not for motor vehicles
+  ferry 641237013: not for motor vehicles
+  ferry 687974568: not for motor vehicles
+  ferry 816200199: not for motor vehicles
+  ferry 823003809: not for motor vehicles
+  ferry 833149110: not for motor vehicles
+  ferry Voetveer Zaandijk: not for motor vehicles
+  ferry Voetveer Zaandijk: not for motor vehicles
+  ferry 896262568: not for motor vehicles
+  ferry 1048128835: not for motor vehicles
+  ferry Molletjesveer: not for motor vehicles
+  ferry pontje Meermond: not for motor vehicles
+  ferry 1429491978: not for motor vehicles
+  ferry Voetveer Woudhaven: not for motor vehicles
+  [   8.7 s] graph 272715 nodes, 503096 edges
+  [  15.3 s] 96 possible stops
+  [  18.6 s] route standard
+standard                 30.8 km   0.4 h  coverage 500m 2%  1km 5%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  91.1 s] route coastal_paved_land
+coastal_paved_land       29.5 km   0.5 h  coverage 500m 2%  1km 5%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  98.3 s] route coastal_paved_ferry
+coastal_paved_ferry      26.8 km   1.0 h  coverage 500m 2%  1km 5%  unpaved 0.0 km  ferries 1  unverified 0.0 km
+  [ 166.0 s] route coastal_gravel_land
+coastal_gravel_land      29.5 km   0.5 h  coverage 500m 2%  1km 5%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [ 172.2 s] route coastal_gravel_ferry
+coastal_gravel_ferry     26.8 km   1.0 h  coverage 500m 2%  1km 5%  unpaved 0.0 km  ferries 1  unverified 0.0 km
+  [ 175.3 s] route exploration
+exploration              29.5 km   0.5 h  coverage 500m 2%  1km 5%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 18
+	Command being timed: "python engine/build_region.py window regions/netherlands/config.json work/netherlands 18"
+	User time (seconds): 171.50
+	System time (seconds): 6.82
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:58.45
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 3362148
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 3877848
+	Voluntary context switches: 2458
+	Involuntary context switches: 1483
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 3856
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/netherlands/19/out/log.txt
+  ferry Voetveer Oostknollendam - Starnmeerdijk: not for motor vehicles
+  ferry Pont Akersloot-Zuidschermer: motor vehicles, 24 boarding points
+  ferry Watertaxi IJmuiden - Velsen Noord: not for motor vehicles
+  ferry Watertaxi IJmuiden - Velsen Noord: not for motor vehicles
+  ferry Newcastle - IJmuiden: motor vehicles, 12 boarding points
+  ferry 289908283: not for motor vehicles
+  ferry Voetveer Zaandijk: not for motor vehicles
+  ferry Pontje Alkmaar: not for motor vehicles
+  ferry 408050732: not for motor vehicles
+  ferry 444798265: not for motor vehicles
+  ferry 478147215: not for motor vehicles
+  ferry 533230771: not for motor vehicles
+  ferry Hempont: motor vehicles, 13 boarding points
+  ferry 720880707: not for motor vehicles
+  ferry 816200199: not for motor vehicles
+  ferry 833149110: not for motor vehicles
+  ferry Voetveer Zaandijk: not for motor vehicles
+  ferry Voetveer Zaandijk: not for motor vehicles
+  ferry Molletjesveer: not for motor vehicles
+  ferry 1429491978: not for motor vehicles
+  ferry Voetveer Woudhaven: not for motor vehicles
+  [   8.7 s] graph 224199 nodes, 423539 edges
+  [  14.2 s] 102 possible stops
+  [  16.9 s] route standard
+standard                 36.1 km   0.5 h  coverage 500m 8%  1km 12%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  23.9 s] route coastal_paved_land
+coastal_paved_land       36.1 km   0.6 h  coverage 500m 24%  1km 44%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  26.5 s] route coastal_paved_ferry
+coastal_paved_ferry      36.1 km   0.6 h  coverage 500m 24%  1km 44%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  29.0 s] route coastal_gravel_land
+coastal_gravel_land      36.1 km   0.6 h  coverage 500m 24%  1km 44%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  31.6 s] route coastal_gravel_ferry
+coastal_gravel_ferry     36.1 km   0.6 h  coverage 500m 24%  1km 44%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  33.6 s] route exploration
+exploration              36.1 km   0.6 h  coverage 500m 24%  1km 44%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 19
+	Command being timed: "python engine/build_region.py window regions/netherlands/config.json work/netherlands 19"
+	User time (seconds): 36.04
+	System time (seconds): 1.20
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:36.45
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1556228
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 558301
+	Voluntary context switches: 215
+	Involuntary context switches: 302
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 3944
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/netherlands/20/out/log.txt
+== window 20: Callantsoog to Den Helder
+  [   0.0 s] loaded 60319 ways
+  90 km² of estuaries and tidal water count as sea
+  [   2.5 s] shoreline
+  ferry Veerdienst Den Helder - Texel: motor vehicles, 24 boarding points
+  ferry Pont Westeinde: motor vehicles, 24 boarding points
+  ferry Eierlandse Ferry: not for motor vehicles
+  ferry 236877056: not for motor vehicles
+  ferry 289908283: not for motor vehicles
+  ferry 444798265: not for motor vehicles
+  ferry 494775742: not for motor vehicles
+  ferry 533230771: not for motor vehicles
+  ferry 816200199: not for motor vehicles
+  [   5.3 s] graph 130602 nodes, 250300 edges
+  [   7.9 s] 64 possible stops
+  [   8.2 s] waypoint Huisduinen (0 m from the road)
+  [   8.9 s] route standard
+standard                 19.2 km   0.4 h  coverage 500m 68%  1km 94%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  11.8 s] route coastal_paved_land
+coastal_paved_land       19.5 km   0.4 h  coverage 500m 70%  1km 94%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  12.4 s] route coastal_paved_ferry
+coastal_paved_ferry      19.5 km   0.4 h  coverage 500m 70%  1km 94%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  13.1 s] route coastal_gravel_land
+coastal_gravel_land      19.5 km   0.4 h  coverage 500m 70%  1km 94%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  13.8 s] route coastal_gravel_ferry
+coastal_gravel_ferry     19.5 km   0.4 h  coverage 500m 70%  1km 94%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  14.3 s] route exploration
+exploration              19.5 km   0.4 h  coverage 500m 70%  1km 94%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 20
+	Command being timed: "python engine/build_region.py window regions/netherlands/config.json work/netherlands 20"
+	User time (seconds): 16.08
+	System time (seconds): 0.41
+	Percent of CPU this job got: 105%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:15.63
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 837032
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 232551
+	Voluntary context switches: 149
+	Involuntary context switches: 273
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2464
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/netherlands/21/out/log.txt
+== window 21: Den Helder to Den Oever
+  [   0.0 s] loaded 41464 ways
+  210 km² of estuaries and tidal water count as sea
+  [   1.1 s] shoreline
+  ferry Veerdienst Den Helder - Texel: motor vehicles, 24 boarding points
+  ferry Pont Westeinde: motor vehicles, 24 boarding points
+  ferry Eierlandse Ferry: not for motor vehicles
+  ferry 236877056: not for motor vehicles
+  ferry 289908283: not for motor vehicles
+  ferry 494775742: not for motor vehicles
+  ferry 533230771: not for motor vehicles
+  ferry 765848131: not for motor vehicles
+  ferry 851305791: not for motor vehicles
+  ferry Enkhuizen - Medemblik: not for motor vehicles
+  [   3.2 s] graph 93695 nodes, 181026 edges
+  [   5.1 s] 55 possible stops
+  [   5.6 s] route standard
+standard                 26.0 km   0.4 h  coverage 500m 31%  1km 55%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   7.7 s] route coastal_paved_land
+coastal_paved_land       31.5 km   0.6 h  coverage 500m 60%  1km 87%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   8.2 s] route coastal_paved_ferry
+coastal_paved_ferry      31.5 km   0.6 h  coverage 500m 60%  1km 87%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [   8.7 s] route coastal_gravel_land
+coastal_gravel_land      31.5 km   0.6 h  coverage 500m 60%  1km 87%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   9.3 s] route coastal_gravel_ferry
+coastal_gravel_ferry     31.5 km   0.6 h  coverage 500m 60%  1km 87%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [   9.6 s] route exploration
+exploration              31.5 km   0.6 h  coverage 500m 60%  1km 87%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 21
+	Command being timed: "python engine/build_region.py window regions/netherlands/config.json work/netherlands 21"
+	User time (seconds): 11.34
+	System time (seconds): 0.30
+	Percent of CPU this job got: 107%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:10.79
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 582644
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 159063
+	Voluntary context switches: 203
+	Involuntary context switches: 301
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2984
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/netherlands/22/out/log.txt
+  ferry Terschelling - Vlieland: not for motor vehicles
+  ferry Enkhuizen - Stavoren: not for motor vehicles
+  ferry Fietspont Keimpetille: not for motor vehicles
+  ferry Eierlandse Ferry: not for motor vehicles
+  ferry 236877056: not for motor vehicles
+  ferry Texel - Vlieland: not for motor vehicles
+  ferry 349545283: not for motor vehicles
+  ferry 349545284: not for motor vehicles
+  ferry 494775742: not for motor vehicles
+  ferry Zonnepont Jonge Seun: not for motor vehicles
+  ferry Beurtveer Heeg - Balk: not for motor vehicles
+  ferry Zonnepont Jonge Seun: not for motor vehicles
+  ferry Zonnepont Jonge Seun: not for motor vehicles
+  ferry 765848131: not for motor vehicles
+  ferry 776318958: not for motor vehicles
+  ferry 851305791: not for motor vehicles
+  ferry Harlingen - Vlieland: not for motor vehicles
+  ferry 1063357513: not for motor vehicles
+  ferry Enkhuizen - Medemblik: not for motor vehicles
+  ferry 1216401080: not for motor vehicles
+  ferry Harlingen - Terschelling snelboot: not for motor vehicles
+  [   4.0 s] graph 132311 nodes, 259606 edges
+  [   6.6 s] 125 possible stops
+  [   7.2 s] route standard
+standard                 41.4 km   0.4 h  coverage 500m 89%  1km 99%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  10.3 s] route coastal_paved_land
+coastal_paved_land       40.7 km   0.6 h  coverage 500m 95%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  10.9 s] route coastal_paved_ferry
+coastal_paved_ferry      40.7 km   0.6 h  coverage 500m 95%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  11.4 s] route coastal_gravel_land
+coastal_gravel_land      40.7 km   0.6 h  coverage 500m 95%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  12.0 s] route coastal_gravel_ferry
+coastal_gravel_ferry     40.7 km   0.6 h  coverage 500m 95%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  12.5 s] route exploration
+exploration              40.7 km   0.6 h  coverage 500m 95%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 22
+	Command being timed: "python engine/build_region.py window regions/netherlands/config.json work/netherlands 22"
+	User time (seconds): 13.68
+	System time (seconds): 0.30
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:13.74
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 754688
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 218121
+	Voluntary context switches: 79
+	Involuntary context switches: 311
+	Swaps: 0
+	File system inputs: 3328
+	File system outputs: 2360
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/netherlands/23/out/log.txt
+  ferry Yn 'e Lijte - De Burd: motor vehicles, 24 boarding points
+  ferry Fietspont Keimpetille: not for motor vehicles
+  ferry 203160295: not for motor vehicles
+  ferry 349545283: not for motor vehicles
+  ferry 349545284: not for motor vehicles
+  ferry Hellingshaven - Yn'e Lijte: not for motor vehicles
+  ferry Trekpont Sippen-finnen: not for motor vehicles
+  ferry 398384602: not for motor vehicles
+  ferry 413441848: not for motor vehicles
+  ferry 413441849: not for motor vehicles
+  ferry Terhernster Veer: not for motor vehicles
+  ferry Noordersingel-Prinsentuin: not for motor vehicles
+  ferry Zonnepont Jonge Seun: not for motor vehicles
+  ferry Zonnepont Jonge Seun: not for motor vehicles
+  ferry Zonnepont Jonge Seun: not for motor vehicles
+  ferry 816139684: not for motor vehicles
+  ferry Harlingen - Vlieland: not for motor vehicles
+  ferry 1063357513: not for motor vehicles
+  ferry 1216401080: not for motor vehicles
+  ferry Harlingen - Terschelling snelboot: not for motor vehicles
+  ferry 1410410784: not for motor vehicles
+  [  14.1 s] graph 277747 nodes, 536617 edges
+  [  21.0 s] 275 possible stops
+  [  24.7 s] route standard
+standard                 48.1 km   0.6 h  coverage 500m 0%  1km 2%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  34.6 s] route coastal_paved_land
+coastal_paved_land       48.7 km   1.0 h  coverage 500m 29%  1km 50%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  37.0 s] route coastal_paved_ferry
+coastal_paved_ferry      48.7 km   1.0 h  coverage 500m 29%  1km 50%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  39.3 s] route coastal_gravel_land
+coastal_gravel_land      48.7 km   1.0 h  coverage 500m 29%  1km 50%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  41.6 s] route coastal_gravel_ferry
+coastal_gravel_ferry     48.7 km   1.0 h  coverage 500m 29%  1km 50%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  43.2 s] route exploration
+exploration              48.7 km   1.1 h  coverage 500m 29%  1km 50%  unpaved 0.2 km  ferries 0  unverified 0.2 km
+ok: window 23
+	Command being timed: "python engine/build_region.py window regions/netherlands/config.json work/netherlands 23"
+	User time (seconds): 45.91
+	System time (seconds): 1.27
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:46.38
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1784444
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 566307
+	Voluntary context switches: 299
+	Involuntary context switches: 548
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 3488
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/netherlands/24/out/log.txt
+== window 24: Holwerd to Lauwersoog
+  [   0.0 s] loaded 66045 ways
+  259 km² of estuaries and tidal water count as sea
+  [   4.3 s] shoreline
+  ferry Lauwersoog-Schiermonnikoog: not for motor vehicles
+  ferry Holwert - Ameland: motor vehicles, 24 boarding points
+  ferry De Wynser Oerset: not for motor vehicles
+  ferry Zonnepont Schalkediep: not for motor vehicles
+  ferry 72734503: not for motor vehicles
+  ferry Sebaldeburen - Boerakker: not for motor vehicles
+  ferry Abel Tasmanpad: not for motor vehicles
+  ferry Trekpont Sippen-finnen: not for motor vehicles
+  ferry Noordersingel-Prinsentuin: not for motor vehicles
+  ferry Trekpontje Waterschapsheuvel: not for motor vehicles
+  ferry 639090612: not for motor vehicles
+  ferry Veerpontje: not for motor vehicles
+  ferry Lauwersveer: not for motor vehicles
+  ferry 833120692: not for motor vehicles
+  ferry Speelpontje: not for motor vehicles
+  ferry Oostmahorn-Schiermonnikoog: not for motor vehicles
+  ferry 1410410784: not for motor vehicles
+  [   8.0 s] graph 158866 nodes, 307915 edges
+  [  11.7 s] 152 possible stops
+  [  12.5 s] route standard
+standard                 26.2 km   0.3 h  coverage 500m 18%  1km 32%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  16.1 s] route coastal_paved_land
+coastal_paved_land       28.2 km   0.6 h  coverage 500m 47%  1km 83%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  17.0 s] route coastal_paved_ferry
+coastal_paved_ferry      28.2 km   0.6 h  coverage 500m 47%  1km 83%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  17.9 s] route coastal_gravel_land
+coastal_gravel_land      28.2 km   0.6 h  coverage 500m 47%  1km 83%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  18.7 s] route coastal_gravel_ferry
+coastal_gravel_ferry     28.2 km   0.6 h  coverage 500m 47%  1km 83%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  19.4 s] route exploration
+exploration              25.4 km   0.7 h  coverage 500m 65%  1km 94%  unpaved 0.2 km  ferries 0  unverified 1.1 km
+ok: window 24
+	Command being timed: "python engine/build_region.py window regions/netherlands/config.json work/netherlands 24"
+	User time (seconds): 21.16
+	System time (seconds): 0.48
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:21.22
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1151748
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 327823
+	Voluntary context switches: 293
+	Involuntary context switches: 339
+	Swaps: 0
+	File system inputs: 3328
+	File system outputs: 2880
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/netherlands/25/out/log.txt
+== window 25: Lauwersoog to Pieterburen
+  [   0.0 s] loaded 45729 ways
+  318 km² of estuaries and tidal water count as sea
+  [   4.1 s] shoreline
+  ferry Lauwersoog-Schiermonnikoog: not for motor vehicles
+  ferry Abel Tasmanpad: not for motor vehicles
+  ferry Reitdiepveer: not for motor vehicles
+  ferry Trekpontje Waterschapsheuvel: not for motor vehicles
+  ferry 639090612: not for motor vehicles
+  ferry 643112488: not for motor vehicles
+  ferry Veerpontje: not for motor vehicles
+  ferry Lauwersveer: not for motor vehicles
+  ferry voetveer Boterdiep: not for motor vehicles
+  ferry 833120692: not for motor vehicles
+  ferry Speelpontje: not for motor vehicles
+  ferry Oostmahorn-Schiermonnikoog: not for motor vehicles
+  [   7.5 s] graph 117677 nodes, 225311 edges
+  [  10.5 s] 119 possible stops
+  [  11.3 s] route standard
+standard                 24.4 km   0.4 h  coverage 500m 0%  1km 3%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  14.6 s] route coastal_paved_land
+coastal_paved_land       20.2 km   0.4 h  coverage 500m 50%  1km 54%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  15.4 s] route coastal_paved_ferry
+coastal_paved_ferry      20.2 km   0.4 h  coverage 500m 50%  1km 54%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  16.2 s] route coastal_gravel_land
+coastal_gravel_land      20.2 km   0.4 h  coverage 500m 50%  1km 54%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  17.0 s] route coastal_gravel_ferry
+coastal_gravel_ferry     20.2 km   0.4 h  coverage 500m 50%  1km 54%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  17.6 s] route exploration
+exploration              20.2 km   0.4 h  coverage 500m 50%  1km 54%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 25
+	Command being timed: "python engine/build_region.py window regions/netherlands/config.json work/netherlands 25"
+	User time (seconds): 19.66
+	System time (seconds): 0.58
+	Percent of CPU this job got: 104%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:19.42
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 729060
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 251788
+	Voluntary context switches: 201
+	Involuntary context switches: 422
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 1920
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/netherlands/26/out/log.txt
+== window 26: Pieterburen to Uithuizen
+  [   0.0 s] loaded 46860 ways
+  249 km² of estuaries and tidal water count as sea
+  [   8.1 s] shoreline
+  ferry Abel Tasmanpad: not for motor vehicles
+  ferry 242013882: not for motor vehicles
+  ferry 242013883: not for motor vehicles
+  ferry Reitdiepveer: not for motor vehicles
+  ferry Emden-Borkum: not for motor vehicles
+  ferry Trekpontje Waterschapsheuvel: not for motor vehicles
+  ferry Emden-Borkum: motor vehicles, 12 boarding points
+  ferry 643112488: not for motor vehicles
+  ferry voetveer Boterdiep: not for motor vehicles
+  ferry Speelpontje: not for motor vehicles
+  ferry Eemshaven - Borkum: motor vehicles, 24 boarding points
+  ferry Borkumer Wattfahrwasser: not for motor vehicles
+  ferry Evermannsgat: not for motor vehicles
+  [  10.9 s] graph 115695 nodes, 221786 edges
+  [  13.5 s] 122 possible stops
+  [  14.1 s] route standard
+standard                 16.7 km   0.3 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  16.7 s] route coastal_paved_land
+coastal_paved_land       18.3 km   0.5 h  coverage 500m 0%  1km 6%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  17.3 s] route coastal_paved_ferry
+coastal_paved_ferry      18.3 km   0.5 h  coverage 500m 0%  1km 6%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  17.8 s] route coastal_gravel_land
+coastal_gravel_land      18.3 km   0.5 h  coverage 500m 0%  1km 6%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  18.4 s] route coastal_gravel_ferry
+coastal_gravel_ferry     18.3 km   0.5 h  coverage 500m 0%  1km 6%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  18.9 s] route exploration
+exploration              18.3 km   0.5 h  coverage 500m 0%  1km 6%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 26
+	Command being timed: "python engine/build_region.py window regions/netherlands/config.json work/netherlands 26"
+	User time (seconds): 20.50
+	System time (seconds): 0.51
+	Percent of CPU this job got: 103%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:20.27
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1196624
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 317789
+	Voluntary context switches: 116
+	Involuntary context switches: 303
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 1904
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/netherlands/27/out/log.txt
+  ferry Schnellfähre (bei Hochwasser): not for motor vehicles
+  ferry Eemshaven - Borkum: motor vehicles, 24 boarding points
+  ferry 1275502426: not for motor vehicles
+  ferry Schnellfähre (bei Hochwasser): not for motor vehicles
+  ferry Memmert Wattfahrwasser: not for motor vehicles
+  ferry 1275502429: motor vehicles, 24 boarding points
+  ferry Borkumer Wattfahrwasser: not for motor vehicles
+  ferry Osterems: not for motor vehicles
+  ferry Evermannsgat: not for motor vehicles
+  ferry Memmertbalje: not for motor vehicles
+  ferry Juister Balje: not for motor vehicles
+  ferry Memmert Wattfahrwasser: not for motor vehicles
+  ferry Fähre Ditzum–Petkum: motor vehicles, 14 boarding points
+  ferry Fähre Ditzum–Petkum: motor vehicles, 2 boarding points
+  ferry 1291359863: motor vehicles, 24 boarding points
+  ferry 1331890996: not for motor vehicles
+  [   9.0 s] graph 233251 nodes, 450608 edges
+  [  14.4 s] 178 possible stops
+  [  15.1 s] waypoint Kloster (0 m from the road)
+  standard: skipped waypoint Kloster: no road to it in this variant
+  [  19.5 s] route standard
+standard                 23.7 km   0.3 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_land: skipped waypoint Kloster: no road to it in this variant
+  [  26.3 s] route coastal_paved_land
+coastal_paved_land       24.0 km   0.5 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  33.5 s] route coastal_paved_ferry
+coastal_paved_ferry     257.0 km  12.4 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 2  unverified 0.0 km
+  coastal_gravel_land: skipped waypoint Kloster: no road to it in this variant
+  [  37.8 s] route coastal_gravel_land
+coastal_gravel_land      24.0 km   0.5 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  45.1 s] route coastal_gravel_ferry
+coastal_gravel_ferry    257.0 km  12.4 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 2  unverified 0.0 km
+  exploration: skipped waypoint Kloster: no road to it in this variant
+  [  49.5 s] route exploration
+exploration              24.0 km   0.5 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 27
+	Command being timed: "python engine/build_region.py window regions/netherlands/config.json work/netherlands 27"
+	User time (seconds): 51.60
+	System time (seconds): 1.16
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:51.95
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1886608
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 581763
+	Voluntary context switches: 280
+	Involuntary context switches: 709
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 5256
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/netherlands/28/out/log.txt
+== window 28: Delfzijl to Termunten
+  [   0.0 s] loaded 50870 ways
+  199 km² of estuaries and tidal water count as sea
+  [   0.6 s] shoreline
+  ferry Pünte (self service ferry): not for motor vehicles
+  ferry 115781880: not for motor vehicles
+  ferry Pontje van Aart: not for motor vehicles
+  ferry Emden-Borkum: not for motor vehicles
+  ferry 496494364: not for motor vehicles
+  ferry 497214441: not for motor vehicles
+  ferry 640417643: not for motor vehicles
+  ferry Emden-Borkum: motor vehicles, 12 boarding points
+  ferry 830679283: not for motor vehicles
+  ferry Eemshaven - Borkum: motor vehicles, 12 boarding points
+  ferry 1331890996: not for motor vehicles
+  [   3.8 s] graph 129268 nodes, 253878 edges
+  [   6.2 s] 105 possible stops
+  [   6.8 s] route standard
+standard                 11.7 km   0.2 h  coverage 500m 28%  1km 68%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   9.4 s] route coastal_paved_land
+coastal_paved_land       12.5 km   0.2 h  coverage 500m 32%  1km 79%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  10.1 s] route coastal_paved_ferry
+coastal_paved_ferry      12.5 km   0.2 h  coverage 500m 32%  1km 79%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  10.8 s] route coastal_gravel_land
+coastal_gravel_land      12.5 km   0.2 h  coverage 500m 32%  1km 79%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  11.6 s] route coastal_gravel_ferry
+coastal_gravel_ferry     12.5 km   0.2 h  coverage 500m 32%  1km 79%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  12.4 s] route exploration
+exploration              12.5 km   0.2 h  coverage 500m 32%  1km 79%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 28
+	Command being timed: "python engine/build_region.py window regions/netherlands/config.json work/netherlands 28"
+	User time (seconds): 14.27
+	System time (seconds): 0.34
+	Percent of CPU this job got: 105%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:13.80
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 758484
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 209051
+	Voluntary context switches: 119
+	Involuntary context switches: 380
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 1952
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/netherlands/29/out/log.txt
+  ferry Kurbelfähre "Pünte" Marscher Tief: not for motor vehicles
+  ferry Pünte (self service ferry): not for motor vehicles
+  ferry 115781880: not for motor vehicles
+  ferry Pontje van Aart: not for motor vehicles
+  ferry Kurbelfähre (crank ferry) "Pünte" Heikeschloot: not for motor vehicles
+  ferry Emden-Borkum: not for motor vehicles
+  ferry Fähre Ditzum–Petkum: not for motor vehicles
+  ferry Fähre Ditzum–Petkum: motor vehicles, 3 boarding points
+  ferry 496494364: not for motor vehicles
+  ferry 497214441: not for motor vehicles
+  ferry Fähre Ditzum–Petkum: motor vehicles, 24 boarding points
+  ferry 613537154: not for motor vehicles
+  ferry 631364246: not for motor vehicles
+  ferry 631369590: not for motor vehicles
+  ferry 640417643: not for motor vehicles
+  ferry Emden-Borkum: motor vehicles, 12 boarding points
+  ferry Fähre Ditzum–Petkum: motor vehicles, 2 boarding points
+  ferry 830679283: not for motor vehicles
+  ferry Fähre Ditzum–Petkum: motor vehicles, 14 boarding points
+  ferry Fähre Ditzum–Petkum: motor vehicles, 2 boarding points
+  ferry 1331890996: not for motor vehicles
+  [   4.6 s] graph 143815 nodes, 282259 edges
+  [   7.6 s] 106 possible stops
+  [   8.5 s] route standard
+standard                 23.6 km   0.4 h  coverage 500m 2%  1km 4%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  11.0 s] route coastal_paved_land
+coastal_paved_land       26.3 km   0.6 h  coverage 500m 25%  1km 71%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  11.8 s] route coastal_paved_ferry
+coastal_paved_ferry      26.3 km   0.6 h  coverage 500m 25%  1km 71%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  12.6 s] route coastal_gravel_land
+coastal_gravel_land      26.3 km   0.6 h  coverage 500m 25%  1km 71%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  13.4 s] route coastal_gravel_ferry
+coastal_gravel_ferry     26.3 km   0.6 h  coverage 500m 25%  1km 71%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  14.1 s] route exploration
+exploration              26.3 km   0.6 h  coverage 500m 25%  1km 71%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 29
+	Command being timed: "python engine/build_region.py window regions/netherlands/config.json work/netherlands 29"
+	User time (seconds): 15.85
+	System time (seconds): 0.51
+	Percent of CPU this job got: 104%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:15.66
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 796992
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 218309
+	Voluntary context switches: 102
+	Involuntary context switches: 418
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2080
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+##### work/netherlands/30/out/log.txt
+  [   0.0 s] loaded 29321 ways
+  115 km² of estuaries and tidal water count as sea
+  [   0.3 s] shoreline
+  ferry Pünte (self service ferry): not for motor vehicles
+  ferry 115781880: not for motor vehicles
+  ferry Pontje van Aart: not for motor vehicles
+  ferry Emden-Borkum: not for motor vehicles
+  ferry Fähre Ditzum–Petkum: not for motor vehicles
+  ferry Fähre Ditzum–Petkum: motor vehicles, 3 boarding points
+  ferry 496494364: not for motor vehicles
+  ferry 497214441: not for motor vehicles
+  ferry Fähre Ditzum–Petkum: motor vehicles, 24 boarding points
+  ferry 613537154: not for motor vehicles
+  ferry 631364246: not for motor vehicles
+  ferry 631369590: not for motor vehicles
+  ferry 640417643: not for motor vehicles
+  ferry Emden-Borkum: motor vehicles, 12 boarding points
+  ferry Fähre Ditzum–Petkum: motor vehicles, 2 boarding points
+  ferry Fähre Ditzum–Petkum: motor vehicles, 14 boarding points
+  ferry Fähre Ditzum–Petkum: motor vehicles, 2 boarding points
+  ferry 1331890996: not for motor vehicles
+  [   1.9 s] graph 73194 nodes, 143260 edges
+  [   3.1 s] 49 possible stops
+  [   3.4 s] route standard
+standard                  5.4 km   0.1 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   5.1 s] route coastal_paved_land
+coastal_paved_land        5.4 km   0.1 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   5.5 s] route coastal_paved_ferry
+coastal_paved_ferry       5.4 km   0.1 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [   5.8 s] route coastal_gravel_land
+coastal_gravel_land       5.4 km   0.1 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   6.2 s] route coastal_gravel_ferry
+coastal_gravel_ferry      5.4 km   0.1 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [   6.5 s] route exploration
+exploration               5.4 km   0.1 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 30
+	Command being timed: "python engine/build_region.py window regions/netherlands/config.json work/netherlands 30"
+	User time (seconds): 7.59
+	System time (seconds): 0.17
+	Percent of CPU this job got: 103%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:07.48
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 454520
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 119903
+	Voluntary context switches: 73
+	Involuntary context switches: 222
+	Swaps: 0
+	File system inputs: 3328
+	File system outputs: 1712
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+window 01: removed 0.5 km out and back at Retranchement
+window 01: removed 0.1 km out and back at Retranchement
+window 01: removed 0.1 km out and back at Retranchement
+window 01: removed 0.1 km out and back at Retranchement
+window 01: removed 0.1 km out and back at Retranchement
+window 03: removed 4.5 km out and back at Breskens
+window 04: removed 0.4 km out and back at Vlissingen
+window 04: removed 0.4 km out and back at Vlissingen
+window 04: removed 0.4 km out and back at Vlissingen
+window 04: removed 0.4 km out and back at Vlissingen
+window 04: removed 0.4 km out and back at Vlissingen
+window 05: removed 0.2 km out and back at Westkapelle
+window 05: removed 0.2 km out and back at Westkapelle
+window 05: removed 0.2 km out and back at Westkapelle
+window 05: removed 0.2 km out and back at Westkapelle
+window 07: removed 1.6 km out and back at Vrouwenpolder
+window 07: removed 0.7 km out and back at Vrouwenpolder
+window 07: removed 0.7 km out and back at Vrouwenpolder
+window 07: removed 0.7 km out and back at Vrouwenpolder
+window 07: removed 0.7 km out and back at Vrouwenpolder
+window 08: removed 0.2 km out and back at Burgh-Haamstede
+window 09: removed 1.9 km out and back at Renesse
+window 09: removed 0.2 km out and back at Renesse
+window 09: removed 0.2 km out and back at Renesse
+window 09: removed 0.2 km out and back at Renesse
+window 09: removed 0.2 km out and back at Renesse
+window 10: removed 0.1 km out and back at Ouddorp
+window 10: removed 0.1 km out and back at Ouddorp
+window 10: removed 0.1 km out and back at Ouddorp
+window 10: removed 0.1 km out and back at Ouddorp
+window 10: removed 0.1 km out and back at Ouddorp
+window 11: removed 0.2 km out and back at Rockanje
+window 11: removed 1.0 km out and back at Rockanje
+window 11: removed 1.0 km out and back at Rockanje
+window 11: removed 1.0 km out and back at Rockanje
+window 11: removed 1.0 km out and back at Rockanje
+window 15: removed 0.5 km out and back at Katwijk
+window 15: removed 0.5 km out and back at Katwijk
+window 15: removed 0.5 km out and back at Katwijk
+window 15: removed 0.5 km out and back at Katwijk
+window 17: removed 0.5 km out and back at Zandvoort
+window 18: removed 1.4 km out and back at IJmuiden
+window 18: removed 1.4 km out and back at IJmuiden
+window 18: removed 1.4 km out and back at IJmuiden
+window 18: removed 1.4 km out and back at IJmuiden
+window 19: removed 4.6 km out and back at Egmond aan Zee
+window 19: removed 0.2 km out and back at Egmond aan Zee
+window 19: removed 0.2 km out and back at Egmond aan Zee
+window 19: removed 0.2 km out and back at Egmond aan Zee
+window 19: removed 0.2 km out and back at Egmond aan Zee
+window 20: removed 0.9 km out and back at Callantsoog
+window 20: removed 0.9 km out and back at Callantsoog
+window 20: removed 0.9 km out and back at Callantsoog
+window 20: removed 0.9 km out and back at Callantsoog
+window 20: removed 0.9 km out and back at Callantsoog
+window 21: removed 0.1 km out and back at Den Helder
+window 21: removed 0.1 km out and back at Den Helder
+window 21: removed 0.1 km out and back at Den Helder
+window 21: removed 0.1 km out and back at Den Helder
+window 21: removed 0.1 km out and back at Den Helder
+window 22: removed 0.4 km out and back at Den Oever
+window 22: removed 0.4 km out and back at Den Oever
+window 22: removed 0.4 km out and back at Den Oever
+window 22: removed 0.4 km out and back at Den Oever
+window 22: removed 0.4 km out and back at Den Oever
+window 25: removed 0.4 km out and back at Lauwersoog
+window 25: removed 0.9 km out and back at Lauwersoog
+window 25: removed 0.9 km out and back at Lauwersoog
+window 25: removed 0.9 km out and back at Lauwersoog
+window 25: removed 0.9 km out and back at Lauwersoog
+standard                 672.3 km    9.6 h  1km 23%  ferries 0  stops 209
+coastal_paved_land       688.0 km   13.0 h  1km 41%  ferries 0  stops 188
+coastal_paved_ferry      913.1 km   26.0 h  1km 41%  ferries 4  stops 206
+coastal_gravel_land      688.1 km   13.0 h  1km 41%  ferries 0  stops 188
+coastal_gravel_ferry     913.2 km   26.0 h  1km 41%  ferries 4  stops 206
+exploration              680.1 km   13.3 h  1km 41%  ferries 0  stops -
+windows failed: []
+wrote outputs/netherlands/map.html (5565 KB)
+wrote site/data/netherlands.json (887 KB)

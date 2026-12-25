@@ -1,0 +1,356 @@
+{
+ "standard": {
+  "variant": "standard",
+  "length_km": 672.3,
+  "riding_time_h": 9.59,
+  "average_speed_kmh": 70.1,
+  "shoreline_coverage": {
+   "within_500m": 0.14,
+   "within_1km": 0.229,
+   "shore_points": 7833
+  },
+  "km_unpaved": 0.0,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 672.3
+  },
+  "stops": 209
+ },
+ "coastal_paved_land": {
+  "variant": "coastal_paved_land",
+  "length_km": 688.0,
+  "riding_time_h": 12.97,
+  "average_speed_kmh": 53.0,
+  "shoreline_coverage": {
+   "within_500m": 0.25,
+   "within_1km": 0.407,
+   "shore_points": 7833
+  },
+  "km_unpaved": 0.0,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 688.0
+  },
+  "stops": 188
+ },
+ "coastal_paved_ferry": {
+  "variant": "coastal_paved_ferry",
+  "length_km": 913.1,
+  "riding_time_h": 25.96,
+  "average_speed_kmh": 35.2,
+  "shoreline_coverage": {
+   "within_500m": 0.25,
+   "within_1km": 0.409,
+   "shore_points": 7833
+  },
+  "km_unpaved": 0.0,
+  "ferry_crossings": 4,
+  "km_by_access_status": {
+   "public": 913.2
+  },
+  "stops": 206
+ },
+ "coastal_gravel_land": {
+  "variant": "coastal_gravel_land",
+  "length_km": 688.1,
+  "riding_time_h": 13.01,
+  "average_speed_kmh": 52.9,
+  "shoreline_coverage": {
+   "within_500m": 0.25,
+   "within_1km": 0.407,
+   "shore_points": 7833
+  },
+  "km_unpaved": 1.7,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 688.1
+  },
+  "stops": 188,
+  "inland_stretches": [
+   {
+    "km": 34.9,
+    "max_distance_m": 10405,
+    "roads": [
+     "Breskens to Vlissingen",
+     "Achterste Kreekweg",
+     "Boerengat",
+     "Dijkeputten",
+     "Dorpsstraat"
+    ]
+   },
+   {
+    "km": 28.7,
+    "max_distance_m": 5891,
+    "roads": [
+     "IJmuiden to Egmond aan Zee",
+     "A22",
+     "Alexander Bellstraat",
+     "Amsterdamseweg",
+     "Bakkummerstraat"
+    ]
+   },
+   {
+    "km": 24.4,
+    "max_distance_m": 5539,
+    "roads": [
+     "Oostvoorne to Hoek van Holland",
+     "A15",
+     "A20",
+     "A24",
+     "Havenplein"
+    ]
+   },
+   {
+    "km": 24.0,
+    "max_distance_m": 44869,
+    "roads": [
+     "Uithuizen to Delfzijl",
+     "Bergsmastraat",
+     "Den Hoornsterweg",
+     "Departementsstraat",
+     "Dijkweg"
+    ]
+   },
+   {
+    "km": 20.2,
+    "max_distance_m": 5572,
+    "roads": [
+     "Noordwijk to Zandvoort",
+     "Duindamseweg",
+     "Duinweg",
+     "Herenweg",
+     "Kapelleboslaan"
+    ]
+   },
+   {
+    "km": 18.6,
+    "max_distance_m": 4755,
+    "roads": [
+     "Egmond aan Zee to Callantsoog",
+     "Beukenlaan",
+     "Breelaan",
+     "Duinweg",
+     "Eeuwigelaan"
+    ]
+   },
+   {
+    "km": 18.2,
+    "max_distance_m": 3903,
+    "roads": [
+     "Scheveningen to Katwijk",
+     "Boslaan",
+     "Buurtweg",
+     "Groot Haesebroekseweg",
+     "Jagerslaan (noord)"
+    ]
+   },
+   {
+    "km": 14.2,
+    "max_distance_m": 13151,
+    "roads": [
+     "Cadzand to Breskens",
+     "'t Killetje",
+     "Badhuisweg",
+     "Dwarsdijk",
+     "Erasmusweg"
+    ]
+   },
+   {
+    "km": 14.2,
+    "max_distance_m": 4782,
+    "roads": [
+     "Zandvoort to IJmuiden",
+     "Alexander Bellstraat",
+     "Bloemendaalseweg",
+     "Brederodelaan",
+     "Brederoodseweg"
+    ]
+   },
+   {
+    "km": 14.2,
+    "max_distance_m": 4816,
+    "roads": [
+     "Pieterburen to Uithuizen",
+     "Bovenhuizen",
+     "M D Teenstraweg",
+     "Middendijk",
+     "N363"
+    ]
+   },
+   {
+    "km": 12.0,
+    "max_distance_m": 3476,
+    "roads": [
+     "Breskens to Vlissingen",
+     "Assenburgweg",
+     "Europaweg Noord",
+     "Europaweg Oost",
+     "Europaweg West"
+    ]
+   },
+   {
+    "km": 9.7,
+    "max_distance_m": 2605,
+    "roads": [
+     "Lauwersoog to Pieterburen",
+     "Breweelsterweg",
+     "Broeksterweg",
+     "Dijksterweg",
+     "Hoofdstraat"
+    ]
+   },
+   {
+    "km": 8.5,
+    "max_distance_m": 3252,
+    "roads": [
+     "Harlingen to Holwerd",
+     "Hoge Herenweg",
+     "Koedijk",
+     "Nieuwebildtdijk",
+     "Reaskuorsterloane"
+    ]
+   },
+   {
+    "km": 8.4,
+    "max_distance_m": 3267,
+    "roads": [
+     "Oostvoorne to Hoek van Holland",
+     "A15",
+     "Brielseweg",
+     "De Ruy",
+     "Elbeweg"
+    ]
+   },
+   {
+    "km": 7.5,
+    "max_distance_m": 3638,
+    "roads": [
+     "Knokke-Heist to Retranchement",
+     "Bronlaan",
+     "Hazegrasstraat",
+     "Kanaalweg",
+     "Oosthoekplein"
+    ]
+   },
+   {
+    "km": 6.7,
+    "max_distance_m": 1955,
+    "roads": [
+     "Ouddorp to Rockanje",
+     "Alardusdreef",
+     "Duindijk",
+     "Duinpan",
+     "Duinweg"
+    ]
+   },
+   {
+    "km": 6.5,
+    "max_distance_m": 5592,
+    "roads": [
+     "Termunten to Nieuweschans",
+     "Drieborg",
+     "Europaweg",
+     "Kroonpolder",
+     "Langeweg"
+    ]
+   },
+   {
+    "km": 6.3,
+    "max_distance_m": 3601,
+    "roads": [
+     "Burgh-Haamstede to Renesse",
+     "Armhoeksweg",
+     "Breedsteweg",
+     "Hogezoom",
+     "Korte Reke"
+    ]
+   },
+   {
+    "km": 6.1,
+    "max_distance_m": 2183,
+    "roads": [
+     "Domburg to Vrouwenpolder",
+     "Dunoweg",
+     "Fort den Haakweg",
+     "Koningin Emmaweg",
+     "Munnikweg"
+    ]
+   },
+   {
+    "km": 5.6,
+    "max_distance_m": 1864,
+    "roads": [
+     "Egmond aan Zee to Callantsoog",
+     "N502"
+    ]
+   }
+  ]
+ },
+ "coastal_gravel_ferry": {
+  "variant": "coastal_gravel_ferry",
+  "length_km": 913.2,
+  "riding_time_h": 26.0,
+  "average_speed_kmh": 35.1,
+  "shoreline_coverage": {
+   "within_500m": 0.25,
+   "within_1km": 0.409,
+   "shore_points": 7833
+  },
+  "km_unpaved": 1.7,
+  "ferry_crossings": 4,
+  "km_by_access_status": {
+   "public": 913.3
+  },
+  "stops": 206
+ },
+ "exploration": {
+  "variant": "exploration",
+  "length_km": 680.1,
+  "riding_time_h": 13.32,
+  "average_speed_kmh": 51.1,
+  "shoreline_coverage": {
+   "within_500m": 0.256,
+   "within_1km": 0.411,
+   "shore_points": 7833
+  },
+  "km_unpaved": 5.4,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 675.5,
+   "unverified": 4.7
+  }
+ },
+ "settings": {
+  "shore_sample_spacing_m": 100
+ },
+ "windows": {
+  "total": 31,
+  "computed": 31,
+  "failed": []
+ },
+ "benchmark": {
+  "id": "netherlands",
+  "name": "Netherlands: Knokke-Heist to Bunde",
+  "start": {
+   "name": "Knokke-Heist",
+   "lat": 51.35,
+   "lon": 3.285,
+   "area": "Zeeuws-Vlaanderen",
+   "margin_deg": 0.2
+  },
+  "end": {
+   "name": "Bunde",
+   "lat": 53.185,
+   "lon": 7.27,
+   "area": "Groningen Coast",
+   "margin_deg": 0.2
+  },
+  "projected_crs": "EPSG:28992",
+  "bbox": {
+   "south": 50.95,
+   "north": 53.809999999999995,
+   "west": 2.685,
+   "east": 7.869999999999999
+  }
+ }
+}
