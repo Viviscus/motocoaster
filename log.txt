@@ -1,0 +1,108 @@
+== window 03: Os to Bergen
+  [   0.0 s] loaded 114401 ways
+  7 km² of estuaries and tidal water count as sea
+  177 km² of water behind road bridges does not count as sea
+  [  22.7 s] shoreline
+  ferry Breistein–Valestrandsfossen: motor vehicles, 24 boarding points
+  ferry Beffen: not for motor vehicles
+  ferry Hufthammar - Krokeide: motor vehicles, 24 boarding points
+  ferry Hatvik - Venjaneset: motor vehicles, 24 boarding points
+  ferry Husavik - Sandvikvåg: not for motor vehicles
+  ferry Halhjem - Våge: motor vehicles, 24 boarding points
+  ferry Lerøy - Klokkarvik: not for motor vehicles
+  ferry Bjelkarøy - Hjellestad: not for motor vehicles
+  ferry Snarveien til Akvariet: not for motor vehicles
+  ferry Bjelkarøy - Lerøy: not for motor vehicles
+  ferry Buena - Lysøen: not for motor vehicles
+  ferry Flesland–Os: not for motor vehicles
+  ferry Malkenes – (Snilstveitøy) - Rosendal: not for motor vehicles
+  ferry Os–Malkenes: motor vehicles, 24 boarding points
+  ferry 256994306: not for motor vehicles
+  ferry 319700346: not for motor vehicles
+  ferry 323036758: not for motor vehicles
+  ferry Bekkjarvik - Hufthamar/Storebø: not for motor vehicles
+  ferry Bekkjarvik - Litlekalsøy - Møkster - Hufthamar: not for motor vehicles
+  ferry Bekkjarvik - Litlekalsøy - Møkster - Hufthamar: not for motor vehicles
+  ferry Bekkjarvik - Litlekalsøy: not for motor vehicles
+  ferry Rubbestadneset - Bekkjarvik: not for motor vehicles
+  ferry Hufthammar - Flesland: not for motor vehicles
+  ferry Litlekalsøy - Møkster: not for motor vehicles
+  ferry Møkster - Hufthamar: not for motor vehicles
+  ferry Bekkjarvik - Hufthamar: not for motor vehicles
+  ferry Bekkjarvik - Lundøy: not for motor vehicles
+  ferry Bekkjarvik/Møkster - Storebø: not for motor vehicles
+  ferry Hufthammar - Sandtorv: not for motor vehicles
+  ferry Lundøy - Litlekalsøy: not for motor vehicles
+  ferry Møkster - Storebø: not for motor vehicles
+  ferry Sandtorv - Storebø - Hufthamar: not for motor vehicles
+  ferry Sandtorv - Storebø: not for motor vehicles
+  ferry Storebø - Hufthamar: not for motor vehicles
+  ferry 323047166: not for motor vehicles
+  ferry Reksteren - Våge: not for motor vehicles
+  ferry 323047168: not for motor vehicles
+  ferry 492386822: not for motor vehicles
+  ferry 492386824: not for motor vehicles
+  ferry 492386826: not for motor vehicles
+  ferry 492386827: not for motor vehicles
+  ferry 492386828: not for motor vehicles
+  ferry 492386829: not for motor vehicles
+  ferry 492386830: not for motor vehicles
+  ferry 492386831: not for motor vehicles
+  ferry 492386832: not for motor vehicles
+  ferry Snarveien til Akvariet: not for motor vehicles
+  ferry Snarveien til Akvariet: not for motor vehicles
+  ferry 720419772: not for motor vehicles
+  ferry 720419773: not for motor vehicles
+  ferry Snarveien til Akvariet: not for motor vehicles
+  ferry Snarveien til Akvariet: not for motor vehicles
+  ferry Snarveien til Akvariet: not for motor vehicles
+  ferry Snarveien til Akvariet: not for motor vehicles
+  ferry Beffen: not for motor vehicles
+  ferry Beffen: not for motor vehicles
+  ferry 724572539: not for motor vehicles
+  ferry Halhjem - Sandvikvåg: motor vehicles, 24 boarding points
+  ferry 984848069: not for motor vehicles
+  ferry Beffen Sandsvikruten: not for motor vehicles
+  ferry Beffen Sandsviksruten: not for motor vehicles
+  ferry Beffen Sandsviksruten: not for motor vehicles
+  ferry Beffen Sandsviksruten: not for motor vehicles
+  large window (561166 road pieces): small roads more than 4 km inland are left out
+  [  31.1 s] graph 241491 nodes, 467171 edges
+  [  35.0 s] 95 possible stops
+  [  36.4 s] route standard
+standard                 29.3 km   0.4 h  coverage 500m 0%  1km 1%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  59.9 s] route coastal_paved_land
+coastal_paved_land       43.6 km   0.8 h  coverage 500m 0%  1km 4%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  78.0 s] route coastal_paved_ferry
+coastal_paved_ferry      43.6 km   0.8 h  coverage 500m 0%  1km 4%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  97.0 s] route coastal_gravel_land
+coastal_gravel_land      43.6 km   0.8 h  coverage 500m 0%  1km 4%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [ 116.7 s] route coastal_gravel_ferry
+coastal_gravel_ferry     43.6 km   0.8 h  coverage 500m 0%  1km 4%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [ 119.0 s] route exploration
+exploration              43.6 km   1.1 h  coverage 500m 0%  1km 4%  unpaved 3.0 km  ferries 0  unverified 2.9 km
+ok: window 03
+	Command being timed: "python engine/build_region.py window regions/norway-west-1/config.json work/norway-west-1 03"
+	User time (seconds): 121.39
+	System time (seconds): 1.08
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:02.02
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2524612
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 741174
+	Voluntary context switches: 279
+	Involuntary context switches: 910
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 4744
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
