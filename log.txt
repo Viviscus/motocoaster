@@ -1,0 +1,123 @@
+== window 00: Bergen to Knarvik
+  [   0.0 s] loaded 135364 ways
+  8 km² of estuaries and tidal water count as sea
+  338 km² of water behind road bridges does not count as sea
+  [  67.9 s] shoreline
+  ferry Breistein–Valestrandsfossen: motor vehicles, 24 boarding points
+  ferry Beffen: not for motor vehicles
+  ferry Leirvåg - Sløvåg: motor vehicles, 24 boarding points
+  ferry Hufthammar - Krokeide: motor vehicles, 24 boarding points
+  ferry Hatvik - Venjaneset: motor vehicles, 24 boarding points
+  ferry Husavik - Sandvikvåg: not for motor vehicles
+  ferry Masfjordnes - Duesund: motor vehicles, 24 boarding points
+  ferry Halhjem - Våge: motor vehicles, 24 boarding points
+  ferry Lerøy - Klokkarvik: not for motor vehicles
+  ferry Bjelkarøy - Hjellestad: not for motor vehicles
+  ferry Snarveien til Akvariet: not for motor vehicles
+  ferry Bjelkarøy - Lerøy: not for motor vehicles
+  ferry Buena - Lysøen: not for motor vehicles
+  ferry Mjømna - Nåra: not for motor vehicles
+  ferry Flesland–Os: not for motor vehicles
+  ferry Malkenes – (Snilstveitøy) - Rosendal: not for motor vehicles
+  ferry Os–Malkenes: motor vehicles, 24 boarding points
+  ferry 256994306: not for motor vehicles
+  ferry 319700346: not for motor vehicles
+  ferry 323036758: not for motor vehicles
+  ferry Bekkjarvik - Hufthamar/Storebø: not for motor vehicles
+  ferry Bekkjarvik - Litlekalsøy - Møkster - Hufthamar: not for motor vehicles
+  ferry Bekkjarvik - Litlekalsøy - Møkster - Hufthamar: not for motor vehicles
+  ferry Bekkjarvik - Litlekalsøy: not for motor vehicles
+  ferry Rubbestadneset - Bekkjarvik: not for motor vehicles
+  ferry Hufthammar - Flesland: not for motor vehicles
+  ferry Litlekalsøy - Møkster: not for motor vehicles
+  ferry Møkster - Hufthamar: not for motor vehicles
+  ferry Bekkjarvik - Hufthamar: not for motor vehicles
+  ferry Bekkjarvik - Lundøy: not for motor vehicles
+  ferry Bekkjarvik/Møkster - Storebø: not for motor vehicles
+  ferry Hufthammar - Sandtorv: not for motor vehicles
+  ferry Lundøy - Litlekalsøy: not for motor vehicles
+  ferry Møkster - Storebø: not for motor vehicles
+  ferry Sandtorv - Storebø - Hufthamar: not for motor vehicles
+  ferry Sandtorv - Storebø: not for motor vehicles
+  ferry Storebø - Hufthamar: not for motor vehicles
+  ferry 323047166: not for motor vehicles
+  ferry Reksteren - Våge: not for motor vehicles
+  ferry 323047168: not for motor vehicles
+  ferry 324362823: not for motor vehicles
+  ferry 324362824: not for motor vehicles
+  ferry 324362825: not for motor vehicles
+  ferry 324362827: not for motor vehicles
+  ferry 367869249: not for motor vehicles
+  ferry 367869251: not for motor vehicles
+  ferry 422423967: not for motor vehicles
+  ferry 492386822: not for motor vehicles
+  ferry 492386824: not for motor vehicles
+  ferry 492386826: not for motor vehicles
+  ferry 492386827: not for motor vehicles
+  ferry 492386828: not for motor vehicles
+  ferry 492386829: not for motor vehicles
+  ferry 492386830: not for motor vehicles
+  ferry 492386831: not for motor vehicles
+  ferry 492386832: not for motor vehicles
+  ferry Snarveien til Akvariet: not for motor vehicles
+  ferry Snarveien til Akvariet: not for motor vehicles
+  ferry 720419772: not for motor vehicles
+  ferry 720419773: not for motor vehicles
+  ferry Snarveien til Akvariet: not for motor vehicles
+  ferry Snarveien til Akvariet: not for motor vehicles
+  ferry Snarveien til Akvariet: not for motor vehicles
+  ferry Snarveien til Akvariet: not for motor vehicles
+  ferry Beffen: not for motor vehicles
+  ferry Beffen: not for motor vehicles
+  ferry 724572539: not for motor vehicles
+  ferry Halhjem - Sandvikvåg: motor vehicles, 12 boarding points
+  ferry 984848069: not for motor vehicles
+  ferry 1207878778: not for motor vehicles
+  ferry Beffen Sandsvikruten: not for motor vehicles
+  ferry Beffen Sandsviksruten: not for motor vehicles
+  ferry Beffen Sandsviksruten: not for motor vehicles
+  ferry Beffen Sandsviksruten: not for motor vehicles
+  ferry 1311908383: not for motor vehicles
+  ferry 1311908384: not for motor vehicles
+  ferry 1311908386: not for motor vehicles
+  ferry 1311908388: not for motor vehicles
+  ferry 1419969150: not for motor vehicles
+  [  85.3 s] graph 615480 nodes, 1205901 edges
+  [  97.1 s] 121 possible stops
+  [ 100.6 s] route standard
+standard                 28.6 km   0.4 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [ 125.2 s] route coastal_paved_land
+coastal_paved_land       26.0 km   0.5 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [ 129.2 s] route coastal_paved_ferry
+coastal_paved_ferry      26.0 km   0.5 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [ 133.2 s] route coastal_gravel_land
+coastal_gravel_land      26.0 km   0.5 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [ 137.2 s] route coastal_gravel_ferry
+coastal_gravel_ferry     26.0 km   0.5 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [ 140.3 s] route exploration
+exploration              26.0 km   0.5 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 00
+	Command being timed: "python engine/build_region.py window regions/norway-west-2/config.json work/norway-west-2 00"
+	User time (seconds): 145.63
+	System time (seconds): 1.99
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:26.76
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 4067568
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 1208980
+	Voluntary context switches: 293
+	Involuntary context switches: 1258
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 4128
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
