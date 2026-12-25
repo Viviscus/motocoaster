@@ -1,0 +1,46 @@
+== window 89: Cabourg to Deauville
+  [   0.0 s] loaded 82785 ways
+  38 km² of estuaries and tidal water count as sea
+  [   0.3 s] shoreline
+  ferry Bac de Trouville: not for motor vehicles
+  ferry Portsmouth (UK) - Ouistreham (F): motor vehicles, 12 boarding points
+  ferry Traversée de la baie de l'Orne: not for motor vehicles
+  [   6.5 s] graph 257011 nodes, 481164 edges
+  [  12.0 s] 197 possible stops
+  [  13.3 s] route standard
+standard                 18.7 km   0.4 h  coverage 500m 51%  1km 77%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  16.9 s] route coastal_paved_land
+coastal_paved_land       20.3 km   0.5 h  coverage 500m 72%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  18.2 s] route coastal_paved_ferry
+coastal_paved_ferry      20.3 km   0.5 h  coverage 500m 72%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  19.4 s] route coastal_gravel_land
+coastal_gravel_land      20.3 km   0.5 h  coverage 500m 72%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  20.8 s] route coastal_gravel_ferry
+coastal_gravel_ferry     20.3 km   0.5 h  coverage 500m 72%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  21.7 s] route exploration
+exploration              20.1 km   0.6 h  coverage 500m 73%  1km 100%  unpaved 0.7 km  ferries 0  unverified 0.6 km
+ok: window 89
+	Command being timed: "python engine/build_region.py window regions/france-atlantic/config.json work/france-atlantic 89"
+	User time (seconds): 23.74
+	System time (seconds): 0.72
+	Percent of CPU this job got: 103%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:23.75
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1437440
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 459243
+	Voluntary context switches: 360
+	Involuntary context switches: 326
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 3256
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
