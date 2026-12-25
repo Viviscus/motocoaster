@@ -1,0 +1,54 @@
+== window 69: Muggia to Ankaran
+  [   0.0 s] loaded 56892 ways
+  note: incomplete coastline in this area, using raw coastline as shoreline
+  [   0.3 s] shoreline
+  ferry Trieste/Trst ↔︎ Muggia/Milje: not for motor vehicles
+  ferry Grado - Trieste: not for motor vehicles
+  ferry Grignano / Grljan ↔︎ Sistiana / Sesljan: not for motor vehicles
+  ferry Trieste - Durrës: motor vehicles, 12 boarding points
+  ferry Piran/Pirano - Venezia: not for motor vehicles
+  ferry Poreč - Piran: not for motor vehicles
+  ferry Trieste/Trst ↔︎ Barcola/Barkovlje: not for motor vehicles
+  ferry Barcola / Barkovlje ↔︎ Grignano / Grljan: not for motor vehicles
+  ferry Miramar (Trieste Molo Bersaglieri ↔︎ Grignano): not for motor vehicles
+  ferry Piran - Izola: not for motor vehicles
+  ferry Trieste - Rovinj - Mali Lošinj: not for motor vehicles
+  [   7.3 s] graph 294158 nodes, 570239 edges
+  [  12.4 s] 219 possible stops
+  [  13.4 s] route standard
+standard                  5.8 km   0.1 h  coverage 500m 20%  1km 33%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  14.9 s] route coastal_paved_land
+coastal_paved_land        8.9 km   0.2 h  coverage 500m 82%  1km 92%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  16.1 s] route coastal_paved_ferry
+coastal_paved_ferry       8.9 km   0.2 h  coverage 500m 82%  1km 92%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  17.3 s] route coastal_gravel_land
+coastal_gravel_land       8.6 km   0.2 h  coverage 500m 82%  1km 92%  unpaved 0.4 km  ferries 0  unverified 0.0 km
+  [  18.6 s] route coastal_gravel_ferry
+coastal_gravel_ferry      8.6 km   0.2 h  coverage 500m 82%  1km 92%  unpaved 0.4 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  19.4 s] route exploration
+exploration               8.6 km   0.2 h  coverage 500m 82%  1km 92%  unpaved 0.5 km  ferries 0  unverified 0.1 km
+ok: window 69
+	Command being timed: "python engine/build_region.py window regions/italy-east/config.json work/italy-east 69"
+	User time (seconds): 21.47
+	System time (seconds): 0.84
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:21.68
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1470380
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 425225
+	Voluntary context switches: 197
+	Involuntary context switches: 391
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2064
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
