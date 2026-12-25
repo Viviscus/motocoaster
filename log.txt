@@ -1,0 +1,57 @@
+== window 82: Belfast to Bangor
+  [   0.0 s] loaded 107864 ways
+  137 km² of estuaries and tidal water count as sea
+  [   1.7 s] shoreline
+  ferry Belfast - Liverpool (Birkenhead): motor vehicles, 12 boarding points
+  ferry Belfast - Cairnryan: motor vehicles, 12 boarding points
+  ferry Heysham - Belfast (Freight only): not for motor vehicles
+  ferry Larne - Isle of Man: motor vehicles, 12 boarding points
+  ferry Larne - Cairnryan: not for motor vehicles
+  ferry Larne - Ballylumford: not for motor vehicles
+  [  11.9 s] graph 403198 nodes, 794550 edges
+  [  20.2 s] 74 possible stops
+  [  22.6 s] route standard
+standard                 20.1 km   0.3 h  coverage 500m 14%  1km 45%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_land: rode the main road instead of town streets in 1 places
+  coastal_paved_land: smoothed 1 short detours off the road
+  [  31.0 s] route coastal_paved_land
+coastal_paved_land       23.5 km   0.4 h  coverage 500m 31%  1km 83%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: rode the main road instead of town streets in 1 places
+  coastal_paved_ferry: smoothed 1 short detours off the road
+  [  33.3 s] route coastal_paved_ferry
+coastal_paved_ferry      23.5 km   0.4 h  coverage 500m 31%  1km 83%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: rode the main road instead of town streets in 1 places
+  coastal_gravel_land: smoothed 1 short detours off the road
+  [  35.5 s] route coastal_gravel_land
+coastal_gravel_land      23.5 km   0.4 h  coverage 500m 31%  1km 83%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: rode the main road instead of town streets in 1 places
+  coastal_gravel_ferry: smoothed 1 short detours off the road
+  [  37.6 s] route coastal_gravel_ferry
+coastal_gravel_ferry     23.5 km   0.4 h  coverage 500m 31%  1km 83%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  39.4 s] route exploration
+exploration              28.7 km   0.9 h  coverage 500m 70%  1km 100%  unpaved 0.5 km  ferries 0  unverified 0.6 km
+ok: window 82
+	Command being timed: "python engine/build_region.py window regions/ireland/config.json work/ireland 82"
+	User time (seconds): 41.07
+	System time (seconds): 0.99
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:42.36
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1847788
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 608333
+	Voluntary context switches: 370
+	Involuntary context switches: 517
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2952
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
