@@ -1,0 +1,54 @@
+== window 04: Port de Sant Miquel to Sant Antoni de Portmany
+  [   0.0 s] loaded 28371 ways
+  [   1.7 s] shoreline
+  ferry Formentera - Eivissa: not for motor vehicles
+  ferry Dénia - Sant Antoni de Portmany: motor vehicles, 12 boarding points
+  ferry València – Eivissa: not for motor vehicles
+  ferry Palma - Eivissa: motor vehicles, 12 boarding points
+  ferry Barcelona – Eivissa: not for motor vehicles
+  ferry Dénia - Eivissa: not for motor vehicles
+  ferry Port d'Eivissa - Estació Marítima Botafoc: not for motor vehicles
+  ferry port d'Eivissa - marina Botafoc: not for motor vehicles
+  ferry Gandia - Eivissa: motor vehicles, 12 boarding points
+  ferry 1550361297: not for motor vehicles
+  ferry 1550361298: not for motor vehicles
+  [   5.9 s] graph 142501 nodes, 277363 edges
+  [   7.4 s] 31 possible stops
+  [   7.7 s] waypoint Cap Negret (0 m from the road)
+  [   8.3 s] route standard
+standard                 28.4 km   0.5 h  coverage 500m 4%  1km 20%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  16.5 s] route coastal_paved_land
+coastal_paved_land       31.0 km   0.7 h  coverage 500m 4%  1km 22%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  21.1 s] route coastal_paved_ferry
+coastal_paved_ferry      31.0 km   0.7 h  coverage 500m 4%  1km 22%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  22.0 s] route coastal_gravel_land
+coastal_gravel_land      33.4 km   1.0 h  coverage 500m 14%  1km 41%  unpaved 2.0 km  ferries 0  unverified 0.0 km
+  [  22.8 s] route coastal_gravel_ferry
+coastal_gravel_ferry     33.4 km   1.0 h  coverage 500m 14%  1km 41%  unpaved 2.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  23.8 s] route exploration
+exploration              32.5 km   1.8 h  coverage 500m 16%  1km 49%  unpaved 11.2 km  ferries 0  unverified 8.7 km
+ok: window 04
+	Command being timed: "python engine/build_region.py window regions/ibiza/config.json work/ibiza 04"
+	User time (seconds): 24.86
+	System time (seconds): 0.96
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:25.13
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1171460
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 526486
+	Voluntary context switches: 336
+	Involuntary context switches: 364
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2704
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
