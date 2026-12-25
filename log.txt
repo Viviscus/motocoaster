@@ -1,0 +1,54 @@
+== window 28: Delfzijl to Termunten
+  [   0.0 s] loaded 50169 ways
+  175 km² of estuaries and tidal water count as sea
+  [   0.6 s] shoreline
+  ferry Pünte (self service ferry): not for motor vehicles
+  ferry 115781880: not for motor vehicles
+  ferry Pontje van Aart: not for motor vehicles
+  ferry Emden-Borkum: not for motor vehicles
+  ferry 496494364: not for motor vehicles
+  ferry 497214441: not for motor vehicles
+  ferry 640417643: not for motor vehicles
+  ferry Emden-Borkum: motor vehicles, 12 boarding points
+  ferry 830679283: not for motor vehicles
+  ferry Eemshaven - Borkum: motor vehicles, 12 boarding points
+  ferry 1331890996: not for motor vehicles
+  [   3.6 s] graph 127413 nodes, 250107 edges
+  [   5.9 s] 104 possible stops
+  [   6.4 s] route standard
+standard                 11.7 km   0.2 h  coverage 500m 28%  1km 68%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   8.8 s] route coastal_paved_land
+coastal_paved_land       12.5 km   0.2 h  coverage 500m 32%  1km 79%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   9.5 s] route coastal_paved_ferry
+coastal_paved_ferry      12.5 km   0.2 h  coverage 500m 32%  1km 79%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  10.1 s] route coastal_gravel_land
+coastal_gravel_land      12.5 km   0.2 h  coverage 500m 32%  1km 79%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  10.7 s] route coastal_gravel_ferry
+coastal_gravel_ferry     12.5 km   0.2 h  coverage 500m 32%  1km 79%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  11.3 s] route exploration
+exploration              12.5 km   0.2 h  coverage 500m 32%  1km 79%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 28
+	Command being timed: "python engine/build_region.py window regions/netherlands/config.json work/netherlands 28"
+	User time (seconds): 12.59
+	System time (seconds): 0.28
+	Percent of CPU this job got: 103%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:12.49
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 750276
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 205928
+	Voluntary context switches: 73
+	Involuntary context switches: 221
+	Swaps: 0
+	File system inputs: 3328
+	File system outputs: 1952
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
