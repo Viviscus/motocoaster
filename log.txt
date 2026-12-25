@@ -1,0 +1,202 @@
+== window 24: Stockholm to Nynäshamn
+  [   0.0 s] loaded 205467 ways
+  14 km² of estuaries and tidal water count as sea
+  3 km² of water behind road bridges does not count as sea
+  [  28.4 s] shoreline
+  ferry Nynäshamn - Visby - Nynäshamn: motor vehicles, 12 boarding points
+  ferry Årsta - Utö: motor vehicles, 12 boarding points
+  ferry Strömma Kanalbolaget s/s Stockholm: not for motor vehicles
+  ferry Djurgårdsfärjan 82: not for motor vehicles
+  ferry Gdańsk (PL) - Nynäshamn (SE): not for motor vehicles
+  ferry Ekeröleden: motor vehicles, 24 boarding points
+  ferry Ångfartyget Mariefred: not for motor vehicles
+  ferry Ventspils (LV) - Nynäshamn (SE): motor vehicles, 4 boarding points
+  ferry Hop-On Hop-Off: not for motor vehicles
+  ferry 41516973: not for motor vehicles
+  ferry 119789472: not for motor vehicles
+  ferry Waxholmsbolaget: not for motor vehicles
+  ferry 237729617: not for motor vehicles
+  ferry Pendelbåt 80: not for motor vehicles
+  ferry Pendelbåt 80: not for motor vehicles
+  ferry 387810221: not for motor vehicles
+  ferry Tantogatan - Årsta holmar: not for motor vehicles
+  ferry Pendelbåt 80: not for motor vehicles
+  ferry Pendelbåt 80: not for motor vehicles
+  ferry Pendelbåt 89: not for motor vehicles
+  ferry 545730462: motor vehicles, 13 boarding points
+  ferry Pendelbåt 89: not for motor vehicles
+  ferry Pendelbåt 89: not for motor vehicles
+  ferry Pendelbåt 80: not for motor vehicles
+  ferry Pendelbåt 80 / 80X: not for motor vehicles
+  ferry Pendelbåt 80: not for motor vehicles
+  ferry Pendelbåt 80 / 80X: not for motor vehicles
+  ferry Pendelbåt 80 / 80X: not for motor vehicles
+  ferry Hop-On Hop-Off: not for motor vehicles
+  ferry Hop-On Hop-Off: not for motor vehicles
+  ferry Hop-On Hop-Off: not for motor vehicles
+  ferry Djurgårdsfärjan 82: not for motor vehicles
+  ferry Pendelbåt 89: motor vehicles, 2 boarding points
+  ferry 693946872: not for motor vehicles
+  ferry 693946873: not for motor vehicles
+  ferry 694006262: not for motor vehicles
+  ferry 694006263: not for motor vehicles
+  ferry 694008052: not for motor vehicles
+  ferry 694008053: motor vehicles, 13 boarding points
+  ferry 694008054: not for motor vehicles
+  ferry 777502521: not for motor vehicles
+  ferry Pendelbåt 80: not for motor vehicles
+  ferry Pendelbåt 84 / Waxholmsbolaget: not for motor vehicles
+  ferry 820246510: not for motor vehicles
+  ferry 820290537: not for motor vehicles
+  ferry 820430086: not for motor vehicles
+  ferry Waxholmsbolaget: not for motor vehicles
+  ferry 822643412: not for motor vehicles
+  ferry Pendelbåt 84 / Waxholmsbolaget: not for motor vehicles
+  ferry Pendelbåt 84 / Waxholmsbolaget: not for motor vehicles
+  ferry Waxholmsbolaget: not for motor vehicles
+  ferry 837632126: not for motor vehicles
+  ferry 837632129: not for motor vehicles
+  ferry 837654676: not for motor vehicles
+  ferry Pendelbåt 84 / Waxholmsbolaget: not for motor vehicles
+  ferry 837995493: not for motor vehicles
+  ferry 837995494: not for motor vehicles
+  ferry 837995495: not for motor vehicles
+  ferry 837995496: not for motor vehicles
+  ferry 837995497: not for motor vehicles
+  ferry 837995498: not for motor vehicles
+  ferry 837995499: not for motor vehicles
+  ferry 837995500: not for motor vehicles
+  ferry 837995501: not for motor vehicles
+  ferry 837995502: not for motor vehicles
+  ferry 837995503: not for motor vehicles
+  ferry 839600762: not for motor vehicles
+  ferry 839600763: not for motor vehicles
+  ferry 839600764: not for motor vehicles
+  ferry 839607462: not for motor vehicles
+  ferry 839607463: not for motor vehicles
+  ferry 839607464: not for motor vehicles
+  ferry 839607465: not for motor vehicles
+  ferry Pendelbåt 80: not for motor vehicles
+  ferry Pendelbåt 80 / 80X: not for motor vehicles
+  ferry 839607468: not for motor vehicles
+  ferry Djurgårdsfärjan 82: not for motor vehicles
+  ferry Pendelbåt 80: not for motor vehicles
+  ferry Pendelbåt 80: not for motor vehicles
+  ferry Pendelbåt 80: not for motor vehicles
+  ferry Waxholmsbolaget: not for motor vehicles
+  ferry 839731718: not for motor vehicles
+  ferry 839731719: not for motor vehicles
+  ferry Pendelbåt 80 / 80X: not for motor vehicles
+  ferry Pendelbåt 84 / Waxholmsbolaget: not for motor vehicles
+  ferry 839834147: not for motor vehicles
+  ferry 839935993: not for motor vehicles
+  ferry Pendelbåt 80: not for motor vehicles
+  ferry Pendelbåt 80: not for motor vehicles
+  ferry Pendelbåt 80X / Pendelbåt 84 / Waxholmsbolaget: not for motor vehicles
+  ferry Waxholmsbolaget: not for motor vehicles
+  ferry 942640271: not for motor vehicles
+  ferry Riddarholmen - Solna strand: not for motor vehicles
+  ferry Gotska Sandön: not for motor vehicles
+  ferry 1109627921: motor vehicles, 24 boarding points
+  ferry Zeam: not for motor vehicles
+  ferry Pendelbåt 84: not for motor vehicles
+  ferry 1416494961: not for motor vehicles
+  ferry 1416494962: not for motor vehicles
+  ferry Pendelbåt 80: not for motor vehicles
+  ferry Pendelbåt 84 / Waxholmsbolaget: not for motor vehicles
+  ferry Pendelbåt 80: not for motor vehicles
+  ferry Pendelbåt 84 / Waxholmsbolaget: not for motor vehicles
+  ferry 1454900442: not for motor vehicles
+  ferry Pendelbåt 80X: not for motor vehicles
+  ferry Pendelbåt 80X / Pendelbåt 84 / Waxholmsbolaget: not for motor vehicles
+  ferry Pendelbåt 80X / Pendelbåt 84 / Waxholmsbolaget: not for motor vehicles
+  ferry 1544284165: not for motor vehicles
+  ferry Pendelbåt 80: not for motor vehicles
+  ferry 1544284171: not for motor vehicles
+  ferry 1544284172: not for motor vehicles
+  ferry 1544284173: not for motor vehicles
+  ferry Pendelbåt 80X: not for motor vehicles
+  ferry Pendelbåt 80: not for motor vehicles
+  ferry Hop-On Hop-Off / Pendelbåt 80: not for motor vehicles
+  ferry 1544284177: not for motor vehicles
+  ferry Waxholmsbolaget: not for motor vehicles
+  ferry 1544284179: not for motor vehicles
+  ferry 1544284180: not for motor vehicles
+  ferry 1544284215: not for motor vehicles
+  ferry 1544284216: not for motor vehicles
+  ferry 1544284220: not for motor vehicles
+  ferry 1544284223: not for motor vehicles
+  ferry 1544284225: not for motor vehicles
+  ferry 1544284227: not for motor vehicles
+  ferry 1544284228: not for motor vehicles
+  ferry 1544284229: not for motor vehicles
+  ferry 1544284231: not for motor vehicles
+  ferry 1544284234: not for motor vehicles
+  ferry 1544284236: not for motor vehicles
+  ferry 1544284238: not for motor vehicles
+  ferry 1544284239: not for motor vehicles
+  ferry 1544284240: not for motor vehicles
+  ferry 1544284243: not for motor vehicles
+  ferry 1544284244: not for motor vehicles
+  ferry 1544284251: not for motor vehicles
+  ferry 1544284260: not for motor vehicles
+  ferry 1544284265: not for motor vehicles
+  ferry 1544284266: not for motor vehicles
+  ferry 1544284269: not for motor vehicles
+  ferry 1544284270: not for motor vehicles
+  ferry 1544284271: not for motor vehicles
+  ferry 1544284275: not for motor vehicles
+  ferry 1544284282: not for motor vehicles
+  ferry 1544284285: not for motor vehicles
+  ferry 1544284286: not for motor vehicles
+  ferry 1544284288: not for motor vehicles
+  ferry 1544284291: not for motor vehicles
+  ferry 1544284292: not for motor vehicles
+  ferry 1544284293: not for motor vehicles
+  ferry 1544284299: not for motor vehicles
+  ferry 1544284300: not for motor vehicles
+  ferry 1547530262: not for motor vehicles
+  ferry 1547530263: not for motor vehicles
+  [  42.1 s] graph 457997 nodes, 880398 edges
+  [  50.4 s] 81 possible stops
+  [  54.6 s] route standard
+standard                 58.8 km   0.7 h  coverage 500m 2%  1km 2%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_land: took in a stretch by the sea near (58.91477230000001, 17.9571122) (+7.1 km, 4.4 km more by the sea)
+  [  76.1 s] route coastal_paved_land
+coastal_paved_land       81.3 km   1.6 h  coverage 500m 6%  1km 9%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: took in a stretch by the sea near (58.91477230000001, 17.9571122) (+7.1 km, 4.4 km more by the sea)
+  [  82.7 s] route coastal_paved_ferry
+coastal_paved_ferry      81.3 km   1.6 h  coverage 500m 6%  1km 9%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: took in a stretch by the sea near (58.918664199999995, 17.968375199999997) (+7.1 km, 5.0 km more by the sea)
+  [ 121.0 s] route coastal_gravel_land
+coastal_gravel_land      82.2 km   2.0 h  coverage 500m 8%  1km 17%  unpaved 7.2 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: took in a stretch by the sea near (58.918664199999995, 17.968375199999997) (+7.1 km, 5.0 km more by the sea)
+  [ 159.0 s] route coastal_gravel_ferry
+coastal_gravel_ferry     82.2 km   2.0 h  coverage 500m 8%  1km 17%  unpaved 7.2 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [ 166.2 s] route exploration
+exploration              81.9 km   2.9 h  coverage 500m 9%  1km 18%  unpaved 18.1 km  ferries 0  unverified 8.3 km
+ok: window 24
+	Command being timed: "python engine/build_region.py window regions/sweden/config.json work/sweden 24"
+	User time (seconds): 167.56
+	System time (seconds): 3.19
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:50.51
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 3359076
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 1646249
+	Voluntary context switches: 879
+	Involuntary context switches: 2056
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 5736
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
