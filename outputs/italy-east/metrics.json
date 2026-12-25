@@ -1,26 +1,26 @@
 {
  "standard": {
   "variant": "standard",
-  "length_km": 2146.9,
-  "riding_time_h": 28.94,
-  "average_speed_kmh": 74.2,
+  "length_km": 2158.7,
+  "riding_time_h": 32.47,
+  "average_speed_kmh": 66.5,
   "shoreline_coverage": {
-   "within_500m": 0.235,
-   "within_1km": 0.392,
+   "within_500m": 0.204,
+   "within_1km": 0.362,
    "shore_points": 22690
   },
   "km_unpaved": 0.0,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 2147.1
+   "public": 2158.4
   },
-  "stops": 456
+  "stops": 464
  },
  "coastal_paved_land": {
   "variant": "coastal_paved_land",
   "length_km": 2450.1,
-  "riding_time_h": 43.46,
-  "average_speed_kmh": 56.4,
+  "riding_time_h": 47.93,
+  "average_speed_kmh": 51.1,
   "shoreline_coverage": {
    "within_500m": 0.554,
    "within_1km": 0.723,
@@ -31,13 +31,13 @@
   "km_by_access_status": {
    "public": 2450.0
   },
-  "stops": 501
+  "stops": 500
  },
  "coastal_paved_ferry": {
   "variant": "coastal_paved_ferry",
   "length_km": 2428.5,
-  "riding_time_h": 44.22,
-  "average_speed_kmh": 54.9,
+  "riding_time_h": 48.71,
+  "average_speed_kmh": 49.9,
   "shoreline_coverage": {
    "within_500m": 0.555,
    "within_1km": 0.724,
@@ -48,13 +48,13 @@
   "km_by_access_status": {
    "public": 2428.4
   },
-  "stops": 501
+  "stops": 500
  },
  "coastal_gravel_land": {
   "variant": "coastal_gravel_land",
   "length_km": 2453.5,
-  "riding_time_h": 44.48,
-  "average_speed_kmh": 55.2,
+  "riding_time_h": 48.91,
+  "average_speed_kmh": 50.2,
   "shoreline_coverage": {
    "within_500m": 0.558,
    "within_1km": 0.729,
@@ -66,7 +66,7 @@
    "public": 2448.4,
    "confirmed": 5.0
   },
-  "stops": 499,
+  "stops": 498,
   "inland_stretches": [
    {
     "km": 47.5,
@@ -291,8 +291,8 @@
  "coastal_gravel_ferry": {
   "variant": "coastal_gravel_ferry",
   "length_km": 2431.9,
-  "riding_time_h": 45.24,
-  "average_speed_kmh": 53.8,
+  "riding_time_h": 49.69,
+  "average_speed_kmh": 48.9,
   "shoreline_coverage": {
    "within_500m": 0.559,
    "within_1km": 0.73,
@@ -304,13 +304,13 @@
    "public": 2426.8,
    "confirmed": 5.0
   },
-  "stops": 499
+  "stops": 498
  },
  "exploration": {
   "variant": "exploration",
   "length_km": 2505.8,
-  "riding_time_h": 70.6,
-  "average_speed_kmh": 35.5,
+  "riding_time_h": 74.76,
+  "average_speed_kmh": 33.5,
   "shoreline_coverage": {
    "within_500m": 0.599,
    "within_1km": 0.756,
