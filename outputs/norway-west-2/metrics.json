@@ -1,37 +1,39 @@
 {
  "standard": {
   "variant": "standard",
-  "length_km": 832.2,
-  "riding_time_h": 13.05,
-  "average_speed_kmh": 63.8,
+  "length_km": 925.1,
+  "riding_time_h": 13.74,
+  "average_speed_kmh": 67.3,
   "shoreline_coverage": {
-   "within_500m": 0.07,
-   "within_1km": 0.093,
+   "within_500m": 0.09,
+   "within_1km": 0.112,
    "shore_points": 15002
   },
   "km_unpaved": 0.0,
-  "ferry_crossings": 2,
+  "ferry_crossings": 1,
   "km_by_access_status": {
-   "public": 832.2
+   "public": 925.0,
+   "unverified": 0.1
   },
-  "stops": 64
+  "stops": 72
  },
  "coastal_paved_land": {
   "variant": "coastal_paved_land",
-  "length_km": 787.3,
-  "riding_time_h": 13.42,
-  "average_speed_kmh": 58.7,
+  "length_km": 908.0,
+  "riding_time_h": 14.72,
+  "average_speed_kmh": 61.7,
   "shoreline_coverage": {
-   "within_500m": 0.106,
-   "within_1km": 0.13,
+   "within_500m": 0.148,
+   "within_1km": 0.179,
    "shore_points": 15002
   },
   "km_unpaved": 0.0,
-  "ferry_crossings": 2,
+  "ferry_crossings": 1,
   "km_by_access_status": {
-   "public": 787.3
+   "public": 907.9,
+   "unverified": 0.1
   },
-  "stops": 60
+  "stops": 71
  },
  "coastal_paved_ferry": {
   "variant": "coastal_paved_ferry",
@@ -52,20 +54,21 @@
  },
  "coastal_gravel_land": {
   "variant": "coastal_gravel_land",
-  "length_km": 789.9,
-  "riding_time_h": 13.64,
-  "average_speed_kmh": 57.9,
+  "length_km": 911.6,
+  "riding_time_h": 15.2,
+  "average_speed_kmh": 60.0,
   "shoreline_coverage": {
-   "within_500m": 0.106,
-   "within_1km": 0.13,
+   "within_500m": 0.149,
+   "within_1km": 0.179,
    "shore_points": 15002
   },
-  "km_unpaved": 4.5,
-  "ferry_crossings": 2,
+  "km_unpaved": 6.8,
+  "ferry_crossings": 1,
   "km_by_access_status": {
-   "public": 789.8
+   "public": 909.6,
+   "unverified": 1.9
   },
-  "stops": 60,
+  "stops": 71,
   "inland_stretches": [
    {
     "km": 195.0,
@@ -157,6 +160,17 @@
      "5302",
      "5306",
      "5342"
+    ]
+   },
+   {
+    "km": 25.0,
+    "max_distance_m": 8131,
+    "roads": [
+     "Sandane to Nordfjordeid",
+     "5736",
+     "60",
+     "615",
+     "E 39"
     ]
    },
    {
