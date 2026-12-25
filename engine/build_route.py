@@ -981,6 +981,11 @@ def main():
     shore_pts = shapely.points([shore.interpolate(d).coords[0] for d in np.arange(0, shore.length, spacing)])
 
     ferry_ways = [w for w in ways if w.get("tags", {}).get("route") == "ferry"]
+    # ferry_exclude: boxes [west, south, east, north] of islands the route should not ride over by ferry
+    # (a ferry out to an island and another back is a detour, not a crossing)
+    boxes = config.get("ferry_exclude", [])
+    inside = lambda g: any(w_ <= g["lon"] <= e_ and s_ <= g["lat"] <= n_ for w_, s_, e_, n_ in boxes)
+    ferry_ways = [w for w in ferry_ways if not any(inside(g) for g in w["geometry"])]
     G = build_graph(ways, barrier_nodes, proj, shore_full, ferry_ways)
     tick(f"graph {G.number_of_nodes()} nodes, {G.number_of_edges()} edges")
     os.makedirs(out_dir, exist_ok=True)

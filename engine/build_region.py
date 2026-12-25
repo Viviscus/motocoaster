@@ -83,7 +83,8 @@ def window_config(cfg, work_dir, wid):
             "bbox": w["bbox"], "start": w["start"], "end": w["end"], "via": w.get("via", []),
             "projected_crs": cfg["projected_crs"], "island": cfg.get("island", False),
             # ferry_required on a window's first anchor: no road goes round there, so every version takes the ferry
-            "ferry_required": bool(w["start"].get("ferry_required"))}
+            "ferry_required": bool(w["start"].get("ferry_required")),
+            "ferry_exclude": cfg.get("ferry_exclude", [])}
 
 
 def compute_window(cfg, work_dir, wid):

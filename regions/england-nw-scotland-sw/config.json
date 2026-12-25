@@ -11,7 +11,7 @@
   "https://download.geofabrik.de/europe/united-kingdom/scotland-latest.osm.pbf"
  ],
  "extreme_points": false,
- "notes": "Great Britain's coast, third stretch: from Liverpool round Morecambe Bay and Cumbria, round the Solway Firth into Scotland, round Galloway and up the Ayrshire coast to the Clyde at Dumbarton (over the Erskine Bridge). The Ribble has no bridge below Preston, so that window reaches it through window_include. None of Great Britain's extreme points lie on this stretch.",
+ "notes": "Great Britain's coast, third stretch: from Liverpool round Morecambe Bay and Cumbria, round the Solway Firth into Scotland, round Galloway and up the Ayrshire coast to the Clyde at Dumbarton (over the Erskine Bridge). The Ribble has no bridge below Preston, so that window reaches it through window_include. None of Great Britain's extreme points lie on this stretch. Ferries to the Isle of Arran are left out (ferry_exclude): the ferry version took one out from Troon and another back to Ardrossan.",
  "anchors": [
   {
    "name": "Liverpool",
@@ -297,5 +297,13 @@
  "cache_from": [
   "england-west-wales",
   "scotland-highlands"
+ ],
+ "ferry_exclude": [
+  [
+   -5.45,
+   55.4,
+   -5.0,
+   55.75
+  ]
  ]
 }
