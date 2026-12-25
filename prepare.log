@@ -1,0 +1,120 @@
+cut the region out of scotland-latest.osm.pbf
+cut the region out of england-latest.osm.pbf
+merged the country files (newest version of each object)
+extreme points: 5511 coastline ways, 640057 road points within 1 km of the sea
+  Lowestoft Lighthouse: Easternmost point of mainland Great Britain you can ride to (52.481317, 1.762391)
+cut windows 00, 01 (9 s)
+cut windows 02, 03 (17 s)
+cut windows 04, 05 (27 s)
+cut windows 06, 07 (36 s)
+cut windows 08, 09 (46 s)
+cut windows 10, 11 (55 s)
+cut windows 12, 13 (64 s)
+cut windows 14, 15 (74 s)
+cut windows 16, 17 (84 s)
+cut windows 18, 19 (94 s)
+cut windows 20, 21 (104 s)
+cut windows 22, 23 (116 s)
+cut windows 24, 25 (126 s)
+cut windows 26, 27 (135 s)
+cut windows 28, 29 (145 s)
+cut windows 30, 31 (155 s)
+cut windows 32, 33 (165 s)
+cut windows 34, 35 (176 s)
+cut windows 36, 37 (186 s)
+cut windows 38, 39 (195 s)
+cut windows 40, 41 (205 s)
+cut windows 42, 43 (215 s)
+cut windows 44, 45 (225 s)
+cut windows 46, 47 (234 s)
+cut windows 48, 49 (245 s)
+cut windows 50, 51 (254 s)
+cut windows 52, 53 (264 s)
+cut windows 54, 55 (274 s)
+cut windows 56, 57 (284 s)
+cut windows 58, 59 (294 s)
+cut windows 60, 61 (305 s)
+cut windows 62, 63 (315 s)
+cut windows 64, 65 (326 s)
+cut windows 66, 67 (337 s)
+cut windows 68, 69 (348 s)
+cut windows 70, 71 (358 s)
+cut windows 72, 73 (367 s)
+cut windows 74, 75 (377 s)
+window 00 John o' Groats -> Wick: 3050 ways
+window 01 Wick -> Helmsdale: 8658 ways
+window 02 Helmsdale -> Brora: 3191 ways
+window 03 Brora -> Dornoch: 6916 ways
+window 04 Dornoch -> Tain: 7473 ways
+window 05 Tain -> Invergordon: 15515 ways
+window 06 Invergordon -> Inverness: 24411 ways
+window 07 Inverness -> Nairn: 27040 ways
+window 08 Nairn -> Lossiemouth: 24703 ways
+window 09 Lossiemouth -> Buckie: 16463 ways
+window 10 Buckie -> Banff: 12366 ways
+window 11 Banff -> Fraserburgh: 13400 ways
+window 12 Fraserburgh -> Peterhead: 12729 ways
+window 13 Peterhead -> Newburgh: 39459 ways
+window 14 Newburgh -> Aberdeen: 50959 ways
+window 15 Aberdeen -> Stonehaven: 53300 ways
+window 16 Stonehaven -> Montrose: 46449 ways
+window 17 Montrose -> Arbroath: 16227 ways
+window 18 Arbroath -> Dundee: 51665 ways
+window 19 Dundee -> St Andrews: 55020 ways
+window 20 St Andrews -> Anstruther: 30321 ways
+window 21 Anstruther -> Kirkcaldy: 105113 ways
+window 22 Kirkcaldy -> South Queensferry: 142481 ways
+window 23 South Queensferry -> Edinburgh: 98343 ways
+window 24 Edinburgh -> North Berwick: 102565 ways
+window 25 North Berwick -> Dunbar: 15663 ways
+window 26 Dunbar -> Eyemouth: 17333 ways
+window 27 Eyemouth -> Berwick-upon-Tweed: 10431 ways
+window 28 Berwick-upon-Tweed -> Bamburgh: 13989 ways
+window 29 Bamburgh -> Alnmouth: 12788 ways
+window 30 Alnmouth -> Amble: 17673 ways
+window 31 Amble -> Blyth: 99182 ways
+window 32 Blyth -> Tynemouth: 126192 ways
+window 33 Tynemouth -> South Shields: 107593 ways
+window 34 South Shields -> Sunderland: 129612 ways
+window 35 Sunderland -> Hartlepool: 156573 ways
+window 36 Hartlepool -> Redcar: 73030 ways
+window 37 Redcar -> Saltburn-by-the-Sea: 38791 ways
+window 38 Saltburn-by-the-Sea -> Whitby: 27079 ways
+window 39 Whitby -> Scarborough: 26364 ways
+window 40 Scarborough -> Filey: 18908 ways
+window 41 Filey -> Bridlington: 20062 ways
+window 42 Bridlington -> Hornsea: 32539 ways
+window 43 Hornsea -> Withernsea: 39829 ways
+window 44 Withernsea -> Hull: 53893 ways
+window 45 Hull -> Cleethorpes: 64030 ways
+window 46 Cleethorpes -> Mablethorpe: 42547 ways
+window 47 Mablethorpe -> Skegness: 15472 ways
+window 48 Skegness -> Boston: 45731 ways
+window 49 Boston -> King's Lynn: 66044 ways
+window 50 King's Lynn -> Hunstanton: 28052 ways
+window 51 Hunstanton -> Wells-next-the-Sea: 26768 ways
+window 52 Wells-next-the-Sea -> Cromer: 32839 ways
+window 53 Cromer -> Great Yarmouth: 114362 ways
+window 54 Great Yarmouth -> Lowestoft via Lowestoft Lighthouse: 30782 ways
+window 55 Lowestoft -> Southwold: 36972 ways
+window 56 Southwold -> Aldeburgh: 29921 ways
+window 57 Aldeburgh -> Woodbridge: 51733 ways
+window 58 Woodbridge -> Ipswich: 67554 ways
+window 59 Ipswich -> Harwich: 72944 ways
+window 60 Harwich -> Clacton-on-Sea: 59546 ways
+window 61 Clacton-on-Sea -> Colchester: 86826 ways
+window 62 Colchester -> Maldon: 105354 ways
+window 63 Maldon -> Burnham-on-Crouch: 86743 ways
+window 64 Burnham-on-Crouch -> Southend-on-Sea: 70349 ways
+window 65 Southend-on-Sea -> Grays: 202533 ways
+window 66 Grays -> Gravesend: 152752 ways
+window 67 Gravesend -> Rochester: 157045 ways
+window 68 Rochester -> Faversham: 157037 ways
+window 69 Faversham -> Whitstable: 69723 ways
+window 70 Whitstable -> Herne Bay: 38166 ways
+window 71 Herne Bay -> Margate: 43568 ways
+window 72 Margate -> Ramsgate: 23660 ways
+window 73 Ramsgate -> Sandwich: 38631 ways
+window 74 Sandwich -> Deal: 38913 ways
+window 75 Deal -> Dover: 44167 ways
+exit 0
