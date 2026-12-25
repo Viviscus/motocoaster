@@ -1,0 +1,50 @@
+== window 27: Monopoli to Bari
+  [   0.0 s] loaded 71493 ways
+  0 km² of estuaries and tidal water count as sea
+  [   1.0 s] shoreline
+  ferry Bari - Durrës: motor vehicles, 12 boarding points
+  ferry Bari - Dubrovnik: motor vehicles, 12 boarding points
+  ferry Μπάρι - Πάτρα: motor vehicles, 8 boarding points
+  ferry Μπάρι - Κέρκυρα: motor vehicles, 8 boarding points
+  ferry Μπάρι - Κεφαλονιά (Σάμη): motor vehicles, 8 boarding points
+  ferry Μπάρι - Ζάκυνθος: motor vehicles, 8 boarding points
+  ferry Μπάρι - Ηγουμενίτσα: motor vehicles, 8 boarding points
+  [  12.1 s] graph 408287 nodes, 783731 edges
+  [  17.8 s] 54 possible stops
+  [  20.6 s] route standard
+standard                 45.3 km   0.6 h  coverage 500m 26%  1km 91%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  29.0 s] route coastal_paved_land
+coastal_paved_land       46.4 km   0.9 h  coverage 500m 87%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  30.8 s] route coastal_paved_ferry
+coastal_paved_ferry      46.4 km   0.9 h  coverage 500m 87%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  32.6 s] route coastal_gravel_land
+coastal_gravel_land      46.4 km   0.9 h  coverage 500m 87%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  34.4 s] route coastal_gravel_ferry
+coastal_gravel_ferry     46.4 km   0.9 h  coverage 500m 87%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  35.8 s] route exploration
+exploration              46.4 km   0.9 h  coverage 500m 87%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 27
+	Command being timed: "python engine/build_region.py window regions/italy-east/config.json work/italy-east 27"
+	User time (seconds): 37.99
+	System time (seconds): 0.87
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:38.18
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1778548
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 568285
+	Voluntary context switches: 194
+	Involuntary context switches: 591
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 3496
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
