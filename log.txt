@@ -1,0 +1,53 @@
+== window 22: Bredstedt to Niebüll
+  [   0.0 s] loaded 29004 ways
+  286 km² of estuaries and tidal water count as sea
+  [   0.5 s] shoreline
+  ferry Dagebüll-Wittdün: motor vehicles, 12 boarding points
+  ferry Dagebüll-Wyk: motor vehicles, 12 boarding points
+  ferry Nordstrand - Pellworm: motor vehicles, 21 boarding points
+  ferry Schlüttsiel - Oland: not for motor vehicles
+  ferry Schlüttsiel - Gröde: not for motor vehicles
+  ferry Gröde - Hooge: not for motor vehicles
+  ferry Pellworm - Gröde: not for motor vehicles
+  ferry Nordstrand - Hooge: not for motor vehicles
+  ferry Schlüttsiel-Hooge: motor vehicles, 12 boarding points
+  ferry 966032778: not for motor vehicles
+  [   2.9 s] graph 103378 nodes, 211506 edges
+  [   4.7 s] 120 possible stops
+  [   5.3 s] route standard
+standard                 24.4 km   0.4 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   7.7 s] route coastal_paved_land
+coastal_paved_land       44.0 km   0.8 h  coverage 500m 28%  1km 53%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   8.2 s] route coastal_paved_ferry
+coastal_paved_ferry      44.0 km   0.8 h  coverage 500m 28%  1km 53%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [   8.8 s] route coastal_gravel_land
+coastal_gravel_land      44.0 km   0.8 h  coverage 500m 28%  1km 53%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   9.3 s] route coastal_gravel_ferry
+coastal_gravel_ferry     44.0 km   0.8 h  coverage 500m 28%  1km 53%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [   9.8 s] route exploration
+exploration              43.0 km   0.9 h  coverage 500m 28%  1km 53%  unpaved 0.0 km  ferries 0  unverified 2.9 km
+ok: window 22
+	Command being timed: "python engine/build_region.py window regions/germany-north-sea/config.json work/germany-north-sea 22"
+	User time (seconds): 11.04
+	System time (seconds): 0.23
+	Percent of CPU this job got: 104%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:10.79
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 548684
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 148192
+	Voluntary context switches: 73
+	Involuntary context switches: 223
+	Swaps: 0
+	File system inputs: 3328
+	File system outputs: 2400
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
