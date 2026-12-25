@@ -1,0 +1,53 @@
+== window 02: Olderfjord to Lakselv
+  [   0.0 s] loaded 15308 ways
+  108 km² of estuaries and tidal water count as sea
+  [  25.2 s] shoreline
+  [  29.1 s] graph 145012 nodes, 290859 edges
+  [  30.9 s] 32 possible stops
+  [  31.2 s] waypoint Nordkapp (223 m from the road)
+  [  31.4 s] waypoint Korsmerket (0 m from the road)
+  [  50.6 s] route standard
+standard                819.4 km  11.7 h  coverage 500m 42%  1km 53%  unpaved 0.4 km  ferries 0  unverified 0.0 km
+  coastal_paved_land: rode the main road instead of town streets in 11 places
+  coastal_paved_land: smoothed 6 short detours off the road
+  [  82.5 s] route coastal_paved_land
+coastal_paved_land      816.0 km  11.3 h  coverage 500m 42%  1km 53%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: rode the main road instead of town streets in 11 places
+  coastal_paved_ferry: smoothed 6 short detours off the road
+  [ 109.8 s] route coastal_paved_ferry
+coastal_paved_ferry     816.0 km  11.3 h  coverage 500m 42%  1km 53%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: rode the main road instead of town streets in 15 places
+  coastal_gravel_land: smoothed 6 short detours off the road
+  [ 137.5 s] route coastal_gravel_land
+coastal_gravel_land     816.0 km  11.3 h  coverage 500m 42%  1km 53%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: rode the main road instead of town streets in 15 places
+  coastal_gravel_ferry: smoothed 6 short detours off the road
+  [ 165.5 s] route coastal_gravel_ferry
+coastal_gravel_ferry    816.0 km  11.3 h  coverage 500m 42%  1km 53%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [ 200.3 s] route exploration
+exploration             828.3 km  14.6 h  coverage 500m 44%  1km 54%  unpaved 29.3 km  ferries 0  unverified 26.0 km
+ok: window 02
+	Command being timed: "python engine/build_region.py window regions/norway-finnmark/config.json work/norway-finnmark 02"
+	User time (seconds): 195.09
+	System time (seconds): 8.96
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 3:24.09
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 6446720
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 4765923
+	Voluntary context switches: 1933
+	Involuntary context switches: 1546
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 26048
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
