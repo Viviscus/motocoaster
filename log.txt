@@ -1,0 +1,47 @@
+== window 24: Barry to Porthcawl
+  [   0.0 s] loaded 122284 ways
+  1396 km² of estuaries and tidal water count as sea
+  [   1.6 s] shoreline
+  ferry Steep Holm Ferry: not for motor vehicles
+  ferry Cardiff Aquabus City/Bay Link: not for motor vehicles
+  ferry Penarth to Flat Holm: not for motor vehicles
+  ferry Mermaid Quay to Barrage South/Penarth: not for motor vehicles
+  [  12.9 s] graph 395855 nodes, 766333 edges
+  [  23.0 s] 252 possible stops
+  [  26.6 s] route standard
+standard                 48.7 km   0.6 h  coverage 500m 1%  1km 3%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  37.7 s] route coastal_paved_land
+coastal_paved_land       55.1 km   1.1 h  coverage 500m 29%  1km 60%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  41.5 s] route coastal_paved_ferry
+coastal_paved_ferry      55.1 km   1.1 h  coverage 500m 29%  1km 60%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  45.1 s] route coastal_gravel_land
+coastal_gravel_land      55.9 km   1.3 h  coverage 500m 29%  1km 60%  unpaved 1.9 km  ferries 0  unverified 0.0 km
+  [  48.7 s] route coastal_gravel_ferry
+coastal_gravel_ferry     55.9 km   1.3 h  coverage 500m 29%  1km 60%  unpaved 1.9 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  51.0 s] route exploration
+exploration              52.7 km   1.4 h  coverage 500m 30%  1km 63%  unpaved 4.1 km  ferries 0  unverified 2.5 km
+ok: window 24
+	Command being timed: "python engine/build_region.py window regions/england-west-wales/config.json work/england-west-wales 24"
+	User time (seconds): 52.93
+	System time (seconds): 2.08
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:54.34
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2548504
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 1086789
+	Voluntary context switches: 364
+	Involuntary context switches: 542
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 4144
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
