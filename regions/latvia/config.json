@@ -123,5 +123,9 @@
    "area": "Vidzeme Coast",
    "margin_deg": 0.2
   }
+ ],
+ "cache_from": [
+  "lithuania",
+  "estonia"
  ]
 }

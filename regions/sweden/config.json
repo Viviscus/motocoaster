@@ -15,7 +15,7 @@
  "extreme_directions": [
   "southern"
  ],
- "notes": "Sweden's mainland coast, from the last Finnish town at Tornio down the Gulf of Bothnia and the High Coast, through Stockholm, along the Baltic to Skåne (Smygehuk, the southernmost point), up the Öresund and the west coast through Gothenburg and Bohuslän to the first Norwegian town at Halden. The archipelagos, Öland and Gotland are left out. Each anchor's area names the stretch of coast from it to the next.",
+ "notes": "Sweden's mainland coast, from the last Finnish town at Tornio down the Gulf of Bothnia and the High Coast, through Stockholm, along the Baltic to Skåne (Smygehuk, the southernmost point), up the Öresund and the west coast through Gothenburg and Bohuslän to the first Norwegian town at Halden. The archipelagos, Öland and Gotland are left out. Each anchor's area names the stretch of coast from it to the next. Himmerfjärden has no bridge near the sea, so the window from Nynäshamn reaches round it through Södertälje (window_include).",
  "anchors": [
   {
    "name": "Tornio",
@@ -178,7 +178,13 @@
    "name": "Nynäshamn",
    "lat": 58.9,
    "lon": 17.95,
-   "area": "Sörmland Coast"
+   "area": "Sörmland Coast",
+   "window_include": [
+    {
+     "lat": 59.2,
+     "lon": 17.63
+    }
+   ]
   },
   {
    "name": "Trosa",

@@ -9,7 +9,7 @@
  "cache_from": "norway-south",
  "projected_crs": "EPSG:25832",
  "extreme_points": false,
- "notes": "Norway's coast, second stretch: from Stavanger over the Boknafjord to Haugesund, through Sunnhordland and round the Hardangerfjord to Bergen. With ferries this is the E39 (Mortavika–Arsvågen, Sandvikvåg–Halhjem). Without, the Boknafjord has no road round it near the sea: the route goes inland over Haukeli and Røldal, and round the Hardangerfjord over the Hardanger Bridge. Where a fjord has no bridge near the sea, the version without ferries rides round it, often far inland; the window reaches the roads round the fjord through window_include.",
+ "notes": "Norway's coast, second stretch: from Stavanger over the Boknafjord to Haugesund, through Sunnhordland and round the Hardangerfjord to Bergen. With ferries this is the E39 (Mortavika–Arsvågen, Sandvikvåg–Halhjem). Without, the Boknafjord has no road round it near the sea: the route goes inland over Haukeli and Røldal, and round the Hardangerfjord over the Hardanger Bridge. Where a fjord has no bridge near the sea, the version without ferries rides round it, often far inland; the window reaches the roads round the fjord through window_include. Leirvik is on Stord: without ferries the way north leaves the island through the Triangle Link to Sveio and goes round by Etne, the Åkrafjord and Odda.",
  "anchors": [
   {
    "name": "Stavanger",
@@ -29,6 +29,14 @@
     {
      "lat": 59.65,
      "lon": 6.35
+    },
+    {
+     "lat": 59.73,
+     "lon": 7.65
+    },
+    {
+     "lat": 58.85,
+     "lon": 7.0
     }
    ]
   },
@@ -55,6 +63,18 @@
     {
      "lat": 60.37,
      "lon": 6.15
+    },
+    {
+     "lat": 59.54,
+     "lon": 5.35
+    },
+    {
+     "lat": 59.66,
+     "lon": 5.93
+    },
+    {
+     "lat": 59.85,
+     "lon": 6.6
     }
    ]
   },
