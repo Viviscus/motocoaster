@@ -1,0 +1,47 @@
+== window 32: Villaviciosa to Ribadesella
+  [   0.0 s] loaded 23815 ways
+  6 km² of estuaries and tidal water count as sea
+  [   0.6 s] shoreline
+  [   7.6 s] graph 286282 nodes, 570998 edges
+  [  12.0 s] 121 possible stops
+  [  13.5 s] route standard
+standard                 37.8 km   0.4 h  coverage 500m 6%  1km 29%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_land: smoothed 1 short detours off the road
+  [  38.3 s] route coastal_paved_land
+coastal_paved_land       47.9 km   0.9 h  coverage 500m 32%  1km 75%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: smoothed 1 short detours off the road
+  [  59.1 s] route coastal_paved_ferry
+coastal_paved_ferry      47.9 km   0.9 h  coverage 500m 32%  1km 75%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: smoothed 1 short detours off the road
+  [  80.2 s] route coastal_gravel_land
+coastal_gravel_land      48.9 km   1.2 h  coverage 500m 39%  1km 80%  unpaved 2.7 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: smoothed 1 short detours off the road
+  [ 101.6 s] route coastal_gravel_ferry
+coastal_gravel_ferry     48.9 km   1.2 h  coverage 500m 39%  1km 80%  unpaved 2.7 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [ 103.0 s] route exploration
+exploration              48.9 km   1.9 h  coverage 500m 47%  1km 87%  unpaved 9.7 km  ferries 0  unverified 5.3 km
+ok: window 32
+	Command being timed: "python engine/build_region.py window regions/spain-north/config.json work/spain-north 32"
+	User time (seconds): 104.40
+	System time (seconds): 1.20
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:44.81
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1721100
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 584713
+	Voluntary context switches: 345
+	Involuntary context switches: 1096
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 3536
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
