@@ -1,0 +1,52 @@
+== window 52: Le Faou to Brest
+  [   0.0 s] loaded 109878 ways
+  418 km² of estuaries and tidal water count as sea
+  5 km² of water behind road bridges does not count as sea
+  [   7.6 s] shoreline
+  ferry Le Conquet - Brest: not for motor vehicles
+  ferry Camaret - Molène: not for motor vehicles
+  ferry Camaret - Île de Sein: not for motor vehicles
+  ferry Brest - Le Fret: not for motor vehicles
+  [  20.7 s] graph 475980 nodes, 932097 edges
+  [  32.5 s] 288 possible stops
+  [  37.3 s] route standard
+standard                 30.9 km   0.4 h  coverage 500m 7%  1km 13%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_land: took in a stretch by the sea near (48.319679999999984, -4.299643599999998) (+5.8 km, 3.7 km more by the sea)
+  [  70.7 s] route coastal_paved_land
+coastal_paved_land       64.5 km   1.5 h  coverage 500m 33%  1km 56%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: took in a stretch by the sea near (48.319679999999984, -4.299643599999998) (+5.8 km, 3.7 km more by the sea)
+  [  91.5 s] route coastal_paved_ferry
+coastal_paved_ferry      64.5 km   1.5 h  coverage 500m 33%  1km 56%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: took in a stretch by the sea near (48.31513950000001, -4.298881100000003) (+6.8 km, 4.4 km more by the sea)
+  [ 111.4 s] route coastal_gravel_land
+coastal_gravel_land      64.9 km   1.5 h  coverage 500m 33%  1km 56%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: took in a stretch by the sea near (48.31513950000001, -4.298881100000003) (+6.8 km, 4.4 km more by the sea)
+  [ 131.2 s] route coastal_gravel_ferry
+coastal_gravel_ferry     64.9 km   1.5 h  coverage 500m 33%  1km 56%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [ 135.9 s] route exploration
+exploration              61.0 km   1.9 h  coverage 500m 36%  1km 57%  unpaved 5.4 km  ferries 0  unverified 5.1 km
+ok: window 52
+	Command being timed: "python engine/build_region.py window regions/france-atlantic/config.json work/france-atlantic 52"
+	User time (seconds): 137.96
+	System time (seconds): 2.29
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:19.76
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 3288812
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 1140616
+	Voluntary context switches: 771
+	Involuntary context switches: 1109
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 5552
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
