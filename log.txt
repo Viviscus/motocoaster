@@ -1,0 +1,49 @@
+== window 05: Blackpool to Fleetwood
+  [   0.0 s] loaded 48039 ways
+  202 km² of estuaries and tidal water count as sea
+  [   1.9 s] shoreline
+  ferry Douglas - Heysham: motor vehicles, 12 boarding points
+  ferry Piel Island Ferry: not for motor vehicles
+  ferry Dublin - Heysham: not for motor vehicles
+  ferry Heysham - Belfast (Freight only): not for motor vehicles
+  ferry Knott End to Fleetwood: not for motor vehicles
+  ferry Seatruck Heysham - Warrenpoint (Freight only): not for motor vehicles
+  [   6.0 s] graph 140266 nodes, 280613 edges
+  [   9.4 s] 66 possible stops
+  [  10.5 s] route standard
+standard                 14.5 km   0.3 h  coverage 500m 9%  1km 38%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  14.2 s] route coastal_paved_land
+coastal_paved_land       16.0 km   0.3 h  coverage 500m 95%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  15.2 s] route coastal_paved_ferry
+coastal_paved_ferry      16.0 km   0.3 h  coverage 500m 95%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  16.2 s] route coastal_gravel_land
+coastal_gravel_land      16.0 km   0.3 h  coverage 500m 95%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  17.3 s] route coastal_gravel_ferry
+coastal_gravel_ferry     16.0 km   0.3 h  coverage 500m 95%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  18.0 s] route exploration
+exploration              15.2 km   0.4 h  coverage 500m 97%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.1 km
+ok: window 05
+	Command being timed: "python engine/build_region.py window regions/england-nw-scotland-sw/config.json work/england-nw-scotland-sw 05"
+	User time (seconds): 19.67
+	System time (seconds): 0.44
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:19.53
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 801588
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 218976
+	Voluntary context switches: 187
+	Involuntary context switches: 261
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2224
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
