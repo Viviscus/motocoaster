@@ -1,0 +1,48 @@
+== window 17: Friedrichskoog to Büsum
+  [   0.0 s] loaded 21144 ways
+  545 km² of estuaries and tidal water count as sea
+  [   0.3 s] shoreline
+  ferry Cuxhaven-Neuwerk: not for motor vehicles
+  ferry Cuxhaven-Helgoland: not for motor vehicles
+  ferry Büsum-Helgoland: not for motor vehicles
+  ferry helgoline: not for motor vehicles
+  ferry helgoline: not for motor vehicles
+  [   1.3 s] graph 51213 nodes, 101431 edges
+  [   2.1 s] 64 possible stops
+  [   2.5 s] route standard
+standard                 46.7 km   0.8 h  coverage 500m 16%  1km 29%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   4.0 s] route coastal_paved_land
+coastal_paved_land       39.9 km   0.8 h  coverage 500m 48%  1km 66%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   4.4 s] route coastal_paved_ferry
+coastal_paved_ferry      39.9 km   0.8 h  coverage 500m 48%  1km 66%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [   4.8 s] route coastal_gravel_land
+coastal_gravel_land      39.9 km   0.8 h  coverage 500m 48%  1km 66%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   5.1 s] route coastal_gravel_ferry
+coastal_gravel_ferry     39.9 km   0.8 h  coverage 500m 48%  1km 66%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [   5.4 s] route exploration
+exploration              38.6 km   0.9 h  coverage 500m 49%  1km 66%  unpaved 0.0 km  ferries 0  unverified 0.9 km
+ok: window 17
+	Command being timed: "python engine/build_region.py window regions/germany-north-sea/config.json work/germany-north-sea 17"
+	User time (seconds): 6.59
+	System time (seconds): 0.17
+	Percent of CPU this job got: 109%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:06.18
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 374596
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 104983
+	Voluntary context switches: 73
+	Involuntary context switches: 244
+	Swaps: 0
+	File system inputs: 3328
+	File system outputs: 2392
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
