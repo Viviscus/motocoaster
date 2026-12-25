@@ -1,0 +1,44 @@
+== window 84: Saint-Vaast-la-Hougue to Carentan
+  [   0.0 s] loaded 22635 ways
+  53 km² of estuaries and tidal water count as sea
+  [   0.4 s] shoreline
+  ferry 54410907: not for motor vehicles
+  [   3.8 s] graph 129947 nodes, 259187 edges
+  [   6.5 s] 196 possible stops
+  [   7.8 s] route standard
+standard                 41.1 km   0.6 h  coverage 500m 7%  1km 26%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  21.4 s] route coastal_paved_land
+coastal_paved_land       49.2 km   1.0 h  coverage 500m 53%  1km 86%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  31.1 s] route coastal_paved_ferry
+coastal_paved_ferry      49.2 km   1.0 h  coverage 500m 53%  1km 86%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  40.9 s] route coastal_gravel_land
+coastal_gravel_land      49.3 km   1.0 h  coverage 500m 53%  1km 86%  unpaved 0.8 km  ferries 0  unverified 0.0 km
+  [  50.8 s] route coastal_gravel_ferry
+coastal_gravel_ferry     49.3 km   1.0 h  coverage 500m 53%  1km 86%  unpaved 0.8 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  51.7 s] route exploration
+exploration              49.5 km   1.7 h  coverage 500m 73%  1km 91%  unpaved 8.1 km  ferries 0  unverified 7.0 km
+ok: window 84
+	Command being timed: "python engine/build_region.py window regions/france-atlantic/config.json work/france-atlantic 84"
+	User time (seconds): 52.95
+	System time (seconds): 0.78
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:53.05
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 808252
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 361643
+	Voluntary context switches: 295
+	Involuntary context switches: 554
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 3024
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
