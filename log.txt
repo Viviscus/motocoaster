@@ -1,0 +1,43 @@
+== window 12: Worthing to Littlehampton
+  [   0.0 s] loaded 50016 ways
+  2 km² of estuaries and tidal water count as sea
+  [   0.4 s] shoreline
+  [   5.2 s] graph 164194 nodes, 320749 edges
+  [   9.2 s] 105 possible stops
+  [  10.3 s] route standard
+standard                 15.2 km   0.2 h  coverage 500m 4%  1km 12%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  14.4 s] route coastal_paved_land
+coastal_paved_land       17.0 km   0.3 h  coverage 500m 69%  1km 85%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  16.4 s] route coastal_paved_ferry
+coastal_paved_ferry      17.0 km   0.3 h  coverage 500m 69%  1km 85%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  17.7 s] route coastal_gravel_land
+coastal_gravel_land      17.0 km   0.3 h  coverage 500m 69%  1km 85%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  19.1 s] route coastal_gravel_ferry
+coastal_gravel_ferry     17.0 km   0.3 h  coverage 500m 69%  1km 85%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  20.1 s] route exploration
+exploration              17.0 km   0.3 h  coverage 500m 69%  1km 85%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 12
+	Command being timed: "python engine/build_region.py window regions/england-south/config.json work/england-south 12"
+	User time (seconds): 21.89
+	System time (seconds): 0.71
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:21.96
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 995584
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 328063
+	Voluntary context switches: 293
+	Involuntary context switches: 369
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2312
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
