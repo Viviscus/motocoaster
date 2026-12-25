@@ -1,0 +1,50 @@
+== window 01: Ayamonte to Isla Cristina
+  [   0.0 s] loaded 16197 ways
+  32 km² of estuaries and tidal water count as sea
+  [   0.2 s] shoreline
+  ferry Vila Real de Santo António (Portugal) – Ayamonte (España): motor vehicles, 24 boarding points
+  ferry Golden Club Cabanas - Praia do Golden Club (privado): not for motor vehicles
+  ferry Cabanas - Praia de Cabanas: not for motor vehicles
+  ferry Transbordador El Rompido - Nueva Umbría: not for motor vehicles
+  ferry Transbordador El Rompido - Nueva Umbría: not for motor vehicles
+  ferry 619582961: not for motor vehicles
+  ferry Ferry Isla Canela - Isla Cristina: not for motor vehicles
+  [   2.8 s] graph 116239 nodes, 226696 edges
+  [   4.0 s] 36 possible stops
+  [   4.4 s] route standard
+standard                 15.3 km   0.2 h  coverage 500m 0%  1km 8%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  26.5 s] route coastal_paved_land
+coastal_paved_land       15.3 km   0.2 h  coverage 500m 0%  1km 8%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  45.4 s] route coastal_paved_ferry
+coastal_paved_ferry      15.3 km   0.2 h  coverage 500m 0%  1km 8%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  67.6 s] route coastal_gravel_land
+coastal_gravel_land      15.3 km   0.2 h  coverage 500m 0%  1km 8%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  87.5 s] route coastal_gravel_ferry
+coastal_gravel_ferry     15.3 km   0.2 h  coverage 500m 0%  1km 8%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  88.0 s] route exploration
+exploration              11.5 km   0.7 h  coverage 500m 1%  1km 8%  unpaved 4.8 km  ferries 0  unverified 6.5 km
+ok: window 01
+	Command being timed: "python engine/build_region.py window regions/spain-south/config.json work/spain-south 01"
+	User time (seconds): 88.77
+	System time (seconds): 0.96
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:29.16
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 655556
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 559369
+	Voluntary context switches: 262
+	Involuntary context switches: 2592
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 1760
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
