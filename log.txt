@@ -1,0 +1,49 @@
+== window 61: New Brighton to Birkenhead
+  [   0.0 s] loaded 113503 ways
+  118 km² of estuaries and tidal water count as sea
+  [   1.8 s] shoreline
+  ferry Isle of Man - Liverpool: motor vehicles, 12 boarding points
+  ferry Mersey Ferry: not for motor vehicles
+  ferry Belfast - Liverpool (Birkenhead): motor vehicles, 12 boarding points
+  ferry Dublin - Liverpool: not for motor vehicles
+  ferry Mersey Ferry: not for motor vehicles
+  ferry Mersey Ferry: not for motor vehicles
+  [  10.1 s] graph 318308 nodes, 616864 edges
+  [  18.1 s] 124 possible stops
+  [  19.6 s] route standard
+standard                  7.2 km   0.2 h  coverage 500m 0%  1km 28%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  27.1 s] route coastal_paved_land
+coastal_paved_land        7.3 km   0.2 h  coverage 500m 67%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  28.8 s] route coastal_paved_ferry
+coastal_paved_ferry       7.3 km   0.2 h  coverage 500m 67%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  30.6 s] route coastal_gravel_land
+coastal_gravel_land       7.3 km   0.2 h  coverage 500m 67%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  32.4 s] route coastal_gravel_ferry
+coastal_gravel_ferry      7.3 km   0.2 h  coverage 500m 67%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  33.7 s] route exploration
+exploration               7.3 km   0.2 h  coverage 500m 67%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 61
+	Command being timed: "python engine/build_region.py window regions/england-west-wales/config.json work/england-west-wales 61"
+	User time (seconds): 35.95
+	System time (seconds): 0.87
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:36.45
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1755384
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 543224
+	Voluntary context switches: 294
+	Involuntary context switches: 489
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2336
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
