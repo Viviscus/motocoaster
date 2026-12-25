@@ -1,0 +1,47 @@
+== window 26: Pozzallo to Portopalo di Capo Passero
+  [   0.0 s] loaded 35665 ways
+  0 km² of estuaries and tidal water count as sea
+  [   0.5 s] shoreline
+  ferry Malta - Pozzallo: motor vehicles, 12 boarding points
+  [   5.3 s] graph 185442 nodes, 363911 edges
+  [   8.1 s] 25 possible stops
+  [   8.5 s] waypoint Portopalo di Capo Passero (356 m from the road)
+  [  10.4 s] route standard
+standard                 37.0 km   0.7 h  coverage 500m 10%  1km 15%  unpaved 0.1 km  ferries 0  unverified 0.0 km
+  [  14.5 s] route coastal_paved_land
+coastal_paved_land       39.3 km   0.9 h  coverage 500m 76%  1km 93%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  16.1 s] route coastal_paved_ferry
+coastal_paved_ferry      39.3 km   0.9 h  coverage 500m 76%  1km 93%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: smoothed 1 short detours off the road
+  [  17.4 s] route coastal_gravel_land
+coastal_gravel_land      41.1 km   1.1 h  coverage 500m 86%  1km 99%  unpaved 6.1 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: smoothed 1 short detours off the road
+  [  18.7 s] route coastal_gravel_ferry
+coastal_gravel_ferry     41.1 km   1.1 h  coverage 500m 86%  1km 99%  unpaved 6.1 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  19.7 s] route exploration
+exploration              41.1 km   1.1 h  coverage 500m 86%  1km 99%  unpaved 6.2 km  ferries 0  unverified 0.0 km
+ok: window 26
+	Command being timed: "python engine/build_region.py window regions/sicily/config.json work/sicily 26"
+	User time (seconds): 20.96
+	System time (seconds): 0.50
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:21.03
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 830020
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 239665
+	Voluntary context switches: 184
+	Involuntary context switches: 277
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2488
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
