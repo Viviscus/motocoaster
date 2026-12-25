@@ -1,0 +1,60 @@
+== window 17: Hirtshals to Skagen
+  [   0.0 s] loaded 35220 ways
+  412 km² of estuaries and tidal water count as sea
+  [   0.3 s] shoreline
+  ferry Læsøfærgen: motor vehicles, 12 boarding points
+  ferry Frederikshavn - Hirsholmene: not for motor vehicles
+  ferry 1090884433: not for motor vehicles
+  ferry 1090884525: motor vehicles, 24 boarding points
+  ferry 1090884526: motor vehicles, 24 boarding points
+  ferry 1101008361: motor vehicles, 24 boarding points
+  ferry 1101011226: motor vehicles, 24 boarding points
+  ferry 1101011227: motor vehicles, 24 boarding points
+  ferry Læsøfærgen: motor vehicles, 12 boarding points
+  ferry Frederikshavn - Göteborg: motor vehicles, 24 boarding points
+  ferry Kristiansand - Hirtshals: motor vehicles, 24 boarding points
+  ferry 1424766371: not for motor vehicles
+  [   2.9 s] graph 91572 nodes, 181937 edges
+  [   4.4 s] 40 possible stops
+  [   4.6 s] waypoint Skagen (0 m from the road)
+  [   5.4 s] route standard
+standard                 56.6 km   0.9 h  coverage 500m 3%  1km 14%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_land: rode the main road instead of town streets in 1 places
+  [   8.3 s] route coastal_paved_land
+coastal_paved_land       61.2 km   1.1 h  coverage 500m 9%  1km 24%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: rode the main road instead of town streets in 1 places
+  [   9.4 s] route coastal_paved_ferry
+coastal_paved_ferry      61.2 km   1.1 h  coverage 500m 9%  1km 24%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: rode the main road instead of town streets in 1 places
+  [  10.8 s] route coastal_gravel_land
+coastal_gravel_land      62.4 km   1.2 h  coverage 500m 12%  1km 27%  unpaved 1.3 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: rode the main road instead of town streets in 1 places
+  [  12.4 s] route coastal_gravel_ferry
+coastal_gravel_ferry     62.4 km   1.2 h  coverage 500m 12%  1km 27%  unpaved 1.3 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  13.5 s] route exploration
+exploration              68.4 km   3.0 h  coverage 500m 40%  1km 59%  unpaved 18.7 km  ferries 0  unverified 16.7 km
+ok: window 17
+	Command being timed: "python engine/build_region.py window regions/denmark-jutland/config.json work/denmark-jutland 17"
+	User time (seconds): 14.94
+	System time (seconds): 0.39
+	Percent of CPU this job got: 104%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:14.62
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 569060
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 172364
+	Voluntary context switches: 98
+	Involuntary context switches: 257
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2984
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
