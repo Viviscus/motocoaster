@@ -1,0 +1,80 @@
+== window 04: Bud to Kristiansund
+  [   0.0 s] loaded 56187 ways
+  23 km² of estuaries and tidal water count as sea
+  88 km² of water behind road bridges does not count as sea
+  [ 205.6 s] shoreline
+  ferry Furneset - Molde: motor vehicles, 24 boarding points
+  ferry Halsa - Kanestraum: motor vehicles, 12 boarding points
+  ferry Hurtigruten: motor vehicles, 13 boarding points
+  ferry Sølsnes - Åfarnes: motor vehicles, 24 boarding points
+  ferry Solholmen - Mordalsvågen: motor vehicles, 18 boarding points
+  ferry Aukra - Hollingsholmen: motor vehicles, 24 boarding points
+  ferry Grip - Kristiansund: not for motor vehicles
+  ferry Molde - Sekken: motor vehicles, 24 boarding points
+  ferry Brattvåg - Dryna: motor vehicles, 12 boarding points
+  ferry Hjertøybåten: not for motor vehicles
+  ferry Småge - Orta: motor vehicles, 12 boarding points
+  ferry Finnøya - Sandøya: motor vehicles, 13 boarding points
+  ferry Orta - Sandøya: motor vehicles, 24 boarding points
+  ferry Orta - Finnøya: motor vehicles, 13 boarding points
+  ferry Småge - Ona: not for motor vehicles
+  ferry Sandøya - Ona: motor vehicles, 24 boarding points
+  ferry Kystekspressen: not for motor vehicles
+  ferry Sundbåten: not for motor vehicles
+  ferry Sundbåten: not for motor vehicles
+  ferry Seivika - Tømmervåg: motor vehicles, 23 boarding points
+  ferry Småge - Ona: not for motor vehicles
+  ferry Småge - Orta: motor vehicles, 12 boarding points
+  ferry Sandøya - Ona: not for motor vehicles
+  ferry Småge - Ona: not for motor vehicles
+  ferry Sundbåten: not for motor vehicles
+  ferry Sundbåten: not for motor vehicles
+  ferry Sundbåten: not for motor vehicles
+  ferry Sundbåten: not for motor vehicles
+  [ 216.6 s] graph 322579 nodes, 644974 edges
+  [ 221.8 s] 78 possible stops
+  [ 224.6 s] route standard
+standard                 64.9 km   1.0 h  coverage 500m 12%  1km 29%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_land: took in a stretch by the sea near (63.106692100000004, 7.6384523) (+12.4 km, 8.5 km more by the sea)
+  coastal_paved_land: smoothed 1 short detours off the road
+  [ 265.8 s] route coastal_paved_land
+coastal_paved_land      104.0 km   1.8 h  coverage 500m 14%  1km 38%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: took in a stretch by the sea near (63.106692100000004, 7.6384523) (+12.4 km, 8.5 km more by the sea)
+  coastal_paved_ferry: smoothed 1 short detours off the road
+  [ 294.0 s] route coastal_paved_ferry
+coastal_paved_ferry     104.9 km   2.6 h  coverage 500m 15%  1km 38%  unpaved 0.0 km  ferries 1  unverified 0.0 km
+  coastal_gravel_land: took in a stretch by the sea near (63.10556530000001, 7.638277) (+12.2 km, 7.8 km more by the sea)
+  coastal_gravel_land: smoothed 1 short detours off the road
+  [ 321.0 s] route coastal_gravel_land
+coastal_gravel_land     105.1 km   1.9 h  coverage 500m 15%  1km 40%  unpaved 4.1 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: took in a stretch by the sea near (63.10556530000001, 7.638277) (+12.2 km, 7.8 km more by the sea)
+  coastal_gravel_ferry: smoothed 1 short detours off the road
+  [ 347.9 s] route coastal_gravel_ferry
+coastal_gravel_ferry    106.0 km   2.7 h  coverage 500m 15%  1km 40%  unpaved 4.1 km  ferries 1  unverified 0.0 km
+  [ 350.0 s] route exploration
+exploration              93.3 km   1.7 h  coverage 500m 14%  1km 35%  unpaved 3.0 km  ferries 0  unverified 0.5 km
+ok: window 04
+	Command being timed: "python engine/build_region.py window regions/norway-mid/config.json work/norway-mid 04"
+	User time (seconds): 356.66
+	System time (seconds): 4.66
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 6:01.86
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 7489608
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 2305937
+	Voluntary context switches: 761
+	Involuntary context switches: 3015
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 8632
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
