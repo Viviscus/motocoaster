@@ -1,0 +1,57 @@
+== window 35: Cavalaire-sur-Mer to Saint-Tropez
+  [   0.0 s] loaded 42761 ways
+  1 km² of estuaries and tidal water count as sea
+  [   2.1 s] shoreline
+  ferry Le Lavandou - Île de Port-Cros: not for motor vehicles
+  ferry 70972797: not for motor vehicles
+  ferry 117384707: not for motor vehicles
+  ferry 117384708: not for motor vehicles
+  ferry 117384710: not for motor vehicles
+  ferry 117384713: not for motor vehicles
+  ferry Île de Port-Cros - Île du Levant (TLVTVM): not for motor vehicles
+  ferry Le Lavandou - Île du Levant: not for motor vehicles
+  ferry Port Hyeres - Port Cros (TLV): not for motor vehicles
+  ferry Seascope: not for motor vehicles
+  ferry 625335160: not for motor vehicles
+  ferry 625335162: not for motor vehicles
+  ferry Port de la Favière - Port-Cros: not for motor vehicles
+  ferry Saint-Raphaël - Calvi: not for motor vehicles
+  [   7.4 s] graph 253847 nodes, 489364 edges
+  [   9.8 s] 42 possible stops
+  [  10.9 s] route standard
+standard                 17.7 km   0.3 h  coverage 500m 8%  1km 13%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  17.5 s] route coastal_paved_land
+coastal_paved_land       26.3 km   0.5 h  coverage 500m 14%  1km 29%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  19.4 s] route coastal_paved_ferry
+coastal_paved_ferry      26.3 km   0.5 h  coverage 500m 14%  1km 29%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  21.3 s] route coastal_gravel_land
+coastal_gravel_land      25.2 km   0.6 h  coverage 500m 18%  1km 32%  unpaved 1.9 km  ferries 0  unverified 0.0 km
+  [  23.2 s] route coastal_gravel_ferry
+coastal_gravel_ferry     25.2 km   0.6 h  coverage 500m 18%  1km 32%  unpaved 1.9 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  24.4 s] route exploration
+exploration              23.0 km   0.9 h  coverage 500m 19%  1km 32%  unpaved 5.4 km  ferries 0  unverified 4.5 km
+ok: window 35
+	Command being timed: "python engine/build_region.py window regions/france-med/config.json work/france-med 35"
+	User time (seconds): 25.93
+	System time (seconds): 0.46
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:25.95
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1334712
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 354906
+	Voluntary context switches: 82
+	Involuntary context switches: 350
+	Swaps: 0
+	File system inputs: 3328
+	File system outputs: 2544
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
