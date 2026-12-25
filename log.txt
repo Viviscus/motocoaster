@@ -1,0 +1,43 @@
+== window 15: Hourtin to Vendays-Montalivet
+  [   0.0 s] loaded 11247 ways
+  20 km² of estuaries and tidal water count as sea
+  [   0.2 s] shoreline
+  [   1.7 s] graph 68944 nodes, 139966 edges
+  [   2.7 s] 44 possible stops
+  [   2.9 s] route standard
+standard                 20.3 km   0.3 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   4.0 s] route coastal_paved_land
+coastal_paved_land       36.4 km   0.7 h  coverage 500m 0%  1km 20%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   4.3 s] route coastal_paved_ferry
+coastal_paved_ferry      36.4 km   0.7 h  coverage 500m 0%  1km 20%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [   4.6 s] route coastal_gravel_land
+coastal_gravel_land      36.4 km   0.7 h  coverage 500m 0%  1km 20%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   4.8 s] route coastal_gravel_ferry
+coastal_gravel_ferry     36.4 km   0.7 h  coverage 500m 0%  1km 20%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [   5.1 s] route exploration
+exploration              36.3 km   2.8 h  coverage 500m 57%  1km 85%  unpaved 22.6 km  ferries 0  unverified 22.6 km
+ok: window 15
+	Command being timed: "python engine/build_region.py window regions/france-atlantic/config.json work/france-atlantic 15"
+	User time (seconds): 6.49
+	System time (seconds): 0.22
+	Percent of CPU this job got: 113%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:05.89
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 374388
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 93501
+	Voluntary context switches: 104
+	Involuntary context switches: 161
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 1688
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
