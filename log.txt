@@ -1,0 +1,48 @@
+== window 17: A Coruña to Betanzos
+  [   0.0 s] loaded 68556 ways
+  149 km² of estuaries and tidal water count as sea
+  4 km² of water behind road bridges does not count as sea
+  [  14.7 s] shoreline
+  [  24.4 s] graph 430496 nodes, 833185 edges
+  [  36.4 s] 302 possible stops
+  [  38.9 s] route standard
+standard                 25.0 km   0.3 h  coverage 500m 1%  1km 2%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_land: took in a stretch by the sea near (43.3832309, -8.402481799999999) (+6.3 km, 4.7 km more by the sea)
+  [  47.3 s] route coastal_paved_land
+coastal_paved_land       46.4 km   1.1 h  coverage 500m 45%  1km 75%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: took in a stretch by the sea near (43.3832309, -8.402481799999999) (+6.3 km, 4.7 km more by the sea)
+  [  51.3 s] route coastal_paved_ferry
+coastal_paved_ferry      46.4 km   1.1 h  coverage 500m 45%  1km 75%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: took in a stretch by the sea near (43.3832309, -8.402481799999999) (+6.3 km, 4.7 km more by the sea)
+  [  54.9 s] route coastal_gravel_land
+coastal_gravel_land      46.5 km   1.1 h  coverage 500m 49%  1km 79%  unpaved 0.6 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: took in a stretch by the sea near (43.3832309, -8.402481799999999) (+6.3 km, 4.7 km more by the sea)
+  [  60.0 s] route coastal_gravel_ferry
+coastal_gravel_ferry     46.5 km   1.1 h  coverage 500m 49%  1km 79%  unpaved 0.6 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  62.1 s] route exploration
+exploration              43.8 km   1.8 h  coverage 500m 48%  1km 74%  unpaved 8.6 km  ferries 0  unverified 8.6 km
+ok: window 17
+	Command being timed: "python engine/build_region.py window regions/spain-north/config.json work/spain-north 17"
+	User time (seconds): 64.17
+	System time (seconds): 1.77
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:05.32
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2745240
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 960469
+	Voluntary context switches: 488
+	Involuntary context switches: 583
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 4696
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
