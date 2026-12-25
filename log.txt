@@ -1,0 +1,65 @@
+== window 45: Guidel to Concarneau
+  [   0.0 s] loaded 78886 ways
+  49 km² of estuaries and tidal water count as sea
+  [   7.3 s] shoreline
+  ferry Concarneau - Beg Meil: not for motor vehicles
+  ferry Ligne B2: not for motor vehicles
+  ferry Lorient-Groix: motor vehicles, 23 boarding points
+  ferry Ligne B1: not for motor vehicles
+  ferry Ligne B3: not for motor vehicles
+  ferry Ligne B4: not for motor vehicles
+  ferry Concarneau - Glénan: not for motor vehicles
+  ferry bac du passage: not for motor vehicles
+  ferry Bénodet - Glénan: not for motor vehicles
+  ferry Bac à chaînes Le Glenmor: not for motor vehicles
+  ferry Lorient La Base - Port Louis - Groix: not for motor vehicles
+  ferry Ligne B5: not for motor vehicles
+  ferry Beg Meil - Glénan: not for motor vehicles
+  ferry Bac Sainte-Marine Bénodet: not for motor vehicles
+  ferry Traversée de la Laïta: not for motor vehicles
+  ferry À la découverte de la Laïta: not for motor vehicles
+  ferry Lomener - Île de Groix: not for motor vehicles
+  ferry À la découverte de la Laïta: not for motor vehicles
+  [  18.1 s] graph 387141 nodes, 742829 edges
+  [  29.8 s] 292 possible stops
+  [  33.9 s] route standard
+standard                 40.7 km   0.6 h  coverage 500m 0%  1km 2%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_land: smoothed 2 short detours off the road
+  [ 148.5 s] route coastal_paved_land
+coastal_paved_land       76.9 km   1.6 h  coverage 500m 30%  1km 66%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: smoothed 2 short detours off the road
+  [ 260.0 s] route coastal_paved_ferry
+coastal_paved_ferry      76.9 km   1.6 h  coverage 500m 30%  1km 66%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: smoothed 2 short detours off the road
+  [ 371.3 s] route coastal_gravel_land
+coastal_gravel_land      74.6 km   1.6 h  coverage 500m 31%  1km 66%  unpaved 0.4 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: smoothed 2 short detours off the road
+  [ 486.2 s] route coastal_gravel_ferry
+coastal_gravel_ferry     74.6 km   1.6 h  coverage 500m 31%  1km 66%  unpaved 0.4 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [ 491.8 s] route exploration
+exploration              75.9 km   2.2 h  coverage 500m 33%  1km 66%  unpaved 6.1 km  ferries 0  unverified 7.3 km
+ok: window 45
+	Command being timed: "python engine/build_region.py window regions/france-atlantic/config.json work/france-atlantic 45"
+	User time (seconds): 489.44
+	System time (seconds): 5.78
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 8:15.21
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 3506172
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 2855177
+	Voluntary context switches: 1492
+	Involuntary context switches: 3403
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 5848
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
