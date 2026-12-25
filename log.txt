@@ -1,0 +1,52 @@
+== window 15: Lerici to Marina di Carrara
+  [   0.0 s] loaded 51706 ways
+  2 km² of estuaries and tidal water count as sea
+  [   1.7 s] shoreline
+  ferry La Spezia - Portovenere: not for motor vehicles
+  ferry Portovenere - Cinque Terre: not for motor vehicles
+  ferry Portovenere - Cinque Terre: not for motor vehicles
+  ferry Portovenere - Cinque Terre: not for motor vehicles
+  ferry Portovenere - Palmaria: not for motor vehicles
+  ferry Lerici - Portovenere: not for motor vehicles
+  ferry Genova - Tripoli/طرابلس - جنوي: not for motor vehicles
+  ferry Portovenere - Palmaria: not for motor vehicles
+  ferry La Spezia - Palmaria Pozzale: not for motor vehicles
+  [  10.2 s] graph 299017 nodes, 581968 edges
+  [  17.5 s] 218 possible stops
+  [  19.4 s] route standard
+standard                 18.8 km   0.3 h  coverage 500m 7%  1km 25%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  25.5 s] route coastal_paved_land
+coastal_paved_land       24.3 km   0.6 h  coverage 500m 65%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  28.1 s] route coastal_paved_ferry
+coastal_paved_ferry      24.3 km   0.6 h  coverage 500m 65%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  30.6 s] route coastal_gravel_land
+coastal_gravel_land      24.3 km   0.6 h  coverage 500m 65%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  33.1 s] route coastal_gravel_ferry
+coastal_gravel_ferry     24.3 km   0.6 h  coverage 500m 65%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  35.1 s] route exploration
+exploration              24.3 km   0.6 h  coverage 500m 65%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 15
+	Command being timed: "python engine/build_region.py window regions/italy-west/config.json work/italy-west 15"
+	User time (seconds): 37.10
+	System time (seconds): 1.19
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:37.59
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1663200
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 543205
+	Voluntary context switches: 283
+	Involuntary context switches: 537
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 3008
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
