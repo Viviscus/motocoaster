@@ -1,0 +1,81 @@
+== window 53: Gothenburg to Kungälv
+  [   0.0 s] loaded 156166 ways
+  40 km² of estuaries and tidal water count as sea
+  [  24.3 s] shoreline
+  ferry Kornhallsleden: motor vehicles, 24 boarding points
+  ferry 32865986: not for motor vehicles
+  ferry 36969993: not for motor vehicles
+  ferry 40140216: not for motor vehicles
+  ferry 40782315: not for motor vehicles
+  ferry 46593679: not for motor vehicles
+  ferry 47200585: not for motor vehicles
+  ferry 77350358: not for motor vehicles
+  ferry 77350926: not for motor vehicles
+  ferry 141622981: not for motor vehicles
+  ferry 236164180: not for motor vehicles
+  ferry 236164182: not for motor vehicles
+  ferry 236164187: not for motor vehicles
+  ferry 236164189: not for motor vehicles
+  ferry 236164190: not for motor vehicles
+  ferry 236164191: not for motor vehicles
+  ferry 236164192: not for motor vehicles
+  ferry 236165129: not for motor vehicles
+  ferry 346776896: not for motor vehicles
+  ferry Kiel (D) – Göteborg (S): motor vehicles, 12 boarding points
+  ferry 485197097: not for motor vehicles
+  ferry Frederikshavn - Göteborg: motor vehicles, 12 boarding points
+  ferry 733390174: not for motor vehicles
+  ferry 891448195: not for motor vehicles
+  ferry 1087026935: not for motor vehicles
+  ferry 1090884527: not for motor vehicles
+  ferry 1090884528: not for motor vehicles
+  ferry 1090884529: not for motor vehicles
+  ferry 1090884530: not for motor vehicles
+  ferry 1090884531: not for motor vehicles
+  ferry 1090884545: motor vehicles, 24 boarding points
+  ferry 1101012357: not for motor vehicles
+  ferry 1101012358: not for motor vehicles
+  ferry 1101015017: not for motor vehicles
+  ferry 1101404240: motor vehicles, 24 boarding points
+  ferry 1261394670: not for motor vehicles
+  ferry 1536116634: not for motor vehicles
+  ferry Hönö Klåva - Stenpiren: not for motor vehicles
+  [  35.6 s] graph 406440 nodes, 768688 edges
+  [  43.6 s] 42 possible stops
+  [  47.1 s] route standard
+standard                 21.6 km   0.3 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  67.0 s] route coastal_paved_land
+coastal_paved_land       22.9 km   0.5 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  71.3 s] route coastal_paved_ferry
+coastal_paved_ferry      22.9 km   0.5 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  75.7 s] route coastal_gravel_land
+coastal_gravel_land      22.9 km   0.5 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  80.2 s] route coastal_gravel_ferry
+coastal_gravel_ferry     22.9 km   0.5 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  84.1 s] route exploration
+exploration              22.9 km   0.5 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 53
+	Command being timed: "python engine/build_region.py window regions/sweden/config.json work/sweden 53"
+	User time (seconds): 87.27
+	System time (seconds): 1.72
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:28.31
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2373632
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 692827
+	Voluntary context switches: 407
+	Involuntary context switches: 996
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 3776
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
