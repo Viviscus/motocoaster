@@ -1,0 +1,60 @@
+== window 04: Assens to Faaborg
+  [   0.0 s] loaded 77910 ways
+  102 km² of estuaries and tidal water count as sea
+  [   6.1 s] shoreline
+  ferry Alslinjen: motor vehicles, 24 boarding points
+  ferry Bjørnøfærgen: not for motor vehicles
+  ferry Svendborg - Ærøskøbing: motor vehicles, 1 boarding points
+  ferry Fåborg - Lyø: motor vehicles, 15 boarding points
+  ferry Aarøfærgen: motor vehicles, 24 boarding points
+  ferry Assens - Baagø: motor vehicles, 20 boarding points
+  ferry Svendborg - Skarø - Drejø: motor vehicles, 5 boarding points
+  ferry Lyø - Avernakø: motor vehicles, 15 boarding points
+  ferry Fåborg - Avernakø: motor vehicles, 24 boarding points
+  ferry Søby - Fynshav: motor vehicles, 24 boarding points
+  ferry Søby - Faaborg: motor vehicles, 24 boarding points
+  ferry Langballigau - Sønderborg: not for motor vehicles
+  [  11.8 s] graph 197590 nodes, 392622 edges
+  [  15.1 s] 92 possible stops
+  [  15.6 s] waypoint Lindehoved (0 m from the road)
+  [  17.0 s] route standard
+standard                 63.6 km   1.3 h  coverage 500m 20%  1km 34%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_land: smoothed 2 short detours off the road
+  [  22.3 s] route coastal_paved_land
+coastal_paved_land       72.0 km   1.5 h  coverage 500m 30%  1km 51%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: smoothed 2 short detours off the road
+  [  24.6 s] route coastal_paved_ferry
+coastal_paved_ferry      72.0 km   1.5 h  coverage 500m 30%  1km 51%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: smoothed 2 short detours off the road
+  [  27.3 s] route coastal_gravel_land
+coastal_gravel_land      74.6 km   1.6 h  coverage 500m 33%  1km 55%  unpaved 2.5 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: smoothed 2 short detours off the road
+  [  30.5 s] route coastal_gravel_ferry
+coastal_gravel_ferry     74.6 km   1.6 h  coverage 500m 33%  1km 55%  unpaved 2.5 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  31.7 s] route exploration
+exploration              73.4 km   2.1 h  coverage 500m 34%  1km 56%  unpaved 9.5 km  ferries 0  unverified 5.3 km
+ok: window 04
+	Command being timed: "python engine/build_region.py window regions/funen/config.json work/funen 04"
+	User time (seconds): 33.70
+	System time (seconds): 0.71
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:33.59
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1179716
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 336931
+	Voluntary context switches: 156
+	Involuntary context switches: 449
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 3600
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
