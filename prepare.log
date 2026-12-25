@@ -1,0 +1,69 @@
+cut the region out of england-latest.osm.pbf
+cut the region out of scotland-latest.osm.pbf
+merged the country files (newest version of each object)
+cut windows 00, 01 (6 s)
+cut windows 02, 03 (13 s)
+cut windows 04, 05 (18 s)
+cut windows 06, 07 (24 s)
+cut windows 08, 09 (30 s)
+cut windows 10, 11 (35 s)
+cut windows 12, 13 (40 s)
+cut windows 14, 15 (46 s)
+cut windows 16, 17 (51 s)
+cut windows 18, 19 (56 s)
+cut windows 20, 21 (61 s)
+cut windows 22, 23 (66 s)
+cut windows 24, 25 (70 s)
+cut windows 26, 27 (75 s)
+cut windows 28, 29 (79 s)
+cut windows 30, 31 (83 s)
+cut windows 32, 33 (88 s)
+cut windows 34, 35 (93 s)
+cut windows 36, 37 (98 s)
+cut windows 38, 39 (103 s)
+cut windows 40, 41 (108 s)
+cut windows 42 (112 s)
+window 00 Liverpool -> Crosby: 108857 ways
+window 01 Crosby -> Formby: 94984 ways
+window 02 Formby -> Southport: 101100 ways
+window 03 Southport -> Lytham St Annes: 159464 ways
+window 04 Lytham St Annes -> Blackpool: 55534 ways
+window 05 Blackpool -> Fleetwood: 48039 ways
+window 06 Fleetwood -> Knott End-on-Sea: 49165 ways
+window 07 Knott End-on-Sea -> Morecambe: 88811 ways
+window 08 Morecambe -> Arnside: 60511 ways
+window 09 Arnside -> Grange-over-Sands: 53150 ways
+window 10 Grange-over-Sands -> Ulverston: 63497 ways
+window 11 Ulverston -> Barrow-in-Furness: 30695 ways
+window 12 Barrow-in-Furness -> Millom: 21209 ways
+window 13 Millom -> Ravenglass: 29063 ways
+window 14 Ravenglass -> Whitehaven: 24395 ways
+window 15 Whitehaven -> Workington: 16194 ways
+window 16 Workington -> Maryport: 17140 ways
+window 17 Maryport -> Silloth: 23356 ways
+window 18 Silloth -> Carlisle: 29407 ways
+window 19 Carlisle -> Gretna: 23233 ways
+window 20 Gretna -> Annan: 20639 ways
+window 21 Annan -> Dumfries: 18112 ways
+window 22 Dumfries -> Kirkcudbright: 22380 ways
+window 23 Kirkcudbright -> Gatehouse of Fleet: 5685 ways
+window 24 Gatehouse of Fleet -> Newton Stewart: 8135 ways
+window 25 Newton Stewart -> Wigtown: 4754 ways
+window 26 Wigtown -> Isle of Whithorn: 4647 ways
+window 27 Isle of Whithorn -> Glenluce: 7744 ways
+window 28 Glenluce -> Portpatrick via Drummore: 6030 ways
+window 29 Portpatrick -> Stranraer: 5117 ways
+window 30 Stranraer -> Cairnryan: 5379 ways
+window 31 Cairnryan -> Ballantrae: 6440 ways
+window 32 Ballantrae -> Girvan: 7746 ways
+window 33 Girvan -> Turnberry: 6265 ways
+window 34 Turnberry -> Ayr: 30544 ways
+window 35 Ayr -> Troon: 32577 ways
+window 36 Troon -> Irvine: 34626 ways
+window 37 Irvine -> Ardrossan: 35900 ways
+window 38 Ardrossan -> Largs: 29920 ways
+window 39 Largs -> Wemyss Bay: 22219 ways
+window 40 Wemyss Bay -> Gourock: 19964 ways
+window 41 Gourock -> Greenock: 20362 ways
+window 42 Greenock -> Dumbarton: 45989 ways
+exit 0
