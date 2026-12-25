@@ -1,0 +1,65 @@
+== window 38: Saint-Raphaël to Théoule-sur-Mer
+  [   0.0 s] loaded 94102 ways
+  1 km² of estuaries and tidal water count as sea
+  [   5.5 s] shoreline
+  ferry 24222813: not for motor vehicles
+  ferry Juan les Pins - Golfe-Juan - Île Sainte-Marguerite: not for motor vehicles
+  ferry 24222821: not for motor vehicles
+  ferry Bac du Golf (usage privé): not for motor vehicles
+  ferry Cannes-Îles de Lerins: not for motor vehicles
+  ferry 70972797: not for motor vehicles
+  ferry 117384707: not for motor vehicles
+  ferry 117384708: not for motor vehicles
+  ferry 117384710: not for motor vehicles
+  ferry 117384713: not for motor vehicles
+  ferry Cannes-Île Saint-Honorat: not for motor vehicles
+  ferry Cannes-Île Sainte-Marguerite: not for motor vehicles
+  ferry Cannes-Île Sainte-Marguerite: not for motor vehicles
+  ferry 239441378: not for motor vehicles
+  ferry 239441379: not for motor vehicles
+  ferry 625335160: not for motor vehicles
+  ferry 625335162: not for motor vehicles
+  ferry Saint-Raphaël - Calvi: not for motor vehicles
+  [  17.9 s] graph 427416 nodes, 805177 edges
+  [  25.5 s] 76 possible stops
+  [  28.6 s] route standard
+standard                 37.5 km   0.5 h  coverage 500m 3%  1km 7%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_land: smoothed 1 short detours off the road
+  [  38.0 s] route coastal_paved_land
+coastal_paved_land       29.0 km   0.6 h  coverage 500m 93%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: smoothed 1 short detours off the road
+  [  40.9 s] route coastal_paved_ferry
+coastal_paved_ferry      29.0 km   0.6 h  coverage 500m 93%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: smoothed 1 short detours off the road
+  [  43.7 s] route coastal_gravel_land
+coastal_gravel_land      29.0 km   0.6 h  coverage 500m 93%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: smoothed 1 short detours off the road
+  [  46.5 s] route coastal_gravel_ferry
+coastal_gravel_ferry     29.0 km   0.6 h  coverage 500m 93%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  48.3 s] route exploration
+exploration              29.3 km   0.6 h  coverage 500m 92%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 38
+	Command being timed: "python engine/build_region.py window regions/france-med/config.json work/france-med 38"
+	User time (seconds): 50.81
+	System time (seconds): 1.35
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:51.56
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2122112
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 636331
+	Voluntary context switches: 159
+	Involuntary context switches: 797
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 3472
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
