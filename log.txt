@@ -1,0 +1,43 @@
+== window 48: Båstad to Halmstad
+  [   0.0 s] loaded 29287 ways
+  280 km² of estuaries and tidal water count as sea
+  [   0.6 s] shoreline
+  [   3.2 s] graph 132455 nodes, 263779 edges
+  [   4.8 s] 42 possible stops
+  [   5.9 s] route standard
+standard                 38.0 km   0.5 h  coverage 500m 12%  1km 41%  unpaved 0.1 km  ferries 0  unverified 0.0 km
+  [   9.2 s] route coastal_paved_land
+coastal_paved_land       40.9 km   0.8 h  coverage 500m 42%  1km 82%  unpaved 0.1 km  ferries 0  unverified 0.0 km
+  [   9.9 s] route coastal_paved_ferry
+coastal_paved_ferry      40.9 km   0.8 h  coverage 500m 42%  1km 82%  unpaved 0.1 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  10.6 s] route coastal_gravel_land
+coastal_gravel_land      40.9 km   0.8 h  coverage 500m 42%  1km 82%  unpaved 0.1 km  ferries 0  unverified 0.0 km
+  [  11.4 s] route coastal_gravel_ferry
+coastal_gravel_ferry     40.9 km   0.8 h  coverage 500m 42%  1km 82%  unpaved 0.1 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  12.2 s] route exploration
+exploration              41.0 km   0.8 h  coverage 500m 42%  1km 84%  unpaved 0.2 km  ferries 0  unverified 0.1 km
+ok: window 48
+	Command being timed: "python engine/build_region.py window regions/sweden/config.json work/sweden 48"
+	User time (seconds): 13.27
+	System time (seconds): 0.30
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:13.29
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 666244
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 223822
+	Voluntary context switches: 202
+	Involuntary context switches: 218
+	Swaps: 0
+	File system inputs: 3328
+	File system outputs: 2488
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
