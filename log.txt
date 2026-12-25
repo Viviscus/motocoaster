@@ -1,0 +1,57 @@
+== window 08: Rota to El Puerto de Santa María
+  [   0.0 s] loaded 45834 ways
+  60 km² of estuaries and tidal water count as sea
+  43 km² of water behind road bridges does not count as sea
+  [   1.0 s] shoreline
+  ferry Sanlúcar de Barrameda - Doñana (Ferry): motor vehicles, 21 boarding points
+  ferry Cádiz-El Puerto de Santa María: not for motor vehicles
+  ferry Cádiz-Rota: not for motor vehicles
+  ferry Cádiz - Lanzarote (Arrecife): not for motor vehicles
+  ferry Sanlúcar de Barrameda - Poblado de la Plancha(Ferry): not for motor vehicles
+  [   5.4 s] graph 144936 nodes, 248400 edges
+  [   7.7 s] 15 possible stops
+  [   8.5 s] route standard
+standard                 19.8 km   0.3 h  coverage 500m 2%  1km 4%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_land: took in a stretch by the sea near (36.629132, -6.3773157) (+7.5 km, 4.6 km more by the sea)
+  coastal_paved_land: took in a stretch by the sea near (36.6227842, -6.3688826) (+4.0 km, 2.8 km more by the sea)
+  [  33.6 s] route coastal_paved_land
+coastal_paved_land       37.8 km   0.7 h  coverage 500m 42%  1km 73%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: took in a stretch by the sea near (36.629132, -6.3773157) (+7.5 km, 4.6 km more by the sea)
+  coastal_paved_ferry: took in a stretch by the sea near (36.6227842, -6.3688826) (+4.0 km, 2.8 km more by the sea)
+  [  56.2 s] route coastal_paved_ferry
+coastal_paved_ferry      37.8 km   0.7 h  coverage 500m 42%  1km 73%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: took in a stretch by the sea near (36.629132, -6.3773157) (+7.5 km, 4.6 km more by the sea)
+  coastal_gravel_land: took in a stretch by the sea near (36.6227842, -6.3688826) (+4.0 km, 2.8 km more by the sea)
+  [  79.2 s] route coastal_gravel_land
+coastal_gravel_land      37.8 km   0.7 h  coverage 500m 42%  1km 73%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: took in a stretch by the sea near (36.629132, -6.3773157) (+7.5 km, 4.6 km more by the sea)
+  coastal_gravel_ferry: took in a stretch by the sea near (36.6227842, -6.3688826) (+4.0 km, 2.8 km more by the sea)
+  [ 101.6 s] route coastal_gravel_ferry
+coastal_gravel_ferry     37.8 km   0.7 h  coverage 500m 42%  1km 73%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [ 103.1 s] route exploration
+exploration              26.8 km   1.3 h  coverage 500m 23%  1km 37%  unpaved 8.0 km  ferries 0  unverified 8.0 km
+ok: window 08
+	Command being timed: "python engine/build_region.py window regions/spain-south/config.json work/spain-south 08"
+	User time (seconds): 104.06
+	System time (seconds): 1.46
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:44.67
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 929092
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 727775
+	Voluntary context switches: 445
+	Involuntary context switches: 1352
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 3088
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
