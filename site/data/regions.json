@@ -66,8 +66,8 @@
   "id": "netherlands",
   "name": "Netherlands",
   "file": "netherlands.json",
-  "km": 681,
-  "stops": 188,
+  "km": 697,
+  "stops": 183,
   "updated": "2026-12-25",
   "island": false
  },
