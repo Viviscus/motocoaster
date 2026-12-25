@@ -1,0 +1,52 @@
+cut the region out of isole-latest.osm.pbf
+extreme points: 1303 coastline ways, 123343 road points within 1 km of the sea
+  Punta Falcone: Northernmost point of Sardinia you can ride to (41.249338, 9.233251)
+  Capo Ferro: North-easternmost point of Sardinia you can ride to (41.151848, 9.528807)
+  Capo Comino: Easternmost point of Sardinia you can ride to (40.528599, 9.827062)
+  Punta Molentis: South-easternmost point of Sardinia you can ride to (39.140022, 9.560364)
+  Capo Spartivento: Southernmost point of Sardinia you can ride to (38.885361, 8.859455)
+  Santu Antiogu/Sant'Antioco: South-westernmost point of Sardinia you can ride to (39.051307, 8.458019)
+  Capo Argentiera: Westernmost point of Sardinia you can ride to (40.739157, 8.147122)
+  Capo Falcone: North-westernmost point of Sardinia you can ride to (40.968047, 8.201605)
+cut windows 00, 01 (4 s)
+cut windows 02, 03 (9 s)
+cut windows 04, 05 (13 s)
+cut windows 06, 07 (17 s)
+cut windows 08, 09 (22 s)
+cut windows 10, 11 (26 s)
+cut windows 12, 13 (31 s)
+cut windows 14, 15 (35 s)
+cut windows 16, 17 (40 s)
+cut windows 18, 19 (44 s)
+cut windows 20, 21 (48 s)
+cut windows 22, 23 (52 s)
+cut windows 24, 25 (57 s)
+cut windows 26 (60 s)
+window 00 Olbia -> San Teodoro: 30787 ways
+window 01 San Teodoro -> Budoni: 20587 ways
+window 02 Budoni -> La Caletta: 16235 ways
+window 03 La Caletta -> Orosei via Capo Comino: 19102 ways
+window 04 Orosei -> Dorgali: 16615 ways
+window 05 Dorgali -> Tortolì: 29165 ways
+window 06 Tortolì -> Bari Sardo: 17693 ways
+window 07 Bari Sardo -> Muravera: 26216 ways
+window 08 Muravera -> Villasimius via Punta Molentis: 12874 ways
+window 09 Villasimius -> Cagliari: 45136 ways
+window 10 Cagliari -> Pula: 40573 ways
+window 11 Pula -> Chia: 7339 ways
+window 12 Chia -> Teulada via Capo Spartivento: 9958 ways
+window 13 Teulada -> Portoscuso via Santu Antiogu/Sant'Antioco: 29911 ways
+window 14 Portoscuso -> Buggerru: 23179 ways
+window 15 Buggerru -> Oristano: 56248 ways
+window 16 Oristano -> Santa Caterina di Pittinuri: 29175 ways
+window 17 Santa Caterina di Pittinuri -> Bosa: 17982 ways
+window 18 Bosa -> Alghero: 32271 ways
+window 19 Alghero -> Porto Torres via Capo Argentiera, Capo Falcone: 20953 ways
+window 20 Porto Torres -> Castelsardo: 30610 ways
+window 21 Castelsardo -> Isola Rossa: 19127 ways
+window 22 Isola Rossa -> Santa Teresa Gallura: 19113 ways
+window 23 Santa Teresa Gallura -> Palau via Punta Falcone: 16327 ways
+window 24 Palau -> Cannigione: 22930 ways
+window 25 Cannigione -> Porto Cervo via Capo Ferro: 20800 ways
+window 26 Porto Cervo -> Olbia: 28582 ways
+exit 0
