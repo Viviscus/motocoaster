@@ -1,0 +1,49 @@
+== window 35: La Turballe to Piriac-sur-Mer
+  [   0.0 s] loaded 27236 ways
+  83 km² of estuaries and tidal water count as sea
+  [   5.8 s] shoreline
+  ferry La Turballe - Hœdic: not for motor vehicles
+  ferry Le Croisic - La Turballe: not for motor vehicles
+  ferry Le Croisic - Pen Bron: not for motor vehicles
+  ferry Le Passeur du Lenn: not for motor vehicles
+  ferry Le Passeur: not for motor vehicles
+  ferry La Turballe - Le Palais (Belle-Île-en-Mer): not for motor vehicles
+  [   8.9 s] graph 116396 nodes, 222560 edges
+  [  11.4 s] 82 possible stops
+  [  12.0 s] route standard
+standard                  5.8 km   0.1 h  coverage 500m 56%  1km 77%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  15.5 s] route coastal_paved_land
+coastal_paved_land        6.7 km   0.2 h  coverage 500m 88%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  16.2 s] route coastal_paved_ferry
+coastal_paved_ferry       6.7 km   0.2 h  coverage 500m 88%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  16.9 s] route coastal_gravel_land
+coastal_gravel_land       6.7 km   0.2 h  coverage 500m 88%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  17.5 s] route coastal_gravel_ferry
+coastal_gravel_ferry      6.7 km   0.2 h  coverage 500m 88%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  18.0 s] route exploration
+exploration               6.7 km   0.2 h  coverage 500m 88%  1km 100%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 35
+	Command being timed: "python engine/build_region.py window regions/france-atlantic/config.json work/france-atlantic 35"
+	User time (seconds): 19.64
+	System time (seconds): 0.41
+	Percent of CPU this job got: 104%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:19.24
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 753776
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 199160
+	Voluntary context switches: 152
+	Involuntary context switches: 510
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 1896
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
