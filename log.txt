@@ -1,0 +1,48 @@
+== window 33: Ballyheigue to Ballybunion
+  [   0.0 s] loaded 19998 ways
+  214 km² of estuaries and tidal water count as sea
+  [   2.0 s] shoreline
+  ferry Scattery Island ferry: not for motor vehicles
+  [   4.8 s] graph 97071 nodes, 193452 edges
+  [   6.3 s] 22 possible stops
+  [   6.9 s] route standard
+standard                 25.2 km   0.4 h  coverage 500m 0%  1km 6%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_land: took in a stretch by the sea near (52.3992903, -9.880455) (+5.2 km, 3.4 km more by the sea)
+  [   9.9 s] route coastal_paved_land
+coastal_paved_land       35.9 km   0.7 h  coverage 500m 17%  1km 36%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: took in a stretch by the sea near (52.3992903, -9.880455) (+5.2 km, 3.4 km more by the sea)
+  [  11.0 s] route coastal_paved_ferry
+coastal_paved_ferry      35.9 km   0.7 h  coverage 500m 17%  1km 36%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: took in a stretch by the sea near (52.3992903, -9.880455) (+5.2 km, 3.4 km more by the sea)
+  [  12.0 s] route coastal_gravel_land
+coastal_gravel_land      35.9 km   0.7 h  coverage 500m 17%  1km 36%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: took in a stretch by the sea near (52.3992903, -9.880455) (+5.2 km, 3.4 km more by the sea)
+  [  13.0 s] route coastal_gravel_ferry
+coastal_gravel_ferry     35.9 km   0.7 h  coverage 500m 17%  1km 36%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  13.6 s] route exploration
+exploration              30.7 km   0.6 h  coverage 500m 8%  1km 27%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 33
+	Command being timed: "python engine/build_region.py window regions/ireland/config.json work/ireland 33"
+	User time (seconds): 15.04
+	System time (seconds): 0.35
+	Percent of CPU this job got: 103%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:14.91
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 479272
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 128530
+	Voluntary context switches: 97
+	Involuntary context switches: 266
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2248
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
