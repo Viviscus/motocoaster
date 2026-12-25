@@ -1,0 +1,44 @@
+== window 09: Harboøre to Thyborøn
+  [   0.0 s] loaded 11345 ways
+  3 km² of estuaries and tidal water count as sea
+  [   0.1 s] shoreline
+  ferry Thyborøn-Agger Færgefart: motor vehicles, 24 boarding points
+  [   0.8 s] graph 36437 nodes, 73992 edges
+  [   1.0 s] 19 possible stops
+  [   1.2 s] route standard
+standard                 10.6 km   0.2 h  coverage 500m 52%  1km 88%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   2.2 s] route coastal_paved_land
+coastal_paved_land       10.6 km   0.2 h  coverage 500m 52%  1km 88%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   2.4 s] route coastal_paved_ferry
+coastal_paved_ferry      10.6 km   0.2 h  coverage 500m 52%  1km 88%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [   2.5 s] route coastal_gravel_land
+coastal_gravel_land      10.6 km   0.2 h  coverage 500m 52%  1km 88%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   2.6 s] route coastal_gravel_ferry
+coastal_gravel_ferry     10.6 km   0.2 h  coverage 500m 52%  1km 88%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [   2.7 s] route exploration
+exploration              10.7 km   0.2 h  coverage 500m 52%  1km 88%  unpaved 0.5 km  ferries 0  unverified 0.5 km
+ok: window 09
+	Command being timed: "python engine/build_region.py window regions/denmark-jutland/config.json work/denmark-jutland 09"
+	User time (seconds): 3.64
+	System time (seconds): 0.09
+	Percent of CPU this job got: 116%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:03.20
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 253908
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 60804
+	Voluntary context switches: 77
+	Involuntary context switches: 204
+	Swaps: 0
+	File system inputs: 3328
+	File system outputs: 1424
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
