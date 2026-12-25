@@ -43,9 +43,9 @@ SETTINGS = {
     "pull_candidates": 30,          # places tried per round
     "pull_max_per_window": 8,
     "ferry_max_km": 35,             # longer ferry routes are voyages along the coast, not crossings
-    "prune_inland_m": 4000,
+    "prune_inland_m": 4000,         # town streets, driveways and parking aisles further from the sea are left out
     "big_graph_edges": 500000,      # above this, also service roads, tracks and unclassified roads ...
-    "prune_inland_big_m": 4000,     # ... further inland than this are left out         # town streets, driveways and parking aisles further from the sea are left out
+    "prune_inland_big_m": 4000,     # ... further inland than this are left out
     "dewiggle_m": 2000,             # clean-up: a detour off a road and back onto it within this distance is ridden straight
     "town_detour_max_m": 10000,     # clean-up: a detour off a main road through town streets and back onto it ...
     "town_detour_share": 0.6,       # ... that is at least this share town streets ...
