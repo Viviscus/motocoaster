@@ -1,0 +1,43 @@
+== window 03: Lakselv to Børselv
+  [   0.0 s] loaded 4991 ways
+  30 km² of estuaries and tidal water count as sea
+  [   2.2 s] shoreline
+  [   3.3 s] graph 54893 nodes, 110327 edges
+  [   3.8 s] 7 possible stops
+  [   4.1 s] route standard
+standard                 43.3 km   0.6 h  coverage 500m 30%  1km 41%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   7.1 s] route coastal_paved_land
+coastal_paved_land       43.3 km   0.6 h  coverage 500m 30%  1km 41%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   8.8 s] route coastal_paved_ferry
+coastal_paved_ferry      43.3 km   0.6 h  coverage 500m 30%  1km 41%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  10.5 s] route coastal_gravel_land
+coastal_gravel_land      43.3 km   0.6 h  coverage 500m 30%  1km 41%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  12.3 s] route coastal_gravel_ferry
+coastal_gravel_ferry     43.3 km   0.6 h  coverage 500m 30%  1km 41%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  12.6 s] route exploration
+exploration              44.9 km   0.8 h  coverage 500m 32%  1km 44%  unpaved 2.5 km  ferries 0  unverified 0.9 km
+ok: window 03
+	Command being timed: "python engine/build_region.py window regions/norway-finnmark/config.json work/norway-finnmark 03"
+	User time (seconds): 13.99
+	System time (seconds): 0.26
+	Percent of CPU this job got: 105%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:13.47
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 459624
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 116908
+	Voluntary context switches: 96
+	Involuntary context switches: 327
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2728
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
