@@ -1,0 +1,47 @@
+== window 34: Llanes to San Vicente de la Barquera
+  [   0.0 s] loaded 18436 ways
+  9 km² of estuaries and tidal water count as sea
+  [   3.1 s] shoreline
+  [   9.1 s] graph 235545 nodes, 466857 edges
+  [  11.9 s] 87 possible stops
+  [  13.0 s] route standard
+standard                 34.3 km   0.4 h  coverage 500m 6%  1km 32%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_land: smoothed 2 short detours off the road
+  [  20.1 s] route coastal_paved_land
+coastal_paved_land       44.8 km   0.8 h  coverage 500m 20%  1km 72%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: smoothed 2 short detours off the road
+  [  22.4 s] route coastal_paved_ferry
+coastal_paved_ferry      44.8 km   0.8 h  coverage 500m 20%  1km 72%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: smoothed 1 short detours off the road
+  [  24.8 s] route coastal_gravel_land
+coastal_gravel_land      45.2 km   1.0 h  coverage 500m 25%  1km 72%  unpaved 2.7 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: smoothed 1 short detours off the road
+  [  27.1 s] route coastal_gravel_ferry
+coastal_gravel_ferry     45.2 km   1.0 h  coverage 500m 25%  1km 72%  unpaved 2.7 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  29.3 s] route exploration
+exploration              52.6 km   2.6 h  coverage 500m 28%  1km 91%  unpaved 17.2 km  ferries 0  unverified 14.4 km
+ok: window 34
+	Command being timed: "python engine/build_region.py window regions/spain-north/config.json work/spain-north 34"
+	User time (seconds): 31.20
+	System time (seconds): 0.79
+	Percent of CPU this job got: 103%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:31.01
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1278876
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 452691
+	Voluntary context switches: 206
+	Involuntary context switches: 366
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 3744
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
