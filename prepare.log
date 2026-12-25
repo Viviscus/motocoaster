@@ -1,0 +1,77 @@
+cut the region out of languedoc-roussillon-latest.osm.pbf
+cut the region out of provence-alpes-cote-d-azur-latest.osm.pbf
+cut the region out of cataluna-latest.osm.pbf
+cut the region out of monaco-latest.osm.pbf
+cut the region out of nord-ovest-latest.osm.pbf
+merged the country files (newest version of each object)
+extreme points: 2023 coastline ways, 367083 road points within 1 km of the sea
+cut windows 00, 01 (12 s)
+cut windows 02, 03 (25 s)
+cut windows 04, 05 (39 s)
+cut windows 06, 07 (53 s)
+cut windows 08, 09 (66 s)
+cut windows 10, 11 (80 s)
+cut windows 12, 13 (94 s)
+cut windows 14, 15 (108 s)
+cut windows 16, 17 (122 s)
+cut windows 18, 19 (137 s)
+cut windows 20, 21 (151 s)
+cut windows 22, 23 (165 s)
+cut windows 24, 25 (179 s)
+cut windows 26, 27 (194 s)
+cut windows 28, 29 (210 s)
+cut windows 30, 31 (223 s)
+cut windows 32, 33 (237 s)
+cut windows 34, 35 (250 s)
+cut windows 36, 37 (264 s)
+cut windows 38, 39 (279 s)
+cut windows 40, 41 (294 s)
+cut windows 42, 43 (308 s)
+cut windows 44, 45 (321 s)
+window 00 Portbou -> Cerbère: 17219 ways
+window 01 Cerbère -> Banyuls-sur-Mer: 22750 ways
+window 02 Banyuls-sur-Mer -> Port-Vendres: 31060 ways
+window 03 Port-Vendres -> Collioure: 38275 ways
+window 04 Collioure -> Argelès-sur-Mer: 53945 ways
+window 05 Argelès-sur-Mer -> Saint-Cyprien: 67725 ways
+window 06 Saint-Cyprien -> Canet-en-Roussillon: 72348 ways
+window 07 Canet-en-Roussillon -> Le Barcarès: 70993 ways
+window 08 Le Barcarès -> Leucate: 63333 ways
+window 09 Leucate -> Port-la-Nouvelle: 50005 ways
+window 10 Port-la-Nouvelle -> Gruissan: 42120 ways
+window 11 Gruissan -> Narbonne-Plage: 49604 ways
+window 12 Narbonne-Plage -> Valras-Plage: 59798 ways
+window 13 Valras-Plage -> Agde: 65276 ways
+window 14 Agde -> Marseillan-Plage: 45520 ways
+window 15 Marseillan-Plage -> Sète: 62289 ways
+window 16 Sète -> Frontignan: 76945 ways
+window 17 Frontignan -> Palavas-les-Flots: 101615 ways
+window 18 Palavas-les-Flots -> La Grande-Motte: 103612 ways
+window 19 La Grande-Motte -> Le Grau-du-Roi: 61745 ways
+window 20 Le Grau-du-Roi -> Aigues-Mortes: 46338 ways
+window 21 Aigues-Mortes -> Port-Saint-Louis-du-Rhône: 130297 ways
+window 22 Port-Saint-Louis-du-Rhône -> Fos-sur-Mer: 40163 ways
+window 23 Fos-sur-Mer -> Martigues: 58787 ways
+window 24 Martigues -> Carry-le-Rouet: 73488 ways
+window 25 Carry-le-Rouet -> L'Estaque: 148250 ways
+window 26 L'Estaque -> Marseille: 93642 ways
+window 27 Marseille -> Cassis: 148911 ways
+window 28 Cassis -> La Ciotat: 97909 ways
+window 29 La Ciotat -> Bandol: 84664 ways
+window 30 Bandol -> Sanary-sur-Mer: 54931 ways
+window 31 Sanary-sur-Mer -> Toulon: 68890 ways
+window 32 Toulon -> Hyères: 71605 ways
+window 33 Hyères -> Le Lavandou via Giens: 58099 ways
+window 34 Le Lavandou -> Cavalaire-sur-Mer: 33037 ways
+window 35 Cavalaire-sur-Mer -> Saint-Tropez: 42761 ways
+window 36 Saint-Tropez -> Sainte-Maxime: 38277 ways
+window 37 Sainte-Maxime -> Saint-Raphaël: 62114 ways
+window 38 Saint-Raphaël -> Théoule-sur-Mer: 94102 ways
+window 39 Théoule-sur-Mer -> Cannes: 85501 ways
+window 40 Cannes -> Antibes: 94082 ways
+window 41 Antibes -> Nice: 104689 ways
+window 42 Nice -> Villefranche-sur-Mer: 71694 ways
+window 43 Villefranche-sur-Mer -> Monaco: 67993 ways
+window 44 Monaco -> Menton: 42362 ways
+window 45 Menton -> Ventimiglia: 25804 ways
+exit 0
