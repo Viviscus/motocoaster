@@ -1,0 +1,46 @@
+== window 15: Mandal to Spangereid
+  [   0.0 s] loaded 15722 ways
+  9 km² of estuaries and tidal water count as sea
+  [  16.9 s] shoreline
+  ferry Usnes: not for motor vehicles
+  ferry Hirtshals - Stavanger: motor vehicles, 0 boarding points
+  ferry 1265144048: not for motor vehicles
+  [  19.0 s] graph 94461 nodes, 186620 edges
+  [  20.1 s] 19 possible stops
+  [  20.7 s] route standard
+standard                 28.4 km   0.5 h  coverage 500m 7%  1km 14%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  39.1 s] route coastal_paved_land
+coastal_paved_land       34.5 km   0.6 h  coverage 500m 10%  1km 23%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  55.7 s] route coastal_paved_ferry
+coastal_paved_ferry      34.5 km   0.6 h  coverage 500m 10%  1km 23%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  96.7 s] route coastal_gravel_land
+coastal_gravel_land      35.5 km   0.7 h  coverage 500m 10%  1km 25%  unpaved 3.5 km  ferries 0  unverified 0.0 km
+  [ 137.4 s] route coastal_gravel_ferry
+coastal_gravel_ferry     35.5 km   0.7 h  coverage 500m 10%  1km 25%  unpaved 3.5 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [ 138.6 s] route exploration
+exploration              35.3 km   0.7 h  coverage 500m 10%  1km 25%  unpaved 3.6 km  ferries 0  unverified 0.1 km
+ok: window 15
+	Command being timed: "python engine/build_region.py window regions/norway-south/config.json work/norway-south 15"
+	User time (seconds): 139.61
+	System time (seconds): 0.63
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:19.66
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1298412
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 455432
+	Voluntary context switches: 165
+	Involuntary context switches: 1022
+	Swaps: 0
+	File system inputs: 3328
+	File system outputs: 3648
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
