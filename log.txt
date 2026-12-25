@@ -1,0 +1,48 @@
+== window 64: Ardara to Dungloe
+  [   0.0 s] loaded 12157 ways
+  94 km² of estuaries and tidal water count as sea
+  [   5.1 s] shoreline
+  ferry Ferry Tory-Magheraroarty Pier: not for motor vehicles
+  ferry Ferry Tory-Bunbeg: not for motor vehicles
+  ferry Ferry Arranmore: motor vehicles, 24 boarding points
+  ferry Gola Island Ferry: not for motor vehicles
+  ferry Boffin Ferry: not for motor vehicles
+  [   7.2 s] graph 90722 nodes, 182015 edges
+  [   8.4 s] 25 possible stops
+  [   9.0 s] route standard
+standard                 28.3 km   0.5 h  coverage 500m 4%  1km 10%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  14.6 s] route coastal_paved_land
+coastal_paved_land       55.1 km   1.1 h  coverage 500m 29%  1km 49%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  17.5 s] route coastal_paved_ferry
+coastal_paved_ferry      55.1 km   1.1 h  coverage 500m 29%  1km 49%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  20.2 s] route coastal_gravel_land
+coastal_gravel_land      55.1 km   1.1 h  coverage 500m 29%  1km 49%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  23.0 s] route coastal_gravel_ferry
+coastal_gravel_ferry     55.1 km   1.1 h  coverage 500m 29%  1km 49%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  23.5 s] route exploration
+exploration              58.1 km   1.2 h  coverage 500m 33%  1km 54%  unpaved 1.2 km  ferries 0  unverified 1.2 km
+ok: window 64
+	Command being timed: "python engine/build_region.py window regions/ireland/config.json work/ireland 64"
+	User time (seconds): 24.88
+	System time (seconds): 0.33
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:24.51
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 607556
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 157116
+	Voluntary context switches: 97
+	Involuntary context switches: 285
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 3456
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
