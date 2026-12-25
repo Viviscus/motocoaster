@@ -1,0 +1,51 @@
+== window 25: Almería to San José
+  [   0.0 s] loaded 33810 ways
+  2 km² of estuaries and tidal water count as sea
+  [   0.5 s] shoreline
+  ferry Almería - الغزوات: not for motor vehicles
+  ferry Almería - Melilla ألميريا - مليلية: motor vehicles, 12 boarding points
+  ferry Almería - Nador: motor vehicles, 12 boarding points
+  ferry Almería - وهران: not for motor vehicles
+  ferry Tangier - Savona: motor vehicles, 0 boarding points
+  ferry Tanger-Med - Barcelona - Genova (GNV): motor vehicles, 0 boarding points
+  ferry Marseille - Tánger Med: motor vehicles, 0 boarding points
+  ferry Paseo en Catamarán Turístico: not for motor vehicles
+  [   5.6 s] graph 222114 nodes, 428976 edges
+  [   7.9 s] 53 possible stops
+  [   8.8 s] route standard
+standard                 35.8 km   0.6 h  coverage 500m 2%  1km 3%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  12.1 s] route coastal_paved_land
+coastal_paved_land       39.0 km   0.7 h  coverage 500m 30%  1km 35%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  13.7 s] route coastal_paved_ferry
+coastal_paved_ferry      39.0 km   0.7 h  coverage 500m 30%  1km 35%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  14.9 s] route coastal_gravel_land
+coastal_gravel_land      39.0 km   0.7 h  coverage 500m 30%  1km 35%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  16.0 s] route coastal_gravel_ferry
+coastal_gravel_ferry     39.0 km   0.7 h  coverage 500m 30%  1km 35%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  17.1 s] route exploration
+exploration              39.7 km   2.0 h  coverage 500m 49%  1km 51%  unpaved 15.6 km  ferries 0  unverified 13.8 km
+ok: window 25
+	Command being timed: "python engine/build_region.py window regions/spain-south/config.json work/spain-south 25"
+	User time (seconds): 18.78
+	System time (seconds): 0.57
+	Percent of CPU this job got: 103%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:18.74
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1083840
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 318410
+	Voluntary context switches: 99
+	Involuntary context switches: 376
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 3000
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
