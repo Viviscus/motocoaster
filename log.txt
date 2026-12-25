@@ -1,0 +1,65 @@
+== window 97: Malahide to Dublin
+  [   0.0 s] loaded 196754 ways
+  43 km² of estuaries and tidal water count as sea
+  [   2.1 s] shoreline
+  ferry Dublin - Holyhead (Irish Ferries): motor vehicles, 12 boarding points
+  ferry Isle of Man - Dublin: motor vehicles, 12 boarding points
+  ferry Island Ferry (Seasonal): not for motor vehicles
+  ferry Dublin - Holyhead: motor vehicles, 12 boarding points
+  ferry Dublin - Holyhead (Irish Ferries) (fast): motor vehicles, 12 boarding points
+  ferry Dublin - Heysham: not for motor vehicles
+  ferry Dublin - Liverpool: not for motor vehicles
+  ferry Dublin Bay Ferry (March - Oct): not for motor vehicles
+  ferry Dublin (IRL) - Cherbourg-en-Cotentin (F): motor vehicles, 12 boarding points
+  ferry Dalkey Island Ferry: not for motor vehicles
+  [  14.5 s] graph 403557 nodes, 772705 edges
+  [  22.7 s] 52 possible stops
+  [  25.5 s] route standard
+standard                 15.0 km   0.3 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_land: took in a stretch by the sea near (53.3300543, -6.2089985) (+5.3 km, 4.9 km more by the sea)
+  coastal_paved_land: took in a stretch by the sea near (53.3906604, -6.1009347) (+3.5 km, 2.7 km more by the sea)
+  coastal_paved_land: smoothed 1 short detours off the road
+  [  58.0 s] route coastal_paved_land
+coastal_paved_land       28.9 km   0.6 h  coverage 500m 29%  1km 49%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: took in a stretch by the sea near (53.3300543, -6.2089985) (+5.3 km, 4.9 km more by the sea)
+  coastal_paved_ferry: took in a stretch by the sea near (53.3906604, -6.1009347) (+3.5 km, 2.7 km more by the sea)
+  coastal_paved_ferry: smoothed 1 short detours off the road
+  [  84.5 s] route coastal_paved_ferry
+coastal_paved_ferry      28.9 km   0.6 h  coverage 500m 29%  1km 49%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: took in a stretch by the sea near (53.3300543, -6.2089985) (+5.3 km, 4.9 km more by the sea)
+  coastal_gravel_land: took in a stretch by the sea near (53.3906604, -6.1009347) (+3.5 km, 2.7 km more by the sea)
+  coastal_gravel_land: smoothed 1 short detours off the road
+  [ 110.9 s] route coastal_gravel_land
+coastal_gravel_land      28.9 km   0.6 h  coverage 500m 29%  1km 49%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: took in a stretch by the sea near (53.3300543, -6.2089985) (+5.3 km, 4.9 km more by the sea)
+  coastal_gravel_ferry: took in a stretch by the sea near (53.3906604, -6.1009347) (+3.5 km, 2.7 km more by the sea)
+  coastal_gravel_ferry: smoothed 1 short detours off the road
+  [ 136.8 s] route coastal_gravel_ferry
+coastal_gravel_ferry     28.9 km   0.6 h  coverage 500m 29%  1km 49%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [ 139.3 s] route exploration
+exploration              22.9 km   0.5 h  coverage 500m 25%  1km 42%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 97
+	Command being timed: "python engine/build_region.py window regions/ireland/config.json work/ireland 97"
+	User time (seconds): 140.89
+	System time (seconds): 2.61
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:23.08
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2383860
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 1310872
+	Voluntary context switches: 1084
+	Involuntary context switches: 1046
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 3216
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
