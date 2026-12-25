@@ -200,14 +200,17 @@ def build_shoreline(coast_ways, bbox_poly, proj, bridge_ways=(), island_point=No
             lines.append(LineString(pts))
     # node the full coastline with the bbox boundary so both share exact intersection points
     faces = polygonize(unary_union(lines + [bbox_poly.boundary]))
-    polys = [f for f in faces if bbox_poly.buffer(1).contains(f)]
-    tree = shapely.STRtree(polys)
+    frame = bbox_poly.buffer(1)
+    shapely.prepare(frame)
+    polys = [f for f in faces if frame.contains(f)]
     sea_votes = np.zeros(len(polys))
     land_votes = np.zeros(len(polys))
-    # vote with the original OSM way directions (unary_union may reverse lines)
+    # vote with the original OSM way directions (unary_union may reverse lines): a point 5 m to the right of
+    # each sampled segment is on the sea side, 5 m to the left on the land side (one bulk query for all points)
+    sea_pts, land_pts = [], []
     for line in lines:
         coords = np.asarray(line.coords)
-        step = max(1, len(coords) // 200)
+        step = max(1, len(coords) // 40)
         for i in range(0, len(coords) - 1, step):
             (x1, y1), (x2, y2) = coords[i], coords[i + 1]
             dx, dy = x2 - x1, y2 - y1
@@ -216,9 +219,18 @@ def build_shoreline(coast_ways, bbox_poly, proj, bridge_ways=(), island_point=No
                 continue
             mx, my = (x1 + x2) / 2, (y1 + y2) / 2
             rx, ry = dy / n * 5, -dx / n * 5  # right-hand normal: sea side in OSM
-            for (px, py), votes in (((mx + rx, my + ry), sea_votes), ((mx - rx, my - ry), land_votes)):
-                for idx in tree.query(Point(px, py), predicate="within"):
-                    votes[idx] += 1
+            sea_pts.append((mx + rx, my + ry))
+            land_pts.append((mx - rx, my - ry))
+    for pts, votes in ((sea_pts, sea_votes), (land_pts, land_votes)):
+        if not pts:
+            continue
+        xy = np.array(pts)
+        pt_tree = shapely.STRtree(shapely.points(xy))
+        for k, poly in enumerate(polys):
+            cand = pt_tree.query(poly)  # points inside the face's bounding box
+            if len(cand):
+                shapely.prepare(poly)  # big faces (a fjord coast) are tested fast once prepared
+                votes[k] += int(shapely.contains_xy(poly, xy[cand, 0], xy[cand, 1]).sum())
     sea_parts = [p for p, s, l in zip(polys, sea_votes, land_votes) if s > l]
     sea = unary_union(sea_parts) if sea_parts else Polygon()
     if sea.is_empty or sea.area > 0.98 * bbox_poly.area:
@@ -241,26 +253,35 @@ def build_shoreline(coast_ways, bbox_poly, proj, bridge_ways=(), island_point=No
                 continue
         water = unary_union(polys).intersection(bbox_poly) if polys else Polygon()
         comps = list(water.geoms) if hasattr(water, "geoms") else [water]
-        near = sea.buffer(30)
+        near = sea.buffer(30, quad_segs=2)
         tidal = [c for c in comps if not c.is_empty and c.intersects(near)]
         if tidal:
             added = sum(c.area for c in tidal)
             sea = unary_union([sea] + tidal)
             print(f"  {added / 1e6:.0f} km² of estuaries and tidal water count as sea", flush=True)
     w = SETTINGS["estuary_width_m"] / 2
-    opened = sea.buffer(-w).buffer(w)
+    # (low quad_segs: rounded corners do not matter here, and Norway's fjord coasts make this the slowest step)
+    opened = sea.simplify(2).buffer(-w, quad_segs=2).buffer(w, quad_segs=2)
     if bridge_ways:
         cuts = [LineString([proj.xy(g["lon"], g["lat"]) for g in b["geometry"]]) for b in bridge_ways
                 if len(b.get("geometry", [])) >= 2]
         cuts = [c for c in cuts if c.intersection(opened).length > 50]
         if cuts:
             before = opened.geoms if hasattr(opened, "geoms") else [opened]
-            cut = opened.difference(unary_union(cuts).buffer(3))
+            cut = opened.difference(unary_union(cuts).buffer(3, quad_segs=2))  # the water, cut at every bridge
             pieces = list(cut.geoms) if hasattr(cut, "geoms") else [cut]
             # of each body of water, keep the part on the sea side of every bridge (the largest)
             kept = []
+            knife = unary_union(cuts).buffer(3, quad_segs=2)
+            shapely.prepare(knife)
+            piece_tree = shapely.STRtree(pieces)
             for part in before:
-                inside = [q for q in pieces if q.representative_point().within(part.buffer(1))]
+                if not knife.intersects(part):
+                    kept.append(part)  # no bridge crosses this body of water: it stays as it is
+                    continue
+                grown = part.buffer(1, quad_segs=1)
+                shapely.prepare(grown)
+                inside = [pieces[i] for i in piece_tree.query(grown) if grown.contains(pieces[i].representative_point())]
                 if inside:
                     kept.append(max(inside, key=lambda q: q.area).buffer(3).intersection(part))
             dropped = opened.area - sum(k.area for k in kept)

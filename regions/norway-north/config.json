@@ -1,7 +1,7 @@
 {
  "country": "NO",
  "country_name": "Norway",
- "default_margin_deg": 0.25,
+ "default_margin_deg": 0.4,
  "day_ride_hours": 5,
  "pbf_url": "https://download.geofabrik.de/europe/norway-latest.osm.pbf",
  "id": "norway-north",
@@ -9,7 +9,7 @@
  "cache_from": "norway-south",
  "projected_crs": "EPSG:25833",
  "extreme_points": false,
- "notes": "Norway's coast, sixth stretch: from Bodø over the Tysfjord to Narvik, past Senja and round the Lyngen Alps to Alta. No road goes round the Tysfjord in Norway, so every version takes the Bognes–Skarberget ferry there (ferry_required). Lofoten, Vesterålen, Senja and Tromsø are on islands; with ferries the route goes through Tromsø and over the Lyngenfjord, without it rides round on the E6 through Skibotn. Where a fjord has no bridge near the sea, the version without ferries rides round it, often far inland; the window reaches the roads round the fjord through window_include.",
+ "notes": "Norway's coast, sixth stretch: from Bodø over the Tysfjord to Narvik, past Senja and round the Lyngen Alps to Alta. No road goes round the Tysfjord in Norway, so every version takes the Bognes–Skarberget ferry there (ferry_required). Lofoten, Vesterålen, Senja and Tromsø are on islands; with ferries the route goes through Tromsø and over the Lyngenfjord, without it rides round on the E6 through Skibotn. Where a fjord has no bridge near the sea, the version without ferries rides round it, often far inland; the window reaches the roads round the fjord through window_include. Windows are wider here (0.4°) than elsewhere: roads are few, and the way between two coastal towns often swings far inland.",
  "anchors": [
   {
    "name": "Bodø",

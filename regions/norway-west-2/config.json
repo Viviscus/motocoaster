@@ -1,7 +1,7 @@
 {
  "country": "NO",
  "country_name": "Norway",
- "default_margin_deg": 0.25,
+ "default_margin_deg": 0.4,
  "day_ride_hours": 5,
  "pbf_url": "https://download.geofabrik.de/europe/norway-latest.osm.pbf",
  "id": "norway-west-2",
@@ -9,7 +9,7 @@
  "cache_from": "norway-south",
  "projected_crs": "EPSG:25832",
  "extreme_points": false,
- "notes": "Norway's coast, third stretch: from Bergen over the Sognefjord and the Nordfjord to Ålesund. With ferries this is the E39 (Oppedal–Lavik, Anda–Lote, Festøya–Solavågen). Without, the route rides round the Sognefjord through Voss, the Lærdal tunnel and Sogndal, round the Nordfjord through Stryn, and round the Storfjord through Hellesylt and Stranda. Where a fjord has no bridge near the sea, the version without ferries rides round it, often far inland; the window reaches the roads round the fjord through window_include.",
+ "notes": "Norway's coast, third stretch: from Bergen over the Sognefjord and the Nordfjord to Ålesund. With ferries this is the E39 (Oppedal–Lavik, Anda–Lote, Festøya–Solavågen). Without, the route rides round the Sognefjord through Voss, the Lærdal tunnel and Sogndal, round the Nordfjord through Stryn, and round the Storfjord through Hellesylt and Stranda. Where a fjord has no bridge near the sea, the version without ferries rides round it, often far inland; the window reaches the roads round the fjord through window_include. Windows are wider here (0.4°) than elsewhere: roads are few, and the way between two coastal towns often swings far inland.",
  "anchors": [
   {
    "name": "Bergen",

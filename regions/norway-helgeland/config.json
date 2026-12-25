@@ -1,7 +1,7 @@
 {
  "country": "NO",
  "country_name": "Norway",
- "default_margin_deg": 0.25,
+ "default_margin_deg": 0.4,
  "day_ride_hours": 5,
  "pbf_url": "https://download.geofabrik.de/europe/norway-latest.osm.pbf",
  "id": "norway-helgeland",
@@ -9,7 +9,7 @@
  "cache_from": "norway-south",
  "projected_crs": "EPSG:25833",
  "extreme_points": false,
- "notes": "Norway's coast, fifth stretch: the Kystriksveien (Rv17) from Namsos through Brønnøysund, Sandnessjøen and over the Arctic Circle to Bodø. With ferries it follows the Rv17 and its six crossings. Without, the coast has no continuous road: the route goes inland to the E6 through Mosjøen, Mo i Rana and over Saltfjellet, and comes back out to the coast where roads lead there. Where a fjord has no bridge near the sea, the version without ferries rides round it, often far inland; the window reaches the roads round the fjord through window_include.",
+ "notes": "Norway's coast, fifth stretch: the Kystriksveien (Rv17) from Namsos through Brønnøysund, Sandnessjøen and over the Arctic Circle to Bodø. With ferries it follows the Rv17 and its six crossings. Without, the coast has no continuous road: the route goes inland to the E6 through Mosjøen, Mo i Rana and over Saltfjellet, and comes back out to the coast where roads lead there. Where a fjord has no bridge near the sea, the version without ferries rides round it, often far inland; the window reaches the roads round the fjord through window_include. Windows are wider here (0.4°) than elsewhere: roads are few, and the way between two coastal towns often swings far inland.",
  "anchors": [
   {
    "name": "Namsos",
