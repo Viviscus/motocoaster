@@ -1,0 +1,43 @@
+== window 20: Torre San Giovanni to Santa Maria di Leuca
+  [   0.0 s] loaded 50540 ways
+  0 km² of estuaries and tidal water count as sea
+  [   0.7 s] shoreline
+  [   6.9 s] graph 269398 nodes, 542775 edges
+  [  11.0 s] 84 possible stops
+  [  12.1 s] route standard
+standard                 32.5 km   0.5 h  coverage 500m 5%  1km 10%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  16.6 s] route coastal_paved_land
+coastal_paved_land       27.8 km   0.6 h  coverage 500m 60%  1km 85%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  17.8 s] route coastal_paved_ferry
+coastal_paved_ferry      27.8 km   0.6 h  coverage 500m 60%  1km 85%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  18.8 s] route coastal_gravel_land
+coastal_gravel_land      28.9 km   0.7 h  coverage 500m 63%  1km 98%  unpaved 1.6 km  ferries 0  unverified 0.0 km
+  [  19.9 s] route coastal_gravel_ferry
+coastal_gravel_ferry     28.9 km   0.7 h  coverage 500m 63%  1km 98%  unpaved 1.6 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  20.7 s] route exploration
+exploration              31.6 km   1.5 h  coverage 500m 90%  1km 100%  unpaved 10.8 km  ferries 0  unverified 9.1 km
+ok: window 20
+	Command being timed: "python engine/build_region.py window regions/italy-east/config.json work/italy-east 20"
+	User time (seconds): 22.61
+	System time (seconds): 0.56
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:22.64
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1194884
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 335791
+	Voluntary context switches: 154
+	Involuntary context switches: 351
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2480
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
