@@ -1,0 +1,55 @@
+== window 56: Comacchio to Goro
+  [   0.0 s] loaded 46158 ways
+  238 km² of estuaries and tidal water count as sea
+  [   5.9 s] shoreline
+  ferry Traghetto Porto Garibaldi-Lido degli Estensi: not for motor vehicles
+  ferry Traghetto Sant'Alberto: motor vehicles, 24 boarding points
+  ferry Marina di Ravenna-Porto Corsini: motor vehicles, 24 boarding points
+  ferry 892692912: not for motor vehicles
+  ferry 1097527118: not for motor vehicles
+  ferry 1097527123: not for motor vehicles
+  ferry 1097527125: not for motor vehicles
+  ferry Traghetto Bacucco - Isola dell'Amore: not for motor vehicles
+  [  10.4 s] graph 196784 nodes, 380241 edges
+  [  13.3 s] 147 possible stops
+  [  14.2 s] route standard
+standard                 36.7 km   0.6 h  coverage 500m 0%  1km 3%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_land: rode the main road instead of town streets in 1 places
+  [  18.6 s] route coastal_paved_land
+coastal_paved_land       39.9 km   0.8 h  coverage 500m 23%  1km 67%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: rode the main road instead of town streets in 1 places
+  [  19.6 s] route coastal_paved_ferry
+coastal_paved_ferry      39.9 km   0.8 h  coverage 500m 23%  1km 67%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: rode the main road instead of town streets in 1 places
+  [  20.6 s] route coastal_gravel_land
+coastal_gravel_land      39.9 km   0.8 h  coverage 500m 23%  1km 67%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: rode the main road instead of town streets in 1 places
+  [  22.0 s] route coastal_gravel_ferry
+coastal_gravel_ferry     39.9 km   0.8 h  coverage 500m 23%  1km 67%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  22.9 s] route exploration
+exploration              44.7 km   2.0 h  coverage 500m 43%  1km 70%  unpaved 10.3 km  ferries 0  unverified 10.8 km
+ok: window 56
+	Command being timed: "python engine/build_region.py window regions/italy-east/config.json work/italy-east 56"
+	User time (seconds): 24.59
+	System time (seconds): 0.53
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:24.51
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1470288
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 392195
+	Voluntary context switches: 95
+	Involuntary context switches: 299
+	Swaps: 0
+	File system inputs: 3328
+	File system outputs: 3368
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
