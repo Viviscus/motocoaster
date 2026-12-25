@@ -1,0 +1,47 @@
+== window 29: Fredericia to Kolding
+  [   0.0 s] loaded 82337 ways
+  145 km² of estuaries and tidal water count as sea
+  229 km² of water behind road bridges does not count as sea
+  [   0.8 s] shoreline
+  ferry Assens - Baagø: motor vehicles, 8 boarding points
+  ferry Øksnerodde - Fænø: not for motor vehicles
+  ferry Ferup Færgen: not for motor vehicles
+  [   6.0 s] graph 182772 nodes, 355436 edges
+  [   9.4 s] 72 possible stops
+  [  10.8 s] route standard
+standard                 26.3 km   0.3 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  19.9 s] route coastal_paved_land
+coastal_paved_land       29.6 km   0.6 h  coverage 500m 24%  1km 61%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  25.4 s] route coastal_paved_ferry
+coastal_paved_ferry      29.6 km   0.6 h  coverage 500m 24%  1km 61%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  32.8 s] route coastal_gravel_land
+coastal_gravel_land      29.5 km   0.6 h  coverage 500m 30%  1km 61%  unpaved 1.3 km  ferries 0  unverified 0.0 km
+  [  40.7 s] route coastal_gravel_ferry
+coastal_gravel_ferry     29.5 km   0.6 h  coverage 500m 30%  1km 61%  unpaved 1.3 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  41.7 s] route exploration
+exploration              29.5 km   0.6 h  coverage 500m 30%  1km 61%  unpaved 1.3 km  ferries 0  unverified 0.0 km
+ok: window 29
+	Command being timed: "python engine/build_region.py window regions/denmark-jutland/config.json work/denmark-jutland 29"
+	User time (seconds): 43.61
+	System time (seconds): 0.77
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:43.55
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1100032
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 367406
+	Voluntary context switches: 186
+	Involuntary context switches: 528
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2800
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
