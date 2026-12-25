@@ -1,0 +1,25 @@
+{
+ "id": "denmark-jutland",
+ "name": "Denmark, Jutland: Rodenäs to Flensburg",
+ "start": {
+  "name": "Rodenäs",
+  "lat": 54.89,
+  "lon": 8.65,
+  "area": "Wadden Sea",
+  "margin_deg": 0.2
+ },
+ "end": {
+  "name": "Flensburg",
+  "lat": 54.79,
+  "lon": 9.435,
+  "area": "Flensburg Fjord",
+  "margin_deg": 0.2
+ },
+ "projected_crs": "EPSG:25832",
+ "bbox": {
+  "south": 54.39,
+  "north": 58.12,
+  "west": 7.52,
+  "east": 11.48
+ }
+}

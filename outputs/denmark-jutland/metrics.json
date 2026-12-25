@@ -1,0 +1,362 @@
+{
+ "standard": {
+  "variant": "standard",
+  "length_km": 1239.9,
+  "riding_time_h": 19.14,
+  "average_speed_kmh": 64.8,
+  "shoreline_coverage": {
+   "within_500m": 0.111,
+   "within_1km": 0.199,
+   "shore_points": 13896
+  },
+  "km_unpaved": 3.9,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 1239.6
+  },
+  "stops": 200
+ },
+ "coastal_paved_land": {
+  "variant": "coastal_paved_land",
+  "length_km": 1587.3,
+  "riding_time_h": 31.09,
+  "average_speed_kmh": 51.1,
+  "shoreline_coverage": {
+   "within_500m": 0.298,
+   "within_1km": 0.518,
+   "shore_points": 13896
+  },
+  "km_unpaved": 13.1,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 1582.5,
+   "confirmed": 4.7
+  },
+  "stops": 244
+ },
+ "coastal_paved_ferry": {
+  "variant": "coastal_paved_ferry",
+  "length_km": 1473.8,
+  "riding_time_h": 36.84,
+  "average_speed_kmh": 40.0,
+  "shoreline_coverage": {
+   "within_500m": 0.238,
+   "within_1km": 0.428,
+   "shore_points": 13896
+  },
+  "km_unpaved": 13.1,
+  "ferry_crossings": 4,
+  "km_by_access_status": {
+   "public": 1469.1,
+   "confirmed": 4.7
+  },
+  "stops": 203
+ },
+ "coastal_gravel_land": {
+  "variant": "coastal_gravel_land",
+  "length_km": 1619.6,
+  "riding_time_h": 37.26,
+  "average_speed_kmh": 43.5,
+  "shoreline_coverage": {
+   "within_500m": 0.354,
+   "within_1km": 0.592,
+   "shore_points": 13896
+  },
+  "km_unpaved": 162.6,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 1605.3,
+   "confirmed": 14.2
+  },
+  "stops": 240,
+  "inland_stretches": [
+   {
+    "km": 58.2,
+    "max_distance_m": 22989,
+    "roads": [
+     "Hadsund to Grenaa",
+     "180",
+     "46",
+     "531",
+     "547"
+    ]
+   },
+   {
+    "km": 35.1,
+    "max_distance_m": 4952,
+    "roads": [
+     "Blåvand to Nymindegab",
+     "181",
+     "431",
+     "465",
+     "Bakkedraget"
+    ]
+   },
+   {
+    "km": 28.4,
+    "max_distance_m": 26076,
+    "roads": [
+     "Kolding to Haderslev",
+     "170",
+     "Aller Møllevej",
+     "Allervej",
+     "Christian X's Vej"
+    ]
+   },
+   {
+    "km": 25.4,
+    "max_distance_m": 20303,
+    "roads": [
+     "Fjerritslev to Blokhus",
+     "11",
+     "559",
+     "Gammel Landevej",
+     "Gjølvej"
+    ]
+   },
+   {
+    "km": 23.4,
+    "max_distance_m": 19377,
+    "roads": [
+     "Agger to Klitmøller",
+     "11;26",
+     "181",
+     "539",
+     "De Thygesonvej"
+    ]
+   },
+   {
+    "km": 22.6,
+    "max_distance_m": 21415,
+    "roads": [
+     "Højer to Ribe",
+     "419",
+     "Ballum Hede",
+     "Byvej",
+     "Duborgvej"
+    ]
+   },
+   {
+    "km": 21.9,
+    "max_distance_m": 18881,
+    "roads": [
+     "Hanstholm to Fjerritslev",
+     "26",
+     "26;29",
+     "29",
+     "Bjerrevej"
+    ]
+   },
+   {
+    "km": 21.4,
+    "max_distance_m": 3338,
+    "roads": [
+     "Hirtshals to Skagen",
+     "597",
+     "Bettevej",
+     "Kjulvej",
+     "Præstebakken"
+    ]
+   },
+   {
+    "km": 20.4,
+    "max_distance_m": 3138,
+    "roads": [
+     "Grenaa to Ebeltoft",
+     "15",
+     "Bakken",
+     "Fuglsangvej",
+     "Glatvedvej"
+    ]
+   },
+   {
+    "km": 19.5,
+    "max_distance_m": 2840,
+    "roads": [
+     "Højer to Ribe",
+     "Enderupvej",
+     "Gadefennevej",
+     "Gammel Hviding Vej",
+     "Horsbølvej"
+    ]
+   },
+   {
+    "km": 17.0,
+    "max_distance_m": 13957,
+    "roads": [
+     "Agger to Klitmøller",
+     "11",
+     "181;527",
+     "527",
+     "Abildgårdvej"
+    ]
+   },
+   {
+    "km": 16.0,
+    "max_distance_m": 3743,
+    "roads": [
+     "Løkken to Hirtshals",
+     "55",
+     "Fælleden",
+     "Hovedvejen",
+     "Kærsgårdvej"
+    ]
+   },
+   {
+    "km": 13.8,
+    "max_distance_m": 4729,
+    "roads": [
+     "Hals to Hadsund",
+     "595",
+     "Tranholmvej"
+    ]
+   },
+   {
+    "km": 11.2,
+    "max_distance_m": 3300,
+    "roads": [
+     "Rodenäs to Højer",
+     "K 98",
+     "Kovej",
+     "Ophusum",
+     "Siltoftvej"
+    ]
+   },
+   {
+    "km": 11.2,
+    "max_distance_m": 4666,
+    "roads": [
+     "Hadsund to Grenaa",
+     "507",
+     "Ajstrupvej",
+     "Fl. Junckers Vej",
+     "Havkærvej"
+    ]
+   },
+   {
+    "km": 10.6,
+    "max_distance_m": 9575,
+    "roads": [
+     "Hanstholm to Fjerritslev",
+     "11;29",
+     "Algade",
+     "Brøndumvej",
+     "Fuglskærvej"
+    ]
+   },
+   {
+    "km": 10.4,
+    "max_distance_m": 9743,
+    "roads": [
+     "Aabenraa to Gråsten",
+     "41",
+     "481",
+     "Avnbølvej",
+     "Blans Nørremark"
+    ]
+   },
+   {
+    "km": 10.2,
+    "max_distance_m": 8860,
+    "roads": [
+     "Fjerritslev to Blokhus",
+     "Algade",
+     "Blegebrøndevej",
+     "Husbyvej",
+     "Lejrmarksvej"
+    ]
+   },
+   {
+    "km": 10.0,
+    "max_distance_m": 4529,
+    "roads": [
+     "Ribe to Esbjerg",
+     "Bjergvej",
+     "Breumvej",
+     "Darumvej",
+     "Gammel Darumvej"
+    ]
+   },
+   {
+    "km": 10.0,
+    "max_distance_m": 3049,
+    "roads": [
+     "Esbjerg to Blåvand",
+     "431",
+     "Bordrupvej",
+     "Broengvej",
+     "Fredtoftvej"
+    ]
+   }
+  ]
+ },
+ "coastal_gravel_ferry": {
+  "variant": "coastal_gravel_ferry",
+  "length_km": 1496.1,
+  "riding_time_h": 42.36,
+  "average_speed_kmh": 35.3,
+  "shoreline_coverage": {
+   "within_500m": 0.286,
+   "within_1km": 0.487,
+   "shore_points": 13896
+  },
+  "km_unpaved": 148.3,
+  "ferry_crossings": 4,
+  "km_by_access_status": {
+   "public": 1481.8,
+   "confirmed": 14.2
+  },
+  "stops": 198
+ },
+ "exploration": {
+  "variant": "exploration",
+  "length_km": 1643.3,
+  "riding_time_h": 57.22,
+  "average_speed_kmh": 28.7,
+  "shoreline_coverage": {
+   "within_500m": 0.425,
+   "within_1km": 0.67,
+   "shore_points": 13896
+  },
+  "km_unpaved": 363.3,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "unverified": 201.8,
+   "public": 1427.0,
+   "confirmed": 14.6
+  }
+ },
+ "settings": {
+  "shore_sample_spacing_m": 100
+ },
+ "windows": {
+  "total": 35,
+  "computed": 35,
+  "failed": []
+ },
+ "benchmark": {
+  "id": "denmark-jutland",
+  "name": "Denmark, Jutland: Rodenäs to Flensburg",
+  "start": {
+   "name": "Rodenäs",
+   "lat": 54.89,
+   "lon": 8.65,
+   "area": "Wadden Sea",
+   "margin_deg": 0.2
+  },
+  "end": {
+   "name": "Flensburg",
+   "lat": 54.79,
+   "lon": 9.435,
+   "area": "Flensburg Fjord",
+   "margin_deg": 0.2
+  },
+  "projected_crs": "EPSG:25832",
+  "bbox": {
+   "south": 54.39,
+   "north": 58.12,
+   "west": 7.52,
+   "east": 11.48
+  }
+ }
+}

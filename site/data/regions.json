@@ -9,6 +9,15 @@
   "island": false
  },
  {
+  "id": "denmark-jutland",
+  "name": "Denmark, Jutland",
+  "file": "denmark-jutland.json",
+  "km": 1565,
+  "stops": 240,
+  "updated": "2026-12-25",
+  "island": false
+ },
+ {
   "id": "east-scotland-england",
   "name": "East coast of Scotland and England",
   "file": "east-scotland-england.json",
