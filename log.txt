@@ -1,0 +1,46 @@
+== window 13: Peterhead to Newburgh
+  [   0.0 s] loaded 39459 ways
+  5 km² of estuaries and tidal water count as sea
+  [   1.4 s] shoreline
+  ferry Aberdeen-Lerwick: motor vehicles, 12 boarding points
+  ferry Aberdeen - Kirkwall: motor vehicles, 12 boarding points
+  ferry Aberdeen-Lerwick: motor vehicles, 12 boarding points
+  [   6.2 s] graph 133217 nodes, 261533 edges
+  [   8.8 s] 50 possible stops
+  [   9.8 s] route standard
+standard                 29.1 km   0.4 h  coverage 500m 13%  1km 29%  unpaved 0.1 km  ferries 0  unverified 0.0 km
+  [  14.8 s] route coastal_paved_land
+coastal_paved_land       31.6 km   0.5 h  coverage 500m 22%  1km 81%  unpaved 0.1 km  ferries 0  unverified 0.0 km
+  [  15.8 s] route coastal_paved_ferry
+coastal_paved_ferry      31.6 km   0.5 h  coverage 500m 22%  1km 81%  unpaved 0.1 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  16.8 s] route coastal_gravel_land
+coastal_gravel_land      31.6 km   0.5 h  coverage 500m 22%  1km 81%  unpaved 0.1 km  ferries 0  unverified 0.0 km
+  [  17.7 s] route coastal_gravel_ferry
+coastal_gravel_ferry     31.6 km   0.5 h  coverage 500m 22%  1km 81%  unpaved 0.1 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  18.5 s] route exploration
+exploration              32.3 km   0.9 h  coverage 500m 30%  1km 84%  unpaved 3.8 km  ferries 0  unverified 3.7 km
+ok: window 13
+	Command being timed: "python engine/build_region.py window regions/east-scotland-england/config.json work/east-scotland-england 13"
+	User time (seconds): 20.50
+	System time (seconds): 0.44
+	Percent of CPU this job got: 104%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:20.02
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 667640
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 187200
+	Voluntary context switches: 160
+	Involuntary context switches: 317
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2224
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
