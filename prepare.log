@@ -1,0 +1,45 @@
+cut the region out of corse-latest.osm.pbf
+extreme points: 1587 coastline ways, 87513 road points within 1 km of the sea
+  Barcaggio: Northernmost and north-easternmost point of Corsica you can ride to (43.007677, 9.400363)
+  Alesan: Easternmost point of Corsica you can ride to (42.274828, 9.558088)
+  Pointe de Sperono: South-easternmost and southernmost point of Corsica you can ride to (41.371472, 9.220557)
+  Tizzano: South-westernmost point of Corsica you can ride to (41.538059, 8.853107)
+  Punta di Rizaghiu: Westernmost point of Corsica you can ride to (42.209482, 8.574664)
+  Punta Ricci: North-westernmost point of Corsica you can ride to (42.555612, 8.724743)
+cut windows 00, 01 (3 s)
+cut windows 02, 03 (6 s)
+cut windows 04, 05 (10 s)
+cut windows 06, 07 (14 s)
+cut windows 08, 09 (17 s)
+cut windows 10, 11 (20 s)
+cut windows 12, 13 (24 s)
+cut windows 14, 15 (28 s)
+cut windows 16, 17 (31 s)
+cut windows 18, 19 (35 s)
+cut windows 20, 21 (38 s)
+cut windows 22, 23 (42 s)
+window 00 Bastia -> Erbalunga: 14338 ways
+window 01 Erbalunga -> Macinaggio: 12047 ways
+window 02 Macinaggio -> Centuri via Barcaggio: 3020 ways
+window 03 Centuri -> Pino: 5755 ways
+window 04 Pino -> Nonza: 12059 ways
+window 05 Nonza -> Saint-Florent: 16450 ways
+window 06 Saint-Florent -> L'Île-Rousse: 24044 ways
+window 07 L'Île-Rousse -> Calvi: 9228 ways
+window 08 Calvi -> Galéria via Punta Ricci: 8520 ways
+window 09 Galéria -> Porto: 8001 ways
+window 10 Porto -> Piana: 4915 ways
+window 11 Piana -> Cargèse via Punta di Rizaghiu: 8132 ways
+window 12 Cargèse -> Sagone: 10871 ways
+window 13 Sagone -> Ajaccio: 15886 ways
+window 14 Ajaccio -> Porticcio: 14369 ways
+window 15 Porticcio -> Porto Pollo: 16264 ways
+window 16 Porto Pollo -> Propriano: 9631 ways
+window 17 Propriano -> Bonifacio via Tizzano: 20323 ways
+window 18 Bonifacio -> Porto-Vecchio via Pointe de Sperono: 15223 ways
+window 19 Porto-Vecchio -> Solenzara: 16246 ways
+window 20 Solenzara -> Ghisonaccia: 8798 ways
+window 21 Ghisonaccia -> Aléria: 7624 ways
+window 22 Aléria -> Moriani-Plage via Alesan: 13229 ways
+window 23 Moriani-Plage -> Bastia: 21113 ways
+exit 0
