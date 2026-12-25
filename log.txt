@@ -1,0 +1,46 @@
+== window 03: Pärnu to Tõstamaa
+  [   0.0 s] loaded 16518 ways
+  0 km² of estuaries and tidal water count as sea
+  [  11.4 s] shoreline
+  ferry Munalaiu-Kihnu: not for motor vehicles
+  ferry Munalaiu-Manija: not for motor vehicles
+  ferry Pärnu – Ruhnu: not for motor vehicles
+  [  12.7 s] graph 63399 nodes, 127278 edges
+  [  13.4 s] 11 possible stops
+  [  13.9 s] route standard
+standard                 41.2 km   0.8 h  coverage 500m 0%  1km 0%  unpaved 0.3 km  ferries 0  unverified 0.0 km
+  [  15.3 s] route coastal_paved_land
+coastal_paved_land       51.9 km   1.1 h  coverage 500m 29%  1km 42%  unpaved 0.5 km  ferries 0  unverified 0.0 km
+  [  15.8 s] route coastal_paved_ferry
+coastal_paved_ferry      51.9 km   1.1 h  coverage 500m 29%  1km 42%  unpaved 0.5 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  16.2 s] route coastal_gravel_land
+coastal_gravel_land      51.9 km   1.1 h  coverage 500m 29%  1km 42%  unpaved 0.5 km  ferries 0  unverified 0.0 km
+  [  16.7 s] route coastal_gravel_ferry
+coastal_gravel_ferry     51.9 km   1.1 h  coverage 500m 29%  1km 42%  unpaved 0.5 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  17.0 s] route exploration
+exploration              51.9 km   1.1 h  coverage 500m 29%  1km 42%  unpaved 0.7 km  ferries 0  unverified 0.1 km
+ok: window 03
+	Command being timed: "python engine/build_region.py window regions/estonia/config.json work/estonia 03"
+	User time (seconds): 18.29
+	System time (seconds): 0.33
+	Percent of CPU this job got: 104%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:17.86
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 708780
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 182574
+	Voluntary context switches: 98
+	Involuntary context switches: 1319
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2528
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
