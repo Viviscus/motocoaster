@@ -1,0 +1,62 @@
+== window 25: Cannigione to Porto Cervo
+  [   0.0 s] loaded 20800 ways
+  60 km² of estuaries and tidal water count as sea
+  [   4.9 s] shoreline
+  ferry Civitavecchia - Olbia: motor vehicles, 12 boarding points
+  ferry Genova - Olbia: motor vehicles, 8 boarding points
+  ferry Palau - La Maddalena: motor vehicles, 24 boarding points
+  ferry Marseille - Porto Vecchio: motor vehicles, 0 boarding points
+  ferry Piombino - Olbia: motor vehicles, 12 boarding points
+  ferry Golfo Aranci - Livorno: not for motor vehicles
+  ferry Civitavecchia - Porto Torres: not for motor vehicles
+  ferry Giri Turistici della Maddalena: not for motor vehicles
+  ferry Porto Vecchio - Toulon: motor vehicles, 0 boarding points
+  ferry Savona - Golfo Aranci: motor vehicles, 1 boarding points
+  ferry Barcelona (E) – Civitavecchia (I): not for motor vehicles
+  ferry Golfo Aranci - Porto Vecchio: motor vehicles, 0 boarding points
+  ferry Livorno - Olbia: motor vehicles, 12 boarding points
+  ferry Golfo Aranci - Porto Vecchio: motor vehicles, 1 boarding points
+  [   7.7 s] graph 129946 nodes, 253682 edges
+  [   8.7 s] 39 possible stops
+  [   8.9 s] waypoint Capo Ferro (0 m from the road)
+  [   9.4 s] route standard
+standard                 23.4 km   0.5 h  coverage 500m 28%  1km 82%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_land: smoothed 2 short detours off the road
+  [  12.7 s] route coastal_paved_land
+coastal_paved_land       22.7 km   0.4 h  coverage 500m 24%  1km 78%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: smoothed 2 short detours off the road
+  [  13.4 s] route coastal_paved_ferry
+coastal_paved_ferry      22.7 km   0.4 h  coverage 500m 24%  1km 78%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: smoothed 2 short detours off the road
+  [  14.0 s] route coastal_gravel_land
+coastal_gravel_land      22.7 km   0.4 h  coverage 500m 24%  1km 78%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: smoothed 2 short detours off the road
+  [  14.7 s] route coastal_gravel_ferry
+coastal_gravel_ferry     22.7 km   0.4 h  coverage 500m 24%  1km 78%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  15.3 s] route exploration
+exploration              24.8 km   0.7 h  coverage 500m 42%  1km 82%  unpaved 1.9 km  ferries 0  unverified 1.9 km
+ok: window 25
+	Command being timed: "python engine/build_region.py window regions/sardinia/config.json work/sardinia 25"
+	User time (seconds): 16.03
+	System time (seconds): 0.34
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:16.31
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 625708
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 206295
+	Voluntary context switches: 113
+	Involuntary context switches: 299
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2480
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
