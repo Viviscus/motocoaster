@@ -1,0 +1,49 @@
+== window 03: Deià to Sóller
+  [   0.0 s] loaded 36261 ways
+  0 km² of estuaries and tidal water count as sea
+  [   0.6 s] shoreline
+  ferry Port de Sóller - Sa Calobra: not for motor vehicles
+  ferry Dénia - Palma: motor vehicles, 12 boarding points
+  ferry Palma - Maó: motor vehicles, 1 boarding points
+  ferry València – Palma: motor vehicles, 12 boarding points
+  ferry Palma - Eivissa: motor vehicles, 12 boarding points
+  ferry Barcelona – Palma: motor vehicles, 12 boarding points
+  [   6.0 s] graph 172814 nodes, 320525 edges
+  [   8.4 s] 52 possible stops
+  [   9.1 s] route standard
+standard                 10.7 km   0.2 h  coverage 500m 35%  1km 47%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  16.0 s] route coastal_paved_land
+coastal_paved_land       10.7 km   0.2 h  coverage 500m 35%  1km 47%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  18.7 s] route coastal_paved_ferry
+coastal_paved_ferry      10.7 km   0.2 h  coverage 500m 35%  1km 47%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  21.8 s] route coastal_gravel_land
+coastal_gravel_land      10.7 km   0.2 h  coverage 500m 35%  1km 47%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  24.6 s] route coastal_gravel_ferry
+coastal_gravel_ferry     10.7 km   0.2 h  coverage 500m 35%  1km 47%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  25.2 s] route exploration
+exploration              10.7 km   0.2 h  coverage 500m 35%  1km 47%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 03
+	Command being timed: "python engine/build_region.py window regions/mallorca/config.json work/mallorca 03"
+	User time (seconds): 27.29
+	System time (seconds): 0.49
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:26.99
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 815464
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 216909
+	Voluntary context switches: 99
+	Involuntary context switches: 416
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2048
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
