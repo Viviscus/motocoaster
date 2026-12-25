@@ -54,6 +54,15 @@
   "island": false
  },
  {
+  "id": "england-nw-scotland-sw",
+  "name": "North-west England and south-west Scotland",
+  "file": "england-nw-scotland-sw.json",
+  "km": 1054,
+  "stops": 276,
+  "updated": "2026-12-25",
+  "island": false
+ },
+ {
   "id": "portugal",
   "name": "Portugal",
   "file": "portugal.json",

@@ -1,0 +1,24 @@
+{
+ "id": "england-nw-scotland-sw",
+ "name": "North-west England and south-west Scotland: Liverpool to Dumbarton",
+ "start": {
+  "name": "Liverpool",
+  "lat": 53.405,
+  "lon": -2.995,
+  "area": "Sefton and Lancashire Coast",
+  "margin_deg": 0.12
+ },
+ "end": {
+  "name": "Dumbarton",
+  "lat": 55.945,
+  "lon": -4.57,
+  "area": "Firth of Clyde"
+ },
+ "projected_crs": "EPSG:27700",
+ "bbox": {
+  "south": 53.005,
+  "north": 56.36,
+  "west": -5.715,
+  "east": -2.23
+ }
+}

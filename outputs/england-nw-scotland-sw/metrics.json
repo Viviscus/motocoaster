@@ -1,0 +1,341 @@
+{
+ "standard": {
+  "variant": "standard",
+  "length_km": 920.7,
+  "riding_time_h": 11.86,
+  "average_speed_kmh": 77.6,
+  "shoreline_coverage": {
+   "within_500m": 0.201,
+   "within_1km": 0.301,
+   "shore_points": 11085
+  },
+  "km_unpaved": 0.0,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 920.6
+  },
+  "stops": 272
+ },
+ "coastal_paved_land": {
+  "variant": "coastal_paved_land",
+  "length_km": 1079.0,
+  "riding_time_h": 17.73,
+  "average_speed_kmh": 60.9,
+  "shoreline_coverage": {
+   "within_500m": 0.34,
+   "within_1km": 0.522,
+   "shore_points": 11085
+  },
+  "km_unpaved": 0.0,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 1078.8
+  },
+  "stops": 276
+ },
+ "coastal_paved_ferry": {
+  "variant": "coastal_paved_ferry",
+  "length_km": 1138.8,
+  "riding_time_h": 21.85,
+  "average_speed_kmh": 52.1,
+  "shoreline_coverage": {
+   "within_500m": 0.34,
+   "within_1km": 0.522,
+   "shore_points": 11085
+  },
+  "km_unpaved": 0.0,
+  "ferry_crossings": 1,
+  "km_by_access_status": {
+   "public": 1138.6
+  },
+  "stops": 275
+ },
+ "coastal_gravel_land": {
+  "variant": "coastal_gravel_land",
+  "length_km": 1083.4,
+  "riding_time_h": 18.33,
+  "average_speed_kmh": 59.1,
+  "shoreline_coverage": {
+   "within_500m": 0.343,
+   "within_1km": 0.525,
+   "shore_points": 11085
+  },
+  "km_unpaved": 5.2,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 1078.2,
+   "confirmed": 4.9
+  },
+  "stops": 276,
+  "inland_stretches": [
+   {
+    "km": 38.4,
+    "max_distance_m": 6583,
+    "roads": [
+     "Southport to Lytham St Annes",
+     "A583",
+     "A584",
+     "A59",
+     "B5254"
+    ]
+   },
+   {
+    "km": 15.7,
+    "max_distance_m": 6002,
+    "roads": [
+     "Dumfries to Kirkcudbright",
+     "A710",
+     "A711"
+    ]
+   },
+   {
+    "km": 13.7,
+    "max_distance_m": 2633,
+    "roads": [
+     "Millom to Ravenglass",
+     "A5093",
+     "A595",
+     "Chapel Lane",
+     "Waingate Bridge"
+    ]
+   },
+   {
+    "km": 12.1,
+    "max_distance_m": 12498,
+    "roads": [
+     "Wemyss Bay to Gourock",
+     "A770",
+     "A771",
+     "A78",
+     "Aileymill Road"
+    ]
+   },
+   {
+    "km": 11.6,
+    "max_distance_m": 2987,
+    "roads": [
+     "Wigtown to Isle of Whithorn",
+     "A714",
+     "A746",
+     "B7004",
+     "Creek Road"
+    ]
+   },
+   {
+    "km": 11.3,
+    "max_distance_m": 2542,
+    "roads": [
+     "Grange-over-Sands to Ulverston",
+     "A590",
+     "B5278"
+    ]
+   },
+   {
+    "km": 10.9,
+    "max_distance_m": 3067,
+    "roads": [
+     "Arnside to Grange-over-Sands",
+     "A590",
+     "A6",
+     "Heather's Lane"
+    ]
+   },
+   {
+    "km": 10.8,
+    "max_distance_m": 9126,
+    "roads": [
+     "Carlisle to Gretna",
+     "A689",
+     "A7",
+     "Etterby Scaur",
+     "Etterby Street"
+    ]
+   },
+   {
+    "km": 10.6,
+    "max_distance_m": 3821,
+    "roads": [
+     "Ravenglass to Whitehaven",
+     "A595",
+     "B5344",
+     "Braystones Road",
+     "Morass Road"
+    ]
+   },
+   {
+    "km": 10.6,
+    "max_distance_m": 3817,
+    "roads": [
+     "Cairnryan to Ballantrae",
+     "A77"
+    ]
+   },
+   {
+    "km": 10.3,
+    "max_distance_m": 3372,
+    "roads": [
+     "Millom to Ravenglass",
+     "A595",
+     "Muncaster Bridge"
+    ]
+   },
+   {
+    "km": 10.1,
+    "max_distance_m": 2984,
+    "roads": [
+     "Isle of Whithorn to Glenluce",
+     "A747",
+     "B7004"
+    ]
+   },
+   {
+    "km": 10.0,
+    "max_distance_m": 9126,
+    "roads": [
+     "Silloth to Carlisle",
+     "A595",
+     "A689",
+     "B5299",
+     "B5307"
+    ]
+   },
+   {
+    "km": 9.6,
+    "max_distance_m": 3161,
+    "roads": [
+     "Silloth to Carlisle",
+     "B5307",
+     "Whitrigg Bridge"
+    ]
+   },
+   {
+    "km": 9.6,
+    "max_distance_m": 1956,
+    "roads": [
+     "Dumfries to Kirkcudbright",
+     "A710",
+     "C22n"
+    ]
+   },
+   {
+    "km": 9.6,
+    "max_distance_m": 7549,
+    "roads": [
+     "Gatehouse of Fleet to Newton Stewart",
+     "A714",
+     "A75",
+     "Corvisel Road",
+     "Mansefield Place"
+    ]
+   },
+   {
+    "km": 8.9,
+    "max_distance_m": 3652,
+    "roads": [
+     "Irvine to Ardrossan",
+     "A736",
+     "A737",
+     "A738",
+     "A78"
+    ]
+   },
+   {
+    "km": 8.3,
+    "max_distance_m": 3449,
+    "roads": [
+     "Dumfries to Kirkcudbright",
+     "A711"
+    ]
+   },
+   {
+    "km": 7.7,
+    "max_distance_m": 3575,
+    "roads": [
+     "Annan to Dumfries",
+     "B725",
+     "C12n",
+     "C27n"
+    ]
+   },
+   {
+    "km": 7.6,
+    "max_distance_m": 2693,
+    "roads": [
+     "Kirkcudbright to Gatehouse of Fleet",
+     "A75",
+     "C10s",
+     "C8s",
+     "C9s"
+    ]
+   }
+  ]
+ },
+ "coastal_gravel_ferry": {
+  "variant": "coastal_gravel_ferry",
+  "length_km": 1143.2,
+  "riding_time_h": 22.45,
+  "average_speed_kmh": 50.9,
+  "shoreline_coverage": {
+   "within_500m": 0.343,
+   "within_1km": 0.525,
+   "shore_points": 11085
+  },
+  "km_unpaved": 5.2,
+  "ferry_crossings": 1,
+  "km_by_access_status": {
+   "public": 1138.0,
+   "confirmed": 4.9
+  },
+  "stops": 275
+ },
+ "exploration": {
+  "variant": "exploration",
+  "length_km": 1091.9,
+  "riding_time_h": 26.67,
+  "average_speed_kmh": 40.9,
+  "shoreline_coverage": {
+   "within_500m": 0.384,
+   "within_1km": 0.574,
+   "shore_points": 11085
+  },
+  "km_unpaved": 80.0,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 1013.9,
+   "unverified": 73.2,
+   "confirmed": 4.6
+  }
+ },
+ "settings": {
+  "shore_sample_spacing_m": 100
+ },
+ "windows": {
+  "total": 43,
+  "computed": 43,
+  "failed": []
+ },
+ "benchmark": {
+  "id": "england-nw-scotland-sw",
+  "name": "North-west England and south-west Scotland: Liverpool to Dumbarton",
+  "start": {
+   "name": "Liverpool",
+   "lat": 53.405,
+   "lon": -2.995,
+   "area": "Sefton and Lancashire Coast",
+   "margin_deg": 0.12
+  },
+  "end": {
+   "name": "Dumbarton",
+   "lat": 55.945,
+   "lon": -4.57,
+   "area": "Firth of Clyde"
+  },
+  "projected_crs": "EPSG:27700",
+  "bbox": {
+   "south": 53.005,
+   "north": 56.36,
+   "west": -5.715,
+   "east": -2.23
+  }
+ }
+}
