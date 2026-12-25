@@ -1,0 +1,49 @@
+== window 08: Nairn to Lossiemouth
+  [   0.0 s] loaded 24703 ways
+  1315 km² of estuaries and tidal water count as sea
+  [   1.0 s] shoreline
+  ferry Cromarty - Nigg ferry (seasonal): motor vehicles, 24 boarding points
+  ferry Water Taxi: not for motor vehicles
+  [   4.9 s] graph 131553 nodes, 264871 edges
+  [   6.6 s] 59 possible stops
+  [   7.7 s] route standard
+standard                 43.8 km   0.6 h  coverage 500m 1%  1km 6%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_land: smoothed 1 short detours off the road
+  [  12.3 s] route coastal_paved_land
+coastal_paved_land       47.3 km   0.9 h  coverage 500m 14%  1km 34%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: smoothed 1 short detours off the road
+  [  14.0 s] route coastal_paved_ferry
+coastal_paved_ferry      47.3 km   0.9 h  coverage 500m 14%  1km 34%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: smoothed 1 short detours off the road
+  [  15.6 s] route coastal_gravel_land
+coastal_gravel_land      46.9 km   0.9 h  coverage 500m 14%  1km 34%  unpaved 0.8 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: smoothed 1 short detours off the road
+  [  17.3 s] route coastal_gravel_ferry
+coastal_gravel_ferry     46.9 km   0.9 h  coverage 500m 14%  1km 34%  unpaved 0.8 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  18.2 s] route exploration
+exploration              48.7 km   1.5 h  coverage 500m 24%  1km 42%  unpaved 5.8 km  ferries 0  unverified 5.1 km
+ok: window 08
+	Command being timed: "python engine/build_region.py window regions/east-scotland-england/config.json work/east-scotland-england 08"
+	User time (seconds): 19.83
+	System time (seconds): 0.51
+	Percent of CPU this job got: 104%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:19.51
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 636888
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 182593
+	Voluntary context switches: 183
+	Involuntary context switches: 278
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2632
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
