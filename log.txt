@@ -1,0 +1,58 @@
+== window 44: Falmouth to Helston
+  [   0.0 s] loaded 44377 ways
+  29 km² of estuaries and tidal water count as sea
+  [  13.1 s] shoreline
+  ferry King Harry Ferry: motor vehicles, 24 boarding points
+  ferry St Mawes Ferry: not for motor vehicles
+  ferry Flushing Ferry: not for motor vehicles
+  ferry Helford Passage Passenger Ferry: not for motor vehicles
+  ferry Place Ferry: not for motor vehicles
+  ferry Gillan Creek: not for motor vehicles
+  ferry St Mawes Ferry (CHQ): not for motor vehicles
+  ferry Enterprise Boats: not for motor vehicles
+  ferry Enterprise Boats: not for motor vehicles
+  ferry Falmouth’s Park & Float: not for motor vehicles
+  [  17.8 s] graph 203145 nodes, 404456 edges
+  [  22.1 s] 147 possible stops
+  [  22.6 s] waypoint Lizard Point (0 m from the road)
+  [  24.7 s] route standard
+standard                 55.1 km   1.0 h  coverage 500m 4%  1km 16%  unpaved 0.1 km  ferries 0  unverified 0.0 km
+  coastal_paved_land: took in a stretch by the sea near (50.14559369426145, -5.072464991037659) (+4.8 km, 5.2 km more by the sea)
+  [  42.1 s] route coastal_paved_land
+coastal_paved_land       91.5 km   1.8 h  coverage 500m 23%  1km 52%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: took in a stretch by the sea near (50.14559369426145, -5.072464991037659) (+4.8 km, 5.2 km more by the sea)
+  [  51.5 s] route coastal_paved_ferry
+coastal_paved_ferry      91.5 km   1.8 h  coverage 500m 23%  1km 52%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: took in a stretch by the sea near (50.14559369426145, -5.072464991037659) (+4.8 km, 5.2 km more by the sea)
+  [  61.2 s] route coastal_gravel_land
+coastal_gravel_land      91.9 km   1.8 h  coverage 500m 24%  1km 52%  unpaved 0.1 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: took in a stretch by the sea near (50.14559369426145, -5.072464991037659) (+4.8 km, 5.2 km more by the sea)
+  [  71.0 s] route coastal_gravel_ferry
+coastal_gravel_ferry     91.9 km   1.8 h  coverage 500m 24%  1km 52%  unpaved 0.1 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  74.7 s] route exploration
+exploration              87.1 km   1.7 h  coverage 500m 17%  1km 46%  unpaved 0.1 km  ferries 0  unverified 0.1 km
+ok: window 44
+	Command being timed: "python engine/build_region.py window regions/england-south/config.json work/england-south 44"
+	User time (seconds): 75.89
+	System time (seconds): 1.29
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:16.70
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1710504
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 853995
+	Voluntary context switches: 468
+	Involuntary context switches: 976
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 6104
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
