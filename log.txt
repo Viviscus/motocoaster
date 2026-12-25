@@ -1,0 +1,210 @@
+== window 20: Bryne to Stavanger
+  [   0.0 s] loaded 87035 ways
+  3 km² of estuaries and tidal water count as sea
+  [  25.1 s] shoreline
+  ferry Arsvågen - Mortavika: motor vehicles, 24 boarding points
+  ferry Kvitsøy - Mekjarvik: motor vehicles, 12 boarding points
+  ferry Vassøyferjå: not for motor vehicles
+  ferry Judaberg - Fogn: motor vehicles, 24 boarding points
+  ferry Byøyene: not for motor vehicles
+  ferry Byøyene: not for motor vehicles
+  ferry Byøyene: not for motor vehicles
+  ferry Byøyene: not for motor vehicles
+  ferry Byøyene: not for motor vehicles
+  ferry Byøyene: not for motor vehicles
+  ferry Byøyene: not for motor vehicles
+  ferry Byøyene: not for motor vehicles
+  ferry Byøyene: not for motor vehicles
+  ferry Byøyene: not for motor vehicles
+  ferry Byøyene: not for motor vehicles
+  ferry 396572620: not for motor vehicles
+  ferry 492386823: motor vehicles, 12 boarding points
+  ferry Hirtshals - Stavanger: motor vehicles, 12 boarding points
+  ferry 618201305: motor vehicles, 24 boarding points
+  ferry Byøyene: not for motor vehicles
+  ferry Byøyene: not for motor vehicles
+  ferry Byøyene: not for motor vehicles
+  ferry Byøyene: not for motor vehicles
+  ferry Byøyene: not for motor vehicles
+  ferry Byøyene: not for motor vehicles
+  ferry Byøyene: not for motor vehicles
+  ferry Byøyene: not for motor vehicles
+  ferry Byøyene: not for motor vehicles
+  ferry Byøyene: not for motor vehicles
+  ferry Byøyene: not for motor vehicles
+  ferry 772401703: not for motor vehicles
+  ferry 772401704: motor vehicles, 13 boarding points
+  ferry 772401706: motor vehicles, 7 boarding points
+  ferry 778781083: not for motor vehicles
+  ferry 778781084: not for motor vehicles
+  ferry 778781086: motor vehicles, 13 boarding points
+  ferry 778781092: motor vehicles, 13 boarding points
+  ferry 778781094: motor vehicles, 13 boarding points
+  ferry 778790061: not for motor vehicles
+  ferry 778790062: not for motor vehicles
+  ferry 778790063: not for motor vehicles
+  ferry 778795140: motor vehicles, 19 boarding points
+  ferry 778795141: not for motor vehicles
+  ferry 779535558: motor vehicles, 13 boarding points
+  ferry 779535559: motor vehicles, 19 boarding points
+  ferry 779538965: motor vehicles, 0 boarding points
+  ferry 779539197: not for motor vehicles
+  ferry 797365689: not for motor vehicles
+  ferry 797365690: not for motor vehicles
+  ferry 797890608: not for motor vehicles
+  ferry 797912247: not for motor vehicles
+  ferry 797912249: not for motor vehicles
+  ferry Byøyene: not for motor vehicles
+  ferry Byøyene: not for motor vehicles
+  ferry Byøyene: not for motor vehicles
+  ferry Byøyene: not for motor vehicles
+  ferry 822126730: not for motor vehicles
+  ferry Byøyene: not for motor vehicles
+  ferry 845701043: motor vehicles, 13 boarding points
+  ferry 845701045: motor vehicles, 13 boarding points
+  ferry 854137022: not for motor vehicles
+  ferry 892961778: motor vehicles, 24 boarding points
+  ferry 892961779: motor vehicles, 2 boarding points
+  ferry Byøyene: not for motor vehicles
+  ferry Byøyene: not for motor vehicles
+  ferry 898471799: motor vehicles, 2 boarding points
+  ferry 898471800: motor vehicles, 2 boarding points
+  ferry 898471801: not for motor vehicles
+  ferry 898471802: motor vehicles, 43 boarding points
+  ferry 898471803: motor vehicles, 7 boarding points
+  ferry Byøyene: not for motor vehicles
+  ferry Byøyene: not for motor vehicles
+  ferry Byøyene: not for motor vehicles
+  ferry Byøyene: not for motor vehicles
+  ferry 898471809: not for motor vehicles
+  ferry Byøyene: not for motor vehicles
+  ferry Byøyene: not for motor vehicles
+  ferry 898471852: not for motor vehicles
+  ferry 898471855: not for motor vehicles
+  ferry 898471856: motor vehicles, 24 boarding points
+  ferry 898471858: motor vehicles, 2 boarding points
+  ferry 898471859: not for motor vehicles
+  ferry 898471861: motor vehicles, 12 boarding points
+  ferry 898471864: not for motor vehicles
+  ferry 898471865: not for motor vehicles
+  ferry 898471866: not for motor vehicles
+  ferry Byøyene: motor vehicles, 15 boarding points
+  ferry 898471868: not for motor vehicles
+  ferry 898471872: motor vehicles, 2 boarding points
+  ferry 898471873: motor vehicles, 19 boarding points
+  ferry 898471874: motor vehicles, 19 boarding points
+  ferry 898471875: motor vehicles, 1 boarding points
+  ferry 898471876: motor vehicles, 13 boarding points
+  ferry 898471877: motor vehicles, 2 boarding points
+  ferry 898471878: motor vehicles, 2 boarding points
+  ferry 898471879: motor vehicles, 1 boarding points
+  ferry 898471880: not for motor vehicles
+  ferry 898471881: not for motor vehicles
+  ferry 898471882: motor vehicles, 2 boarding points
+  ferry 898471887: not for motor vehicles
+  ferry 898471890: motor vehicles, 1 boarding points
+  ferry 898471891: motor vehicles, 2 boarding points
+  ferry 898471892: motor vehicles, 1 boarding points
+  ferry 898471895: motor vehicles, 1 boarding points
+  ferry 898471896: not for motor vehicles
+  ferry 898471897: not for motor vehicles
+  ferry 898471899: not for motor vehicles
+  ferry 898471900: motor vehicles, 2 boarding points
+  ferry 898471901: motor vehicles, 1 boarding points
+  ferry 898471902: not for motor vehicles
+  ferry 898471903: not for motor vehicles
+  ferry 898471904: not for motor vehicles
+  ferry 898471905: motor vehicles, 2 boarding points
+  ferry 898471912: motor vehicles, 2 boarding points
+  ferry 898471913: not for motor vehicles
+  ferry 898471914: motor vehicles, 13 boarding points
+  ferry 898471915: motor vehicles, 1 boarding points
+  ferry 898471916: not for motor vehicles
+  ferry Byøyene: not for motor vehicles
+  ferry Byøyene: not for motor vehicles
+  ferry Byøyene: not for motor vehicles
+  ferry 898471930: not for motor vehicles
+  ferry 898471932: not for motor vehicles
+  ferry Byøyene: not for motor vehicles
+  ferry 1008399924: not for motor vehicles
+  ferry 1018530438: motor vehicles, 24 boarding points
+  ferry 1134785825: motor vehicles, 12 boarding points
+  ferry 1195541904: not for motor vehicles
+  ferry Byøyene: not for motor vehicles
+  ferry 1238872247: motor vehicles, 24 boarding points
+  ferry 1238872248: motor vehicles, 24 boarding points
+  ferry 1242437206: motor vehicles, 12 boarding points
+  ferry 1248121341: not for motor vehicles
+  ferry 1258704041: motor vehicles, 1 boarding points
+  ferry 1268360295: not for motor vehicles
+  ferry 1331453471: not for motor vehicles
+  ferry 1331462151: not for motor vehicles
+  ferry 1331463071: not for motor vehicles
+  ferry 1375532337: motor vehicles, 12 boarding points
+  ferry 1375532339: motor vehicles, 13 boarding points
+  ferry 1416938359: motor vehicles, 19 boarding points
+  ferry 1419085194: motor vehicles, 12 boarding points
+  ferry 1419085195: motor vehicles, 43 boarding points
+  ferry 1419097153: motor vehicles, 12 boarding points
+  ferry 1419097155: motor vehicles, 12 boarding points
+  ferry 1419097156: motor vehicles, 24 boarding points
+  ferry 1419097157: motor vehicles, 19 boarding points
+  ferry 1419097158: motor vehicles, 19 boarding points
+  ferry 1419097159: motor vehicles, 24 boarding points
+  ferry 1419110848: motor vehicles, 12 boarding points
+  ferry 1419110850: motor vehicles, 12 boarding points
+  ferry 1419110851: motor vehicles, 24 boarding points
+  ferry 1419110852: motor vehicles, 19 boarding points
+  ferry 1419110853: motor vehicles, 24 boarding points
+  ferry 1419136602: motor vehicles, 24 boarding points
+  ferry 1419136603: motor vehicles, 24 boarding points
+  ferry 1419136604: motor vehicles, 19 boarding points
+  ferry 1419136605: motor vehicles, 19 boarding points
+  ferry 1419136607: motor vehicles, 12 boarding points
+  ferry 1419147149: not for motor vehicles
+  ferry 1419147150: not for motor vehicles
+  ferry 1419154528: not for motor vehicles
+  ferry 1419154529: not for motor vehicles
+  ferry 1419154530: not for motor vehicles
+  ferry 1419154531: not for motor vehicles
+  ferry 1419154532: not for motor vehicles
+  ferry 1419154533: not for motor vehicles
+  [  37.7 s] graph 222092 nodes, 425723 edges
+  [  42.0 s] 30 possible stops
+  [  44.4 s] route standard
+standard                 31.4 km   0.5 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  70.9 s] route coastal_paved_land
+coastal_paved_land       63.3 km   1.2 h  coverage 500m 16%  1km 39%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  89.0 s] route coastal_paved_ferry
+coastal_paved_ferry      63.3 km   1.2 h  coverage 500m 16%  1km 39%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [ 106.7 s] route coastal_gravel_land
+coastal_gravel_land      62.1 km   1.2 h  coverage 500m 16%  1km 38%  unpaved 1.0 km  ferries 0  unverified 0.0 km
+  [ 123.4 s] route coastal_gravel_ferry
+coastal_gravel_ferry     62.1 km   1.2 h  coverage 500m 16%  1km 38%  unpaved 1.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [ 127.2 s] route exploration
+exploration              78.6 km   1.8 h  coverage 500m 26%  1km 57%  unpaved 3.2 km  ferries 0  unverified 0.8 km
+ok: window 20
+	Command being timed: "python engine/build_region.py window regions/norway-south/config.json work/norway-south 20"
+	User time (seconds): 129.44
+	System time (seconds): 1.20
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:09.80
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1790492
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 569014
+	Voluntary context switches: 236
+	Involuntary context switches: 991
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 4688
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
