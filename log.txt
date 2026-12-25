@@ -1,0 +1,49 @@
+== window 59: Flint to West Kirby
+  [   0.0 s] loaded 92181 ways
+  103 km² of estuaries and tidal water count as sea
+  [   1.9 s] shoreline
+  ferry Isle of Man - Liverpool: motor vehicles, 12 boarding points
+  ferry Mersey Ferry: not for motor vehicles
+  ferry Belfast - Liverpool (Birkenhead): motor vehicles, 12 boarding points
+  ferry Dublin - Liverpool: not for motor vehicles
+  ferry Mersey Ferry: not for motor vehicles
+  ferry Mersey Ferry: not for motor vehicles
+  [   9.4 s] graph 302592 nodes, 591997 edges
+  [  16.5 s] 207 possible stops
+  [  19.7 s] route standard
+standard                 34.5 km   0.6 h  coverage 500m 8%  1km 26%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  28.5 s] route coastal_paved_land
+coastal_paved_land       40.7 km   0.8 h  coverage 500m 29%  1km 61%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  31.2 s] route coastal_paved_ferry
+coastal_paved_ferry      40.7 km   0.8 h  coverage 500m 29%  1km 61%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  33.9 s] route coastal_gravel_land
+coastal_gravel_land      40.6 km   0.8 h  coverage 500m 29%  1km 63%  unpaved 0.3 km  ferries 0  unverified 0.0 km
+  [  36.6 s] route coastal_gravel_ferry
+coastal_gravel_ferry     40.6 km   0.8 h  coverage 500m 29%  1km 63%  unpaved 0.3 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  39.1 s] route exploration
+exploration              40.6 km   0.8 h  coverage 500m 29%  1km 63%  unpaved 0.3 km  ferries 0  unverified 0.0 km
+ok: window 59
+	Command being timed: "python engine/build_region.py window regions/england-west-wales/config.json work/england-west-wales 59"
+	User time (seconds): 40.89
+	System time (seconds): 1.13
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:41.49
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2146136
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 831114
+	Voluntary context switches: 137
+	Involuntary context switches: 420
+	Swaps: 0
+	File system inputs: 3328
+	File system outputs: 3352
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
