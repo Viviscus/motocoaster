@@ -940,6 +940,11 @@ def main():
     config_path, data_dir, out_dir = sys.argv[1:4]
     light = "--light" in sys.argv  # region windows: small basemap (sea + main roads), no exploration audit
     config = json.load(open(config_path))
+    if config.get("ferry_required"):
+        # a stretch no road goes round (Tysfjord): the versions without ferries take the ferry here too
+        for v in VARIANTS:
+            v["ferry"] = True
+        print("this stretch has no road around: every version takes the ferry", flush=True)
     proj = Proj(config["projected_crs"])
     gz = os.path.join(data_dir, "osm.json.gz")
     raw = json.load(gzip.open(gz, "rt")) if os.path.exists(gz) else json.load(open(os.path.join(data_dir, "osm.json")))

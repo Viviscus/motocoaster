@@ -1,0 +1,100 @@
+{
+ "country": "NO",
+ "country_name": "Norway",
+ "default_margin_deg": 0.25,
+ "day_ride_hours": 5,
+ "pbf_url": "https://download.geofabrik.de/europe/norway-latest.osm.pbf",
+ "id": "norway-finnmark",
+ "name": "Norway, Finnmark: Alta to Grense Jakobselv",
+ "cache_from": "norway-south",
+ "projected_crs": "EPSG:25835",
+ "extreme_directions": [
+  "northern"
+ ],
+ "extreme_exclude": [
+  [
+   25.0,
+   70.85,
+   26.5,
+   71.25
+  ]
+ ],
+ "notes": "Norway's coast, last stretch: from Alta to the North Cape (on Magerøya, through the North Cape tunnel, ridden out and back as Europe's best-known northern point), round the Porsangerfjord, over the Nordkinn and Varanger peninsulas to Kirkenes and Grense Jakobselv at the Russian border, which this route does not cross. Mainland Norway's northernmost point you can ride to is marked; Magerøya is an island and is excluded from that search. Where a fjord has no bridge near the sea, the version without ferries rides round it, often far inland; the window reaches the roads round the fjord through window_include.",
+ "anchors": [
+  {
+   "name": "Alta",
+   "lat": 69.97,
+   "lon": 23.27,
+   "area": "West Finnmark",
+   "margin_deg": 0.15
+  },
+  {
+   "name": "Skaidi",
+   "lat": 70.43,
+   "lon": 24.48,
+   "area": "Porsanger"
+  },
+  {
+   "name": "Olderfjord",
+   "lat": 70.47,
+   "lon": 25.06,
+   "area": "Porsanger"
+  },
+  {
+   "name": "Nordkapp",
+   "lat": 71.17,
+   "lon": 25.78,
+   "area": "North Cape",
+   "via": true
+  },
+  {
+   "name": "Lakselv",
+   "lat": 70.05,
+   "lon": 24.97,
+   "area": "Porsanger"
+  },
+  {
+   "name": "Børselv",
+   "lat": 70.31,
+   "lon": 25.55,
+   "area": "Porsanger"
+  },
+  {
+   "name": "Ifjord",
+   "lat": 70.44,
+   "lon": 27.1,
+   "area": "Nordkinn"
+  },
+  {
+   "name": "Tana bru",
+   "lat": 70.2,
+   "lon": 28.17,
+   "area": "Varanger"
+  },
+  {
+   "name": "Varangerbotn",
+   "lat": 70.17,
+   "lon": 28.56,
+   "area": "Varanger"
+  },
+  {
+   "name": "Vadsø",
+   "lat": 70.07,
+   "lon": 29.75,
+   "area": "Varanger"
+  },
+  {
+   "name": "Kirkenes",
+   "lat": 69.73,
+   "lon": 30.05,
+   "area": "Pasvik and Jarfjord"
+  },
+  {
+   "name": "Grense Jakobselv",
+   "lat": 69.79,
+   "lon": 30.8,
+   "area": "Pasvik and Jarfjord",
+   "margin_deg": 0.15
+  }
+ ]
+}

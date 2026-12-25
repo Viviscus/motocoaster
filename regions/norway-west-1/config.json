@@ -1,0 +1,75 @@
+{
+ "country": "NO",
+ "country_name": "Norway",
+ "default_margin_deg": 0.25,
+ "day_ride_hours": 5,
+ "pbf_url": "https://download.geofabrik.de/europe/norway-latest.osm.pbf",
+ "id": "norway-west-1",
+ "name": "Norway west coast: Stavanger to Bergen",
+ "cache_from": "norway-south",
+ "projected_crs": "EPSG:25832",
+ "extreme_points": false,
+ "notes": "Norway's coast, second stretch: from Stavanger over the Boknafjord to Haugesund, through Sunnhordland and round the Hardangerfjord to Bergen. With ferries this is the E39 (Mortavika–Arsvågen, Sandvikvåg–Halhjem). Without, the Boknafjord has no road round it near the sea: the route goes inland over Haukeli and Røldal, and round the Hardangerfjord over the Hardanger Bridge. Where a fjord has no bridge near the sea, the version without ferries rides round it, often far inland; the window reaches the roads round the fjord through window_include.",
+ "anchors": [
+  {
+   "name": "Stavanger",
+   "lat": 58.97,
+   "lon": 5.73,
+   "area": "Boknafjord",
+   "margin_deg": 0.15,
+   "window_include": [
+    {
+     "lat": 59.81,
+     "lon": 7.21
+    },
+    {
+     "lat": 59.83,
+     "lon": 6.82
+    },
+    {
+     "lat": 59.65,
+     "lon": 6.35
+    }
+   ]
+  },
+  {
+   "name": "Haugesund",
+   "lat": 59.41,
+   "lon": 5.27,
+   "area": "Sunnhordland"
+  },
+  {
+   "name": "Leirvik",
+   "lat": 59.78,
+   "lon": 5.5,
+   "area": "Hardanger",
+   "window_include": [
+    {
+     "lat": 60.07,
+     "lon": 6.55
+    },
+    {
+     "lat": 60.48,
+     "lon": 6.83
+    },
+    {
+     "lat": 60.37,
+     "lon": 6.15
+    }
+   ]
+  },
+  {
+   "name": "Os",
+   "lat": 60.185,
+   "lon": 5.47,
+   "area": "Hardanger"
+  },
+  {
+   "name": "Bergen",
+   "lat": 60.39,
+   "lon": 5.32,
+   "area": "Hardanger",
+   "margin_deg": 0.15
+  }
+ ]
+}

@@ -1,0 +1,126 @@
+{
+ "country": "NO",
+ "country_name": "Norway",
+ "default_margin_deg": 0.25,
+ "day_ride_hours": 5,
+ "pbf_url": "https://download.geofabrik.de/europe/norway-latest.osm.pbf",
+ "id": "norway-mid",
+ "name": "Norway mid coast: Ålesund to Namsos",
+ "cache_from": "norway-south",
+ "projected_crs": "EPSG:25832",
+ "extreme_points": false,
+ "notes": "Norway's coast, fourth stretch: from Ålesund round the Romsdalsfjord to Molde, over the Atlantic Road to Kristiansund, round to Trondheim and along the Fosen coast to Namsos. Without ferries the route rides round the Romsdalsfjord through Åndalsnes, the Halsafjord through Surnadal and the Trondheimsfjord through Steinkjer; with ferries it takes Vestnes–Molde, Halsa–Kanestraum and Flakk–Rørvik. Where a fjord has no bridge near the sea, the version without ferries rides round it, often far inland; the window reaches the roads round the fjord through window_include.",
+ "anchors": [
+  {
+   "name": "Ålesund",
+   "lat": 62.47,
+   "lon": 6.15,
+   "area": "Romsdal",
+   "margin_deg": 0.12
+  },
+  {
+   "name": "Sjøholt",
+   "lat": 62.485,
+   "lon": 6.83,
+   "area": "Romsdal"
+  },
+  {
+   "name": "Vestnes",
+   "lat": 62.625,
+   "lon": 7.09,
+   "area": "Romsdal",
+   "window_include": [
+    {
+     "lat": 62.57,
+     "lon": 7.69
+    },
+    {
+     "lat": 62.78,
+     "lon": 8.07
+    }
+   ]
+  },
+  {
+   "name": "Molde",
+   "lat": 62.735,
+   "lon": 7.16,
+   "area": "Atlantic Road"
+  },
+  {
+   "name": "Bud",
+   "lat": 62.905,
+   "lon": 6.91,
+   "area": "Atlantic Road"
+  },
+  {
+   "name": "Kristiansund",
+   "lat": 63.11,
+   "lon": 7.73,
+   "area": "Nordmøre",
+   "window_include": [
+    {
+     "lat": 62.98,
+     "lon": 8.72
+    },
+    {
+     "lat": 63.05,
+     "lon": 9.0
+    }
+   ]
+  },
+  {
+   "name": "Orkanger",
+   "lat": 63.3,
+   "lon": 9.85,
+   "area": "Trondheim"
+  },
+  {
+   "name": "Trondheim",
+   "lat": 63.43,
+   "lon": 10.4,
+   "area": "Trondheim",
+   "margin_deg": 0.15,
+   "window_include": [
+    {
+     "lat": 64.01,
+     "lon": 11.5
+    },
+    {
+     "lat": 63.75,
+     "lon": 11.3
+    }
+   ]
+  },
+  {
+   "name": "Brekstad",
+   "lat": 63.69,
+   "lon": 9.66,
+   "area": "Fosen"
+  },
+  {
+   "name": "Åfjord",
+   "lat": 63.96,
+   "lon": 10.2,
+   "area": "Fosen"
+  },
+  {
+   "name": "Roan",
+   "lat": 64.17,
+   "lon": 10.23,
+   "area": "Fosen"
+  },
+  {
+   "name": "Osen",
+   "lat": 64.3,
+   "lon": 10.5,
+   "area": "Fosen"
+  },
+  {
+   "name": "Namsos",
+   "lat": 64.47,
+   "lon": 11.5,
+   "area": "Fosen",
+   "margin_deg": 0.15
+  }
+ ]
+}

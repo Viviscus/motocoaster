@@ -1,0 +1,111 @@
+{
+ "country": "NO",
+ "country_name": "Norway",
+ "default_margin_deg": 0.25,
+ "day_ride_hours": 5,
+ "pbf_url": "https://download.geofabrik.de/europe/norway-latest.osm.pbf",
+ "id": "norway-west-2",
+ "name": "Norway fjord coast: Bergen to Ålesund",
+ "cache_from": "norway-south",
+ "projected_crs": "EPSG:25832",
+ "extreme_points": false,
+ "notes": "Norway's coast, third stretch: from Bergen over the Sognefjord and the Nordfjord to Ålesund. With ferries this is the E39 (Oppedal–Lavik, Anda–Lote, Festøya–Solavågen). Without, the route rides round the Sognefjord through Voss, the Lærdal tunnel and Sogndal, round the Nordfjord through Stryn, and round the Storfjord through Hellesylt and Stranda. Where a fjord has no bridge near the sea, the version without ferries rides round it, often far inland; the window reaches the roads round the fjord through window_include.",
+ "anchors": [
+  {
+   "name": "Bergen",
+   "lat": 60.39,
+   "lon": 5.32,
+   "area": "Nordhordland",
+   "margin_deg": 0.15
+  },
+  {
+   "name": "Knarvik",
+   "lat": 60.545,
+   "lon": 5.29,
+   "area": "Sognefjord",
+   "window_include": [
+    {
+     "lat": 60.63,
+     "lon": 6.42
+    },
+    {
+     "lat": 61.1,
+     "lon": 7.48
+    },
+    {
+     "lat": 61.23,
+     "lon": 7.1
+    },
+    {
+     "lat": 61.45,
+     "lon": 6.75
+    }
+   ]
+  },
+  {
+   "name": "Førde",
+   "lat": 61.45,
+   "lon": 5.85,
+   "area": "Sunnfjord"
+  },
+  {
+   "name": "Sandane",
+   "lat": 61.775,
+   "lon": 6.21,
+   "area": "Nordfjord",
+   "window_include": [
+    {
+     "lat": 61.9,
+     "lon": 6.72
+    },
+    {
+     "lat": 61.86,
+     "lon": 6.6
+    }
+   ]
+  },
+  {
+   "name": "Nordfjordeid",
+   "lat": 61.91,
+   "lon": 5.99,
+   "area": "Nordfjord"
+  },
+  {
+   "name": "Volda",
+   "lat": 62.145,
+   "lon": 6.07,
+   "area": "Sunnmøre"
+  },
+  {
+   "name": "Ørsta",
+   "lat": 62.2,
+   "lon": 6.13,
+   "area": "Sunnmøre",
+   "window_include": [
+    {
+     "lat": 61.97,
+     "lon": 6.52
+    },
+    {
+     "lat": 62.08,
+     "lon": 6.87
+    },
+    {
+     "lat": 62.31,
+     "lon": 6.95
+    },
+    {
+     "lat": 62.48,
+     "lon": 6.81
+    }
+   ]
+  },
+  {
+   "name": "Ålesund",
+   "lat": 62.47,
+   "lon": 6.15,
+   "area": "Sunnmøre",
+   "margin_deg": 0.12
+  }
+ ]
+}

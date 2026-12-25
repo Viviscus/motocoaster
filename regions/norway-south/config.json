@@ -1,0 +1,166 @@
+{
+ "country": "NO",
+ "country_name": "Norway",
+ "default_margin_deg": 0.2,
+ "day_ride_hours": 5,
+ "pbf_url": "https://download.geofabrik.de/europe/norway-latest.osm.pbf",
+ "id": "norway-south",
+ "name": "Norway south coast: Strömstad to Stavanger",
+ "extra_pbf_urls": [
+  "https://download.geofabrik.de/europe/sweden-latest.osm.pbf"
+ ],
+ "cache_from": "sweden",
+ "projected_crs": "EPSG:25832",
+ "extreme_directions": [
+  "southern"
+ ],
+ "notes": "Norway's coast is split into seven stretches that join up. This is the south: from the last Swedish town at Strömstad round the Oslofjord (through Oslo, or on the Moss–Horten ferry) and along the Skagerrak past Lindesnes, the southernmost point, to Stavanger. Where a fjord has no bridge near the sea, the version without ferries rides round it, often far inland; the window reaches the roads round the fjord through window_include.",
+ "anchors": [
+  {
+   "name": "Strömstad",
+   "lat": 58.94,
+   "lon": 11.17,
+   "area": "Østfold",
+   "margin_deg": 0.2
+  },
+  {
+   "name": "Halden",
+   "lat": 59.12,
+   "lon": 11.39,
+   "area": "Østfold",
+   "margin_deg": 0.2
+  },
+  {
+   "name": "Fredrikstad",
+   "lat": 59.21,
+   "lon": 10.94,
+   "area": "Østfold"
+  },
+  {
+   "name": "Moss",
+   "lat": 59.435,
+   "lon": 10.66,
+   "area": "Oslofjord",
+   "window_include": [
+    {
+     "lat": 59.91,
+     "lon": 10.75
+    },
+    {
+     "lat": 59.74,
+     "lon": 10.2
+    }
+   ]
+  },
+  {
+   "name": "Horten",
+   "lat": 59.415,
+   "lon": 10.485,
+   "area": "Vestfold"
+  },
+  {
+   "name": "Tønsberg",
+   "lat": 59.27,
+   "lon": 10.41,
+   "area": "Vestfold"
+  },
+  {
+   "name": "Sandefjord",
+   "lat": 59.13,
+   "lon": 10.22,
+   "area": "Vestfold"
+  },
+  {
+   "name": "Larvik",
+   "lat": 59.05,
+   "lon": 10.03,
+   "area": "Vestfold"
+  },
+  {
+   "name": "Kragerø",
+   "lat": 58.87,
+   "lon": 9.41,
+   "area": "Skagerrak Coast"
+  },
+  {
+   "name": "Risør",
+   "lat": 58.72,
+   "lon": 9.23,
+   "area": "Skagerrak Coast"
+  },
+  {
+   "name": "Tvedestrand",
+   "lat": 58.62,
+   "lon": 8.93,
+   "area": "Skagerrak Coast"
+  },
+  {
+   "name": "Arendal",
+   "lat": 58.46,
+   "lon": 8.77,
+   "area": "Skagerrak Coast"
+  },
+  {
+   "name": "Grimstad",
+   "lat": 58.34,
+   "lon": 8.59,
+   "area": "Sørlandet"
+  },
+  {
+   "name": "Lillesand",
+   "lat": 58.25,
+   "lon": 8.38,
+   "area": "Sørlandet"
+  },
+  {
+   "name": "Kristiansand",
+   "lat": 58.145,
+   "lon": 7.99,
+   "area": "Sørlandet",
+   "margin_deg": 0.12
+  },
+  {
+   "name": "Mandal",
+   "lat": 58.03,
+   "lon": 7.46,
+   "area": "Sørlandet"
+  },
+  {
+   "name": "Spangereid",
+   "lat": 58.04,
+   "lon": 7.14,
+   "area": "Lister"
+  },
+  {
+   "name": "Farsund",
+   "lat": 58.095,
+   "lon": 6.8,
+   "area": "Lister"
+  },
+  {
+   "name": "Flekkefjord",
+   "lat": 58.3,
+   "lon": 6.66,
+   "area": "Dalane and Jæren"
+  },
+  {
+   "name": "Egersund",
+   "lat": 58.45,
+   "lon": 6.0,
+   "area": "Dalane and Jæren"
+  },
+  {
+   "name": "Bryne",
+   "lat": 58.735,
+   "lon": 5.65,
+   "area": "Dalane and Jæren"
+  },
+  {
+   "name": "Stavanger",
+   "lat": 58.97,
+   "lon": 5.73,
+   "area": "Dalane and Jæren",
+   "margin_deg": 0.15
+  }
+ ]
+}

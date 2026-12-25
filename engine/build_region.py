@@ -81,7 +81,9 @@ def window_config(cfg, work_dir, wid):
     w = json.load(open(os.path.join(work_dir, wid, "window.json")))
     return {"id": f"{cfg['id']}-{wid}", "name": f"{w['start']['name']} to {w['end']['name']}",
             "bbox": w["bbox"], "start": w["start"], "end": w["end"], "via": w.get("via", []),
-            "projected_crs": cfg["projected_crs"], "island": cfg.get("island", False)}
+            "projected_crs": cfg["projected_crs"], "island": cfg.get("island", False),
+            # ferry_required on a window's first anchor: no road goes round there, so every version takes the ferry
+            "ferry_required": bool(w["start"].get("ferry_required"))}
 
 
 def compute_window(cfg, work_dir, wid):

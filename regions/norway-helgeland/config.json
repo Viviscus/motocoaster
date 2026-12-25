@@ -1,0 +1,97 @@
+{
+ "country": "NO",
+ "country_name": "Norway",
+ "default_margin_deg": 0.25,
+ "day_ride_hours": 5,
+ "pbf_url": "https://download.geofabrik.de/europe/norway-latest.osm.pbf",
+ "id": "norway-helgeland",
+ "name": "Norway Helgeland coast: Namsos to Bodø",
+ "cache_from": "norway-south",
+ "projected_crs": "EPSG:25833",
+ "extreme_points": false,
+ "notes": "Norway's coast, fifth stretch: the Kystriksveien (Rv17) from Namsos through Brønnøysund, Sandnessjøen and over the Arctic Circle to Bodø. With ferries it follows the Rv17 and its six crossings. Without, the coast has no continuous road: the route goes inland to the E6 through Mosjøen, Mo i Rana and over Saltfjellet, and comes back out to the coast where roads lead there. Where a fjord has no bridge near the sea, the version without ferries rides round it, often far inland; the window reaches the roads round the fjord through window_include.",
+ "anchors": [
+  {
+   "name": "Namsos",
+   "lat": 64.47,
+   "lon": 11.5,
+   "area": "Namdalen",
+   "margin_deg": 0.15,
+   "window_include": [
+    {
+     "lat": 64.46,
+     "lon": 12.31
+    },
+    {
+     "lat": 65.45,
+     "lon": 13.35
+    }
+   ]
+  },
+  {
+   "name": "Brønnøysund",
+   "lat": 65.47,
+   "lon": 12.21,
+   "area": "Helgeland",
+   "window_include": [
+    {
+     "lat": 65.84,
+     "lon": 13.19
+    },
+    {
+     "lat": 65.45,
+     "lon": 13.35
+    }
+   ]
+  },
+  {
+   "name": "Sandnessjøen",
+   "lat": 66.02,
+   "lon": 12.63,
+   "area": "Helgeland",
+   "window_include": [
+    {
+     "lat": 66.31,
+     "lon": 14.14
+    },
+    {
+     "lat": 65.84,
+     "lon": 13.19
+    }
+   ]
+  },
+  {
+   "name": "Nesna",
+   "lat": 66.2,
+   "lon": 13.02,
+   "area": "Helgeland",
+   "window_include": [
+    {
+     "lat": 66.31,
+     "lon": 14.14
+    },
+    {
+     "lat": 67.1,
+     "lon": 15.39
+    },
+    {
+     "lat": 67.26,
+     "lon": 15.39
+    }
+   ]
+  },
+  {
+   "name": "Ørnes",
+   "lat": 66.87,
+   "lon": 13.71,
+   "area": "Salten"
+  },
+  {
+   "name": "Bodø",
+   "lat": 67.28,
+   "lon": 14.4,
+   "area": "Salten",
+   "margin_deg": 0.15
+  }
+ ]
+}

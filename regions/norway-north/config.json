@@ -1,0 +1,94 @@
+{
+ "country": "NO",
+ "country_name": "Norway",
+ "default_margin_deg": 0.25,
+ "day_ride_hours": 5,
+ "pbf_url": "https://download.geofabrik.de/europe/norway-latest.osm.pbf",
+ "id": "norway-north",
+ "name": "Norway north coast: Bodø to Alta",
+ "cache_from": "norway-south",
+ "projected_crs": "EPSG:25833",
+ "extreme_points": false,
+ "notes": "Norway's coast, sixth stretch: from Bodø over the Tysfjord to Narvik, past Senja and round the Lyngen Alps to Alta. No road goes round the Tysfjord in Norway, so every version takes the Bognes–Skarberget ferry there (ferry_required). Lofoten, Vesterålen, Senja and Tromsø are on islands; with ferries the route goes through Tromsø and over the Lyngenfjord, without it rides round on the E6 through Skibotn. Where a fjord has no bridge near the sea, the version without ferries rides round it, often far inland; the window reaches the roads round the fjord through window_include.",
+ "anchors": [
+  {
+   "name": "Bodø",
+   "lat": 67.28,
+   "lon": 14.4,
+   "area": "Salten",
+   "margin_deg": 0.15
+  },
+  {
+   "name": "Fauske",
+   "lat": 67.26,
+   "lon": 15.39,
+   "area": "Tysfjord",
+   "ferry_required": true
+  },
+  {
+   "name": "Narvik",
+   "lat": 68.44,
+   "lon": 17.43,
+   "area": "Ofoten"
+  },
+  {
+   "name": "Bjerkvik",
+   "lat": 68.55,
+   "lon": 17.56,
+   "area": "Ofoten"
+  },
+  {
+   "name": "Gratangen",
+   "lat": 68.69,
+   "lon": 17.53,
+   "area": "Troms"
+  },
+  {
+   "name": "Finnsnes",
+   "lat": 69.23,
+   "lon": 17.98,
+   "area": "Troms"
+  },
+  {
+   "name": "Nordkjosbotn",
+   "lat": 69.22,
+   "lon": 19.55,
+   "area": "Lyngen",
+   "window_include": [
+    {
+     "lat": 69.65,
+     "lon": 18.96
+    },
+    {
+     "lat": 69.6,
+     "lon": 19.9
+    }
+   ]
+  },
+  {
+   "name": "Skibotn",
+   "lat": 69.39,
+   "lon": 20.27,
+   "area": "Lyngen"
+  },
+  {
+   "name": "Olderdalen",
+   "lat": 69.6,
+   "lon": 20.53,
+   "area": "Lyngen"
+  },
+  {
+   "name": "Burfjord",
+   "lat": 69.94,
+   "lon": 21.9,
+   "area": "West Finnmark"
+  },
+  {
+   "name": "Alta",
+   "lat": 69.97,
+   "lon": 23.27,
+   "area": "West Finnmark",
+   "margin_deg": 0.15
+  }
+ ]
+}
