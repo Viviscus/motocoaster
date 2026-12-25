@@ -1,0 +1,52 @@
+== window 13: Andernos-les-Bains to Lacanau
+  [   0.0 s] loaded 30968 ways
+  120 km² of estuaries and tidal water count as sea
+  [   1.4 s] shoreline
+  ferry Jetée Bélisaire (Cap-Ferret) - Jetée Thiers (Arcachon): not for motor vehicles
+  ferry Jetée Thiers (Arcachon) - Jetée d'Andernos (Andernos les Bains): not for motor vehicles
+  ferry Jetée du Canon (Le Canon) - Jetée Thiers (Arcachon): not for motor vehicles
+  ferry jetée Bélisaire (Cap-Ferret) - jetée du Moulleau (Arcachon): not for motor vehicles
+  ferry Banc d'Arguin - Plage Robinson (Dune du Pilat): not for motor vehicles
+  ferry Jetée Bélisaire (Cap-Ferret) - Plage Robinson (Dune du Pilat): not for motor vehicles
+  ferry Banc d'Arguin (Arcachon) - Jetée d'Eyrac (Arcachon): not for motor vehicles
+  ferry Banc d'Arguin - Jetée d'Eyrac (Arcachon): not for motor vehicles
+  ferry Trajet N1 : Andernos ↔ Arcachon: not for motor vehicles
+  [   5.4 s] graph 134360 nodes, 260170 edges
+  [   7.5 s] 33 possible stops
+  [   8.3 s] route standard
+standard                 30.0 km   0.5 h  coverage 500m 1%  1km 7%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  19.2 s] route coastal_paved_land
+coastal_paved_land       44.0 km   0.8 h  coverage 500m 1%  1km 7%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  27.6 s] route coastal_paved_ferry
+coastal_paved_ferry      44.0 km   0.8 h  coverage 500m 1%  1km 7%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  35.8 s] route coastal_gravel_land
+coastal_gravel_land      44.0 km   0.8 h  coverage 500m 1%  1km 7%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  44.2 s] route coastal_gravel_ferry
+coastal_gravel_ferry     44.0 km   0.8 h  coverage 500m 1%  1km 7%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  45.1 s] route exploration
+exploration              52.8 km   4.1 h  coverage 500m 4%  1km 34%  unpaved 33.6 km  ferries 0  unverified 33.6 km
+ok: window 13
+	Command being timed: "python engine/build_region.py window regions/france-atlantic/config.json work/france-atlantic 13"
+	User time (seconds): 46.82
+	System time (seconds): 0.50
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:46.49
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 697792
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 184710
+	Voluntary context switches: 98
+	Involuntary context switches: 372
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2640
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
