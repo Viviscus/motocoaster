@@ -1,0 +1,45 @@
+== window 12: Dębki to Karwia
+  [   0.0 s] loaded 14302 ways
+  0 km² of estuaries and tidal water count as sea
+  [   0.1 s] shoreline
+  ferry Karlskrona (SE) - Gdynia (PL): motor vehicles, 0 boarding points
+  ferry Puck - Swarzewo - Chałupy: not for motor vehicles
+  [   1.4 s] graph 59160 nodes, 122060 edges
+  [   2.3 s] 111 possible stops
+  [   2.6 s] route standard
+standard                 19.8 km   0.6 h  coverage 500m 36%  1km 48%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   4.1 s] route coastal_paved_land
+coastal_paved_land       23.7 km   0.6 h  coverage 500m 36%  1km 48%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   4.4 s] route coastal_paved_ferry
+coastal_paved_ferry      23.7 km   0.6 h  coverage 500m 36%  1km 48%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [   4.7 s] route coastal_gravel_land
+coastal_gravel_land      14.5 km   0.9 h  coverage 500m 79%  1km 91%  unpaved 8.8 km  ferries 0  unverified 0.0 km
+  [   5.0 s] route coastal_gravel_ferry
+coastal_gravel_ferry     14.5 km   0.9 h  coverage 500m 79%  1km 91%  unpaved 8.8 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [   5.3 s] route exploration
+exploration              14.5 km   0.9 h  coverage 500m 81%  1km 95%  unpaved 8.8 km  ferries 0  unverified 0.3 km
+ok: window 12
+	Command being timed: "python engine/build_region.py window regions/poland/config.json work/poland 12"
+	User time (seconds): 6.70
+	System time (seconds): 0.26
+	Percent of CPU this job got: 114%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:06.07
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 353752
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 88565
+	Voluntary context switches: 98
+	Involuntary context switches: 397
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 1680
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
