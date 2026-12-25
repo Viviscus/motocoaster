@@ -1,0 +1,53 @@
+== window 09: Strontian to Salen
+  [   0.0 s] loaded 3911 ways
+  41 km² of estuaries and tidal water count as sea
+  [  10.3 s] shoreline
+  ferry Oban - Lismore: motor vehicles, 12 boarding points
+  ferry 42108543: not for motor vehicles
+  ferry Lochaline - Fishnish: motor vehicles, 23 boarding points
+  ferry Arisaig - Eigg - Rum/Muck: not for motor vehicles
+  ferry Loch Sunart - Tobermory: not for motor vehicles
+  ferry Loch Sunart-Tobermory: not for motor vehicles
+  ferry Laga Bag - Carna: not for motor vehicles
+  ferry Oban - Coll - Tiree: not for motor vehicles
+  ferry Oban - Castlebay: not for motor vehicles
+  ferry Oban - Lochboisdale: motor vehicles, 0 boarding points
+  [  11.2 s] graph 38392 nodes, 77054 edges
+  [  11.5 s] 14 possible stops
+  [  11.6 s] route standard
+standard                 16.2 km   0.4 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  13.0 s] route coastal_paved_land
+coastal_paved_land       16.2 km   0.4 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  13.1 s] route coastal_paved_ferry
+coastal_paved_ferry      16.2 km   0.4 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  13.3 s] route coastal_gravel_land
+coastal_gravel_land      16.2 km   0.4 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  13.5 s] route coastal_gravel_ferry
+coastal_gravel_ferry     16.2 km   0.4 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  13.7 s] route exploration
+exploration              16.2 km   0.4 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 09
+	Command being timed: "python engine/build_region.py window regions/scotland-highlands/config.json work/scotland-highlands 09"
+	User time (seconds): 15.06
+	System time (seconds): 0.29
+	Percent of CPU this job got: 105%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:14.58
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 460576
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 113256
+	Voluntary context switches: 96
+	Involuntary context switches: 259
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 1968
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
