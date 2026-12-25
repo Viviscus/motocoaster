@@ -1,0 +1,60 @@
+== window 44: Lorient to Guidel
+  [   0.0 s] loaded 47456 ways
+  23 km² of estuaries and tidal water count as sea
+  [   3.2 s] shoreline
+  ferry Ligne B2: not for motor vehicles
+  ferry Lorient-Groix: motor vehicles, 23 boarding points
+  ferry Ligne B1: not for motor vehicles
+  ferry Ligne B3: not for motor vehicles
+  ferry Ligne B4: not for motor vehicles
+  ferry Le Passeur des Rias: not for motor vehicles
+  ferry Bac à chaînes Le Glenmor: not for motor vehicles
+  ferry Lorient La Base - Port Louis - Groix: not for motor vehicles
+  ferry Ligne B5: not for motor vehicles
+  ferry Traversée de la Laïta: not for motor vehicles
+  ferry À la découverte de la Laïta: not for motor vehicles
+  ferry Lomener - Île de Groix: not for motor vehicles
+  ferry À la découverte de la Laïta: not for motor vehicles
+  [   8.2 s] graph 204224 nodes, 395091 edges
+  [  13.0 s] 161 possible stops
+  [  14.1 s] route standard
+standard                 14.6 km   0.2 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_land: smoothed 1 short detours off the road
+  [  19.3 s] route coastal_paved_land
+coastal_paved_land       27.9 km   0.6 h  coverage 500m 76%  1km 96%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: smoothed 1 short detours off the road
+  [  20.7 s] route coastal_paved_ferry
+coastal_paved_ferry      27.9 km   0.6 h  coverage 500m 76%  1km 96%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: smoothed 1 short detours off the road
+  [  22.1 s] route coastal_gravel_land
+coastal_gravel_land      27.9 km   0.6 h  coverage 500m 76%  1km 96%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: smoothed 1 short detours off the road
+  [  24.0 s] route coastal_gravel_ferry
+coastal_gravel_ferry     27.9 km   0.6 h  coverage 500m 76%  1km 96%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  24.9 s] route exploration
+exploration              28.6 km   0.7 h  coverage 500m 86%  1km 96%  unpaved 0.3 km  ferries 0  unverified 0.4 km
+ok: window 44
+	Command being timed: "python engine/build_region.py window regions/france-atlantic/config.json work/france-atlantic 44"
+	User time (seconds): 27.09
+	System time (seconds): 0.58
+	Percent of CPU this job got: 103%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:26.66
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1246780
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 338917
+	Voluntary context switches: 133
+	Involuntary context switches: 321
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 3072
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
