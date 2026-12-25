@@ -1,0 +1,45 @@
+== window 77: Pirou to Portbail
+  [   0.0 s] loaded 24476 ways
+  18 km² of estuaries and tidal water count as sea
+  [   0.5 s] shoreline
+  ferry Granville (F) - Jersey (GBJ): not for motor vehicles
+  ferry Carteret (F) - Jersey (GBJ): not for motor vehicles
+  [   4.0 s] graph 133093 nodes, 268218 edges
+  [   6.4 s] 179 possible stops
+  [   7.2 s] route standard
+standard                 23.6 km   0.3 h  coverage 500m 3%  1km 14%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  10.3 s] route coastal_paved_land
+coastal_paved_land       29.0 km   0.5 h  coverage 500m 19%  1km 36%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  11.7 s] route coastal_paved_ferry
+coastal_paved_ferry      29.0 km   0.5 h  coverage 500m 19%  1km 36%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  12.8 s] route coastal_gravel_land
+coastal_gravel_land      29.0 km   0.5 h  coverage 500m 19%  1km 36%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  13.9 s] route coastal_gravel_ferry
+coastal_gravel_ferry     29.0 km   0.5 h  coverage 500m 19%  1km 36%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  14.7 s] route exploration
+exploration              34.9 km   1.8 h  coverage 500m 41%  1km 66%  unpaved 11.0 km  ferries 0  unverified 11.8 km
+ok: window 77
+	Command being timed: "python engine/build_region.py window regions/france-atlantic/config.json work/france-atlantic 77"
+	User time (seconds): 16.35
+	System time (seconds): 0.35
+	Percent of CPU this job got: 104%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:15.97
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 711164
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 193078
+	Voluntary context switches: 102
+	Involuntary context switches: 435
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2128
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
