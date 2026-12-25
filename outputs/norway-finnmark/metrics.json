@@ -1,76 +1,76 @@
 {
  "standard": {
   "variant": "standard",
-  "length_km": 1119.0,
-  "riding_time_h": 15.56,
-  "average_speed_kmh": 71.9,
+  "length_km": 1446.4,
+  "riding_time_h": 20.48,
+  "average_speed_kmh": 70.6,
   "shoreline_coverage": {
-   "within_500m": 0.223,
-   "within_1km": 0.295,
-   "shore_points": 12038
+   "within_500m": 0.186,
+   "within_1km": 0.247,
+   "shore_points": 14407
   },
-  "km_unpaved": 11.6,
+  "km_unpaved": 11.8,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 1118.9,
+   "public": 1446.3,
    "unverified": 0.0
   },
-  "stops": 28
+  "stops": 30
  },
  "coastal_paved_land": {
   "variant": "coastal_paved_land",
-  "length_km": 1119.0,
-  "riding_time_h": 15.43,
-  "average_speed_kmh": 72.5,
+  "length_km": 1445.3,
+  "riding_time_h": 20.2,
+  "average_speed_kmh": 71.5,
   "shoreline_coverage": {
-   "within_500m": 0.224,
-   "within_1km": 0.296,
-   "shore_points": 12038
+   "within_500m": 0.187,
+   "within_1km": 0.248,
+   "shore_points": 14407
   },
   "km_unpaved": 11.2,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 1119.1,
+   "public": 1445.4,
    "unverified": 0.0
   },
-  "stops": 28
+  "stops": 30
  },
  "coastal_paved_ferry": {
   "variant": "coastal_paved_ferry",
-  "length_km": 1119.0,
-  "riding_time_h": 15.43,
-  "average_speed_kmh": 72.5,
+  "length_km": 1445.3,
+  "riding_time_h": 20.2,
+  "average_speed_kmh": 71.5,
   "shoreline_coverage": {
-   "within_500m": 0.224,
-   "within_1km": 0.296,
-   "shore_points": 12038
+   "within_500m": 0.187,
+   "within_1km": 0.248,
+   "shore_points": 14407
   },
   "km_unpaved": 11.2,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 1119.1,
+   "public": 1445.4,
    "unverified": 0.0
   },
   "same_as": "coastal_paved_land",
-  "stops": 28
+  "stops": 30
  },
  "coastal_gravel_land": {
   "variant": "coastal_gravel_land",
-  "length_km": 1119.6,
-  "riding_time_h": 15.87,
-  "average_speed_kmh": 70.5,
+  "length_km": 1445.9,
+  "riding_time_h": 20.64,
+  "average_speed_kmh": 70.1,
   "shoreline_coverage": {
-   "within_500m": 0.224,
-   "within_1km": 0.296,
-   "shore_points": 12038
+   "within_500m": 0.187,
+   "within_1km": 0.248,
+   "shore_points": 14407
   },
   "km_unpaved": 17.2,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 1116.1,
+   "public": 1442.4,
    "unverified": 3.5
   },
-  "stops": 28,
+  "stops": 30,
   "inland_stretches": [
    {
     "km": 99.3,
@@ -101,26 +101,25 @@
     ]
    },
    {
-    "km": 47.9,
-    "max_distance_m": 18138,
+    "km": 52.9,
+    "max_distance_m": 17822,
     "roads": [
      "Olderfjord to Lakselv",
-     "889",
-     "E 69"
+     "8060",
+     "98"
+    ]
+   },
+   {
+    "km": 50.0,
+    "max_distance_m": 17799,
+    "roads": [
+     "Olderfjord to Lakselv",
+     "98"
     ]
    },
    {
     "km": 47.4,
-    "max_distance_m": 18138,
-    "roads": [
-     "Olderfjord to Lakselv",
-     "889",
-     "E 69"
-    ]
-   },
-   {
-    "km": 47.4,
-    "max_distance_m": 35331,
+    "max_distance_m": 17799,
     "roads": [
      "Børselv to Ifjord",
      "98",
@@ -137,11 +136,43 @@
     ]
    },
    {
+    "km": 31.8,
+    "max_distance_m": 7365,
+    "roads": [
+     "Olderfjord to Lakselv",
+     "888"
+    ]
+   },
+   {
+    "km": 31.8,
+    "max_distance_m": 7365,
+    "roads": [
+     "Olderfjord to Lakselv",
+     "888"
+    ]
+   },
+   {
     "km": 27.3,
     "max_distance_m": 10820,
     "roads": [
      "Vadsø to Kirkenes",
      "E 6"
+    ]
+   },
+   {
+    "km": 26.6,
+    "max_distance_m": 9233,
+    "roads": [
+     "Olderfjord to Lakselv",
+     "888"
+    ]
+   },
+   {
+    "km": 26.6,
+    "max_distance_m": 9233,
+    "roads": [
+     "Olderfjord to Lakselv",
+     "888"
     ]
    },
    {
@@ -184,103 +215,70 @@
     "km": 6.7,
     "max_distance_m": 3144,
     "roads": [
-     "Børselv to Ifjord",
+     "Olderfjord to Lakselv",
      "98"
     ]
    },
    {
-    "km": 5.5,
-    "max_distance_m": 3037,
+    "km": 6.7,
+    "max_distance_m": 3144,
     "roads": [
      "Olderfjord to Lakselv",
-     "889"
+     "98"
     ]
    },
    {
-    "km": 5.5,
-    "max_distance_m": 3037,
+    "km": 6.7,
+    "max_distance_m": 3144,
     "roads": [
-     "Olderfjord to Lakselv",
-     "889"
+     "Børselv to Ifjord",
+     "98"
     ]
    },
    {
     "km": 5.4,
     "max_distance_m": 3307,
     "roads": [
-     "Børselv to Ifjord",
-     "98"
-    ]
-   },
-   {
-    "km": 5.2,
-    "max_distance_m": 3374,
-    "roads": [
-     "Ifjord to Tana bru",
-     "98"
-    ]
-   },
-   {
-    "km": 5.0,
-    "max_distance_m": 2090,
-    "roads": [
-     "Ifjord to Tana bru",
-     "98"
-    ]
-   },
-   {
-    "km": 5.0,
-    "max_distance_m": 2529,
-    "roads": [
-     "Vadsø to Kirkenes",
-     "8086",
-     "E 6"
-    ]
-   },
-   {
-    "km": 4.8,
-    "max_distance_m": 3075,
-    "roads": [
      "Olderfjord to Lakselv",
-     "889"
+     "98"
     ]
    }
   ]
  },
  "coastal_gravel_ferry": {
   "variant": "coastal_gravel_ferry",
-  "length_km": 1119.6,
-  "riding_time_h": 15.87,
-  "average_speed_kmh": 70.5,
+  "length_km": 1445.9,
+  "riding_time_h": 20.64,
+  "average_speed_kmh": 70.1,
   "shoreline_coverage": {
-   "within_500m": 0.224,
-   "within_1km": 0.296,
-   "shore_points": 12038
+   "within_500m": 0.187,
+   "within_1km": 0.248,
+   "shore_points": 14407
   },
   "km_unpaved": 17.2,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 1116.1,
+   "public": 1442.4,
    "unverified": 3.5
   },
   "same_as": "coastal_gravel_land",
-  "stops": 28
+  "stops": 30
  },
  "exploration": {
   "variant": "exploration",
-  "length_km": 1145.5,
-  "riding_time_h": 24.88,
-  "average_speed_kmh": 46.0,
+  "length_km": 1470.2,
+  "riding_time_h": 29.89,
+  "average_speed_kmh": 49.2,
   "shoreline_coverage": {
-   "within_500m": 0.23,
-   "within_1km": 0.304,
-   "shore_points": 12038
+   "within_500m": 0.192,
+   "within_1km": 0.254,
+   "shore_points": 14407
   },
-  "km_unpaved": 105.9,
+  "km_unpaved": 106.8,
   "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 1061.6,
-   "unverified": 84.0,
+   "public": 1384.2,
+   "unverified": 86.1,
    "confirmed": 0.0
   }
  },
