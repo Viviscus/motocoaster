@@ -1,0 +1,46 @@
+== window 09: Bideford to Barnstaple
+  [   0.0 s] loaded 27271 ways
+  545 km² of estuaries and tidal water count as sea
+  [   2.4 s] shoreline
+  ferry Lundy Ferry: not for motor vehicles
+  ferry Instow - Appledore Ferry: not for motor vehicles
+  ferry Lundy Ferry: not for motor vehicles
+  [   6.3 s] graph 165105 nodes, 331693 edges
+  [   9.3 s] 113 possible stops
+  [  10.3 s] route standard
+standard                 18.1 km   0.3 h  coverage 500m 4%  1km 14%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  14.8 s] route coastal_paved_land
+coastal_paved_land       18.3 km   0.3 h  coverage 500m 29%  1km 62%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  16.2 s] route coastal_paved_ferry
+coastal_paved_ferry      18.3 km   0.3 h  coverage 500m 29%  1km 62%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  17.6 s] route coastal_gravel_land
+coastal_gravel_land      18.3 km   0.3 h  coverage 500m 29%  1km 62%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  19.0 s] route coastal_gravel_ferry
+coastal_gravel_ferry     18.3 km   0.3 h  coverage 500m 29%  1km 62%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  19.7 s] route exploration
+exploration              18.3 km   0.3 h  coverage 500m 29%  1km 62%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 09
+	Command being timed: "python engine/build_region.py window regions/england-west-wales/config.json work/england-west-wales 09"
+	User time (seconds): 21.26
+	System time (seconds): 0.49
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:21.35
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 805296
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 233061
+	Voluntary context switches: 105
+	Involuntary context switches: 344
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2312
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
