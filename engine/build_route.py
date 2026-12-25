@@ -42,6 +42,7 @@ SETTINGS = {
     "pull_loop_min_share": 0.6,     # ... and this share for a loop that leaves and rejoins the route at the same point
     "pull_candidates": 30,          # places tried per round
     "pull_max_per_window": 8,
+    "ferry_max_km": 35,             # longer ferry routes are voyages along the coast, not crossings
     "prune_inland_m": 4000,         # town streets, driveways and parking aisles further from the sea are left out
     "dewiggle_m": 2000,             # clean-up: a detour off a road and back onto it within this distance is ridden straight
     "town_detour_max_m": 10000,     # clean-up: a detour off a main road through town streets and back onto it ...
@@ -1010,6 +1011,12 @@ def main():
     boxes = config.get("ferry_exclude", [])
     inside = lambda g: any(w_ <= g["lon"] <= e_ and s_ <= g["lat"] <= n_ for w_, s_, e_, n_ in boxes)
     ferry_ways = [w for w in ferry_ways if not any(inside(g) for g in w["geometry"])]
+    # long sea routes (coastal express and island lines of 50 km or more) are voyages, not crossings
+    def length_km(w):
+        g = w["geometry"]
+        return sum(math.hypot((b["lon"] - a["lon"]) * 111.32 * math.cos(math.radians(a["lat"])), (b["lat"] - a["lat"]) * 110.57)
+                   for a, b in zip(g, g[1:]))
+    ferry_ways = [w for w in ferry_ways if length_km(w) <= SETTINGS["ferry_max_km"]]
     G = build_graph(ways, barrier_nodes, proj, shore_full, ferry_ways)
     tick(f"graph {G.number_of_nodes()} nodes, {G.number_of_edges()} edges")
     os.makedirs(out_dir, exist_ok=True)
