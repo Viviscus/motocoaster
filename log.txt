@@ -1,0 +1,50 @@
+== window 37: Rodi Garganico to Lesina
+  [   0.0 s] loaded 15385 ways
+  0 km² of estuaries and tidal water count as sea
+  [   0.3 s] shoreline
+  ferry Termoli-Hvar-Korcula-Termoli: not for motor vehicles
+  ferry Termoli-Rodi Garganico-Korcula: not for motor vehicles
+  ferry Termoli-San Domino: not for motor vehicles
+  ferry Rodi Garganico-San Domino: not for motor vehicles
+  ferry San Domino - Punta Secca: not for motor vehicles
+  ferry San Domino - San Nicola: not for motor vehicles
+  ferry Vasto - Isole Tremiti (San Nicola): not for motor vehicles
+  [   3.0 s] graph 141523 nodes, 283845 edges
+  [   4.3 s] 26 possible stops
+  [   5.4 s] route standard
+standard                 56.2 km   0.8 h  coverage 500m 2%  1km 3%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   7.8 s] route coastal_paved_land
+coastal_paved_land       50.2 km   0.9 h  coverage 500m 57%  1km 61%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   8.4 s] route coastal_paved_ferry
+coastal_paved_ferry      50.2 km   0.9 h  coverage 500m 57%  1km 61%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [   8.9 s] route coastal_gravel_land
+coastal_gravel_land      50.2 km   0.9 h  coverage 500m 57%  1km 61%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   9.4 s] route coastal_gravel_ferry
+coastal_gravel_ferry     50.2 km   0.9 h  coverage 500m 57%  1km 61%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [   9.9 s] route exploration
+exploration              56.5 km   3.4 h  coverage 500m 61%  1km 63%  unpaved 25.2 km  ferries 0  unverified 25.2 km
+ok: window 37
+	Command being timed: "python engine/build_region.py window regions/italy-east/config.json work/italy-east 37"
+	User time (seconds): 11.00
+	System time (seconds): 0.28
+	Percent of CPU this job got: 104%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:10.78
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 772944
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 203280
+	Voluntary context switches: 193
+	Involuntary context switches: 365
+	Swaps: 0
+	File system inputs: 3328
+	File system outputs: 2328
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
