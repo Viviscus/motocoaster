@@ -1,0 +1,44 @@
+== window 54: Belmullet to Ballycastle (Mayo)
+  [   0.0 s] loaded 12561 ways
+  169 km² of estuaries and tidal water count as sea
+  [   6.5 s] shoreline
+  [   8.1 s] graph 80173 nodes, 161194 edges
+  [   9.0 s] 20 possible stops
+  [   9.1 s] waypoint An Chorrchloch (0 m from the road)
+  [  10.2 s] route standard
+standard                 76.4 km   1.4 h  coverage 500m 6%  1km 15%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  40.0 s] route coastal_paved_land
+coastal_paved_land      101.9 km   2.0 h  coverage 500m 10%  1km 24%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  69.9 s] route coastal_paved_ferry
+coastal_paved_ferry     101.9 km   2.0 h  coverage 500m 10%  1km 24%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [ 100.8 s] route coastal_gravel_land
+coastal_gravel_land     101.9 km   2.0 h  coverage 500m 10%  1km 24%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [ 129.7 s] route coastal_gravel_ferry
+coastal_gravel_ferry    101.9 km   2.0 h  coverage 500m 10%  1km 24%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [ 131.3 s] route exploration
+exploration              95.6 km   2.3 h  coverage 500m 11%  1km 24%  unpaved 4.1 km  ferries 0  unverified 4.1 km
+ok: window 54
+	Command being timed: "python engine/build_region.py window regions/ireland/config.json work/ireland 54"
+	User time (seconds): 132.18
+	System time (seconds): 0.71
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:12.21
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 919160
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 496663
+	Voluntary context switches: 338
+	Involuntary context switches: 1163
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 4704
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
