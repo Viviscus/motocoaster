@@ -1,0 +1,63 @@
+== window 00: Nieuweschans to Bunde
+  [   0.0 s] loaded 48416 ways
+  128 km² of estuaries and tidal water count as sea
+  [   0.6 s] shoreline
+  ferry Pünte (self service ferry): not for motor vehicles
+  ferry Leher Pünte: not for motor vehicles
+  ferry 115781880: not for motor vehicles
+  ferry Pontje van Aart: not for motor vehicles
+  ferry Emden-Borkum: not for motor vehicles
+  ferry Fähre Ditzum–Petkum: not for motor vehicles
+  ferry Fähre Ditzum–Petkum: motor vehicles, 3 boarding points
+  ferry 496494364: not for motor vehicles
+  ferry 497214441: not for motor vehicles
+  ferry Fähre Ditzum–Petkum: motor vehicles, 24 boarding points
+  ferry 613537154: not for motor vehicles
+  ferry 631364246: not for motor vehicles
+  ferry 631369590: not for motor vehicles
+  ferry 640417643: not for motor vehicles
+  ferry Emden-Borkum: motor vehicles, 12 boarding points
+  ferry Fähre Ditzum–Petkum: motor vehicles, 2 boarding points
+  ferry Fähre Ditzum–Petkum: motor vehicles, 14 boarding points
+  ferry Fähre Ditzum–Petkum: motor vehicles, 2 boarding points
+  ferry 1331890996: not for motor vehicles
+  ferry Kurbelfähre Fehntjer Tief: not for motor vehicles
+  [   3.9 s] graph 127794 nodes, 252763 edges
+  [   6.2 s] 93 possible stops
+  [   6.8 s] route standard
+standard                  5.4 km   0.1 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [   9.5 s] route coastal_paved_land
+coastal_paved_land        5.4 km   0.1 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  10.2 s] route coastal_paved_ferry
+coastal_paved_ferry       5.4 km   0.1 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  10.9 s] route coastal_gravel_land
+coastal_gravel_land       5.4 km   0.1 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  11.5 s] route coastal_gravel_ferry
+coastal_gravel_ferry      5.4 km   0.1 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  12.1 s] route exploration
+exploration               5.4 km   0.1 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 00
+	Command being timed: "python engine/build_region.py window regions/germany-north-sea/config.json work/germany-north-sea 00"
+	User time (seconds): 13.77
+	System time (seconds): 0.44
+	Percent of CPU this job got: 105%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:13.51
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 710452
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 193392
+	Voluntary context switches: 102
+	Involuntary context switches: 168
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 1800
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
