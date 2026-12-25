@@ -1,0 +1,63 @@
+== window 20: Sæby to Hals
+  [   0.0 s] loaded 35349 ways
+  3 km² of estuaries and tidal water count as sea
+  [   0.4 s] shoreline
+  ferry Hals-Egense færgen: motor vehicles, 22 boarding points
+  ferry Læsøfærgen: motor vehicles, 12 boarding points
+  ferry Frederikshavn - Hirsholmene: not for motor vehicles
+  ferry 1090884433: not for motor vehicles
+  ferry 1090884525: motor vehicles, 24 boarding points
+  ferry 1090884526: motor vehicles, 24 boarding points
+  ferry 1101008361: motor vehicles, 24 boarding points
+  ferry 1101011226: motor vehicles, 24 boarding points
+  ferry 1101011227: motor vehicles, 24 boarding points
+  ferry Læsøfærgen: motor vehicles, 12 boarding points
+  ferry Frederikshavn - Göteborg: motor vehicles, 24 boarding points
+  ferry 1424766371: not for motor vehicles
+  [   3.0 s] graph 104465 nodes, 209565 edges
+  [   4.1 s] 44 possible stops
+  [   4.8 s] route standard
+standard                 43.3 km   0.7 h  coverage 500m 5%  1km 40%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_land: rode the main road instead of town streets in 1 places
+  coastal_paved_land: smoothed 1 short detours off the road
+  [   7.1 s] route coastal_paved_land
+coastal_paved_land       44.8 km   0.8 h  coverage 500m 17%  1km 84%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: rode the main road instead of town streets in 1 places
+  coastal_paved_ferry: smoothed 1 short detours off the road
+  [   7.6 s] route coastal_paved_ferry
+coastal_paved_ferry      44.8 km   0.8 h  coverage 500m 17%  1km 84%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  coastal_gravel_land: rode the main road instead of town streets in 1 places
+  coastal_gravel_land: smoothed 1 short detours off the road
+  [   8.2 s] route coastal_gravel_land
+coastal_gravel_land      46.5 km   1.0 h  coverage 500m 23%  1km 84%  unpaved 3.3 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: rode the main road instead of town streets in 1 places
+  coastal_gravel_ferry: smoothed 1 short detours off the road
+  [   8.7 s] route coastal_gravel_ferry
+coastal_gravel_ferry     46.5 km   1.0 h  coverage 500m 23%  1km 84%  unpaved 3.3 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [   9.1 s] route exploration
+exploration              48.3 km   1.2 h  coverage 500m 30%  1km 86%  unpaved 5.4 km  ferries 0  unverified 0.0 km
+ok: window 20
+	Command being timed: "python engine/build_region.py window regions/denmark-jutland/config.json work/denmark-jutland 20"
+	User time (seconds): 10.43
+	System time (seconds): 0.20
+	Percent of CPU this job got: 104%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:10.17
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 551380
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 146071
+	Voluntary context switches: 74
+	Involuntary context switches: 232
+	Swaps: 0
+	File system inputs: 3328
+	File system outputs: 2440
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
