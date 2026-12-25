@@ -1,0 +1,70 @@
+== window 01: Bunde to Emden
+  [   0.0 s] loaded 86106 ways
+  190 km² of estuaries and tidal water count as sea
+  [   1.0 s] shoreline
+  ferry Kurbelfähre "Pünte" Marscher Tief: not for motor vehicles
+  ferry Kurbelpünt: not for motor vehicles
+  ferry Pünte Wiltshausen: motor vehicles, 24 boarding points
+  ferry Kurbelfähre Holtlander Ehe: not for motor vehicles
+  ferry Pünte (self service ferry): not for motor vehicles
+  ferry Leher Pünte: not for motor vehicles
+  ferry 115781880: not for motor vehicles
+  ferry Pontje van Aart: not for motor vehicles
+  ferry Kurbelfähre (crank ferry) "Pünte" Heikeschloot: not for motor vehicles
+  ferry Emden-Borkum: not for motor vehicles
+  ferry Fähre Ditzum–Petkum: not for motor vehicles
+  ferry Fähre Ditzum–Petkum: motor vehicles, 3 boarding points
+  ferry 496494364: not for motor vehicles
+  ferry 497214441: not for motor vehicles
+  ferry Fähre Ditzum–Petkum: motor vehicles, 24 boarding points
+  ferry 613537154: not for motor vehicles
+  ferry 631364246: not for motor vehicles
+  ferry 631369590: not for motor vehicles
+  ferry 640417643: not for motor vehicles
+  ferry Emden-Borkum: motor vehicles, 12 boarding points
+  ferry Fähre Ditzum–Petkum: motor vehicles, 2 boarding points
+  ferry Fähre Ditzum–Petkum: motor vehicles, 14 boarding points
+  ferry Fähre Ditzum–Petkum: motor vehicles, 2 boarding points
+  ferry 1331890996: not for motor vehicles
+  ferry Kurbelfähre Fehntjer Tief: not for motor vehicles
+  [   8.5 s] graph 244188 nodes, 489276 edges
+  [  14.5 s] 200 possible stops
+  [  16.9 s] route standard
+standard                 48.7 km   0.5 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [ 225.5 s] route coastal_paved_land
+coastal_paved_land       45.9 km   0.8 h  coverage 500m 12%  1km 31%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: rode the main road instead of town streets in 1 places
+  [ 227.9 s] route coastal_paved_ferry
+coastal_paved_ferry      40.8 km   1.4 h  coverage 500m 27%  1km 74%  unpaved 0.0 km  ferries 1  unverified 0.0 km
+  [ 427.5 s] route coastal_gravel_land
+coastal_gravel_land      45.9 km   0.8 h  coverage 500m 12%  1km 31%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: rode the main road instead of town streets in 1 places
+  [ 429.7 s] route coastal_gravel_ferry
+coastal_gravel_ferry     40.8 km   1.4 h  coverage 500m 27%  1km 74%  unpaved 0.0 km  ferries 1  unverified 0.0 km
+  [ 432.4 s] route exploration
+exploration              47.2 km   1.4 h  coverage 500m 16%  1km 36%  unpaved 4.0 km  ferries 0  unverified 8.1 km
+ok: window 01
+	Command being timed: "python engine/build_region.py window regions/germany-north-sea/config.json work/germany-north-sea 01"
+	User time (seconds): 432.49
+	System time (seconds): 2.99
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 7:15.11
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2255344
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 1413539
+	Voluntary context switches: 634
+	Involuntary context switches: 2911
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 4224
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
