@@ -1,0 +1,185 @@
+{
+ "standard": {
+  "variant": "standard",
+  "length_km": 90.7,
+  "riding_time_h": 1.43,
+  "average_speed_kmh": 63.4,
+  "shoreline_coverage": {
+   "within_500m": 0.483,
+   "within_1km": 0.748,
+   "shore_points": 751
+  },
+  "km_unpaved": 0.0,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 90.6
+  },
+  "stops": 35
+ },
+ "coastal_paved_land": {
+  "variant": "coastal_paved_land",
+  "length_km": 97.2,
+  "riding_time_h": 1.64,
+  "average_speed_kmh": 59.3,
+  "shoreline_coverage": {
+   "within_500m": 0.654,
+   "within_1km": 0.818,
+   "shore_points": 751
+  },
+  "km_unpaved": 0.0,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 97.3
+  },
+  "stops": 35
+ },
+ "coastal_paved_ferry": {
+  "variant": "coastal_paved_ferry",
+  "length_km": 97.2,
+  "riding_time_h": 1.64,
+  "average_speed_kmh": 59.3,
+  "shoreline_coverage": {
+   "within_500m": 0.654,
+   "within_1km": 0.818,
+   "shore_points": 751
+  },
+  "km_unpaved": 0.0,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 97.3
+  },
+  "same_as": "coastal_paved_land",
+  "stops": 35
+ },
+ "coastal_gravel_land": {
+  "variant": "coastal_gravel_land",
+  "length_km": 97.2,
+  "riding_time_h": 1.64,
+  "average_speed_kmh": 59.3,
+  "shoreline_coverage": {
+   "within_500m": 0.654,
+   "within_1km": 0.818,
+   "shore_points": 751
+  },
+  "km_unpaved": 0.0,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 97.3
+  },
+  "stops": 35,
+  "inland_stretches": [
+   {
+    "km": 7.7,
+    "max_distance_m": 2247,
+    "roads": [
+     "Bray-Dunes to De Panne",
+     "Avenue du Général de Gaulle",
+     "D 60",
+     "Duinhoekstraat",
+     "N34"
+    ]
+   },
+   {
+    "km": 7.5,
+    "max_distance_m": 3640,
+    "roads": [
+     "Knokke-Heist to Retranchement",
+     "Bronlaan",
+     "Hazegrasstraat",
+     "Kanaalweg",
+     "Oosthoekplein"
+    ]
+   },
+   {
+    "km": 4.0,
+    "max_distance_m": 2403,
+    "roads": [
+     "Oostende to De Haan",
+     "Jan Piersplein",
+     "N34",
+     "N340",
+     "R31"
+    ]
+   },
+   {
+    "km": 3.6,
+    "max_distance_m": 3289,
+    "roads": [
+     "Nieuwpoort to Middelkerke",
+     "Alexisstraat",
+     "Hoogstraat",
+     "Kerkstraat",
+     "N34"
+    ]
+   }
+  ]
+ },
+ "coastal_gravel_ferry": {
+  "variant": "coastal_gravel_ferry",
+  "length_km": 97.2,
+  "riding_time_h": 1.64,
+  "average_speed_kmh": 59.3,
+  "shoreline_coverage": {
+   "within_500m": 0.654,
+   "within_1km": 0.818,
+   "shore_points": 751
+  },
+  "km_unpaved": 0.0,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 97.3
+  },
+  "same_as": "coastal_gravel_land",
+  "stops": 35
+ },
+ "exploration": {
+  "variant": "exploration",
+  "length_km": 98.3,
+  "riding_time_h": 1.98,
+  "average_speed_kmh": 49.6,
+  "shoreline_coverage": {
+   "within_500m": 0.666,
+   "within_1km": 0.818,
+   "shore_points": 751
+  },
+  "km_unpaved": 3.1,
+  "ferry_crossings": 0,
+  "km_by_access_status": {
+   "public": 95.2,
+   "unverified": 3.1
+  }
+ },
+ "settings": {
+  "shore_sample_spacing_m": 100
+ },
+ "windows": {
+  "total": 10,
+  "computed": 10,
+  "failed": []
+ },
+ "benchmark": {
+  "id": "belgium",
+  "name": "Belgium: Bray-Dunes to Retranchement",
+  "start": {
+   "name": "Bray-Dunes",
+   "lat": 51.078,
+   "lon": 2.517,
+   "area": "Flemish Coast",
+   "margin_deg": 0.2
+  },
+  "end": {
+   "name": "Retranchement",
+   "lat": 51.37,
+   "lon": 3.375,
+   "area": "Flemish Coast",
+   "margin_deg": 0.2
+  },
+  "projected_crs": "EPSG:3035",
+  "bbox": {
+   "south": 50.678000000000004,
+   "north": 51.769999999999996,
+   "west": 1.9169999999999998,
+   "east": 3.975
+  }
+ }
+}
