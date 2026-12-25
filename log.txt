@@ -1,0 +1,45 @@
+== window 57: Fjällbacka to Grebbestad
+  [   0.0 s] loaded 13421 ways
+  225 km² of estuaries and tidal water count as sea
+  [  36.7 s] shoreline
+  ferry Hamburgsundsleden: motor vehicles, 24 boarding points
+  ferry Färja 899 Strömstad - Kosteröarna: not for motor vehicles
+  [  39.0 s] graph 111703 nodes, 221359 edges
+  [  40.4 s] 13 possible stops
+  [  40.8 s] route standard
+standard                 12.9 km   0.2 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  43.7 s] route coastal_paved_land
+coastal_paved_land       12.9 km   0.2 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  44.4 s] route coastal_paved_ferry
+coastal_paved_ferry      12.9 km   0.2 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  45.2 s] route coastal_gravel_land
+coastal_gravel_land      12.9 km   0.2 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  45.9 s] route coastal_gravel_ferry
+coastal_gravel_ferry     12.9 km   0.2 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  46.3 s] route exploration
+exploration              12.9 km   0.2 h  coverage 500m 0%  1km 0%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 57
+	Command being timed: "python engine/build_region.py window regions/sweden/config.json work/sweden 57"
+	User time (seconds): 47.56
+	System time (seconds): 0.49
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:47.66
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1324332
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 355408
+	Voluntary context switches: 95
+	Involuntary context switches: 518
+	Swaps: 0
+	File system inputs: 3328
+	File system outputs: 2128
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
