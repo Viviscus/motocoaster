@@ -1,0 +1,32 @@
+cut the region out of spain-latest.osm.pbf
+extreme points: 360 coastline ways, 89549 road points within 1 km of the sea
+  Cap de Formentor: Northernmost and north-easternmost point of Mallorca you can ride to (39.961261, 3.212631)
+  Punta de Capdepera: Easternmost point of Mallorca you can ride to (39.715606, 3.477225)
+  punta de sa Torre: South-easternmost point of Mallorca you can ride to (39.359443, 3.227795)
+  Cap de ses Salines: Southernmost point of Mallorca you can ride to (39.265636, 3.053107)
+  Far de la Mola: South-westernmost and westernmost and north-westernmost point of Mallorca you can ride to (39.532542, 2.363779)
+cut windows 00, 01 (5 s)
+cut windows 02, 03 (10 s)
+cut windows 04, 05 (15 s)
+cut windows 06, 07 (19 s)
+cut windows 08, 09 (24 s)
+cut windows 10, 11 (29 s)
+cut windows 12, 13 (33 s)
+cut windows 14, 15 (38 s)
+window 00 Palma -> Port d'Andratx via Far de la Mola: 45135 ways
+window 01 Port d'Andratx -> Estellencs: 27920 ways
+window 02 Estellencs -> Deià: 46271 ways
+window 03 Deià -> Sóller: 36261 ways
+window 04 Sóller -> Pollença: 51864 ways
+window 05 Pollença -> Port de Pollença: 21203 ways
+window 06 Port de Pollença -> Alcúdia via Cap de Formentor: 22604 ways
+window 07 Alcúdia -> Can Picafort: 25140 ways
+window 08 Can Picafort -> Artà: 34119 ways
+window 09 Artà -> Cala Rajada: 15634 ways
+window 10 Cala Rajada -> Porto Cristo via Punta de Capdepera: 22105 ways
+window 11 Porto Cristo -> Portocolom: 24540 ways
+window 12 Portocolom -> Cala d'Or: 17617 ways
+window 13 Cala d'Or -> Colònia de Sant Jordi via punta de sa Torre, Cap de ses Salines: 20588 ways
+window 14 Colònia de Sant Jordi -> S'Arenal: 47501 ways
+window 15 S'Arenal -> Palma: 49337 ways
+exit 0
