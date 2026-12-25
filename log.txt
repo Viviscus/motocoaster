@@ -1,0 +1,52 @@
+== window 68: Trieste to Muggia
+  [   0.0 s] loaded 60022 ways
+  1 km² of estuaries and tidal water count as sea
+  [   1.6 s] shoreline
+  ferry Trieste/Trst ↔︎ Muggia/Milje: not for motor vehicles
+  ferry Grado - Trieste: not for motor vehicles
+  ferry Grignano / Grljan ↔︎ Sistiana / Sesljan: not for motor vehicles
+  ferry Trieste - Durrës: motor vehicles, 12 boarding points
+  ferry Trieste/Trst ↔︎ Barcola/Barkovlje: not for motor vehicles
+  ferry Barcola / Barkovlje ↔︎ Grignano / Grljan: not for motor vehicles
+  ferry Miramar (Trieste Molo Bersaglieri ↔︎ Grignano): not for motor vehicles
+  ferry Piran - Izola: not for motor vehicles
+  ferry Trieste - Rovinj - Mali Lošinj: not for motor vehicles
+  [  11.4 s] graph 336576 nodes, 655893 edges
+  [  17.6 s] 253 possible stops
+  [  19.2 s] route standard
+standard                 11.6 km   0.2 h  coverage 500m 20%  1km 35%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  29.2 s] route coastal_paved_land
+coastal_paved_land       16.8 km   0.3 h  coverage 500m 59%  1km 95%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  31.0 s] route coastal_paved_ferry
+coastal_paved_ferry      16.8 km   0.3 h  coverage 500m 59%  1km 95%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_paved_land
+  [  32.7 s] route coastal_gravel_land
+coastal_gravel_land      16.8 km   0.3 h  coverage 500m 59%  1km 95%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  [  34.5 s] route coastal_gravel_ferry
+coastal_gravel_ferry     16.8 km   0.3 h  coverage 500m 59%  1km 95%  unpaved 0.0 km  ferries 0  unverified 0.0 km  = coastal_gravel_land
+  [  35.8 s] route exploration
+exploration              16.8 km   0.3 h  coverage 500m 59%  1km 95%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+ok: window 68
+	Command being timed: "python engine/build_region.py window regions/italy-east/config.json work/italy-east 68"
+	User time (seconds): 37.43
+	System time (seconds): 1.01
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:38.58
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1738800
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 510318
+	Voluntary context switches: 154
+	Involuntary context switches: 481
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 2544
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
