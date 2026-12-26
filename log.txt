@@ -1,0 +1,80 @@
+== window 07: Trondheim to Brekstad
+  [   0.0 s] loaded 140736 ways
+  40 km² of estuaries and tidal water count as sea
+  214 km² of water behind road bridges does not count as sea
+  [  47.7 s] shoreline
+  ferry Trondheim - Vanvikan: not for motor vehicles
+  ferry Brekstad - Valset: motor vehicles, 24 boarding points
+  ferry 27027402: not for motor vehicles
+  ferry Garten - Storfosna: not for motor vehicles
+  ferry Storfosna - Leksa: not for motor vehicles
+  ferry Værnes - Leksa: not for motor vehicles
+  ferry Hokstad (Ytterøy) - Levanger: motor vehicles, 24 boarding points
+  ferry Flakk - Rørvik: motor vehicles, 24 boarding points
+  ferry Kystekspressen: not for motor vehicles
+  ferry Kystekspressen: not for motor vehicles
+  ferry Munkholmbåten: not for motor vehicles
+  ferry 302341444: not for motor vehicles
+  ferry 499087691: not for motor vehicles
+  ferry 499087694: not for motor vehicles
+  ferry 499087695: not for motor vehicles
+  ferry 499087705: not for motor vehicles
+  ferry 499087706: not for motor vehicles
+  ferry 499087707: not for motor vehicles
+  ferry 499087736: not for motor vehicles
+  ferry 499087740: not for motor vehicles
+  ferry 499560761: not for motor vehicles
+  ferry 673189990: not for motor vehicles
+  ferry 673199377: not for motor vehicles
+  ferry Kystekspressen: not for motor vehicles
+  ferry Hurtigruten: motor vehicles, 0 boarding points
+  ferry Hurtigruten: motor vehicles, 0 boarding points
+  ferry milliAmpere 2: not for motor vehicles
+  large window (1174110 road pieces): small roads more than 4 km inland are left out
+  [  75.4 s] graph 537343 nodes, 1064634 edges
+  [  84.6 s] 124 possible stops
+  [ 103.5 s] route standard
+standard                225.9 km   3.1 h  coverage 500m 5%  1km 13%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_land: took in a stretch by the sea near (63.547963299999985, 10.638881099999999) (+7.3 km, 6.0 km more by the sea)
+  coastal_paved_land: smoothed 2 short detours off the road
+  [ 819.5 s] route coastal_paved_land
+coastal_paved_land      398.8 km   6.7 h  coverage 500m 44%  1km 64%  unpaved 1.7 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: took in a stretch by the sea near (63.4413087, 10.4647326) (+11.3 km, 7.2 km more by the sea)
+  coastal_paved_ferry: smoothed 1 short detours off the road
+  [3041.0 s] route coastal_paved_ferry
+coastal_paved_ferry     141.3 km   3.2 h  coverage 500m 1%  1km 2%  unpaved 0.0 km  ferries 1  unverified 0.0 km
+  coastal_gravel_land: took in a stretch by the sea near (63.548295100000004, 10.6515726) (+6.5 km, 5.3 km more by the sea)
+  coastal_gravel_land: smoothed 2 short detours off the road
+  [3148.2 s] route coastal_gravel_land
+coastal_gravel_land     381.6 km   7.3 h  coverage 500m 56%  1km 79%  unpaved 51.9 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: took in a stretch by the sea near (63.4413087, 10.4647326) (+11.3 km, 7.2 km more by the sea)
+  coastal_gravel_ferry: smoothed 2 short detours off the road
+  [5436.4 s] route coastal_gravel_ferry
+coastal_gravel_ferry    141.3 km   3.3 h  coverage 500m 1%  1km 2%  unpaved 0.9 km  ferries 1  unverified 0.0 km
+  [5461.1 s] route exploration
+exploration             382.2 km   8.1 h  coverage 500m 56%  1km 78%  unpaved 58.5 km  ferries 0  unverified 4.8 km
+ok: window 07
+	Command being timed: "python engine/build_region.py window regions/norway-mid/config.json work/norway-mid 07"
+	User time (seconds): 5433.59
+	System time (seconds): 32.22
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:31:08
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 14690968
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 20440894
+	Voluntary context switches: 6330
+	Involuntary context switches: 42754
+	Swaps: 0
+	File system inputs: 3120
+	File system outputs: 18736
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
