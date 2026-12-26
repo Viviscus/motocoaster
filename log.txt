@@ -1,0 +1,480 @@
+== window 00: Stavanger to Haugesund
+  [   0.0 s] loaded 200230 ways
+  11 km² of estuaries and tidal water count as sea
+  87 km² of water behind road bridges does not count as sea
+  [ 152.5 s] shoreline
+  ferry Arsvågen - Mortavika: motor vehicles, 24 boarding points
+  ferry Kvitsøy - Mekjarvik: motor vehicles, 24 boarding points
+  ferry Hjelmeland - Nesvik: motor vehicles, 24 boarding points
+  ferry Vassøyferjå: not for motor vehicles
+  ferry Lauvvik - Oanes: motor vehicles, 24 boarding points
+  ferry Varaldsøy - Gjermundshamn: not for motor vehicles
+  ferry Utåker - Skånevik: motor vehicles, 24 boarding points
+  ferry Jektavik - Hodnanes: not for motor vehicles
+  ferry Hodnanes - Nordhuglo: not for motor vehicles
+  ferry Jektavik - Nordhuglo: not for motor vehicles
+  ferry Hebnes - Nedstrand: motor vehicles, 24 boarding points
+  ferry Husavik - Sandvikvåg: not for motor vehicles
+  ferry Nedstrand - Nord-Hidle: motor vehicles, 24 boarding points
+  ferry Eidssund - Helgøy: motor vehicles, 24 boarding points
+  ferry Buavåg - Langevåg: motor vehicles, 24 boarding points
+  ferry Skjersholmane - Ranavik: motor vehicles, 24 boarding points
+  ferry Årsnes - Gjermundshamn: motor vehicles, 24 boarding points
+  ferry Varaldsøy - Årsnes: not for motor vehicles
+  ferry Utåker - Matre: motor vehicles, 24 boarding points
+  ferry Skånevik - Matre: not for motor vehicles
+  ferry Halhjem - Våge: motor vehicles, 12 boarding points
+  ferry Utbjoa - Sydnes: motor vehicles, 24 boarding points
+  ferry Judaberg - Halsnøy: motor vehicles, 23 boarding points
+  ferry Eidssund - Halsnøy: motor vehicles, 23 boarding points
+  ferry Hebnes - Foldøy: motor vehicles, 24 boarding points
+  ferry 40845869: not for motor vehicles
+  ferry Judaberg - Fogn: motor vehicles, 24 boarding points
+  ferry 40846990: not for motor vehicles
+  ferry Nesvik - Skipavik: motor vehicles, 24 boarding points
+  ferry Hjelmeland - Skipavik: motor vehicles, 24 boarding points
+  ferry Byøyene: not for motor vehicles
+  ferry Haugesund - Utsira: motor vehicles, 12 boarding points
+  ferry Byøyene: not for motor vehicles
+  ferry Byøyene: not for motor vehicles
+  ferry Byøyene: not for motor vehicles
+  ferry Byøyene: not for motor vehicles
+  ferry Byøyene: not for motor vehicles
+  ferry Byøyene: not for motor vehicles
+  ferry Byøyene: not for motor vehicles
+  ferry Byøyene: not for motor vehicles
+  ferry Byøyene: not for motor vehicles
+  ferry Byøyene: not for motor vehicles
+  ferry Jelsa - Foldøy: motor vehicles, 24 boarding points
+  ferry 60319475: not for motor vehicles
+  ferry 60319476: not for motor vehicles
+  ferry Fjelbergøy - Sydnes: not for motor vehicles
+  ferry Borgundøy - Fjelbergøy: not for motor vehicles
+  ferry Leirvik - Sunde - Skånevik - Ølen: not for motor vehicles
+  ferry Leirvik - Sunde - Skånevik - Ølen: not for motor vehicles
+  ferry Leirvik - Sunde - Skånevik - Ølen: not for motor vehicles
+  ferry Leirvik - Sunde - Skånevik - Ølen: not for motor vehicles
+  ferry Ølen - Utbjoa - Leirvik: not for motor vehicles
+  ferry Ølen - Utbjoa - Leirvik: not for motor vehicles
+  ferry Malkenes – (Snilstveitøy) - Rosendal: not for motor vehicles
+  ferry Os–Malkenes: motor vehicles, 12 boarding points
+  ferry 323036758: not for motor vehicles
+  ferry Bekkjarvik - Hufthamar/Storebø: not for motor vehicles
+  ferry Bekkjarvik - Litlekalsøy - Møkster - Hufthamar: not for motor vehicles
+  ferry Bekkjarvik - Litlekalsøy: not for motor vehicles
+  ferry Rubbestadneset - Bekkjarvik: not for motor vehicles
+  ferry Leirvik - Rubbestadneset: not for motor vehicles
+  ferry Litlekalsøy - Møkster: not for motor vehicles
+  ferry Møkster - Hufthamar: not for motor vehicles
+  ferry Bekkjarvik - Hufthamar: not for motor vehicles
+  ferry Bekkjarvik - Lundøy: not for motor vehicles
+  ferry Bekkjarvik/Møkster - Storebø: not for motor vehicles
+  ferry Lundøy - Litlekalsøy: not for motor vehicles
+  ferry Møkster - Storebø: not for motor vehicles
+  ferry 323047166: not for motor vehicles
+  ferry Reksteren - Våge: not for motor vehicles
+  ferry 323047168: not for motor vehicles
+  ferry 374760540: not for motor vehicles
+  ferry 396572620: not for motor vehicles
+  ferry 396572622: not for motor vehicles
+  ferry 396572623: not for motor vehicles
+  ferry Judaberg - Helgøy: motor vehicles, 24 boarding points
+  ferry 499262343: not for motor vehicles
+  ferry 618201305: motor vehicles, 24 boarding points
+  ferry 664353027: not for motor vehicles
+  ferry 664353029: not for motor vehicles
+  ferry 664353031: not for motor vehicles
+  ferry 664353033: not for motor vehicles
+  ferry 712461888: motor vehicles, 12 boarding points
+  ferry 712461889: motor vehicles, 12 boarding points
+  ferry 771590030: not for motor vehicles
+  ferry Byøyene: not for motor vehicles
+  ferry Byøyene: not for motor vehicles
+  ferry Byøyene: not for motor vehicles
+  ferry Byøyene: not for motor vehicles
+  ferry Byøyene: not for motor vehicles
+  ferry Byøyene: not for motor vehicles
+  ferry Byøyene: not for motor vehicles
+  ferry Byøyene: not for motor vehicles
+  ferry Byøyene: not for motor vehicles
+  ferry Byøyene: not for motor vehicles
+  ferry Byøyene: not for motor vehicles
+  ferry 771870622: not for motor vehicles
+  ferry Sør-Bokn - Byre: motor vehicles, 24 boarding points
+  ferry 772401703: not for motor vehicles
+  ferry 772401704: motor vehicles, 13 boarding points
+  ferry 772401706: motor vehicles, 7 boarding points
+  ferry 772455831: not for motor vehicles
+  ferry 772455834: not for motor vehicles
+  ferry 772455836: not for motor vehicles
+  ferry 772455837: not for motor vehicles
+  ferry 772455838: not for motor vehicles
+  ferry 778781083: not for motor vehicles
+  ferry 778781084: not for motor vehicles
+  ferry 778781086: motor vehicles, 13 boarding points
+  ferry 778781092: motor vehicles, 13 boarding points
+  ferry 778781094: motor vehicles, 13 boarding points
+  ferry 778790061: not for motor vehicles
+  ferry 778790062: not for motor vehicles
+  ferry 778790063: not for motor vehicles
+  ferry 778795140: motor vehicles, 19 boarding points
+  ferry 778795141: not for motor vehicles
+  ferry 779535558: motor vehicles, 13 boarding points
+  ferry 779535559: motor vehicles, 19 boarding points
+  ferry 779538965: motor vehicles, 0 boarding points
+  ferry 779539197: not for motor vehicles
+  ferry Halhjem - Sandvikvåg: motor vehicles, 12 boarding points
+  ferry 797365689: not for motor vehicles
+  ferry 797365690: not for motor vehicles
+  ferry 797836103: not for motor vehicles
+  ferry 797885052: not for motor vehicles
+  ferry 797885053: not for motor vehicles
+  ferry 797885057: not for motor vehicles
+  ferry 797885058: not for motor vehicles
+  ferry 797885059: motor vehicles, 2 boarding points
+  ferry 797885060: not for motor vehicles
+  ferry 797885061: not for motor vehicles
+  ferry 797885063: not for motor vehicles
+  ferry 797885064: not for motor vehicles
+  ferry 797885065: not for motor vehicles
+  ferry 797890608: not for motor vehicles
+  ferry 797900964: not for motor vehicles
+  ferry 797900968: not for motor vehicles
+  ferry 797900970: not for motor vehicles
+  ferry 797900971: not for motor vehicles
+  ferry 797900972: not for motor vehicles
+  ferry 797900973: not for motor vehicles
+  ferry 797900974: not for motor vehicles
+  ferry 797900975: not for motor vehicles
+  ferry 797900976: not for motor vehicles
+  ferry 797906042: not for motor vehicles
+  ferry 797906043: not for motor vehicles
+  ferry 797906044: not for motor vehicles
+  ferry 797906045: not for motor vehicles
+  ferry 797906047: not for motor vehicles
+  ferry 797906049: not for motor vehicles
+  ferry 797908207: not for motor vehicles
+  ferry 797912247: not for motor vehicles
+  ferry 797912248: not for motor vehicles
+  ferry 797912249: not for motor vehicles
+  ferry 797914840: not for motor vehicles
+  ferry 799603574: not for motor vehicles
+  ferry Judaberg - Nord-Hidle: motor vehicles, 24 boarding points
+  ferry 799603576: not for motor vehicles
+  ferry Byøyene: not for motor vehicles
+  ferry Byøyene: not for motor vehicles
+  ferry Byøyene: not for motor vehicles
+  ferry Byøyene: not for motor vehicles
+  ferry 822126730: not for motor vehicles
+  ferry 824761689: not for motor vehicles
+  ferry Eidesvik - Espevær: not for motor vehicles
+  ferry Byøyene: not for motor vehicles
+  ferry 833489811: not for motor vehicles
+  ferry 833489812: not for motor vehicles
+  ferry 845701043: motor vehicles, 13 boarding points
+  ferry 845701045: motor vehicles, 13 boarding points
+  ferry 854137022: not for motor vehicles
+  ferry 855348453: not for motor vehicles
+  ferry 855357040: not for motor vehicles
+  ferry 892961778: motor vehicles, 24 boarding points
+  ferry 892961779: motor vehicles, 2 boarding points
+  ferry Byøyene: not for motor vehicles
+  ferry Byøyene: not for motor vehicles
+  ferry 898471799: motor vehicles, 2 boarding points
+  ferry 898471800: motor vehicles, 2 boarding points
+  ferry 898471801: not for motor vehicles
+  ferry 898471803: motor vehicles, 7 boarding points
+  ferry Byøyene: not for motor vehicles
+  ferry Byøyene: not for motor vehicles
+  ferry Byøyene: not for motor vehicles
+  ferry Byøyene: not for motor vehicles
+  ferry 898471809: not for motor vehicles
+  ferry Byøyene: not for motor vehicles
+  ferry Byøyene: not for motor vehicles
+  ferry 898471812: motor vehicles, 13 boarding points
+  ferry 898471818: not for motor vehicles
+  ferry 898471821: not for motor vehicles
+  ferry 898471822: not for motor vehicles
+  ferry 898471823: not for motor vehicles
+  ferry 898471824: not for motor vehicles
+  ferry 898471825: not for motor vehicles
+  ferry 898471826: not for motor vehicles
+  ferry 898471827: not for motor vehicles
+  ferry 898471828: not for motor vehicles
+  ferry 898471829: not for motor vehicles
+  ferry 898471830: not for motor vehicles
+  ferry 898471831: not for motor vehicles
+  ferry 898471832: not for motor vehicles
+  ferry 898471833: not for motor vehicles
+  ferry 898471834: not for motor vehicles
+  ferry 898471835: not for motor vehicles
+  ferry 898471836: not for motor vehicles
+  ferry 898471837: not for motor vehicles
+  ferry 898471838: not for motor vehicles
+  ferry 898471839: not for motor vehicles
+  ferry 898471840: not for motor vehicles
+  ferry 898471841: not for motor vehicles
+  ferry 898471842: not for motor vehicles
+  ferry 898471843: not for motor vehicles
+  ferry 898471844: not for motor vehicles
+  ferry 898471845: motor vehicles, 12 boarding points
+  ferry 898471846: motor vehicles, 12 boarding points
+  ferry 898471847: motor vehicles, 12 boarding points
+  ferry 898471848: motor vehicles, 0 boarding points
+  ferry 898471849: motor vehicles, 12 boarding points
+  ferry 898471850: motor vehicles, 24 boarding points
+  ferry 898471851: not for motor vehicles
+  ferry 898471852: not for motor vehicles
+  ferry 898471853: not for motor vehicles
+  ferry 898471854: not for motor vehicles
+  ferry 898471855: not for motor vehicles
+  ferry 898471856: motor vehicles, 24 boarding points
+  ferry Eidssund - Judaberg: motor vehicles, 24 boarding points
+  ferry 898471858: motor vehicles, 2 boarding points
+  ferry 898471859: not for motor vehicles
+  ferry 898471861: motor vehicles, 24 boarding points
+  ferry Helgøy - Nord-Hidle: motor vehicles, 24 boarding points
+  ferry 898471863: not for motor vehicles
+  ferry 898471864: not for motor vehicles
+  ferry 898471865: not for motor vehicles
+  ferry 898471866: not for motor vehicles
+  ferry Byøyene: motor vehicles, 15 boarding points
+  ferry 898471868: not for motor vehicles
+  ferry 898471869: not for motor vehicles
+  ferry 898471870: not for motor vehicles
+  ferry 898471871: not for motor vehicles
+  ferry 898471872: motor vehicles, 2 boarding points
+  ferry 898471873: motor vehicles, 19 boarding points
+  ferry 898471874: motor vehicles, 19 boarding points
+  ferry 898471875: motor vehicles, 1 boarding points
+  ferry 898471876: motor vehicles, 13 boarding points
+  ferry 898471877: motor vehicles, 2 boarding points
+  ferry 898471878: motor vehicles, 2 boarding points
+  ferry 898471879: motor vehicles, 1 boarding points
+  ferry 898471880: not for motor vehicles
+  ferry 898471881: not for motor vehicles
+  ferry 898471882: motor vehicles, 2 boarding points
+  ferry 898471883: not for motor vehicles
+  ferry 898471884: not for motor vehicles
+  ferry 898471885: not for motor vehicles
+  ferry 898471886: not for motor vehicles
+  ferry 898471887: not for motor vehicles
+  ferry 898471888: not for motor vehicles
+  ferry 898471889: not for motor vehicles
+  ferry 898471890: motor vehicles, 1 boarding points
+  ferry 898471891: motor vehicles, 2 boarding points
+  ferry 898471892: motor vehicles, 1 boarding points
+  ferry 898471893: not for motor vehicles
+  ferry 898471894: not for motor vehicles
+  ferry 898471895: motor vehicles, 1 boarding points
+  ferry 898471896: not for motor vehicles
+  ferry 898471897: not for motor vehicles
+  ferry 898471898: not for motor vehicles
+  ferry 898471899: not for motor vehicles
+  ferry 898471900: motor vehicles, 2 boarding points
+  ferry 898471901: motor vehicles, 1 boarding points
+  ferry 898471902: not for motor vehicles
+  ferry 898471903: not for motor vehicles
+  ferry 898471904: not for motor vehicles
+  ferry 898471905: motor vehicles, 2 boarding points
+  ferry 898471906: not for motor vehicles
+  ferry 898471907: not for motor vehicles
+  ferry 898471908: not for motor vehicles
+  ferry 898471909: not for motor vehicles
+  ferry 898471912: motor vehicles, 2 boarding points
+  ferry 898471913: not for motor vehicles
+  ferry 898471914: motor vehicles, 13 boarding points
+  ferry 898471915: motor vehicles, 1 boarding points
+  ferry 898471916: not for motor vehicles
+  ferry Byøyene: not for motor vehicles
+  ferry Byøyene: not for motor vehicles
+  ferry Byøyene: not for motor vehicles
+  ferry 898471920: not for motor vehicles
+  ferry 898471921: not for motor vehicles
+  ferry 898471922: not for motor vehicles
+  ferry 898471923: not for motor vehicles
+  ferry 898471924: not for motor vehicles
+  ferry 898471925: not for motor vehicles
+  ferry 898471926: not for motor vehicles
+  ferry 898471927: not for motor vehicles
+  ferry 898471928: not for motor vehicles
+  ferry 898471929: not for motor vehicles
+  ferry 898471930: not for motor vehicles
+  ferry 898471932: not for motor vehicles
+  ferry 898471934: motor vehicles, 2 boarding points
+  ferry 898471935: not for motor vehicles
+  ferry 898471936: motor vehicles, 13 boarding points
+  ferry 898471937: not for motor vehicles
+  ferry 898471938: not for motor vehicles
+  ferry 898471939: not for motor vehicles
+  ferry 898471940: not for motor vehicles
+  ferry 898471941: not for motor vehicles
+  ferry Eidssund - Nord-Hidle: motor vehicles, 24 boarding points
+  ferry 898471944: not for motor vehicles
+  ferry 898471945: not for motor vehicles
+  ferry 898471946: not for motor vehicles
+  ferry Byøyene: not for motor vehicles
+  ferry 954496681: not for motor vehicles
+  ferry 1008399924: not for motor vehicles
+  ferry 1008828600: not for motor vehicles
+  ferry 1018530438: motor vehicles, 24 boarding points
+  ferry 1134785825: motor vehicles, 24 boarding points
+  ferry 1134787052: motor vehicles, 2 boarding points
+  ferry 1163362363: motor vehicles, 24 boarding points
+  ferry 1179986989: not for motor vehicles
+  ferry 1195541904: not for motor vehicles
+  ferry 1212698417: motor vehicles, 24 boarding points
+  ferry 1212715447: motor vehicles, 24 boarding points
+  ferry 1212715770: motor vehicles, 24 boarding points
+  ferry Byøyene: not for motor vehicles
+  ferry 1238872247: motor vehicles, 24 boarding points
+  ferry 1238872248: motor vehicles, 24 boarding points
+  ferry 1242437206: motor vehicles, 24 boarding points
+  ferry 1248121341: not for motor vehicles
+  ferry 1258704039: not for motor vehicles
+  ferry 1258704040: motor vehicles, 2 boarding points
+  ferry 1258704041: motor vehicles, 2 boarding points
+  ferry 1264299616: motor vehicles, 13 boarding points
+  ferry 1268360295: not for motor vehicles
+  ferry 1269050164: not for motor vehicles
+  ferry 1290084958: motor vehicles, 1 boarding points
+  ferry 1290085173: motor vehicles, 1 boarding points
+  ferry 1312623483: not for motor vehicles
+  ferry 1331450454: not for motor vehicles
+  ferry 1331452878: not for motor vehicles
+  ferry 1331453471: not for motor vehicles
+  ferry 1331454185: not for motor vehicles
+  ferry 1331454907: not for motor vehicles
+  ferry 1331455286: not for motor vehicles
+  ferry 1331461767: not for motor vehicles
+  ferry 1331462151: not for motor vehicles
+  ferry 1331463071: not for motor vehicles
+  ferry 1331463313: not for motor vehicles
+  ferry 1331464104: not for motor vehicles
+  ferry 1331465148: not for motor vehicles
+  ferry 1331465571: not for motor vehicles
+  ferry 1331465995: not for motor vehicles
+  ferry 1341788697: not for motor vehicles
+  ferry 1341788698: not for motor vehicles
+  ferry Hjelmeland - Nesvik: motor vehicles, 24 boarding points
+  ferry Nesvik - Skipavik: motor vehicles, 24 boarding points
+  ferry 1364819170: motor vehicles, 24 boarding points
+  ferry 1364819171: motor vehicles, 24 boarding points
+  ferry 1375532337: motor vehicles, 24 boarding points
+  ferry 1375532339: motor vehicles, 13 boarding points
+  ferry 1375612912: motor vehicles, 2 boarding points
+  ferry 1416938359: motor vehicles, 19 boarding points
+  ferry 1419085194: motor vehicles, 24 boarding points
+  ferry 1419085195: motor vehicles, 43 boarding points
+  ferry Hebnes - Foldøy: motor vehicles, 24 boarding points
+  ferry Hebnes - Nedstrand: motor vehicles, 24 boarding points
+  ferry Nedstrand - Nord-Hidle: motor vehicles, 24 boarding points
+  ferry Helgøy - Nord-Hidle: motor vehicles, 24 boarding points
+  ferry Judaberg - Helgøy: motor vehicles, 24 boarding points
+  ferry 1419097153: motor vehicles, 24 boarding points
+  ferry Sør-Bokn - Byre: motor vehicles, 24 boarding points
+  ferry 1419097155: motor vehicles, 24 boarding points
+  ferry 1419097156: motor vehicles, 24 boarding points
+  ferry 1419097157: motor vehicles, 19 boarding points
+  ferry 1419097158: motor vehicles, 19 boarding points
+  ferry 1419097159: motor vehicles, 24 boarding points
+  ferry Jelsa - Foldøy: motor vehicles, 24 boarding points
+  ferry Hebnes - Foldøy: motor vehicles, 24 boarding points
+  ferry Hebnes - Nedstrand: motor vehicles, 24 boarding points
+  ferry Nedstrand - Nord-Hidle: motor vehicles, 24 boarding points
+  ferry Helgøy - Nord-Hidle: motor vehicles, 24 boarding points
+  ferry Judaberg - Helgøy: motor vehicles, 24 boarding points
+  ferry 1419110848: motor vehicles, 24 boarding points
+  ferry Sør-Bokn - Byre: motor vehicles, 24 boarding points
+  ferry 1419110850: motor vehicles, 24 boarding points
+  ferry 1419110851: motor vehicles, 24 boarding points
+  ferry 1419110852: motor vehicles, 19 boarding points
+  ferry 1419110853: motor vehicles, 24 boarding points
+  ferry 1419136602: motor vehicles, 24 boarding points
+  ferry 1419136603: motor vehicles, 24 boarding points
+  ferry 1419136604: motor vehicles, 19 boarding points
+  ferry 1419136605: motor vehicles, 19 boarding points
+  ferry Sør-Bokn - Byre: motor vehicles, 24 boarding points
+  ferry 1419136607: motor vehicles, 24 boarding points
+  ferry Judaberg - Helgøy: motor vehicles, 24 boarding points
+  ferry Helgøy - Nord-Hidle: motor vehicles, 24 boarding points
+  ferry Nedstrand - Nord-Hidle: motor vehicles, 24 boarding points
+  ferry Hebnes - Nedstrand: motor vehicles, 24 boarding points
+  ferry Hebnes - Foldøy: motor vehicles, 24 boarding points
+  ferry 1419147141: not for motor vehicles
+  ferry 1419147142: not for motor vehicles
+  ferry 1419147143: not for motor vehicles
+  ferry 1419147144: not for motor vehicles
+  ferry 1419147145: not for motor vehicles
+  ferry 1419147146: not for motor vehicles
+  ferry 1419147147: not for motor vehicles
+  ferry 1419147148: not for motor vehicles
+  ferry 1419147149: not for motor vehicles
+  ferry 1419147150: not for motor vehicles
+  ferry 1419154523: not for motor vehicles
+  ferry 1419154524: not for motor vehicles
+  ferry 1419154525: not for motor vehicles
+  ferry 1419154526: not for motor vehicles
+  ferry 1419154527: not for motor vehicles
+  ferry 1419154528: not for motor vehicles
+  ferry 1419154529: not for motor vehicles
+  ferry 1419154530: not for motor vehicles
+  ferry 1419154531: not for motor vehicles
+  ferry 1419154532: not for motor vehicles
+  ferry 1419154533: not for motor vehicles
+  ferry Skånevik-Sydnes: not for motor vehicles
+  ferry Sunnhordlandsruta: not for motor vehicles
+  ferry Sunnhordlandsruta: not for motor vehicles
+  ferry Sunnhordlandruta: not for motor vehicles
+  ferry Sunnhordlandsruta: not for motor vehicles
+  ferry Sunnhordlandsruta: not for motor vehicles
+  ferry Sunnhordlandsruta: not for motor vehicles
+  ferry Lauvvik-Forsand: motor vehicles, 24 boarding points
+  ferry Forsand-Bratteli: motor vehicles, 12 boarding points
+  ferry 1483316554: not for motor vehicles
+  large window (1447327 road pieces): small roads more than 4 km inland are left out
+  [ 216.2 s] graph 790773 nodes, 1558633 edges
+  [ 232.9 s] 189 possible stops
+  [ 258.7 s] route standard
+standard                443.1 km   6.0 h  coverage 500m 0%  1km 1%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_land: took in a stretch by the sea near (59.35278780000001, 5.3617655000000015) (+10.6 km, 6.9 km more by the sea)
+  coastal_paved_land: smoothed 2 short detours off the road
+  [1532.2 s] route coastal_paved_land
+coastal_paved_land      540.6 km   8.5 h  coverage 500m 4%  1km 7%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_paved_ferry: smoothed 1 short detours off the road
+  [1812.2 s] route coastal_paved_ferry
+coastal_paved_ferry     148.3 km   5.5 h  coverage 500m 5%  1km 8%  unpaved 0.0 km  ferries 1  unverified 0.0 km
+  coastal_gravel_land: took in a stretch by the sea near (59.35278780000001, 5.3617655000000015) (+10.6 km, 6.9 km more by the sea)
+  coastal_gravel_land: smoothed 2 short detours off the road
+  [3007.8 s] route coastal_gravel_land
+coastal_gravel_land     540.6 km   8.5 h  coverage 500m 4%  1km 7%  unpaved 0.0 km  ferries 0  unverified 0.0 km
+  coastal_gravel_ferry: smoothed 1 short detours off the road
+  [3293.2 s] route coastal_gravel_ferry
+coastal_gravel_ferry    148.3 km   5.5 h  coverage 500m 5%  1km 8%  unpaved 0.0 km  ferries 1  unverified 0.0 km
+  [3500.1 s] route exploration
+exploration             530.6 km   8.5 h  coverage 500m 3%  1km 6%  unpaved 1.5 km  ferries 0  unverified 1.6 km
+ok: window 00
+	Command being timed: "python engine/build_region.py window regions/norway-west-1/config.json work/norway-west-1 00"
+	User time (seconds): 3174.62
+	System time (seconds): 63.21
+	Percent of CPU this job got: 91%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 59:01.39
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 15452052
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 1909210
+	Minor (reclaiming a frame) page faults: 15299345
+	Voluntary context switches: 1931450
+	Involuntary context switches: 24535
+	Swaps: 0
+	File system inputs: 47615888
+	File system outputs: 24880
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
