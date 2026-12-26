@@ -1,0 +1,326 @@
+[
+ {
+  "id": "belgium",
+  "name": "Belgium",
+  "file": "belgium.json",
+  "km": 94,
+  "stops": 35,
+  "updated": "2026-12-25",
+  "island": false
+ },
+ {
+  "id": "denmark-jutland",
+  "name": "Denmark, Jutland",
+  "file": "denmark-jutland.json",
+  "km": 1589,
+  "stops": 242,
+  "updated": "2026-12-25",
+  "island": false
+ },
+ {
+  "id": "east-scotland-england",
+  "name": "East coast of Scotland and England",
+  "file": "east-scotland-england.json",
+  "km": 2342,
+  "stops": 745,
+  "updated": "2026-12-25",
+  "island": false
+ },
+ {
+  "id": "england-south",
+  "name": "England south coast",
+  "file": "england-south.json",
+  "km": 1018,
+  "stops": 392,
+  "updated": "2026-12-25",
+  "island": false
+ },
+ {
+  "id": "estonia",
+  "name": "Estonia",
+  "file": "estonia.json",
+  "km": 825,
+  "stops": 34,
+  "updated": "2026-12-25",
+  "island": false
+ },
+ {
+  "id": "finland",
+  "name": "Finland",
+  "file": "finland.json",
+  "km": 1765,
+  "stops": 251,
+  "updated": "2026-12-25",
+  "island": false
+ },
+ {
+  "id": "france-atlantic",
+  "name": "France Atlantic and Channel coast",
+  "file": "france-atlantic.json",
+  "km": 3541,
+  "stops": 1830,
+  "updated": "2026-12-25",
+  "island": false
+ },
+ {
+  "id": "france-med",
+  "name": "France Mediterranean coast",
+  "file": "france-med.json",
+  "km": 904,
+  "stops": 140,
+  "updated": "2026-12-25",
+  "island": false
+ },
+ {
+  "id": "germany-baltic",
+  "name": "Germany Baltic coast",
+  "file": "germany-baltic.json",
+  "km": 790,
+  "stops": 315,
+  "updated": "2026-12-25",
+  "island": false
+ },
+ {
+  "id": "germany-north-sea",
+  "name": "Germany North Sea coast",
+  "file": "germany-north-sea.json",
+  "km": 946,
+  "stops": 215,
+  "updated": "2026-12-25",
+  "island": false
+ },
+ {
+  "id": "italy-east",
+  "name": "Italy Ionian and Adriatic coast",
+  "file": "italy-east.json",
+  "km": 2436,
+  "stops": 498,
+  "updated": "2026-12-25",
+  "island": false
+ },
+ {
+  "id": "italy-west",
+  "name": "Italy Tyrrhenian coast",
+  "file": "italy-west.json",
+  "km": 1755,
+  "stops": 476,
+  "updated": "2026-12-25",
+  "island": false
+ },
+ {
+  "id": "lithuania",
+  "name": "Lithuania",
+  "file": "lithuania.json",
+  "km": 113,
+  "stops": 60,
+  "updated": "2026-12-25",
+  "island": false
+ },
+ {
+  "id": "netherlands",
+  "name": "Netherlands",
+  "file": "netherlands.json",
+  "km": 697,
+  "stops": 183,
+  "updated": "2026-12-25",
+  "island": false
+ },
+ {
+  "id": "england-nw-scotland-sw",
+  "name": "North-west England and south-west Scotland",
+  "file": "england-nw-scotland-sw.json",
+  "km": 1054,
+  "stops": 276,
+  "updated": "2026-12-25",
+  "island": false
+ },
+ {
+  "id": "norway-helgeland",
+  "name": "Norway Helgeland coast",
+  "file": "norway-helgeland.json",
+  "km": 1188,
+  "stops": 43,
+  "updated": "2026-12-25",
+  "island": false
+ },
+ {
+  "id": "norway-west-2",
+  "name": "Norway fjord coast",
+  "file": "norway-west-2.json",
+  "km": 901,
+  "stops": 71,
+  "updated": "2026-12-25",
+  "island": false
+ },
+ {
+  "id": "norway-mid",
+  "name": "Norway mid coast",
+  "file": "norway-mid.json",
+  "km": 1389,
+  "stops": 117,
+  "updated": "2026-12-26",
+  "island": false
+ },
+ {
+  "id": "norway-north",
+  "name": "Norway north coast",
+  "file": "norway-north.json",
+  "km": 937,
+  "stops": 57,
+  "updated": "2026-12-25",
+  "island": false
+ },
+ {
+  "id": "norway-south",
+  "name": "Norway south coast",
+  "file": "norway-south.json",
+  "km": 1141,
+  "stops": 151,
+  "updated": "2026-12-25",
+  "island": false
+ },
+ {
+  "id": "norway-finnmark",
+  "name": "Norway, Finnmark",
+  "file": "norway-finnmark.json",
+  "km": 1427,
+  "stops": 30,
+  "updated": "2026-12-25",
+  "island": false
+ },
+ {
+  "id": "poland",
+  "name": "Poland",
+  "file": "poland.json",
+  "km": 713,
+  "stops": 317,
+  "updated": "2026-12-25",
+  "island": false
+ },
+ {
+  "id": "portugal",
+  "name": "Portugal",
+  "file": "portugal.json",
+  "km": 1299,
+  "stops": 325,
+  "updated": "2026-12-25",
+  "island": false
+ },
+ {
+  "id": "scotland-highlands",
+  "name": "Scottish west coast and Highlands",
+  "file": "scotland-highlands.json",
+  "km": 1197,
+  "stops": 139,
+  "updated": "2026-12-25",
+  "island": false
+ },
+ {
+  "id": "england-west-wales",
+  "name": "South-west England and Wales",
+  "file": "england-west-wales.json",
+  "km": 1577,
+  "stops": 609,
+  "updated": "2026-12-25",
+  "island": false
+ },
+ {
+  "id": "spain-north",
+  "name": "Spain north coast",
+  "file": "spain-north.json",
+  "km": 1836,
+  "stops": 1063,
+  "updated": "2026-12-25",
+  "island": false
+ },
+ {
+  "id": "spain-south",
+  "name": "Spain south and Mediterranean coast",
+  "file": "spain-south.json",
+  "km": 2346,
+  "stops": 350,
+  "updated": "2026-12-25",
+  "island": false
+ },
+ {
+  "id": "sweden",
+  "name": "Sweden",
+  "file": "sweden.json",
+  "km": 3507,
+  "stops": 448,
+  "updated": "2026-12-25",
+  "island": false
+ },
+ {
+  "id": "corsica",
+  "name": "Corsica",
+  "file": "corsica.json",
+  "km": 785,
+  "stops": 149,
+  "updated": "2026-12-25",
+  "island": true
+ },
+ {
+  "id": "funen",
+  "name": "Funen",
+  "file": "funen.json",
+  "km": 431,
+  "stops": 73,
+  "updated": "2026-12-25",
+  "island": true
+ },
+ {
+  "id": "ibiza",
+  "name": "Ibiza",
+  "file": "ibiza.json",
+  "km": 174,
+  "stops": 34,
+  "updated": "2026-12-25",
+  "island": true
+ },
+ {
+  "id": "ireland",
+  "name": "Ireland and Northern Ireland",
+  "file": "ireland.json",
+  "km": 3829,
+  "stops": 424,
+  "updated": "2026-12-25",
+  "island": true
+ },
+ {
+  "id": "mallorca",
+  "name": "Mallorca",
+  "file": "mallorca.json",
+  "km": 468,
+  "stops": 91,
+  "updated": "2026-12-25",
+  "island": true
+ },
+ {
+  "id": "sardinia",
+  "name": "Sardinia",
+  "file": "sardinia.json",
+  "km": 1221,
+  "stops": 171,
+  "updated": "2026-12-25",
+  "island": true
+ },
+ {
+  "id": "sicily",
+  "name": "Sicily",
+  "file": "sicily.json",
+  "km": 1130,
+  "stops": 287,
+  "updated": "2026-12-25",
+  "island": true
+ },
+ {
+  "id": "zealand",
+  "name": "Zealand",
+  "file": "zealand.json",
+  "km": 778,
+  "stops": 178,
+  "updated": "2026-12-25",
+  "island": true
+ }
+]

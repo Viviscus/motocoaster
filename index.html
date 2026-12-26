@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>
+  // old share links (motocoaster.com/#portugal/...) now open the planner
+  if (location.hash.length > 1) location.replace('plan.html' + location.hash);
+</script>
+<title>Motocoaster: Europe's coast on the roads closest to the sea</title>
+<meta name="description" content="One motorcycle route around Europe's coast on the smallest public roads closest to the sea. Split into day rides with GPX downloads.">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<meta property="og:image" content="https://motocoaster.com/icon-512.png">
+<meta name="theme-color" content="#0f2f45">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="home.css">
+</head>
+<body class="home">
+<header class="hero">
+  <div class="hero-text">
+    <a href="./" class="wordmark" aria-label="Motocoaster home">
+      <svg class="mark" viewBox="2 28 172 146" aria-hidden="true"><g fill="none" stroke="#ffcc00" stroke-linecap="round" stroke-linejoin="round"><path d="M66 116 C68 96 80 82 102 74 C122 67 140 60 158 50" stroke-width="10"/><path d="M114 116 C114 104 120 96 134 90 C146 85 158 76 166 64" stroke-width="10"/><path d="M90 110 C92 96 104 86 120 80 C136 74 150 66 162 57" stroke-width="6" stroke-dasharray="10 10"/><path d="M46 38 q7 -6 14 0 t14 0 t14 0 t14 0" stroke-width="9"/><path d="M24 62 q7 -6 14 0 t14 0 t14 0 t14 0" stroke-width="9"/><path d="M12 86 q7 -6 14 0 t14 0 t14 0" stroke-width="9"/><path d="M44 128 C54 126 62 128 70 135 C78 142 84 146 90 146 A10 10 0 1 0 90 166 A10 10 0 1 0 90 146 C96 146 102 142 110 135 C118 128 126 126 136 128" stroke-width="11"/><path d="M44 128 L22 132.5" stroke-width="18"/><path d="M136 128 L158 132.5" stroke-width="18"/></g></svg>
+      Motocoaster
+    </a>
+    <h1>Ride Europe's coast on the road closest to the sea.</h1>
+    <p class="lead">Motocoaster is one long motorcycle route around Europe's coast. Wherever there is a choice, it takes the road nearest the water, and of those the smallest one. Coast by coast, it is split into day rides you can download for your navigator.</p>
+    <p class="cta"><a class="primary" href="plan.html">Plan a ride</a> <a class="ghost" href="#how">How the road is chosen</a></p>
+    <p class="progress" id="progress"></p>
+  </div>
+  <figure class="overview">
+    <svg id="europe" role="img" aria-labelledby="europe-t"><title id="europe-t">Rough map of the coastal route around Europe</title></svg>
+    <figcaption>
+      <span class="key"><i class="k-done"></i>Ready to ride</span>
+      <span class="key"><i class="k-next"></i>Still to come, roughly</span>
+    </figcaption>
+  </figure>
+</header>
+
+<main>
+  <section class="how" id="how">
+    <h2>How the road is chosen</h2>
+    <div class="rules">
+      <div><h3>The sea comes first</h3><p>Every public road in OpenStreetMap is weighed by its distance from the water. Roads within about 400 m of the sea count as equally close, and among them the smallest road wins.</p></div>
+      <div><h3>Bridges over inlets</h3><p>Where a road bridge crosses a river mouth, an estuary or a ria, the route takes the bridge rather than riding all the way around the inlet.</p></div>
+      <div><h3>No dead ends</h3><p>Roads that only lead down to a beach and back are left out. The exception is each coast's extreme points, such as Cabo de São Vicente: the route rides out to them, and back on a second road where there is one.</p></div>
+      <div><h3>Through towns, not around them</h3><p>In towns the route keeps to the through road instead of zigzagging through side streets to stay a few metres nearer the water.</p></div>
+    </div>
+  </section>
+
+  <section class="coasts">
+    <h2>Coasts ready so far</h2>
+    <p class="sub">Each coast is split into rides of about five hours. Pick one, or set your own start and end.</p>
+    <ul class="coastlist" id="coasts"></ul>
+    <p class="sub">More coasts follow, country by country, until the road goes all the way around Europe.</p>
+  </section>
+</main>
+
+<footer class="foot">
+  <p>Routes are computed automatically from map data and have not been checked on the ground. Road access, surfaces and ferry timetables change: always follow local signs and ride within the law.</p>
+  <p>Route data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>, available under the Open Database License. Overview map outline from <a href="https://www.naturalearthdata.com/">Natural Earth</a>.</p>
+</footer>
+
+<script src="home.js"></script>
+</body>
+</html>
