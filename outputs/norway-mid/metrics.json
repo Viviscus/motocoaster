@@ -1,42 +1,42 @@
 {
  "standard": {
   "variant": "standard",
-  "length_km": 1062.8,
-  "riding_time_h": 15.75,
-  "average_speed_kmh": 67.5,
+  "length_km": 1137.3,
+  "riding_time_h": 16.19,
+  "average_speed_kmh": 70.2,
   "shoreline_coverage": {
-   "within_500m": 0.091,
-   "within_1km": 0.141,
+   "within_500m": 0.088,
+   "within_1km": 0.137,
    "shore_points": 26634
   },
-  "km_unpaved": 0.3,
-  "ferry_crossings": 1,
+  "km_unpaved": 1.5,
+  "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 1062.7
+   "public": 1137.2
   },
-  "stops": 90
+  "stops": 98
  },
  "coastal_paved_land": {
   "variant": "coastal_paved_land",
-  "length_km": 1324.7,
-  "riding_time_h": 22.87,
-  "average_speed_kmh": 57.9,
+  "length_km": 1441.1,
+  "riding_time_h": 22.95,
+  "average_speed_kmh": 62.8,
   "shoreline_coverage": {
-   "within_500m": 0.2,
-   "within_1km": 0.289,
+   "within_500m": 0.182,
+   "within_1km": 0.262,
    "shore_points": 26634
   },
   "km_unpaved": 2.0,
-  "ferry_crossings": 2,
+  "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 1324.6
+   "public": 1441.0
   },
-  "stops": 102
+  "stops": 122
  },
  "coastal_paved_ferry": {
   "variant": "coastal_paved_ferry",
-  "length_km": 1050.2,
-  "riding_time_h": 22.79,
+  "length_km": 1051.0,
+  "riding_time_h": 22.8,
   "average_speed_kmh": 46.1,
   "shoreline_coverage": {
    "within_500m": 0.08,
@@ -46,27 +46,38 @@
   "km_unpaved": 2.0,
   "ferry_crossings": 7,
   "km_by_access_status": {
-   "public": 1050.1
+   "public": 1050.9
   },
   "stops": 69
  },
  "coastal_gravel_land": {
   "variant": "coastal_gravel_land",
-  "length_km": 1306.8,
-  "riding_time_h": 23.73,
-  "average_speed_kmh": 55.1,
+  "length_km": 1402.8,
+  "riding_time_h": 23.71,
+  "average_speed_kmh": 59.2,
   "shoreline_coverage": {
-   "within_500m": 0.216,
-   "within_1km": 0.306,
+   "within_500m": 0.199,
+   "within_1km": 0.279,
    "shore_points": 26634
   },
-  "km_unpaved": 63.4,
-  "ferry_crossings": 2,
+  "km_unpaved": 78.5,
+  "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 1306.7
+   "public": 1402.7
   },
-  "stops": 100,
+  "stops": 117,
   "inland_stretches": [
+   {
+    "km": 172.4,
+    "max_distance_m": 51634,
+    "roads": [
+     "Kristiansund to Orkanger",
+     "6140",
+     "6478",
+     "6482",
+     "65"
+    ]
+   },
    {
     "km": 48.9,
     "max_distance_m": 15878,
@@ -78,8 +89,8 @@
     ]
    },
    {
-    "km": 44.2,
-    "max_distance_m": 21877,
+    "km": 43.8,
+    "max_distance_m": 21850,
     "roads": [
      "Orkanger to Trondheim",
      "6606",
@@ -100,17 +111,6 @@
     ]
    },
    {
-    "km": 32.8,
-    "max_distance_m": 11856,
-    "roads": [
-     "Kristiansund to Orkanger",
-     "539",
-     "6198",
-     "64",
-     "680"
-    ]
-   },
-   {
     "km": 30.8,
     "max_distance_m": 10118,
     "roads": [
@@ -121,25 +121,25 @@
     ]
    },
    {
-    "km": 29.8,
-    "max_distance_m": 11324,
+    "km": 28.4,
+    "max_distance_m": 11856,
     "roads": [
      "Kristiansund to Orkanger",
-     "6432",
-     "714",
-     "E 39",
-     "Fossflatvegen"
+     "539",
+     "6096",
+     "64",
+     "70"
     ]
    },
    {
-    "km": 26.0,
-    "max_distance_m": 28061,
+    "km": 27.4,
+    "max_distance_m": 7578,
     "roads": [
-     "Sjøholt to Vestnes",
-     "5978",
-     "5981",
-     "Brastadstranda",
-     "E 39"
+     "Kristiansund to Orkanger",
+     "6122",
+     "6128",
+     "70",
+     "Arnvika"
     ]
    },
    {
@@ -154,21 +154,22 @@
     ]
    },
    {
+    "km": 25.3,
+    "max_distance_m": 28061,
+    "roads": [
+     "Sjøholt to Vestnes",
+     "5978",
+     "Brastadstranda",
+     "E 39",
+     "E 39;E 136"
+    ]
+   },
+   {
     "km": 19.0,
     "max_distance_m": 6539,
     "roads": [
      "Vestnes to Molde",
      "660"
-    ]
-   },
-   {
-    "km": 13.0,
-    "max_distance_m": 5412,
-    "roads": [
-     "Kristiansund to Orkanger",
-     "680",
-     "E 39",
-     "Lenesveien"
     ]
    },
    {
@@ -204,16 +205,6 @@
     "roads": [
      "Roan to Osen",
      "715"
-    ]
-   },
-   {
-    "km": 5.8,
-    "max_distance_m": 1870,
-    "roads": [
-     "Kristiansund to Orkanger",
-     "6179",
-     "6182",
-     "E 39"
     ]
    },
    {
@@ -260,13 +251,21 @@
      "Åfjord to Roan",
      "6312"
     ]
+   },
+   {
+    "km": 3.7,
+    "max_distance_m": 2065,
+    "roads": [
+     "Roan to Osen",
+     "6312"
+    ]
    }
   ]
  },
  "coastal_gravel_ferry": {
   "variant": "coastal_gravel_ferry",
-  "length_km": 1037.2,
-  "riding_time_h": 23.02,
+  "length_km": 1038.0,
+  "riding_time_h": 23.03,
   "average_speed_kmh": 45.1,
   "shoreline_coverage": {
    "within_500m": 0.079,
@@ -276,25 +275,25 @@
   "km_unpaved": 24.5,
   "ferry_crossings": 7,
   "km_by_access_status": {
-   "public": 1037.1
+   "public": 1037.9
   },
   "stops": 68
  },
  "exploration": {
   "variant": "exploration",
-  "length_km": 1289.8,
-  "riding_time_h": 25.65,
-  "average_speed_kmh": 50.3,
+  "length_km": 1385.7,
+  "riding_time_h": 25.82,
+  "average_speed_kmh": 53.7,
   "shoreline_coverage": {
-   "within_500m": 0.214,
-   "within_1km": 0.301,
+   "within_500m": 0.196,
+   "within_1km": 0.274,
    "shore_points": 26634
   },
-  "km_unpaved": 87.0,
-  "ferry_crossings": 2,
+  "km_unpaved": 104.2,
+  "ferry_crossings": 0,
   "km_by_access_status": {
-   "public": 1273.0,
-   "unverified": 16.6
+   "public": 1366.8,
+   "unverified": 18.9
   }
  },
  "settings": {
